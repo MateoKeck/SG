@@ -219,6 +219,7 @@ The exam uses these terms interchangeably. If you know one name in each row, you
 | Callable and putable | Issuer's choice when rates fall (higher coupon) versus investor's choice when rates rise (lower coupon) |
 | GO and revenue bond | Taxes and a vote versus project income and no vote |
 | Treasury and municipal interest | No state tax versus no federal tax |
+| Municipal bond and territory bond | Free of state tax only in the issuing state versus free of all tax in every state |
 | Interest rate risk and reinvestment risk | Rates rise and prices fall versus rates fall and income falls |
 | Long put and short call | Bearish with limited risk versus bearish with unlimited risk |
 | Open-end and closed-end fund | Bought from the fund at NAV versus traded on an exchange |

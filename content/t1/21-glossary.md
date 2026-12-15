@@ -175,10 +175,12 @@ Every key term in plain English, with its other names and the page that covers i
 | T-bond | Treasury bond | Treasury debt of more than 10 years that pays interest twice a year | [2.2 Debt](#t1-2-2) |
 | T-note | Treasury note | Treasury debt of 2 to 10 years that pays interest twice a year | [2.2 Debt](#t1-2-2) |
 | Tender offer |  | An offer to buy shareholders' stock at a set price | [3.1 Trading and settlement](#t1-3-1) |
+| Territory bond |  | A bond of Puerto Rico, Guam or the US Virgin Islands, whose interest is free of federal, state and local tax in every state | [2.2 Debt](#t1-2-2) |
 | TIPS |  | A Treasury security adjusted for inflation | [2.2 Debt](#t1-2-2) |
 | Tombstone |  | A bare-facts ad for a new issue | [1.4 Offerings](#t1-1-4) |
 | Transfer agent |  | The keeper of the list of shareholders | [1.1 Regulators and participants](#t1-1-1) |
 | Treasury stock |  | Shares a company has bought back | [2.1 Equity](#t1-2-1) |
+| Triple tax-free | Triple tax-exempt | Interest that escapes federal, state and local tax | [2.2 Debt](#t1-2-2) |
 | UIT | Unit investment trust | An unmanaged fund with a fixed portfolio | [2.4 Funds and annuities](#t1-2-4) |
 | Underwriter | Investment banker | A firm that distributes a new issue | [1.4 Offerings](#t1-1-4) |
 | Unsystematic risk | Nonsystematic risk, diversifiable risk | Risk tied to one company or industry, which diversification reduces | [2.6 Investment risks](#t1-2-6) |
