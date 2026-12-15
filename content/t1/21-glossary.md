@@ -34,7 +34,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Capital gain |  | The profit from selling above cost | [3.1 Trading and settlement](#t1-3-1) |
 | Churning | Excessive trading | Overtrading a customer's account to earn commissions | [3.4 Prohibited activities](#t1-3-4) |
 | Closed-end fund |  | A fund with a fixed number of shares that trade on an exchange | [2.4 Funds and annuities](#t1-2-4) |
-| Collateral trust bond |  | A corporate bond secured by securities the issuer owns | [2.2 Debt](#t1-2-2) |
+| Collateral trust bond |  | A corporate bond secured by securities the issuer owns, held in trust | [2.2 Debt](#t1-2-2) |
 | Commercial paper |  | A short-term unsecured corporate IOU, up to 270 days | [2.2 Debt](#t1-2-2) |
 | Common stock |  | The basic ownership share, with voting rights | [2.1 Equity](#t1-2-1) |
 | Confirmation |  | The written record of one trade | [3.3 Compliance](#t1-3-3) |
@@ -72,7 +72,7 @@ Every key term in plain English, with its other names and the page that covers i
 | GDP | Gross domestic product | Everything produced inside US borders | [1.3 Economic factors](#t1-1-3) |
 | General obligation bond | GO bond | A municipal bond backed by taxes | [2.2 Debt](#t1-2-2) |
 | Greenshoe | Overallotment option | The underwriters' right to sell 15% more shares | [1.4 Offerings](#t1-1-4) |
-| Guaranteed bond |  | An unsecured corporate bond that a second company, usually the parent, also promises to pay | [2.2 Debt](#t1-2-2) |
+| Guaranteed bond |  | An unsecured corporate bond that a third party, usually the parent company, also promises to pay | [2.2 Debt](#t1-2-2) |
 | Hedge |  | A position that offsets the risk of another | [2.6 Investment risks](#t1-2-6) |
 | Hedge fund |  | A private, lightly regulated pool for wealthy investors | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | High-yield bond | Junk bond, speculative bond, non-investment grade | A bond rated BB or Ba or lower | [2.2 Debt](#t1-2-2) |
