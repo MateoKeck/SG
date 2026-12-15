@@ -142,6 +142,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Restricted stock | Legend stock | Unregistered stock with a holding period | [2.1 Equity](#t1-2-1) |
 | Revenue bond |  | A municipal bond repaid from one project's income | [2.2 Debt](#t1-2-2) |
 | Rights | Preemptive rights | A short-term right for shareholders to buy new shares below market | [2.1 Equity](#t1-2-1) |
+| Risk-free rate | Risk-free rate of return | The return on the 13-week (91-day) T-bill, used as the yardstick for every riskier investment | [2.2 Debt](#t1-2-2) |
 | RMD | Required minimum distribution | Withdrawals that must start at age 73 | [3.2 Customer accounts](#t1-3-2) |
 | Roth IRA |  | An IRA with after-tax contributions and tax-free withdrawals | [3.2 Customer accounts](#t1-3-2) |
 | SAR | Suspicious activity report | A confidential report of suspicious activity | [3.3 Compliance](#t1-3-3) |
@@ -156,9 +157,12 @@ Every key term in plain English, with its other names and the page that covers i
 | Statutory disqualification |  | A legal bar from working in the industry | [4 Regulatory framework](#t1-part-4) |
 | Stop order | Stop-loss order | An order that becomes a market order at a set price | [3.1 Trading and settlement](#t1-3-1) |
 | Strike price | Exercise price | The fixed price in an option contract | [2.3 Options](#t1-2-3) |
+| STRIPS | Treasury zero-coupon bonds | Zero-coupon bonds created from Treasury notes and bonds, sold at a discount | [2.2 Debt](#t1-2-2) |
 | Subordinated debenture | Subordinated debt, junior debt | An unsecured bond paid after all other bonds of the issuer | [2.2 Debt](#t1-2-2) |
 | Systematic risk | Market risk | Risk that diversification cannot remove | [2.6 Investment risks](#t1-2-6) |
 | T-bill | Treasury bill | Treasury debt of one year or less, sold at a discount | [2.2 Debt](#t1-2-2) |
+| T-bond | Treasury bond | Treasury debt of more than 10 years that pays interest twice a year | [2.2 Debt](#t1-2-2) |
+| T-note | Treasury note | Treasury debt of 2 to 10 years that pays interest twice a year | [2.2 Debt](#t1-2-2) |
 | Tender offer |  | An offer to buy shareholders' stock at a set price | [3.1 Trading and settlement](#t1-3-1) |
 | TIPS |  | A Treasury security adjusted for inflation | [2.2 Debt](#t1-2-2) |
 | Tombstone |  | A bare-facts ad for a new issue | [1.4 Offerings](#t1-1-4) |

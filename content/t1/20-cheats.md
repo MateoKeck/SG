@@ -37,6 +37,7 @@ The exam uses these terms interchangeably. If you know one name in each row, you
 | Bond's repayment amount | Par, face value, principal |
 | Bond's fixed interest rate | Coupon, nominal yield, stated rate |
 | Bond's total return to maturity | Yield to maturity, YTM, basis |
+| Risk-free rate of return | 13-week T-bill, 91-day T-bill |
 | Tax each year on a zero-coupon bond's growth | Phantom income, annual accretion of the discount |
 | Unsecured corporate bond | Debenture, senior debt |
 | Lowest-ranking bond | Subordinated debenture, subordinated debt, junior debt |
