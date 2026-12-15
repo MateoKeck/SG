@@ -162,6 +162,18 @@ The exam uses these terms interchangeably. If you know one name in each row, you
 | Working capital | Current assets - current liabilities |
 | Earnings per share | (Net income - preferred dividends) / common shares |
 
+## Bond interest: who taxes it and when it is paid
+
+| Bond | Federal tax | State and local tax | Interest is paid |
+| --- | --- | --- | --- |
+| Corporate | Taxable | Taxable | Every six months |
+| Treasury bills and STRIPS | Taxable | Exempt | At maturity |
+| Treasury notes and bonds | Taxable | Exempt | Every six months |
+| GNMA | Taxable | Taxable | Every month |
+| FNMA and FHLMC pass-throughs | Taxable | Taxable | Every month |
+| US territory | Exempt | Exempt in every state | Every six months |
+| Municipal | Exempt | Exempt only for residents of the issuing state | Every six months |
+
 ## Cause and effect
 
 | When this happens | These follow |
