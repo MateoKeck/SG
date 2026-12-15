@@ -151,6 +151,19 @@ li.qa summary{cursor:pointer}
 li.qa details[open]>summary{font-weight:600}
 li.qa details>p{margin:.35em 0 .35em 1.1em}
 
+/* diagrams */
+figure.diagram{max-width:680px;margin:1.4em 0}
+figure.diagram svg{display:block;width:100%;height:auto;color:var(--ink)}
+figure.diagram figcaption{margin-top:6px;color:var(--muted);font-size:.9rem}
+.dg text{font:500 13px var(--body);fill:currentColor}
+.dg .mut{fill:var(--muted)}
+.dg .acc{fill:var(--accent)}
+.dg .ln-mut{stroke:var(--muted)}
+.dg .ln-acc{stroke:var(--accent)}
+.dg .fill-mut{fill:var(--muted)}
+.dg .fill-acc{fill:var(--accent)}
+.dg .fill-ink{fill:currentColor}
+
 /* defined terms and their popover */
 .t{border-bottom:1.5px dotted var(--accent);cursor:help}
 .pop{position:fixed;z-index:40;padding:12px 14px;border:1px solid var(--rule);border-top:3px solid var(--accent);border-radius:8px;

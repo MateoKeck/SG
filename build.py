@@ -26,7 +26,7 @@ BORROW = {"t1": ["t1"], "t2": ["t2", "t1"], "t3": ["t3", "t1", "t2"], "t4": ["t4
 # Single words whose meaning changes with context: never auto-linked.
 AMBIGUOUS = {"spread", "premium", "discount", "principal", "margin", "security", "securities",
              "interest", "capital", "parity", "issuer", "customer", "maturity"}
-SKIP_TAGS = {"a", "h1", "h2", "h3", "summary", "th", "dt", "button", "code", "details", "strong"}
+SKIP_TAGS = {"a", "h1", "h2", "h3", "summary", "th", "dt", "button", "code", "details", "strong", "svg"}
 
 
 def strip_tags(s):
