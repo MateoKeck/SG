@@ -62,16 +62,20 @@ Every key term in plain English, with its other names and the page that covers i
 | ETN | Exchange-traded note | A bank's unsecured note that tracks an index | [2.4 Funds and annuities](#t1-2-4) |
 | Ex-dividend date | Ex-date | The first day a stock trades without its dividend | [3.1 Trading and settlement](#t1-3-1) |
 | Federal funds rate |  | The overnight lending rate between banks | [1.3 Economic factors](#t1-1-3) |
+| FHLMC | Freddie Mac | A government-sponsored enterprise that buys mortgages and issues mortgage-backed securities. Owned by investors. | [2.2 Debt](#t1-2-2) |
 | FINRA |  | The self-regulatory organization for broker-dealers | [1.1 Regulators and participants](#t1-1-1) |
 | Firm commitment |  | An underwriting where the underwriter buys the whole issue | [1.4 Offerings](#t1-1-4) |
 | Fiscal policy |  | Taxing and spending by Congress and the President | [1.3 Economic factors](#t1-1-3) |
+| FNMA | Fannie Mae | A government-sponsored enterprise that buys mortgages and issues mortgage-backed securities. Owned by investors. | [2.2 Debt](#t1-2-2) |
 | Form U4 |  | The application to register a person | [4 Regulatory framework](#t1-part-4) |
 | Form U5 |  | The notice that ends a registration | [4 Regulatory framework](#t1-part-4) |
 | Forward pricing |  | Fund orders are filled at the next calculated NAV | [2.4 Funds and annuities](#t1-2-4) |
 | Front running |  | Trading ahead of a customer's large order | [3.4 Prohibited activities](#t1-3-4) |
 | GDP | Gross domestic product | Everything produced inside US borders | [1.3 Economic factors](#t1-1-3) |
 | General obligation bond | GO bond | A municipal bond backed by taxes | [2.2 Debt](#t1-2-2) |
+| GNMA | Ginnie Mae | A government agency whose mortgage-backed securities carry the full faith and credit of the US government | [2.2 Debt](#t1-2-2) |
 | Greenshoe | Overallotment option | The underwriters' right to sell 15% more shares | [1.4 Offerings](#t1-1-4) |
+| GSE | Government-sponsored enterprise | A company the government helped set up and oversees but does not own, such as FNMA and FHLMC | [2.2 Debt](#t1-2-2) |
 | Guaranteed bond |  | An unsecured corporate bond that a third party, usually the parent company, also promises to pay | [2.2 Debt](#t1-2-2) |
 | Hedge |  | A position that offsets the risk of another | [2.6 Investment risks](#t1-2-6) |
 | Hedge fund |  | A private, lightly regulated pool for wealthy investors | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
