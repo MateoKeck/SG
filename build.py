@@ -144,7 +144,11 @@ def hide_answers(h):
 
 
 def polish(h):
-    h = re.sub(r"<table>", '<div class="tablewrap"><table>', h).replace("</table>", "</table></div>")
+    def wrap_table(m):
+        head = m.group(0).split("</thead>")[0]
+        wide = " wide" if head.count("<th") >= 4 else ""
+        return f'<div class="tablewrap{wide}">{m.group(0)}</div>'
+    h = re.sub(r"<table>.*?</table>", wrap_table, h, flags=re.S)
     h = h.replace("<p>Worked example", '<p class="example">Worked example')
     h = re.sub(r"<p>(Memory hook|Rule of thumb)", r'<p class="hook">\1', h)
     h = re.sub(r'<a href="http', '<a target="_blank" rel="noopener" href="http', h)

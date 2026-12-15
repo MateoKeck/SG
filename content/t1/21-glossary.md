@@ -14,8 +14,10 @@ Every key term in plain English, with its other names and the page that covers i
 | Accretion |  | The yearly growth of a discount bond's value toward par | [2.2 Debt](#t1-2-2) |
 | ADR | American depositary receipt, ADS | A US-traded receipt for shares of a foreign company | [2.1 Equity](#t1-2-1) |
 | Agency capacity | Broker | The firm arranges a trade for a commission | [3.1 Trading and settlement](#t1-3-1) |
+| Agency security |  | Debt issued by a federal agency or a government-sponsored enterprise | [2.2 Debt](#t1-2-2) |
 | Annuity |  | An insurance contract with tax-deferred growth and optional lifetime income | [2.4 Funds and annuities](#t1-2-4) |
 | Ask | Offer | The lowest price a seller will accept; the price a customer pays | [3.1 Trading and settlement](#t1-3-1) |
+| Asset-backed security | ABS | A security backed by a pool of loans such as car loans, credit card balances or student loans | [2.2 Debt](#t1-2-2) |
 | Authorized shares |  | The most shares a company's charter lets it issue | [2.1 Equity](#t1-2-1) |
 | Balance sheet |  | Statement of assets, liabilities and equity on one date | [1.3 Economic factors](#t1-1-3) |
 | Basis point |  | One hundredth of one percent | [2.2 Debt](#t1-2-2) |
@@ -34,6 +36,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Capital gain |  | The profit from selling above cost | [3.1 Trading and settlement](#t1-3-1) |
 | Churning | Excessive trading | Overtrading a customer's account to earn commissions | [3.4 Prohibited activities](#t1-3-4) |
 | Closed-end fund |  | A fund with a fixed number of shares that trade on an exchange | [2.4 Funds and annuities](#t1-2-4) |
+| CMO | Collateralized mortgage obligation | A mortgage pool split into slices called tranches, each with its own expected maturity | [2.2 Debt](#t1-2-2) |
 | Collateral trust bond |  | A corporate bond secured by securities the issuer owns, held in trust | [2.2 Debt](#t1-2-2) |
 | Commercial paper |  | A short-term unsecured corporate IOU, up to 270 days | [2.2 Debt](#t1-2-2) |
 | Common stock |  | The basic ownership share, with voting rights | [2.1 Equity](#t1-2-1) |
@@ -61,6 +64,8 @@ Every key term in plain English, with its other names and the page that covers i
 | ETF | Exchange-traded fund | A fund, usually tracking an index, that trades all day | [2.4 Funds and annuities](#t1-2-4) |
 | ETN | Exchange-traded note | A bank's unsecured note that tracks an index | [2.4 Funds and annuities](#t1-2-4) |
 | Ex-dividend date | Ex-date | The first day a stock trades without its dividend | [3.1 Trading and settlement](#t1-3-1) |
+| Extension risk |  | The risk that rising rates slow mortgage prepayments, leaving the investor in a below-market rate for longer | [2.2 Debt](#t1-2-2) |
+| Farm Credit System | FCS | A privately owned government-sponsored network of lenders that finances farming | [2.2 Debt](#t1-2-2) |
 | Federal funds rate |  | The overnight lending rate between banks | [1.3 Economic factors](#t1-1-3) |
 | FHLMC | Freddie Mac | A government-sponsored enterprise that buys mortgages and issues mortgage-backed securities. Owned by investors. | [2.2 Debt](#t1-2-2) |
 | FINRA |  | The self-regulatory organization for broker-dealers | [1.1 Regulators and participants](#t1-1-1) |
@@ -109,6 +114,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Monetary policy |  | The Fed's control of money supply and interest rates | [1.3 Economic factors](#t1-1-3) |
 | Money market |  | The market for debt maturing in one year or less | [2.2 Debt](#t1-2-2) |
 | Mortgage bond |  | A corporate bond secured by real estate | [2.2 Debt](#t1-2-2) |
+| Mortgage-backed security | MBS, pass-through, pass-through certificate | A security built on a pool of mortgages that passes homeowners' monthly payments to investors | [2.2 Debt](#t1-2-2) |
 | MSRB |  | The rule writer for municipal securities | [1.1 Regulators and participants](#t1-1-1) |
 | Municipal bond | Muni | A state or local bond whose interest is free of federal tax | [2.2 Debt](#t1-2-2) |
 | Mutual fund | Open-end fund | A fund that issues and redeems its own shares at NAV | [2.4 Funds and annuities](#t1-2-4) |
@@ -156,6 +162,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Settlement |  | When cash and securities change hands: the next business day | [3.1 Trading and settlement](#t1-3-1) |
 | Short sale |  | Selling borrowed shares to profit from a fall | [3.1 Trading and settlement](#t1-3-1) |
 | SIPC |  | The insurer of customer accounts at failed broker-dealers | [1.1 Regulators and participants](#t1-1-1) |
+| SLMA | Sallie Mae | A student loan company that began as a government-sponsored enterprise and is now fully private | [2.2 Debt](#t1-2-2) |
 | Spread |  | Ask minus bid | [3.1 Trading and settlement](#t1-3-1) |
 | SRO | Self-regulatory organization | An industry body that polices its own members | [1.1 Regulators and participants](#t1-1-1) |
 | Statutory disqualification |  | A legal bar from working in the industry | [4 Regulatory framework](#t1-part-4) |
