@@ -34,6 +34,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Bullish |  | Expecting prices to rise | [3.1 Trading and settlement](#t1-3-1) |
 | Business risk |  | The risk that one company does badly because of its management, competition or products | [2.6 Investment risks](#t1-2-6) |
 | Call option |  | The right to buy stock at the strike price | [2.3 Options](#t1-2-3) |
+| Call protection |  | The period after issue during which a bond cannot be called | [2.2 Debt](#t1-2-2) |
 | Call risk |  | The risk that an issuer repays a bond early, usually after rates fall | [2.6 Investment risks](#t1-2-6) |
 | Callable bond |  | A bond the issuer may repay early | [2.2 Debt](#t1-2-2) |
 | Capital gain |  | The profit from selling above cost | [3.1 Trading and settlement](#t1-3-1) |
@@ -44,6 +45,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Commercial paper |  | A short-term unsecured corporate IOU, up to 270 days | [2.2 Debt](#t1-2-2) |
 | Common stock |  | The basic ownership share, with voting rights | [2.1 Equity](#t1-2-1) |
 | Confirmation |  | The written record of one trade | [3.3 Compliance](#t1-3-3) |
+| Convertible bond |  | A bond the investor may exchange for a fixed number of common shares | [2.2 Debt](#t1-2-2) |
 | Cooling-off period | Waiting period | The 20 days or more between filing and sale of a new issue | [1.4 Offerings](#t1-1-4) |
 | Coupon | Nominal yield, stated rate | A bond's fixed annual interest rate | [2.2 Debt](#t1-2-2) |
 | Credit rating |  | An agency's opinion of how likely a bond issuer is to default | [2.2 Debt](#t1-2-2) |
@@ -147,6 +149,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Proxy |  | A shareholder's absentee ballot | [2.1 Equity](#t1-2-1) |
 | Purchasing power risk | Inflation risk | The risk that rising prices shrink what a fixed payment buys | [2.6 Investment risks](#t1-2-6) |
 | Put option |  | The right to sell stock at the strike price | [2.3 Options](#t1-2-3) |
+| Putable bond | Put bond | A bond the investor may sell back to the issuer at par, usually after rates rise | [2.2 Debt](#t1-2-2) |
 | QIB | Qualified institutional buyer | An institution with $100 million invested in securities | [1.1 Regulators and participants](#t1-1-1) |
 | RAN | Revenue anticipation note | A municipal note repaid from coming revenue of projects or facilities | [2.2 Debt](#t1-2-2) |
 | Record date |  | The date the company checks who owns its shares | [3.1 Trading and settlement](#t1-3-1) |
@@ -171,6 +174,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Secured bond |  | A bond backed by a pledged asset that holders can claim on default | [2.2 Debt](#t1-2-2) |
 | Settlement |  | When cash and securities change hands: the next business day | [3.1 Trading and settlement](#t1-3-1) |
 | Short sale |  | Selling borrowed shares to profit from a fall | [3.1 Trading and settlement](#t1-3-1) |
+| Sinking fund |  | Money an issuer sets aside to retire its bonds | [2.2 Debt](#t1-2-2) |
 | SIPC |  | The insurer of customer accounts at failed broker-dealers | [1.1 Regulators and participants](#t1-1-1) |
 | SLMA | Sallie Mae | A student loan company that began as a government-sponsored enterprise and is now fully private | [2.2 Debt](#t1-2-2) |
 | Spread |  | Ask minus bid | [3.1 Trading and settlement](#t1-3-1) |
