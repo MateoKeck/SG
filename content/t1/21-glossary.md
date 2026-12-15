@@ -21,6 +21,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Asset-backed security | ABS | A security backed by a pool of loans such as car loans, credit card balances or student loans | [2.2 Debt](#t1-2-2) |
 | Authorized shares |  | The most shares a company's charter lets it issue | [2.1 Equity](#t1-2-1) |
 | Balance sheet |  | Statement of assets, liabilities and equity on one date | [1.3 Economic factors](#t1-1-3) |
+| BAN | Bond anticipation note | A municipal note repaid from the proceeds of a coming long-term bond sale | [2.2 Debt](#t1-2-2) |
 | Basis point |  | One hundredth of one percent | [2.2 Debt](#t1-2-2) |
 | Bearish |  | Expecting prices to fall | [3.1 Trading and settlement](#t1-3-1) |
 | Best efforts |  | An underwriting where the issuer keeps the risk of unsold shares | [1.4 Offerings](#t1-1-4) |
@@ -77,6 +78,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Form U5 |  | The notice that ends a registration | [4 Regulatory framework](#t1-part-4) |
 | Forward pricing |  | Fund orders are filled at the next calculated NAV | [2.4 Funds and annuities](#t1-2-4) |
 | Front running |  | Trading ahead of a customer's large order | [3.4 Prohibited activities](#t1-3-4) |
+| GAN | Grant anticipation note | A municipal note repaid from expected grant money, usually federal | [2.2 Debt](#t1-2-2) |
 | GDP | Gross domestic product | Everything produced inside US borders | [1.3 Economic factors](#t1-1-3) |
 | General obligation bond | GO bond | A municipal bond backed by taxes | [2.2 Debt](#t1-2-2) |
 | GNMA | Ginnie Mae | A government agency whose mortgage-backed securities carry the full faith and credit of the US government | [2.2 Debt](#t1-2-2) |
@@ -118,6 +120,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Mortgage-backed security | MBS, pass-through, pass-through certificate | A security built on a pool of mortgages that passes homeowners' monthly payments to investors | [2.2 Debt](#t1-2-2) |
 | MSRB |  | The rule writer for municipal securities | [1.1 Regulators and participants](#t1-1-1) |
 | Municipal bond | Muni | A state or local bond whose interest is free of federal tax | [2.2 Debt](#t1-2-2) |
+| Municipal note | Muni note | Short-term municipal borrowing repaid when expected money arrives, usually within 12 months | [2.2 Debt](#t1-2-2) |
 | Mutual fund | Open-end fund | A fund that issues and redeems its own shares at NAV | [2.4 Funds and annuities](#t1-2-4) |
 | NAV | Net asset value | A fund's value per share | [2.4 Funds and annuities](#t1-2-4) |
 | Nonrated bond | NR, unrated bond | A bond no agency has rated, which says nothing about its quality | [2.2 Debt](#t1-2-2) |
@@ -143,6 +146,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Purchasing power risk | Inflation risk | The risk that rising prices shrink what a fixed payment buys | [2.6 Investment risks](#t1-2-6) |
 | Put option |  | The right to sell stock at the strike price | [2.3 Options](#t1-2-3) |
 | QIB | Qualified institutional buyer | An institution with $100 million invested in securities | [1.1 Regulators and participants](#t1-1-1) |
+| RAN | Revenue anticipation note | A municipal note repaid from coming revenue of projects or facilities | [2.2 Debt](#t1-2-2) |
 | Record date |  | The date the company checks who owns its shares | [3.1 Trading and settlement](#t1-3-1) |
 | Red herring | Preliminary prospectus | The prospectus used before the price and date are final | [1.4 Offerings](#t1-1-4) |
 | Regulation BI | Best interest rule | The standard for recommendations to retail customers | [3.3 Compliance](#t1-3-3) |
@@ -175,11 +179,13 @@ Every key term in plain English, with its other names and the page that covers i
 | T-bill | Treasury bill | Treasury debt of one year or less, sold at a discount | [2.2 Debt](#t1-2-2) |
 | T-bond | Treasury bond | Treasury debt of more than 10 years that pays interest twice a year | [2.2 Debt](#t1-2-2) |
 | T-note | Treasury note | Treasury debt of 2 to 10 years that pays interest twice a year | [2.2 Debt](#t1-2-2) |
+| TAN | Tax anticipation note | A municipal note repaid from coming tax receipts | [2.2 Debt](#t1-2-2) |
 | Tax-equivalent yield | Taxable-equivalent yield, TEY | The taxable yield that matches a municipal bond: municipal yield / (100% - tax bracket) | [2.2 Debt](#t1-2-2) |
 | Tender offer |  | An offer to buy shareholders' stock at a set price | [3.1 Trading and settlement](#t1-3-1) |
 | Territory bond |  | A bond of Puerto Rico, Guam or the US Virgin Islands, whose interest is free of federal, state and local tax in every state | [2.2 Debt](#t1-2-2) |
 | TIPS |  | A Treasury security adjusted for inflation | [2.2 Debt](#t1-2-2) |
 | Tombstone |  | A bare-facts ad for a new issue | [1.4 Offerings](#t1-1-4) |
+| TRAN | Tax and revenue anticipation note | A municipal note repaid from both taxes and revenue | [2.2 Debt](#t1-2-2) |
 | Transfer agent |  | The keeper of the list of shareholders | [1.1 Regulators and participants](#t1-1-1) |
 | Treasury stock |  | Shares a company has bought back | [2.1 Equity](#t1-2-1) |
 | Triple tax-free | Triple tax-exempt | Interest that escapes federal, state and local tax | [2.2 Debt](#t1-2-2) |
@@ -188,6 +194,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Unsystematic risk | Nonsystematic risk, diversifiable risk | Risk tied to one company or industry, which diversification reduces | [2.6 Investment risks](#t1-2-6) |
 | UTMA account | UGMA, custodial account | An account an adult manages for a minor | [3.2 Customer accounts](#t1-3-2) |
 | Variable annuity |  | An annuity whose value follows the investments chosen | [2.4 Funds and annuities](#t1-2-4) |
+| Variable-rate demand note | VRDN | A municipal note with a floating rate that the investor can usually put back to the issuer at set intervals | [2.2 Debt](#t1-2-2) |
 | Warrant |  | A long-term right to buy stock above today's price | [2.1 Equity](#t1-2-1) |
 | Wash sale |  | A loss disallowed because the security was rebought within 30 days | [3.1 Trading and settlement](#t1-3-1) |
 | Yield curve |  | A graph of yields from short maturities to long | [1.3 Economic factors](#t1-1-3) |
