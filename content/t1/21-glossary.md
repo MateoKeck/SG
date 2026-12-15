@@ -22,6 +22,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Authorized shares |  | The most shares a company's charter lets it issue | [2.1 Equity](#t1-2-1) |
 | Balance sheet |  | Statement of assets, liabilities and equity on one date | [1.3 Economic factors](#t1-1-3) |
 | BAN | Bond anticipation note | A municipal note repaid from the proceeds of a coming long-term bond sale | [2.2 Debt](#t1-2-2) |
+| Bankers' acceptance | BA | A short-term draft guaranteed by a bank, used to finance imports and exports | [2.2 Debt](#t1-2-2) |
 | Basis point |  | One hundredth of one percent | [2.2 Debt](#t1-2-2) |
 | Bearish |  | Expecting prices to fall | [3.1 Trading and settlement](#t1-3-1) |
 | Best efforts |  | An underwriting where the issuer keeps the risk of unsold shares | [1.4 Offerings](#t1-1-4) |
@@ -115,7 +116,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Markup |  | A dealer's pay when selling from its own inventory | [3.1 Trading and settlement](#t1-3-1) |
 | Maturity |  | The date a bond's principal is repaid | [2.2 Debt](#t1-2-2) |
 | Monetary policy |  | The Fed's control of money supply and interest rates | [1.3 Economic factors](#t1-1-3) |
-| Money market |  | The market for debt maturing in one year or less | [2.2 Debt](#t1-2-2) |
+| Money market |  | The market for debt with one year or less left to maturity | [2.2 Debt](#t1-2-2) |
 | Mortgage bond |  | A corporate bond secured by real estate | [2.2 Debt](#t1-2-2) |
 | Mortgage-backed security | MBS, pass-through, pass-through certificate | A security built on a pool of mortgages that passes homeowners' monthly payments to investors | [2.2 Debt](#t1-2-2) |
 | MSRB |  | The rule writer for municipal securities | [1.1 Regulators and participants](#t1-1-1) |
@@ -123,6 +124,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Municipal note | Muni note | Short-term municipal borrowing repaid when expected money arrives, usually within 12 months | [2.2 Debt](#t1-2-2) |
 | Mutual fund | Open-end fund | A fund that issues and redeems its own shares at NAV | [2.4 Funds and annuities](#t1-2-4) |
 | NAV | Net asset value | A fund's value per share | [2.4 Funds and annuities](#t1-2-4) |
+| Negotiable CD | Jumbo CD | A bank certificate of deposit of $100,000 or more that trades in the secondary market | [2.2 Debt](#t1-2-2) |
 | Nonrated bond | NR, unrated bond | A bond no agency has rated, which says nothing about its quality | [2.2 Debt](#t1-2-2) |
 | OCC | Options Clearing Corporation | The issuer and guarantor of listed options | [2.3 Options](#t1-2-3) |
 | OFAC |  | The Treasury office that keeps the sanctions list | [3.3 Compliance](#t1-3-3) |
@@ -154,8 +156,11 @@ Every key term in plain English, with its other names and the page that covers i
 | Regulation T |  | The Fed rule setting 50% initial margin and payment deadlines | [3.2 Customer accounts](#t1-3-2) |
 | Reinvestment risk |  | The risk that income must be reinvested at lower rates after rates fall | [2.6 Investment risks](#t1-2-6) |
 | REIT | Real estate investment trust | A company that owns real estate or mortgages and pays out 90% | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
+| Repurchase agreement | Repo | A sale of securities with an agreement to buy them back later at a slightly higher price: in effect a short-term loan | [2.2 Debt](#t1-2-2) |
 | Restricted stock | Legend stock | Unregistered stock with a holding period | [2.1 Equity](#t1-2-1) |
+| Retail CD |  | An ordinary bank certificate of deposit that cannot be traded and is not a money market instrument | [2.2 Debt](#t1-2-2) |
 | Revenue bond |  | A municipal bond repaid from one project's income | [2.2 Debt](#t1-2-2) |
+| Reverse repo | Reverse repurchase agreement | A dealer buys securities from an investor and agrees to sell them back later at a higher price | [2.2 Debt](#t1-2-2) |
 | Rights | Preemptive rights | A short-term right for shareholders to buy new shares below market | [2.1 Equity](#t1-2-1) |
 | Risk-free rate | Risk-free rate of return | The return on the 13-week (91-day) T-bill, used as the yardstick for every riskier investment | [2.2 Debt](#t1-2-2) |
 | RMD | Required minimum distribution | Withdrawals that must start at age 73 | [3.2 Customer accounts](#t1-3-2) |
