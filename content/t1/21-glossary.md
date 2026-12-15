@@ -13,6 +13,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Accredited investor |  | A wealthy or licensed investor allowed to buy private placements | [1.1 Regulators and participants](#t1-1-1) |
 | Accretion |  | The yearly growth of a discount bond's value toward par | [2.2 Debt](#t1-2-2) |
 | ADR | American depositary receipt, ADS | A US-traded receipt for shares of a foreign company | [2.1 Equity](#t1-2-1) |
+| After-tax yield | Tax-free equivalent yield | What a taxable bond pays after tax: taxable yield x (100% - tax bracket) | [2.2 Debt](#t1-2-2) |
 | Agency capacity | Broker | The firm arranges a trade for a commission | [3.1 Trading and settlement](#t1-3-1) |
 | Agency security |  | Debt issued by a federal agency or a government-sponsored enterprise | [2.2 Debt](#t1-2-2) |
 | Annuity |  | An insurance contract with tax-deferred growth and optional lifetime income | [2.4 Funds and annuities](#t1-2-4) |
@@ -174,6 +175,7 @@ Every key term in plain English, with its other names and the page that covers i
 | T-bill | Treasury bill | Treasury debt of one year or less, sold at a discount | [2.2 Debt](#t1-2-2) |
 | T-bond | Treasury bond | Treasury debt of more than 10 years that pays interest twice a year | [2.2 Debt](#t1-2-2) |
 | T-note | Treasury note | Treasury debt of 2 to 10 years that pays interest twice a year | [2.2 Debt](#t1-2-2) |
+| Tax-equivalent yield | Taxable-equivalent yield, TEY | The taxable yield that matches a municipal bond: municipal yield / (100% - tax bracket) | [2.2 Debt](#t1-2-2) |
 | Tender offer |  | An offer to buy shareholders' stock at a set price | [3.1 Trading and settlement](#t1-3-1) |
 | Territory bond |  | A bond of Puerto Rico, Guam or the US Virgin Islands, whose interest is free of federal, state and local tax in every state | [2.2 Debt](#t1-2-2) |
 | TIPS |  | A Treasury security adjusted for inflation | [2.2 Debt](#t1-2-2) |

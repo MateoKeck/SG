@@ -141,8 +141,8 @@ The exam uses these terms interchangeably. If you know one name in each row, you
 | To find | Calculate |
 | --- | --- |
 | Current yield | Annual income / current market price |
-| Tax-equivalent yield | Municipal yield / (100% - tax bracket) |
-| After-tax yield of a taxable bond | Taxable yield x (100% - tax bracket) |
+| Tax-equivalent yield (municipal to taxable) | Municipal yield / (100% - tax bracket) |
+| After-tax yield (taxable to municipal) | Taxable yield x (100% - tax bracket) |
 | Shares outstanding | Issued - treasury |
 | Cumulative votes | Shares x open seats |
 | NAV per share | (Assets - liabilities) / shares outstanding |
