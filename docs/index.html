@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>T1 to T4 study guide</title>
+<meta name="claude:search" content="A four-part study guide site with guides named T1, T2, T3 and T4. Each guide has topic pages with key terms, highlighted tricks and traps, comparison tables and links between related pages. Tap a dotted word to see its definition, search across every guide, and drill terms with flashcards. Looks like a reference handbook with a side menu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* Plan: a study handbook. Quiet paper, banded tables like green-bar ledger paper,
+   and one loud thing: highlighter yellow on the tricks. Each guide has its own ink. */
+:root{
+  --paper:#F5F7F4; --surface:#FFFFFF; --ink:#1A2622; --muted:#586761; --rule:#D8E0DA;
+  --hi:#FFE14D; --hi-soft:#FFF7CF; --hi-edge:#E6CC58;
+  --trap:#B3302A; --trap-soft:#FBECEA;
+  --a1:#0F7B55; --a1s:#E5F3EB; --b1:#EDF6F0;
+  --a2:#1B6BB0; --a2s:#E5F0F9; --b2:#EDF4FA;
+  --a3:#7A3E9D; --a3s:#F1E9F6; --b3:#F5EFF9;
+  --a4:#A5531B; --a4s:#F8EDE4; --b4:#FAF3EC;
+  --shadow:0 14px 36px rgba(16,40,30,.20);
+  --display:"IBM Plex Serif",Georgia,"Times New Roman",serif;
+  --body:"IBM Plex Sans","Segoe UI",system-ui,-apple-system,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  color-scheme:dark;
+  --paper:#101714; --surface:#161F1B; --ink:#E4ECE7; --muted:#9BABA4; --rule:#2B3832;
+  --hi:#7A6700; --hi-soft:#27240F; --hi-edge:#544A12;
+  --trap:#F08A80; --trap-soft:#301A18;
+  --a1:#52C99D; --a1s:#152E25; --b1:#18231E;
+  --a2:#75B7F1; --a2s:#14273A; --b2:#17202A;
+  --a3:#C9A0E8; --a3s:#291C35; --b3:#201A27;
+  --a4:#EBA873; --a4s:#33241A; --b4:#251D17;
+  --shadow:0 14px 36px rgba(0,0,0,.5);
+}}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#101714; --surface:#161F1B; --ink:#E4ECE7; --muted:#9BABA4; --rule:#2B3832;
+  --hi:#7A6700; --hi-soft:#27240F; --hi-edge:#544A12;
+  --trap:#F08A80; --trap-soft:#301A18;
+  --a1:#52C99D; --a1s:#152E25; --b1:#18231E;
+  --a2:#75B7F1; --a2s:#14273A; --b2:#17202A;
+  --a3:#C9A0E8; --a3s:#291C35; --b3:#201A27;
+  --a4:#EBA873; --a4s:#33241A; --b4:#251D17;
+  --shadow:0 14px 36px rgba(0,0,0,.5);
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16.5px/1.6 var(--body);-webkit-font-smoothing:antialiased;
+  --accent:var(--a1);--accent-soft:var(--a1s);--bar:var(--b1)}
+body[data-g="t2"]{--accent:var(--a2);--accent-soft:var(--a2s);--bar:var(--b2)}
+body[data-g="t3"]{--accent:var(--a3);--accent-soft:var(--a3s);--bar:var(--b3)}
+body[data-g="t4"]{--accent:var(--a4);--accent-soft:var(--a4s);--bar:var(--b4)}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+[hidden]{display:none!important}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;height:56px;padding:0 18px;
+  background:var(--surface);border-bottom:1px solid var(--rule)}
+.menu{display:none;height:36px;padding:0 12px;border:1px solid var(--rule);border-radius:8px;background:var(--paper);
+  color:var(--ink);font:500 .92rem var(--body);cursor:pointer}
+.guides{display:flex;align-self:stretch;gap:2px}
+.guides a{display:flex;align-items:center;padding:0 16px;font-weight:600;font-size:1.02rem;color:var(--muted);
+  text-decoration:none;border-bottom:3px solid transparent}
+.guides a[data-g="t1"].on{border-bottom-color:var(--a1)}
+.guides a[data-g="t2"].on{border-bottom-color:var(--a2)}
+.guides a[data-g="t3"].on{border-bottom-color:var(--a3)}
+.guides a[data-g="t4"].on{border-bottom-color:var(--a4)}
+.guides a.on{color:var(--ink)}
+.search{position:relative;margin-left:auto;flex:0 1 340px}
+.search input{width:100%;height:36px;padding:0 12px;border:1px solid var(--rule);border-radius:8px;background:var(--paper);
+  color:var(--ink);font:400 .95rem var(--body)}
+.results{position:absolute;right:0;top:44px;width:min(540px,92vw);max-height:72vh;overflow:auto;background:var(--surface);
+  border:1px solid var(--rule);border-radius:10px;box-shadow:var(--shadow)}
+.results a{display:block;padding:10px 14px;border-bottom:1px solid var(--rule);color:var(--ink);text-decoration:none}
+.results a:last-child{border-bottom:0}
+.results a:hover,.results a:focus{background:var(--accent-soft)}
+.results .where{display:flex;gap:8px;align-items:baseline;font-size:.84rem;color:var(--muted)}
+.results .gtag{font-weight:600}
+.results .gtag[data-g="t1"]{color:var(--a1)} .results .gtag[data-g="t2"]{color:var(--a2)} .results .gtag[data-g="t3"]{color:var(--a3)} .results .gtag[data-g="t4"]{color:var(--a4)}
+.results .sec{font-weight:600}
+.results p{margin:2px 0 0;font-size:.88rem;color:var(--muted)}
+.results mark{background:var(--hi);color:inherit;border-radius:2px}
+.results .none{padding:14px;color:var(--muted)}
+
+/* layout */
+.shell{display:grid;grid-template-columns:270px minmax(0,1fr) 216px;align-items:start}
+.side{position:sticky;top:56px;height:calc(100dvh - 56px);overflow:auto;padding:14px 10px 40px;border-right:1px solid var(--rule)}
+#nav a{display:flex;align-items:baseline;gap:8px;padding:6px 10px;border-left:3px solid transparent;border-radius:0 6px 6px 0;
+  color:var(--ink);text-decoration:none;font-size:.92rem;line-height:1.35}
+#nav a.l0{font-weight:600;margin-top:6px}
+#nav a.l1{padding-left:24px}
+#nav a:hover{background:var(--accent-soft)}
+#nav a.on{background:var(--accent-soft);border-left-color:var(--accent)}
+#nav .nl{flex:1}
+#nav .ck{color:var(--accent);font-weight:600}
+#nav .w{font-size:.78rem;font-weight:400;color:var(--muted);font-variant-numeric:tabular-nums}
+.navsep{margin:20px 13px 2px;font-size:.8rem;font-weight:600;color:var(--muted)}
+main{min-width:0;padding:38px 46px 96px;outline:none}
+article{max-width:850px}
+.toc{position:sticky;top:56px;max-height:calc(100dvh - 56px);overflow:auto;padding:44px 16px 24px 0;font-size:.86rem}
+.toc p{margin:0 0 6px;font-weight:600;color:var(--muted)}
+.toc button{display:block;width:100%;padding:4px 0;border:0;background:none;color:var(--muted);font:inherit;text-align:left;cursor:pointer}
+.toc button:hover{color:var(--accent)}
+
+/* type */
+h1{margin:0 0 6px;font:600 2.15rem/1.15 var(--display);letter-spacing:-.01em;text-wrap:balance}
+h2{margin:2.1em 0 .5em;font:600 1.42rem/1.25 var(--display);text-wrap:balance;scroll-margin-top:72px}
+p,ul,ol{max-width:70ch}
+p{margin:.7em 0}
+li{margin:.25em 0}
+.weight{margin:0 0 14px;color:var(--muted);font-size:.95rem}
+.weight b{color:var(--accent);font-weight:600}
+.lead{font-size:1.1rem;line-height:1.55}
+
+/* tables: banded like ledger paper */
+.tablewrap{margin:1em 0;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.94rem;font-variant-numeric:tabular-nums}
+th{padding:8px 12px;border-bottom:2px solid var(--ink);font-weight:600;text-align:left;vertical-align:bottom}
+td{padding:8px 12px;border-bottom:1px solid var(--rule);vertical-align:top}
+tbody tr:nth-child(odd){background:var(--bar)}
+
+/* cards */
+.card{margin:1.6em 0;padding:2px 20px 12px;border-radius:10px}
+.card h2{margin:14px 0 6px;font:600 1.05rem/1.3 var(--body)}
+.card ul{padding-left:1.2em}
+.tricks{background:var(--hi-soft);border:1px solid var(--hi-edge)}
+.tricks li{margin:.5em 0}
+.tricks li>strong:first-child{background:linear-gradient(transparent 56%,var(--hi) 56%);padding:0 2px}
+.tricks li.trap>strong:first-child{background:none;padding:0;color:var(--trap)}
+.terms,.how{background:var(--surface);border:1px solid var(--rule)}
+.terms dl{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:10px 28px;margin:8px 0 6px}
+.terms dt{font-weight:600}
+.terms dd{margin:0;color:var(--muted);font-size:.93rem;line-height:1.45}
+.aka{font-weight:400;font-size:.86rem;color:var(--muted)}
+.same{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:0 10px 10px 0}
+.confuse{background:var(--trap-soft);border-left:4px solid var(--trap);border-radius:0 10px 10px 0}
+.same tbody tr,.confuse tbody tr{background:none}
+.confuse td,.same td{border-bottom-color:transparent;border-top:1px solid var(--rule)}
+.example{max-width:72ch;padding:2px 0 2px 14px;border-left:3px solid var(--accent)}
+.hook{padding:8px 14px;border-radius:8px;background:var(--hi-soft)}
+.related h2{font:600 1.05rem/1.3 var(--body)}
+.recall{margin:2.4em 0 0;padding-top:14px;border-top:1px solid var(--rule)}
+.recall>summary{font-weight:600;color:var(--muted);cursor:pointer}
+ul:has(>li.qa){padding-left:0}
+li.qa{margin:.55em 0;list-style:none}
+li.qa summary{cursor:pointer}
+li.qa details[open]>summary{font-weight:600}
+li.qa details>p{margin:.35em 0 .35em 1.1em}
+
+/* defined terms and their popover */
+.t{border-bottom:1.5px dotted var(--accent);cursor:help}
+.pop{position:fixed;z-index:40;padding:12px 14px;border:1px solid var(--rule);border-top:3px solid var(--accent);border-radius:8px;
+  background:var(--surface);box-shadow:var(--shadow);font-size:.93rem;line-height:1.45}
+.pop p{margin:0;max-width:none}
+.pop .pt{font-weight:600}
+.pop .pa{margin-top:2px;color:var(--muted);font-size:.84rem}
+.pop .pd{margin:8px 0}
+
+/* page foot */
+.studied{display:inline-flex;align-items:center;gap:8px;margin-top:30px;padding:8px 12px;border:1px solid var(--rule);border-radius:8px;
+  background:var(--surface);cursor:pointer}
+.pager{display:flex;justify-content:space-between;gap:16px;margin-top:40px;padding-top:18px;border-top:1px solid var(--rule)}
+.pager a{max-width:48%;text-decoration:none;font-weight:500}
+.pager span{display:block;font-size:.8rem;font-weight:400;color:var(--muted)}
+.pager .nx{margin-left:auto;text-align:right}
+.disclaimer{margin-top:28px;max-width:none;color:var(--muted);font-size:.84rem}
+
+/* glossary and flashcards */
+.gf{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:18px 0 6px}
+.gf label{font-weight:600}
+.gf input{flex:0 1 280px;height:36px;padding:0 12px;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--ink);font:inherit}
+.gf span{color:var(--muted);font-size:.9rem}
+.gl{margin:0}
+.gi{padding:10px 0;border-bottom:1px solid var(--rule)}
+.gi dt{font-weight:600}
+.gi dd{margin:2px 0 0;max-width:78ch}
+.gi dd a{margin-left:6px;font-size:.88rem;white-space:nowrap}
+.deckbar{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin:18px 0 12px;color:var(--muted);font-size:.93rem}
+.fcard{display:flex;flex-direction:column;justify-content:center;gap:10px;max-width:640px;min-height:230px;padding:28px 30px;
+  border:1px solid var(--rule);border-top:4px solid var(--accent);border-radius:12px;background:var(--surface);cursor:pointer}
+.fcard p{margin:0}
+.fcard .ft{font:600 1.6rem/1.2 var(--display)}
+.fcard .fd{font-size:1.06rem}
+.fcard .fa{color:var(--muted);font-size:.9rem}
+.cbtns{display:flex;gap:10px;margin-top:14px}
+.b{height:38px;padding:0 16px;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--ink);font:500 .95rem var(--body);cursor:pointer}
+.b.primary{border-color:var(--accent);background:var(--accent);color:var(--surface)}
+
+@media (max-width:1180px){.shell{grid-template-columns:270px minmax(0,1fr)}.toc{display:none}}
+@media (max-width:860px){
+  .shell{grid-template-columns:minmax(0,1fr)}
+  .menu{display:inline-flex;align-items:center}
+  .side{position:fixed;left:0;top:56px;bottom:0;z-index:15;width:min(300px,86vw);height:auto;background:var(--surface);
+    transform:translateX(-102%);transition:transform .18s ease}
+  body.navopen .side{transform:none;box-shadow:var(--shadow)}
+  .top{gap:8px;padding:0 12px}
+  .guides a{padding:0 10px}
+  .search{flex:1 1 90px}
+  main{padding:24px 18px 80px}
+  h1{font-size:1.7rem}
+  h2{font-size:1.25rem}
+}
+</style>
+</head>
+<body data-g="t1">
+<header class="top">
+  <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="side">Contents</button>
+  <nav class="guides" id="guides" aria-label="Guides"></nav>
+  <div class="search" role="search">
+    <input id="q" type="search" placeholder="Search all guides" aria-label="Search all guides" autocomplete="off">
+    <div class="results" id="results" hidden></div>
+  </div>
+</header>
+<div class="shell">
+  <aside class="side" id="side"><nav id="nav" aria-label="Pages in this guide"></nav></aside>
+  <main id="main" tabindex="-1"><h1>Loading the guide</h1><p>If this message stays, content.js did not load. Keep it in the same folder as index.html, or rebuild it with <code>python3 build.py</code>.</p></main>
+  <aside class="toc" id="toc" aria-label="On this page"></aside>
+</div>
+<div class="pop" id="pop" role="dialog" aria-label="Definition" hidden></div>
+
+<script src="content.js"></script>
+<script>
+(function () {
+  'use strict';
+  var SG = window.SG;
+  if (!SG) return;
+  var $ = function (s) { return document.querySelector(s); };
+  var main = $('#main'), nav = $('#nav'), toc = $('#toc'), pop = $('#pop'), q = $('#q'), results = $('#results'), menu = $('#menu');
+
+  var store = {
+    get: function (k, d) { try { var v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+    set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* storage unavailable */ } }
+  };
+  var done = new Set(store.get('sg1-done', []));
+  var known = new Set(store.get('sg1-known', []));
+  var current = null, pendingScroll = null, index = null;
+
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function guide(id) { return SG.guides.find(function (g) { return g.id === id; }); }
+
+  /* ---------- chrome ---------- */
+  function renderGuides(gid) {
+    $('#guides').innerHTML = SG.guides.map(function (g) {
+      return '<a href="#' + g.id + '-start" data-g="' + g.id + '" title="' + esc(g.about) + '"' + (g.id === gid ? ' class="on" aria-current="true"' : '') + '>' + esc(g.name) + '</a>';
+    }).join('');
+  }
+  function renderNav(gid, id) {
+    var h = '', review = false;
+    guide(gid).pages.forEach(function (pid) {
+      var p = SG.pages[pid];
+      if (p.r && !review) { h += '<div class="navsep">Review</div>'; review = true; }
+      h += '<a href="#' + pid + '" class="l' + p.l + (pid === id ? ' on' : '') + '"' + (pid === id ? ' aria-current="page"' : '') + '><span class="nl">' + esc(p.n) + '</span>' +
+        (done.has(pid) ? '<span class="ck" title="Studied">✓</span>' : '') + (p.w ? '<span class="w">' + p.w + '</span>' : '') + '</a>';
+    });
+    nav.innerHTML = h;
+    var on = nav.querySelector('.on');
+    if (on && on.scrollIntoView) on.scrollIntoView({ block: 'nearest' });
+  }
+  function closeMenu() { document.body.classList.remove('navopen'); menu.setAttribute('aria-expanded', 'false'); }
+  menu.addEventListener('click', function () {
+    var open = document.body.classList.toggle('navopen');
+    menu.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* ---------- pages ---------- */
+  function render(id) {
+    var p = SG.pages[id], g = guide(p.g);
+    current = id;
+    document.body.dataset.g = p.g;
+    store.set('sg1-last', id);
+    renderGuides(p.g);
+    renderNav(p.g, id);
+    var i = g.pages.indexOf(id), prev = g.pages[i - 1], next = g.pages[i + 1];
+    var h = '<article><h1>' + esc(p.t) + '</h1>' + (p.w ? '<p class="weight"><b>' + p.w + '</b> of the exam</p>' : '');
+    h += p.k === 'cards' ? cardsHTML() : p.h;
+    if (p.k === 'topic' || (p.k === 'part' && p.toc.length > 2)) {
+      h += '<label class="studied" for="studied"><input type="checkbox" id="studied"' + (done.has(id) ? ' checked' : '') + '> I have studied this page</label>';
+    }
+    h += '<nav class="pager" aria-label="Previous and next page">' +
+      (prev ? '<a href="#' + prev + '"><span>Previous</span>' + esc(SG.pages[prev].n) + '</a>' : '') +
+      (next ? '<a class="nx" href="#' + next + '"><span>Next</span>' + esc(SG.pages[next].n) + '</a>' : '') + '</nav>' +
+      '<p class="disclaimer">Unofficial study notes. Not affiliated with FINRA, NASAA or any course provider. May contain errors.</p></article>';
+    main.innerHTML = h;
+    document.title = p.t + ' | ' + g.title;
+    toc.innerHTML = p.toc && p.toc.length > 1 ? '<p>On this page</p>' + p.toc.map(function (t) {
+      return '<button type="button" data-s="' + t[0] + '">' + esc(t[1]) + '</button>';
+    }).join('') : '';
+    closePop(); closeMenu();
+    var st = $('#studied');
+    if (st) st.addEventListener('change', function () {
+      if (st.checked) done.add(id); else done.delete(id);
+      store.set('sg1-done', Array.from(done));
+      renderNav(p.g, id);
+    });
+    if (p.k === 'glossary') bindGlossary();
+    if (p.k === 'cards') bindCards(p.g);
+    var target = pendingScroll && document.getElementById(pendingScroll);
+    pendingScroll = null;
+    if (target) target.scrollIntoView(); else window.scrollTo(0, 0);
+  }
+  function route() {
+    var id = location.hash.slice(1);
+    if (!SG.pages[id]) id = store.get('sg1-last', null);
+    if (!SG.pages[id]) id = SG.guides[0].pages[0];
+    render(id);
+  }
+  window.addEventListener('hashchange', route);
+  toc.addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-s]');
+    var el = b && document.getElementById(b.dataset.s);
+    if (el) el.scrollIntoView();
+  });
+
+  /* ---------- definitions ---------- */
+  var showT = null, hideT = null;
+  function closePop() { pop.hidden = true; pop._for = null; }
+  function showPop(el) {
+    var t = SG.terms[el.dataset.k];
+    if (!t) return;
+    var pg = SG.pages[t[3]];
+    pop.innerHTML = '<p class="pt">' + esc(t[0]) + '</p>' + (t[1] ? '<p class="pa">Also called ' + esc(t[1]) + '</p>' : '') +
+      '<p class="pd">' + esc(t[2]) + '</p>' +
+      (pg ? (t[3] === current ? '<p class="pa">Explained on this page</p>' : '<a href="#' + t[3] + '">Explained in ' + esc(guide(pg.g).name + ': ' + pg.n) + '</a>') : '');
+    pop.hidden = false; pop._for = el;
+    var r = el.getBoundingClientRect(), w = Math.min(340, window.innerWidth - 24);
+    pop.style.width = w + 'px';
+    pop.style.left = Math.max(12, Math.min(r.left, window.innerWidth - w - 12)) + 'px';
+    var top = r.bottom + 8;
+    if (top + pop.offsetHeight > window.innerHeight - 8) top = Math.max(8, r.top - pop.offsetHeight - 8);
+    pop.style.top = top + 'px';
+  }
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest('.t');
+    if (t) { if (!pop.hidden && pop._for === t) closePop(); else showPop(t); return; }
+    if (!e.target.closest('#pop')) closePop();
+    if (!e.target.closest('.search')) results.hidden = true;
+    if (!e.target.closest('.side') && !e.target.closest('#menu')) closeMenu();
+  });
+  if (window.matchMedia && window.matchMedia('(hover:hover)').matches) {
+    main.addEventListener('mouseover', function (e) {
+      var t = e.target.closest('.t');
+      if (!t) return;
+      clearTimeout(hideT); clearTimeout(showT);
+      showT = setTimeout(function () { showPop(t); }, 220);
+    });
+    main.addEventListener('mouseout', function (e) {
+      if (!e.target.closest('.t')) return;
+      clearTimeout(showT);
+      hideT = setTimeout(closePop, 280);
+    });
+    pop.addEventListener('mouseenter', function () { clearTimeout(hideT); });
+    pop.addEventListener('mouseleave', function () { hideT = setTimeout(closePop, 200); });
+  }
+  window.addEventListener('scroll', function () { if (!pop.hidden) closePop(); }, { passive: true });
+
+  /* ---------- search ---------- */
+  function text(h) {
+    return h.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/\s+/g, ' ').trim();
+  }
+  function buildIndex() {
+    index = [];
+    SG.guides.forEach(function (g) {
+      g.pages.forEach(function (pid) {
+        var p = SG.pages[pid];
+        if (!p.h || p.k === 'exam') return;
+        p.h.split(/(?=<h2 )/).forEach(function (part) {
+          var m = part.match(/^<h2 id="([^"]+)">([\s\S]*?)<\/h2>/);
+          var body = text(part);
+          if (body) index.push({ pid: pid, gid: g.id, g: g.name, pt: p.t, sid: m ? m[1] : '', st: m ? text(m[2]) : '', text: body, low: body.toLowerCase() });
+        });
+      });
+    });
+  }
+  function runSearch() {
+    var v = q.value.trim().toLowerCase();
+    if (v.length < 2) { results.hidden = true; return; }
+    if (!index) buildIndex();
+    var words = v.split(/\s+/), here = SG.pages[current].g, hits = [];
+    index.forEach(function (e) {
+      if (!words.every(function (w) { return e.low.indexOf(w) >= 0; })) return;
+      var head = (e.pt + ' ' + e.st).toLowerCase(), s = 0;
+      if (words.every(function (w) { return head.indexOf(w) >= 0; })) s += 5;
+      if (e.gid === here) s += 1;
+      hits.push([s, e]);
+    });
+    hits.sort(function (a, b) { return b[0] - a[0]; });
+    results.innerHTML = hits.length ? hits.slice(0, 30).map(function (h) {
+      var e = h[1], at = Math.max(0, e.low.indexOf(words[0]) - 50);
+      var snip = esc((at ? '… ' : '') + e.text.slice(at, at + 150) + ' …');
+      words.forEach(function (w) {
+        snip = snip.replace(new RegExp('(' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig'), '<mark>$1</mark>');
+      });
+      return '<a href="#' + e.pid + '" data-p="' + e.pid + '" data-s="' + e.sid + '"><span class="where"><span class="gtag" data-g="' + e.gid + '">' + esc(e.g) + '</span>' +
+        esc(e.pt) + (e.st ? '<span class="sec">' + esc(e.st) + '</span>' : '') + '</span><p>' + snip + '</p></a>';
+    }).join('') : '<p class="none">Nothing matches. Try a shorter word.</p>';
+    results.hidden = false;
+  }
+  var searchT = null;
+  q.addEventListener('input', function () { clearTimeout(searchT); searchT = setTimeout(runSearch, 90); });
+  q.addEventListener('focus', function () { if (q.value.trim().length > 1) runSearch(); });
+  results.addEventListener('click', function (e) {
+    var a = e.target.closest('a[data-p]');
+    if (!a) return;
+    e.preventDefault();
+    results.hidden = true;
+    pendingScroll = a.dataset.s || null;
+    if (a.dataset.p === current) { var el = pendingScroll && document.getElementById(pendingScroll); pendingScroll = null; if (el) el.scrollIntoView(); }
+    else location.hash = a.dataset.p;
+  });
+  document.addEventListener('keydown', function (e) {
+    var tag = document.activeElement ? document.activeElement.tagName : '';
+    if (e.key === '/' && tag !== 'INPUT' && tag !== 'TEXTAREA') { e.preventDefault(); q.focus(); }
+    if (e.key === 'Escape') { closePop(); results.hidden = true; closeMenu(); }
+  });
+
+  /* ---------- glossary ---------- */
+  function bindGlossary() {
+    var f = $('#gf'), count = $('#gcount'), items = main.querySelectorAll('.gi');
+    if (!f) return;
+    f.addEventListener('input', function () {
+      var v = f.value.trim().toLowerCase(), n = 0;
+      items.forEach(function (el) { var ok = !v || el.dataset.s.indexOf(v) >= 0; el.hidden = !ok; if (ok) n++; });
+      count.textContent = n + (n === 1 ? ' term' : ' terms');
+    });
+  }
+
+  /* ---------- flashcards ---------- */
+  function cardsHTML() {
+    return '<p class="lead">Each card is a term from this guide\'s glossary. Say what it means, then turn the card to check.</p>' +
+      '<div class="deckbar"><span id="cstat"></span><label for="conly"><input type="checkbox" id="conly" checked> Skip cards I have learned</label>' +
+      '<button type="button" class="b" id="creset">Shuffle and start over</button></div>' +
+      '<div class="fcard" id="fcard" tabindex="0" role="button" aria-label="Flashcard. Press Enter to turn it over."></div>' +
+      '<div class="cbtns"><button type="button" class="b" id="cagain">Still learning</button><button type="button" class="b primary" id="cgot">Got it</button></div>';
+  }
+  function bindCards(gid) {
+    var all = Object.keys(SG.terms).filter(function (k) { return k.indexOf(gid + ':') === 0; });
+    var deck = [], i = 0, flipped = false, fc = $('#fcard'), only = $('#conly');
+    function show() {
+      $('#cstat').textContent = all.filter(function (k) { return known.has(k); }).length + ' of ' + all.length + ' learned';
+      if (i >= deck.length) {
+        fc.innerHTML = deck.length ? '<p class="fd">That is the end of the deck. Shuffle and start over to go through it again.</p>'
+          : '<p class="fd">You have learned every card in this deck. Untick the box above to see them all again.</p>';
+        return;
+      }
+      var t = SG.terms[deck[i]], pg = SG.pages[t[3]];
+      fc.innerHTML = '<p class="ft">' + esc(t[0]) + '</p>' + (flipped
+        ? (t[1] ? '<p class="fa">Also called ' + esc(t[1]) + '</p>' : '') + '<p class="fd">' + esc(t[2]) + '</p>' + (pg ? '<p class="fa"><a href="#' + t[3] + '">Explained in ' + esc(pg.n) + '</a></p>' : '')
+        : '<p class="fa">Turn the card to see what it means</p>');
+    }
+    function deal() {
+      deck = all.filter(function (k) { return !only.checked || !known.has(k); });
+      for (var j = deck.length - 1; j > 0; j--) { var r = Math.floor(Math.random() * (j + 1)), x = deck[j]; deck[j] = deck[r]; deck[r] = x; }
+      i = 0; flipped = false; show();
+    }
+    function flip() { if (i < deck.length) { flipped = !flipped; show(); } }
+    function mark(learned) {
+      if (i >= deck.length) return;
+      if (learned) known.add(deck[i]); else known.delete(deck[i]);
+      store.set('sg1-known', Array.from(known));
+      i++; flipped = false; show();
+    }
+    fc.addEventListener('click', function (e) { if (!e.target.closest('a')) flip(); });
+    fc.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); } });
+    $('#cgot').addEventListener('click', function () { mark(true); });
+    $('#cagain').addEventListener('click', function () { mark(false); });
+    $('#creset').addEventListener('click', deal);
+    only.addEventListener('change', deal);
+    deal();
+  }
+
+  route();
+})();
+</script>
+</body>
+</html>

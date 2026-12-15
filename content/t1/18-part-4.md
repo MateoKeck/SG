@@ -1,0 +1,153 @@
+---
+id: part-4
+title: Section 4: Overview of regulatory framework
+nav: 4 Regulatory framework
+kind: part
+level: 0
+weight: 9%
+---
+
+Section 4 is 7 questions on registering with FINRA, continuing education and the conduct rules for employees.
+
+## Tricks and traps
+
+- **U4 in, U5 out.** Form U4 registers a rep and must be updated within 30 days of a change. The firm files Form U5 within 30 days after a rep leaves. Registration lapses after two years out.
+- **Statutory disqualification: any felony, or a securities-related misdemeanor, in the past 10 years.**
+- **Continuing education comes in two parts, both yearly:** the Regulatory Element from FINRA and the Firm Element from the employer.
+- **Outside work: tell the firm in writing before you start.**
+- **Gifts: no more than $300 a year to a person at another firm.**
+- **Trap: passing the SIE does not register you.** It is valid for four years, and you still need a firm to sponsor a top-off exam.
+
+## Who must register
+
+Anyone who sells securities, takes orders or supervises those who do must be registered with FINRA through a member firm.
+
+| Person | May do | May not do |
+| --- | --- | --- |
+| **Registered representative** | Solicit customers, recommend securities, take orders, earn commissions | Act outside the scope of the license held |
+| **Principal** | Everything a rep may do, plus supervise and approve |  |
+| **Non-registered person** (clerical staff) | Invite prospects to firm events, ask whether a prospect wants to speak with a registered person, ask whether a prospect wants literature | Solicit, recommend, discuss products, take orders or receive commissions |
+
+Passing the SIE does not register anyone. Registration needs a sponsoring firm and a top-off exam such as the Series 7.
+
+## The registration process
+
+| Step | Detail |
+| --- | --- |
+| **Form U4** | The firm files it to register a person. It lists 5 years of residences, 10 years of employment, and any criminal, regulatory, civil or financial events. |
+| **Background check** | The firm must verify the U4 information |
+| **Fingerprints** | Required for registered persons and for staff who handle cash, securities or records |
+| **CRD** | The Central Registration Depository, the database that holds registration records. The public sees part of it through BrokerCheck. |
+| **State registration** | Also required in each state where the rep does business. This is blue-sky law and the Series 63. |
+
+| Timing rule | Limit |
+| --- | --- |
+| SIE result | Valid for 4 years |
+| Registration after leaving the industry | Lapses after 2 years. A continuing education program can extend this to 5 years. |
+| Updating a U4 after a change | 30 days |
+
+## Forms U4, U5 and U6
+
+| Form | Filed by | Purpose |
+| --- | --- | --- |
+| **U4** | The hiring firm | To register a person or transfer a registration |
+| **U5** | The firm the person leaves | To end a registration. Filed within 30 days, with a copy to the person. States the reason for leaving. |
+| **U6** | Regulators | To report disciplinary actions |
+
+A false statement or an omission on a U4 can lead to a bar from the industry.
+
+## Statutory disqualification
+
+A person is disqualified from the industry if any of these apply.
+
+- Convicted within the last 10 years of any felony, or of a misdemeanor involving securities or money, such as theft, fraud or bribery.
+- Barred, expelled or suspended by a regulator.
+- Subject to a court order banning securities activity.
+- Made false statements in a registration application.
+
+A misdemeanor unrelated to money or securities does not disqualify. Bankruptcies, liens and judgments must be reported on the U4, but they do not disqualify.
+
+## Continuing education
+
+| Element | Who provides it | Who takes it | When |
+| --- | --- | --- | --- |
+| **Regulatory Element** | FINRA | Every registered person | Every year, by December 31 |
+| **Firm Element** | The firm, based on its own training needs analysis | Registered persons | Every year |
+
+A person who misses the Regulatory Element becomes inactive and may not do securities business or be paid for it.
+
+## Activities that must be reported to the firm
+
+| Activity | The rule |
+| --- | --- |
+| **Outside business activity** | Give the firm written notice before taking any paid work or position outside the firm. The firm may restrict or forbid it. |
+| **Private securities transaction** | Give the firm written notice before any securities deal outside the firm. If the rep will be paid, the firm must approve in writing and supervise the deal as its own. |
+| **Account at another firm** | Get the employer's written consent first |
+| **Being named a customer's beneficiary or holding power of attorney** | Tell the firm and get approval, unless the customer is immediate family |
+
+From October 25, 2027, a single new rule on outside activities replaces the two separate rules on outside business activities and private securities transactions. Until then the rules above apply.
+
+## Gifts, entertainment and political contributions
+
+| Topic | The rule |
+| --- | --- |
+| **Gifts** | No more than $300 per person per year to anyone connected with the business of that person's employer. The limit was $100 until March 30, 2026. |
+| **Not counted as gifts** | Personal gifts such as wedding presents, low-value promotional items, and commemorative items marking a deal |
+| **Business entertainment** | No dollar limit when the rep hosts and attends, provided it is not so lavish or frequent that it looks improper. If the rep does not attend, it is a gift. |
+| **Non-cash compensation** | For funds, variable products and partnerships: gifts up to the same $300 limit and an occasional meal or event. No sales contests tied to particular products. |
+| **Political contributions** | Under MSRB rules, a contribution by a municipal finance professional to an issuer's official bars the firm from negotiated underwriting for that issuer for 2 years. Exception: up to $250 per election to a candidate the person may vote for. |
+
+## Complaints, reporting and discipline
+
+| Topic | The rule |
+| --- | --- |
+| **Written complaints** | Sent to a supervisor at once. Kept for 4 years. Reported to FINRA in quarterly totals. |
+| **Reportable events** | The firm reports within 30 days when it or an employee has violated securities laws, been charged with or convicted of a felony or a money-related misdemeanor, or been disciplined by a regulator |
+| **Disciplinary action** | FINRA may censure, fine, suspend, expel or bar. A decision can be appealed to FINRA's appeals council, then the SEC, then federal court. |
+| **Arbitration** | Binding and final, with no appeal. Mandatory for disputes between industry members, and for customer disputes when the customer agreed to it or asks for it. |
+| **Mediation** | Voluntary and non-binding |
+
+Red flags a supervisor must follow up include repeated complaints against one rep, customer mail sent to a rep's address, and a rep named as a customer's beneficiary.
+
+## Same thing, different names
+
+- Registered representative = RR = associated person who sells = agent under state law.
+- Outside business activity = OBA.
+- Private securities transaction = PST = selling away, when done without notice.
+- Blue-sky registration = state registration.
+
+## Do not confuse
+
+| These two | The difference |
+| --- | --- |
+| U4 and U5 | The U4 opens a registration. The U5 closes it. |
+| Outside business activity and private securities transaction | An outside business activity is any outside work. A private securities transaction is specifically a securities deal away from the firm. |
+| Regulatory Element and Firm Element | FINRA's standard content versus the firm's own training. |
+| Gift and entertainment | A gift is given. Entertainment is hosted, with the rep present. |
+| Arbitration and mediation | Arbitration is binding. Mediation is not. |
+| Felony and misdemeanor | Any felony disqualifies for 10 years. Only misdemeanors about money or securities do. |
+
+## Related pages
+
+[1.1 Regulators and participants](#t1-1-1) for the regulators themselves, [3.3 Compliance](#t1-3-3) for record keeping and communications, and [3.4 Prohibited activities](#t1-3-4) for the conduct these rules are meant to stop.
+
+## Check yourself
+
+- A rep wants to work weekends as a paid real estate agent. What must the rep do?
+
+  Give the firm written notice before starting. It is an outside business activity, and the firm may restrict or prohibit it.
+- A rep is offered a fee to help a friend's startup sell shares to investors. What is required?
+
+  Written notice to the firm and the firm's written approval, because the rep will be paid. The firm must then supervise the sale as its own.
+- A rep was convicted of felony drunk driving 6 years ago. Is the rep disqualified?
+
+  Yes. Any felony within the last 10 years is a statutory disqualification, whatever the subject.
+- How often must a registered person complete the Regulatory Element?
+
+  Every year, by December 31.
+- A rep leaves a firm. Which form is filed, by whom, and how fast?
+
+  Form U5, by the firm, within 30 days.
+- May a clerical employee who has passed only the SIE take a customer's order?
+
+  No. Taking orders requires registration, and the SIE alone does not register anyone.
