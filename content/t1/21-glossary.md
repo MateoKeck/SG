@@ -27,7 +27,9 @@ Every key term in plain English, with its other names and the page that covers i
 | Breakpoint |  | A volume discount on a mutual fund sales charge | [2.4 Funds and annuities](#t1-2-4) |
 | Broker-dealer |  | A firm that trades as agent or as principal | [1.1 Regulators and participants](#t1-1-1) |
 | Bullish |  | Expecting prices to rise | [3.1 Trading and settlement](#t1-3-1) |
+| Business risk |  | The risk that one company does badly because of its management, competition or products | [2.6 Investment risks](#t1-2-6) |
 | Call option |  | The right to buy stock at the strike price | [2.3 Options](#t1-2-3) |
+| Call risk |  | The risk that an issuer repays a bond early, usually after rates fall | [2.6 Investment risks](#t1-2-6) |
 | Callable bond |  | A bond the issuer may repay early | [2.2 Debt](#t1-2-2) |
 | Capital gain |  | The profit from selling above cost | [3.1 Trading and settlement](#t1-3-1) |
 | Churning | Excessive trading | Overtrading a customer's account to earn commissions | [3.4 Prohibited activities](#t1-3-4) |
@@ -38,8 +40,10 @@ Every key term in plain English, with its other names and the page that covers i
 | Cooling-off period | Waiting period | The 20 days or more between filing and sale of a new issue | [1.4 Offerings](#t1-1-4) |
 | Coupon | Nominal yield, stated rate | A bond's fixed annual interest rate | [2.2 Debt](#t1-2-2) |
 | Credit rating |  | An agency's opinion of how likely a bond issuer is to default | [2.2 Debt](#t1-2-2) |
+| Credit risk | Default risk, financial risk | The risk that an issuer cannot pay interest or principal | [2.6 Investment risks](#t1-2-6) |
 | CTR | Currency transaction report | A report of cash transactions over $10,000 | [3.3 Compliance](#t1-3-3) |
 | Cumulative preferred |  | Preferred stock whose missed dividends must be made up | [2.1 Equity](#t1-2-1) |
+| Currency risk | Exchange-rate risk | The risk that a foreign currency weakens against the dollar | [2.6 Investment risks](#t1-2-6) |
 | Current yield | Dividend yield | Annual income divided by current price | [2.2 Debt](#t1-2-2) |
 | Custodian |  | A bank holding assets, or an adult managing a minor's account | [3.2 Customer accounts](#t1-3-2) |
 | Debenture |  | An unsecured corporate bond | [2.2 Debt](#t1-2-2) |
@@ -74,6 +78,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Indenture |  | The bond contract between issuer and bondholders | [2.2 Debt](#t1-2-2) |
 | Insider trading |  | Trading on material nonpublic information | [3.4 Prohibited activities](#t1-3-4) |
 | Institutional investor |  | A bank, fund or insurer, or anyone with $50 million in assets | [1.1 Regulators and participants](#t1-1-1) |
+| Interest rate risk |  | The risk that rising rates push down the price of bonds and preferred stock | [2.6 Investment risks](#t1-2-6) |
 | Intrinsic value |  | The amount an option is in the money | [2.3 Options](#t1-2-3) |
 | Investment grade |  | Rated BBB or higher by S&P or Fitch, or Baa or higher by Moody's | [2.2 Debt](#t1-2-2) |
 | IPO | Initial public offering | A company's first sale of stock to the public | [1.4 Offerings](#t1-1-4) |
@@ -81,9 +86,11 @@ Every key term in plain English, with its other names and the page that covers i
 | Issuer |  | The entity selling its own securities to raise money | [1.1 Regulators and participants](#t1-1-1) |
 | JTWROS | Joint tenants with right of survivorship | A joint account where the survivors inherit | [3.2 Customer accounts](#t1-3-2) |
 | KYC | Know your customer | The duty to learn each customer's essential facts | [3.3 Compliance](#t1-3-3) |
+| Legislative risk | Regulatory risk | The risk that a change in law, often tax law, hurts an investment | [2.6 Investment risks](#t1-2-6) |
 | Letter of intent | LOI | A 13-month promise to invest enough for a breakpoint | [2.4 Funds and annuities](#t1-2-4) |
 | Limit order |  | An order to trade at a set price or better | [3.1 Trading and settlement](#t1-3-1) |
 | Liquidity | Marketability | How easily something sells at a fair price | [2.6 Investment risks](#t1-2-6) |
+| Liquidity risk | Marketability risk | The risk that an investment cannot be sold quickly at a fair price | [2.6 Investment risks](#t1-2-6) |
 | Load | Sales charge | The fee paid to buy or sell fund shares | [2.4 Funds and annuities](#t1-2-4) |
 | Long |  | Owning a security | [3.1 Trading and settlement](#t1-3-1) |
 | Margin |  | Buying securities with money borrowed from the firm | [3.2 Customer accounts](#t1-3-2) |
@@ -106,15 +113,18 @@ Every key term in plain English, with its other names and the page that covers i
 | Par | Face value, principal | The $1,000 a bond repays at maturity | [2.2 Debt](#t1-2-2) |
 | Penny stock |  | An unlisted stock priced under $5 | [2.1 Equity](#t1-2-1) |
 | Phantom income | Annual accretion of the discount | Income taxed before any cash arrives, such as the yearly growth of a zero-coupon bond | [2.2 Debt](#t1-2-2) |
+| Political risk | Sovereign risk | The risk that a foreign government is unstable or seizes assets | [2.6 Investment risks](#t1-2-6) |
 | POP | Public offering price | A fund's NAV plus its sales charge | [2.4 Funds and annuities](#t1-2-4) |
 | Preferred stock |  | Stock with a fixed dividend and priority over common | [2.1 Equity](#t1-2-1) |
 | Premium, bond |  | A bond price above par | [2.2 Debt](#t1-2-2) |
 | Premium, option |  | The price of an option | [2.3 Options](#t1-2-3) |
+| Prepayment risk |  | The risk that mortgages are paid off early, returning principal sooner than expected | [2.6 Investment risks](#t1-2-6) |
 | Primary market |  | Where issuers sell new securities | [1.2 Market structure](#t1-1-2) |
 | Principal capacity | Dealer | The firm trades with the customer from its own account | [3.1 Trading and settlement](#t1-3-1) |
 | Principal, person |  | A supervisor who approves accounts and communications | [4 Regulatory framework](#t1-part-4) |
 | Prospectus |  | The disclosure document for a new issue | [1.4 Offerings](#t1-1-4) |
 | Proxy |  | A shareholder's absentee ballot | [2.1 Equity](#t1-2-1) |
+| Purchasing power risk | Inflation risk | The risk that rising prices shrink what a fixed payment buys | [2.6 Investment risks](#t1-2-6) |
 | Put option |  | The right to sell stock at the strike price | [2.3 Options](#t1-2-3) |
 | QIB | Qualified institutional buyer | An institution with $100 million invested in securities | [1.1 Regulators and participants](#t1-1-1) |
 | Record date |  | The date the company checks who owns its shares | [3.1 Trading and settlement](#t1-3-1) |
@@ -122,6 +132,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Regulation BI | Best interest rule | The standard for recommendations to retail customers | [3.3 Compliance](#t1-3-3) |
 | Regulation D | Private placement rule | The exemption for private offerings | [1.4 Offerings](#t1-1-4) |
 | Regulation T |  | The Fed rule setting 50% initial margin and payment deadlines | [3.2 Customer accounts](#t1-3-2) |
+| Reinvestment risk |  | The risk that income must be reinvested at lower rates after rates fall | [2.6 Investment risks](#t1-2-6) |
 | REIT | Real estate investment trust | A company that owns real estate or mortgages and pays out 90% | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | Restricted stock | Legend stock | Unregistered stock with a holding period | [2.1 Equity](#t1-2-1) |
 | Revenue bond |  | A municipal bond repaid from one project's income | [2.2 Debt](#t1-2-2) |
@@ -148,6 +159,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Treasury stock |  | Shares a company has bought back | [2.1 Equity](#t1-2-1) |
 | UIT | Unit investment trust | An unmanaged fund with a fixed portfolio | [2.4 Funds and annuities](#t1-2-4) |
 | Underwriter | Investment banker | A firm that distributes a new issue | [1.4 Offerings](#t1-1-4) |
+| Unsystematic risk | Nonsystematic risk, diversifiable risk | Risk tied to one company or industry, which diversification reduces | [2.6 Investment risks](#t1-2-6) |
 | UTMA account | UGMA, custodial account | An account an adult manages for a minor | [3.2 Customer accounts](#t1-3-2) |
 | Variable annuity |  | An annuity whose value follows the investments chosen | [2.4 Funds and annuities](#t1-2-4) |
 | Warrant |  | A long-term right to buy stock above today's price | [2.1 Equity](#t1-2-1) |
