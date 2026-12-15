@@ -34,6 +34,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Capital gain |  | The profit from selling above cost | [3.1 Trading and settlement](#t1-3-1) |
 | Churning | Excessive trading | Overtrading a customer's account to earn commissions | [3.4 Prohibited activities](#t1-3-4) |
 | Closed-end fund |  | A fund with a fixed number of shares that trade on an exchange | [2.4 Funds and annuities](#t1-2-4) |
+| Collateral trust bond |  | A corporate bond secured by securities the issuer owns | [2.2 Debt](#t1-2-2) |
 | Commercial paper |  | A short-term unsecured corporate IOU, up to 270 days | [2.2 Debt](#t1-2-2) |
 | Common stock |  | The basic ownership share, with voting rights | [2.1 Equity](#t1-2-1) |
 | Confirmation |  | The written record of one trade | [3.3 Compliance](#t1-3-3) |
@@ -56,6 +57,7 @@ Every key term in plain English, with its other names and the page that covers i
 | DPP | Direct participation program, limited partnership | A business that passes income and losses to its investors | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | DTCC |  | The central depository and clearinghouse | [1.1 Regulators and participants](#t1-1-1) |
 | ECN | Electronic communication network | A system that matches buy and sell orders automatically | [1.2 Market structure](#t1-1-2) |
+| Equipment trust certificate | ETC | A corporate bond secured by equipment such as aircraft or railcars | [2.2 Debt](#t1-2-2) |
 | ETF | Exchange-traded fund | A fund, usually tracking an index, that trades all day | [2.4 Funds and annuities](#t1-2-4) |
 | ETN | Exchange-traded note | A bank's unsecured note that tracks an index | [2.4 Funds and annuities](#t1-2-4) |
 | Ex-dividend date | Ex-date | The first day a stock trades without its dividend | [3.1 Trading and settlement](#t1-3-1) |
@@ -70,10 +72,12 @@ Every key term in plain English, with its other names and the page that covers i
 | GDP | Gross domestic product | Everything produced inside US borders | [1.3 Economic factors](#t1-1-3) |
 | General obligation bond | GO bond | A municipal bond backed by taxes | [2.2 Debt](#t1-2-2) |
 | Greenshoe | Overallotment option | The underwriters' right to sell 15% more shares | [1.4 Offerings](#t1-1-4) |
+| Guaranteed bond |  | An unsecured corporate bond that a second company, usually the parent, also promises to pay | [2.2 Debt](#t1-2-2) |
 | Hedge |  | A position that offsets the risk of another | [2.6 Investment risks](#t1-2-6) |
 | Hedge fund |  | A private, lightly regulated pool for wealthy investors | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | High-yield bond | Junk bond, speculative bond, non-investment grade | A bond rated BB or Ba or lower | [2.2 Debt](#t1-2-2) |
 | Hypothecation |  | Pledging securities as collateral for a margin loan | [3.2 Customer accounts](#t1-3-2) |
+| Income bond | Adjustment bond | A bond that pays interest only if the company earns enough | [2.2 Debt](#t1-2-2) |
 | Income statement |  | Statement of revenue, expenses and profit over a period | [1.3 Economic factors](#t1-1-3) |
 | Indenture |  | The bond contract between issuer and bondholders | [2.2 Debt](#t1-2-2) |
 | Insider trading |  | Trading on material nonpublic information | [3.4 Prohibited activities](#t1-3-4) |
@@ -100,6 +104,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Maturity |  | The date a bond's principal is repaid | [2.2 Debt](#t1-2-2) |
 | Monetary policy |  | The Fed's control of money supply and interest rates | [1.3 Economic factors](#t1-1-3) |
 | Money market |  | The market for debt maturing in one year or less | [2.2 Debt](#t1-2-2) |
+| Mortgage bond |  | A corporate bond secured by real estate | [2.2 Debt](#t1-2-2) |
 | MSRB |  | The rule writer for municipal securities | [1.1 Regulators and participants](#t1-1-1) |
 | Municipal bond | Muni | A state or local bond whose interest is free of federal tax | [2.2 Debt](#t1-2-2) |
 | Mutual fund | Open-end fund | A fund that issues and redeems its own shares at NAV | [2.4 Funds and annuities](#t1-2-4) |
@@ -142,6 +147,7 @@ Every key term in plain English, with its other names and the page that covers i
 | SAR | Suspicious activity report | A confidential report of suspicious activity | [3.3 Compliance](#t1-3-3) |
 | SEC |  | The federal securities regulator | [1.1 Regulators and participants](#t1-1-1) |
 | Secondary market |  | Where investors trade with each other | [1.2 Market structure](#t1-1-2) |
+| Secured bond |  | A bond backed by a pledged asset that holders can claim on default | [2.2 Debt](#t1-2-2) |
 | Settlement |  | When cash and securities change hands: the next business day | [3.1 Trading and settlement](#t1-3-1) |
 | Short sale |  | Selling borrowed shares to profit from a fall | [3.1 Trading and settlement](#t1-3-1) |
 | SIPC |  | The insurer of customer accounts at failed broker-dealers | [1.1 Regulators and participants](#t1-1-1) |
@@ -150,6 +156,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Statutory disqualification |  | A legal bar from working in the industry | [4 Regulatory framework](#t1-part-4) |
 | Stop order | Stop-loss order | An order that becomes a market order at a set price | [3.1 Trading and settlement](#t1-3-1) |
 | Strike price | Exercise price | The fixed price in an option contract | [2.3 Options](#t1-2-3) |
+| Subordinated debenture | Subordinated debt | An unsecured bond paid after all other bonds of the issuer | [2.2 Debt](#t1-2-2) |
 | Systematic risk | Market risk | Risk that diversification cannot remove | [2.6 Investment risks](#t1-2-6) |
 | T-bill | Treasury bill | Treasury debt of one year or less, sold at a discount | [2.2 Debt](#t1-2-2) |
 | Tender offer |  | An offer to buy shareholders' stock at a set price | [3.1 Trading and settlement](#t1-3-1) |
