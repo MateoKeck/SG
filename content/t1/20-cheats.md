@@ -37,8 +37,10 @@ The exam uses these terms interchangeably. If you know one name in each row, you
 | Bond's repayment amount | Par, face value, principal |
 | Bond's fixed interest rate | Coupon, nominal yield, stated rate |
 | Bond's total return to maturity | Yield to maturity, YTM, basis |
+| Tax each year on a zero-coupon bond's growth | Phantom income, annual accretion of the discount |
 | Unsecured corporate bond | Debenture |
-| Low-rated bond | High-yield, junk, speculative, below investment grade |
+| Low-rated bond | High-yield, junk, speculative, non-investment grade, below investment grade |
+| Lowest investment grade rating | BBB (S&P, Fitch), Baa (Moody's) |
 | Mortgage-backed security | Pass-through |
 | Property tax | Ad valorem tax |
 | Large bank CD that trades | Negotiable CD, jumbo CD |
@@ -212,7 +214,7 @@ The exam uses these terms interchangeably. If you know one name in each row, you
 | Rights and warrants | Short and below market versus long and above market |
 | Statutory and cumulative voting | Votes per seat versus votes pooled |
 | Issued and outstanding | Includes treasury stock versus excludes it |
-| Callable and putable | Issuer's choice when rates fall versus investor's choice when rates rise |
+| Callable and putable | Issuer's choice when rates fall (higher coupon) versus investor's choice when rates rise (lower coupon) |
 | GO and revenue bond | Taxes and a vote versus project income and no vote |
 | Treasury and municipal interest | No state tax versus no federal tax |
 | Interest rate risk and reinvestment risk | Rates rise and prices fall versus rates fall and income falls |

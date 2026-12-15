@@ -11,6 +11,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Term | Also called | Meaning | Page |
 | --- | --- | --- | --- |
 | Accredited investor |  | A wealthy or licensed investor allowed to buy private placements | [1.1 Regulators and participants](#t1-1-1) |
+| Accretion |  | The yearly growth of a discount bond's value toward par | [2.2 Debt](#t1-2-2) |
 | ADR | American depositary receipt, ADS | A US-traded receipt for shares of a foreign company | [2.1 Equity](#t1-2-1) |
 | Agency capacity | Broker | The firm arranges a trade for a commission | [3.1 Trading and settlement](#t1-3-1) |
 | Annuity |  | An insurance contract with tax-deferred growth and optional lifetime income | [2.4 Funds and annuities](#t1-2-4) |
@@ -36,6 +37,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Confirmation |  | The written record of one trade | [3.3 Compliance](#t1-3-3) |
 | Cooling-off period | Waiting period | The 20 days or more between filing and sale of a new issue | [1.4 Offerings](#t1-1-4) |
 | Coupon | Nominal yield, stated rate | A bond's fixed annual interest rate | [2.2 Debt](#t1-2-2) |
+| Credit rating |  | An agency's opinion of how likely a bond issuer is to default | [2.2 Debt](#t1-2-2) |
 | CTR | Currency transaction report | A report of cash transactions over $10,000 | [3.3 Compliance](#t1-3-3) |
 | Cumulative preferred |  | Preferred stock whose missed dividends must be made up | [2.1 Equity](#t1-2-1) |
 | Current yield | Dividend yield | Annual income divided by current price | [2.2 Debt](#t1-2-2) |
@@ -66,12 +68,14 @@ Every key term in plain English, with its other names and the page that covers i
 | Greenshoe | Overallotment option | The underwriters' right to sell 15% more shares | [1.4 Offerings](#t1-1-4) |
 | Hedge |  | A position that offsets the risk of another | [2.6 Investment risks](#t1-2-6) |
 | Hedge fund |  | A private, lightly regulated pool for wealthy investors | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
+| High-yield bond | Junk bond, speculative bond, non-investment grade | A bond rated BB or Ba or lower | [2.2 Debt](#t1-2-2) |
 | Hypothecation |  | Pledging securities as collateral for a margin loan | [3.2 Customer accounts](#t1-3-2) |
 | Income statement |  | Statement of revenue, expenses and profit over a period | [1.3 Economic factors](#t1-1-3) |
 | Indenture |  | The bond contract between issuer and bondholders | [2.2 Debt](#t1-2-2) |
 | Insider trading |  | Trading on material nonpublic information | [3.4 Prohibited activities](#t1-3-4) |
 | Institutional investor |  | A bank, fund or insurer, or anyone with $50 million in assets | [1.1 Regulators and participants](#t1-1-1) |
 | Intrinsic value |  | The amount an option is in the money | [2.3 Options](#t1-2-3) |
+| Investment grade |  | Rated BBB or higher by S&P or Fitch, or Baa or higher by Moody's | [2.2 Debt](#t1-2-2) |
 | IPO | Initial public offering | A company's first sale of stock to the public | [1.4 Offerings](#t1-1-4) |
 | IRA | Individual retirement account | A personal tax-advantaged retirement account | [3.2 Customer accounts](#t1-3-2) |
 | Issuer |  | The entity selling its own securities to raise money | [1.1 Regulators and participants](#t1-1-1) |
@@ -93,6 +97,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Municipal bond | Muni | A state or local bond whose interest is free of federal tax | [2.2 Debt](#t1-2-2) |
 | Mutual fund | Open-end fund | A fund that issues and redeems its own shares at NAV | [2.4 Funds and annuities](#t1-2-4) |
 | NAV | Net asset value | A fund's value per share | [2.4 Funds and annuities](#t1-2-4) |
+| Nonrated bond | NR, unrated bond | A bond no agency has rated, which says nothing about its quality | [2.2 Debt](#t1-2-2) |
 | OCC | Options Clearing Corporation | The issuer and guarantor of listed options | [2.3 Options](#t1-2-3) |
 | OFAC |  | The Treasury office that keeps the sanctions list | [3.3 Compliance](#t1-3-3) |
 | Option |  | A contract to buy or sell at a fixed price | [2.3 Options](#t1-2-3) |
@@ -100,6 +105,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Outstanding shares |  | Shares held by investors: issued minus treasury | [2.1 Equity](#t1-2-1) |
 | Par | Face value, principal | The $1,000 a bond repays at maturity | [2.2 Debt](#t1-2-2) |
 | Penny stock |  | An unlisted stock priced under $5 | [2.1 Equity](#t1-2-1) |
+| Phantom income | Annual accretion of the discount | Income taxed before any cash arrives, such as the yearly growth of a zero-coupon bond | [2.2 Debt](#t1-2-2) |
 | POP | Public offering price | A fund's NAV plus its sales charge | [2.4 Funds and annuities](#t1-2-4) |
 | Preferred stock |  | Stock with a fixed dividend and priority over common | [2.1 Equity](#t1-2-1) |
 | Premium, bond |  | A bond price above par | [2.2 Debt](#t1-2-2) |
