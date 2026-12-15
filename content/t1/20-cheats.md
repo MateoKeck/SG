@@ -38,7 +38,8 @@ The exam uses these terms interchangeably. If you know one name in each row, you
 | Bond's fixed interest rate | Coupon, nominal yield, stated rate |
 | Bond's total return to maturity | Yield to maturity, YTM, basis |
 | Tax each year on a zero-coupon bond's growth | Phantom income, annual accretion of the discount |
-| Unsecured corporate bond | Debenture |
+| Unsecured corporate bond | Debenture, senior debt |
+| Lowest-ranking bond | Subordinated debenture, subordinated debt, junior debt |
 | Low-rated bond | High-yield, junk, speculative, non-investment grade, below investment grade |
 | Lowest investment grade rating | BBB (S&P, Fitch), Baa (Moody's) |
 | Mortgage-backed security | Pass-through |

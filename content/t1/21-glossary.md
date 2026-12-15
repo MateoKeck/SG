@@ -47,7 +47,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Currency risk | Exchange-rate risk | The risk that a foreign currency weakens against the dollar | [2.6 Investment risks](#t1-2-6) |
 | Current yield | Dividend yield | Annual income divided by current price | [2.2 Debt](#t1-2-2) |
 | Custodian |  | A bank holding assets, or an adult managing a minor's account | [3.2 Customer accounts](#t1-3-2) |
-| Debenture |  | An unsecured corporate bond | [2.2 Debt](#t1-2-2) |
+| Debenture | Senior debt | An unsecured corporate bond, with the highest claim of the unsecured bonds | [2.2 Debt](#t1-2-2) |
 | Debit balance | Margin loan | The amount borrowed in a margin account | [3.2 Customer accounts](#t1-3-2) |
 | Discount |  | A bond price below par | [2.2 Debt](#t1-2-2) |
 | Discount rate |  | The rate the Fed charges banks | [1.3 Economic factors](#t1-1-3) |
@@ -156,7 +156,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Statutory disqualification |  | A legal bar from working in the industry | [4 Regulatory framework](#t1-part-4) |
 | Stop order | Stop-loss order | An order that becomes a market order at a set price | [3.1 Trading and settlement](#t1-3-1) |
 | Strike price | Exercise price | The fixed price in an option contract | [2.3 Options](#t1-2-3) |
-| Subordinated debenture | Subordinated debt | An unsecured bond paid after all other bonds of the issuer | [2.2 Debt](#t1-2-2) |
+| Subordinated debenture | Subordinated debt, junior debt | An unsecured bond paid after all other bonds of the issuer | [2.2 Debt](#t1-2-2) |
 | Systematic risk | Market risk | Risk that diversification cannot remove | [2.6 Investment risks](#t1-2-6) |
 | T-bill | Treasury bill | Treasury debt of one year or less, sold at a discount | [2.2 Debt](#t1-2-2) |
 | Tender offer |  | An offer to buy shareholders' stock at a set price | [3.1 Trading and settlement](#t1-3-1) |
