@@ -209,7 +209,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Statutory disqualification |  | A legal bar from working in the industry | [4 Regulatory framework](#t1-part-4) |
 | Stop order | Stop-loss order | An order that becomes a market order at a set price | [3.1 Trading and settlement](#t1-3-1) |
 | Strike price | Exercise price | The fixed price in an option contract | [2.3 Options](#t1-2-3) |
-| STRIPS | Treasury zero-coupon bonds | Zero-coupon bonds created from Treasury notes and bonds, sold at a discount | [2.2 Debt](#t1-2-2) |
+| STRIPS | Treasury zero-coupon bonds | Zero-coupon bonds the Treasury creates from its notes and bonds. A direct obligation of the US government | [2.2 Debt](#t1-2-2) |
 | Subordinated debenture | Subordinated debt, junior debt | An unsecured bond paid after all other bonds of the issuer | [2.2 Debt](#t1-2-2) |
 | Systematic risk | Market risk | Risk that diversification cannot remove | [2.6 Investment risks](#t1-2-6) |
 | T-bill | Treasury bill | Treasury debt of one year or less, sold at a discount | [2.2 Debt](#t1-2-2) |
@@ -228,6 +228,7 @@ Every key term in plain English, with its other names and the page that covers i
 | TRAN | Tax and revenue anticipation note | A municipal note repaid from both taxes and revenue | [2.2 Debt](#t1-2-2) |
 | Tranche |  | One slice of an asset-backed security or CMO, with its own maturity, risk and return | [2.2 Debt](#t1-2-2) |
 | Transfer agent |  | The keeper of the list of shareholders | [1.1 Regulators and participants](#t1-1-1) |
+| Treasury receipt |  | A zero-coupon bond a brokerage firm creates from Treasury notes and bonds. Not backed by the US government | [2.2 Debt](#t1-2-2) |
 | Treasury stock |  | Shares a company has bought back | [2.1 Equity](#t1-2-1) |
 | Triple tax-free | Triple tax-exempt | Interest that escapes federal, state and local tax | [2.2 Debt](#t1-2-2) |
 | UIT | Unit investment trust | An unmanaged fund with a fixed portfolio | [2.4 Funds and annuities](#t1-2-4) |

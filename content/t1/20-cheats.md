@@ -223,6 +223,7 @@ The exam uses these terms interchangeably. If you know one name in each row, you
 | --- | --- |
 | SIPC and FDIC | Failed broker-dealer versus failed bank |
 | 1933 Act and 1934 Act | New issues versus trading |
+| STRIPS and Treasury receipts | Issued by the Treasury and government backed, versus issued by a brokerage firm and not |
 | Serial and series | A bond maturity type (a part repaid each year) versus an options term |
 | Capital market and money market | Stocks and long-term bonds versus debt with a year or less to maturity |
 | Secondary market and secondary offering | Ordinary trading versus an organized sale by existing holders |

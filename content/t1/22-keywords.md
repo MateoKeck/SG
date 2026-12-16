@@ -192,6 +192,7 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - T-bond
 - TIPS
 - STRIPS
+- Treasury receipt
 - Risk-free rate
 
 ## Agencies and government-sponsored enterprises
