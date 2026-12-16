@@ -495,6 +495,9 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Face-amount certificate company
 - Management company
 - Contractual plan
+- Open-end management company
+- Diversified company
+- Non-diversified company
 ~ Kinds of fund
 
 ## Kinds of fund
@@ -506,6 +509,8 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - ETN
 - Leveraged ETF
 - Inverse ETF
+- Continuous primary offering
+- Fractional share
 
 ## Fund pricing
 > A mutual fund is bought at the POP and sold back at the NAV, and both are set at the next calculation.

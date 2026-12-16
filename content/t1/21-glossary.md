@@ -113,6 +113,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Conduit theory | Pipeline theory, Subchapter M | A fund that passes at least 90% of its net investment income to shareholders pays no tax itself | [2.4 Funds and annuities](#t1-2-4) |
 | Confirmation |  | The written record of one trade | [3.3 Compliance](#t1-3-3) |
 | Continuing education |  | Yearly training in two parts: the Regulatory Element and the Firm Element | [4 Regulatory framework](#t1-part-4) |
+| Continuous primary offering |  | A mutual fund never stops issuing new shares, so every sale is a new issue and comes with a prospectus | [2.4 Funds and annuities](#t1-2-4) |
 | Contraction |  | The phase of the business cycle when the economy shrinks | [1.3 Economic factors](#t1-1-3) |
 | Contractual plan |  | A unit investment trust whose portfolio is not fixed. Rarely if ever tested | [2.4 Funds and annuities](#t1-2-4) |
 | Control stock |  | Stock owned by an insider: an officer, a director or a holder of 10% or more | [1.4 Offerings](#t1-1-4) |
@@ -164,6 +165,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Discount rate |  | The rate the Fed charges banks | [1.3 Economic factors](#t1-1-3) |
 | Discretionary account |  | An account where the rep may choose trades without asking first | [3.1 Trading and settlement](#t1-3-1) |
 | Diversification |  | Spreading money around to cut company-specific risk | [2.6 Investment risks](#t1-2-6) |
+| Diversified company | 75-5-10 test | A management company with 75% of its assets spread so that no more than 5% is in any one issuer and it owns no more than 10% of any issuer's voting stock | [2.4 Funds and annuities](#t1-2-4) |
 | Dividend |  | A company's payment of profit to its shareholders | [2.1 Equity](#t1-2-1) |
 | Dividend yield |  | A stock's annual dividend divided by its current market price | [2.1 Equity](#t1-2-1) |
 | Dividends in arrears |  | Missed dividends on cumulative preferred, which must be paid before common stock gets anything | [2.1 Equity](#t1-2-1) |
@@ -229,6 +231,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Form U6 |  | The form regulators file to report a disciplinary action | [4 Regulatory framework](#t1-part-4) |
 | Forward pricing |  | Fund orders are filled at the next calculated NAV | [2.4 Funds and annuities](#t1-2-4) |
 | Fourth market |  | Institutions trading large blocks directly with each other, with no broker-dealer in the middle | [1.2 Market structure](#t1-1-2) |
+| Fractional share |  | Part of a share. Mutual funds issue them. Closed-end funds issue full shares only | [2.4 Funds and annuities](#t1-2-4) |
 | Free writing prospectus | FWP | Any other written offer, such as a term sheet, allowed once the registration is filed | [1.4 Offerings](#t1-1-4) |
 | Freeriding |  | Buying a security and selling it without paying for the purchase. The account is frozen for 90 days | [3.4 Prohibited activities](#t1-3-4) |
 | Front running |  | Trading ahead of a customer's large order | [3.4 Prohibited activities](#t1-3-4) |
@@ -366,6 +369,7 @@ Every key term in plain English, with its other names and the page that covers i
 | New issue rule | FINRA Rule 5130 | Broker-dealer employees and their immediate family may not buy IPO shares of common stock | [1.4 Offerings](#t1-1-4) |
 | No-load fund |  | A fund with no sales charge. It may still charge a 12b-1 fee of up to 0.25% | [2.4 Funds and annuities](#t1-2-4) |
 | Non-cash compensation |  | Gifts, meals and events tied to selling funds, variable products and partnerships. Limited, and no product-specific sales contests | [4 Regulatory framework](#t1-part-4) |
+| Non-diversified company |  | A management company that does not meet the 75-5-10 test | [2.4 Funds and annuities](#t1-2-4) |
 | Non-qualified plan |  | An employer plan outside ERISA: after-tax contributions, and the employer may choose who is covered | [3.2 Customer accounts](#t1-3-2) |
 | Non-registered person |  | Clerical staff. May invite prospects to events and offer literature. May not solicit, recommend or take orders | [4 Regulatory framework](#t1-part-4) |
 | Non-traded REIT | Non-listed REIT | A registered REIT that is not listed on an exchange. Hard to sell and hard to value | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
@@ -379,6 +383,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Offering circular |  | The disclosure document for a Regulation A offering | [1.4 Offerings](#t1-1-4) |
 | Official statement |  | The disclosure document for a municipal bond issue | [1.4 Offerings](#t1-1-4) |
 | Open market operations |  | The FOMC buying or selling Treasury securities. The Fed's most used tool | [1.3 Economic factors](#t1-1-3) |
+| Open-end management company |  | A management company that issues new common shares continuously and redeems them at NAV. The mutual fund is the main example | [2.4 Funds and annuities](#t1-2-4) |
 | Option |  | A contract to buy or sell at a fixed price | [2.3 Options](#t1-2-3) |
 | Option holder | Option buyer, option owner | The buyer of an option, who pays the premium and holds the right | [2.3 Options](#t1-2-3) |
 | Option writer | Option seller | The seller of an option, who receives the premium and takes on the obligation | [2.3 Options](#t1-2-3) |
@@ -542,7 +547,7 @@ Every key term in plain English, with its other names and the page that covers i
 | STRIPS | Treasury zero-coupon bonds | Zero-coupon bonds the Treasury creates from its notes and bonds. A direct obligation of the US government | [2.2 Debt](#t1-2-2) |
 | Structured product |  | A debt security whose return is linked to an index, a stock or a basket of assets | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | Structuring |  | Splitting cash transactions to stay under the $10,000 reporting line. A crime even with legal money | [3.3 Compliance](#t1-3-3) |
-| Subaccount |  | An investment choice inside a variable annuity's separate account. Works like a mutual fund | [2.4 Funds and annuities](#t1-2-4) |
+| Subaccount |  | An investment choice inside a variable annuity's separate account. Works like a mutual fund, and is itself an investment company: usually an open-end management company, sometimes a unit investment trust | [2.4 Funds and annuities](#t1-2-4) |
 | Subordinated debenture | Subordinated debt, junior debt | An unsecured bond paid after all other bonds of the issuer | [2.2 Debt](#t1-2-2) |
 | Subscription agreement |  | An investor's application to join a partnership, effective when the general partner signs it | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | Suitability |  | FINRA's standard for recommendations: reasonable-basis, customer-specific and quantitative | [3.3 Compliance](#t1-3-3) |
