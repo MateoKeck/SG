@@ -276,7 +276,6 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Outstanding shares
 - Treasury stock
 = Shares outstanding: Issued shares - treasury stock
-= After a stock split: Shares x ratio, price / ratio
 
 ## Voting
 > Cumulative voting lets a small shareholder put every vote on one candidate.
@@ -645,83 +644,249 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Bid
 - Ask
 - Spread
-- Markup
+- Quote size
 = Spread: Ask - bid
 
-## Orders
+## Acting as agent or as principal
+> An agent earns a commission. A principal earns a markup or a markdown.
+- Agency capacity
+- Commission
+- Principal capacity
+- Markup
+- Markdown
+~ Firms and issuers; Quotes
+
+## Order types
+> BLiSS: buy limits and sell stops go below the market. Sell limits and buy stops go above it.
 - Market order
 - Limit order
 - Stop order
+- Stop-limit order
+
+## How long an order lasts
+- Day order
+- GTC order
+- IOC order
+- FOK order
+- AON order
+
+## Who decided the trade
+> Discretion means the rep chooses the asset, the action or the amount. Time and price alone are not discretion.
+- Solicited order
+- Unsolicited order
 - Discretionary account
+- Not-held order
 
 ## Positions and outlook
 > Long and bullish go together. Short and bearish go together.
 - Long
-- Short sale
 - Bullish
+- Short sale
+- Covering a short
 - Bearish
 
-## Acting as agent or as principal
-> An agent earns a commission. A principal earns a markup.
-- Agency capacity
-- Principal capacity
-~ Firms and issuers; Quotes
-
 ## Settling a trade
+> T+1 for stocks, bonds, Treasuries and options. Same day for a cash trade. Payment is due by T+3.
+- Trade date
 - Settlement
+- Settlement date
+- Regular-way settlement
+- Same-day settlement
+- Good delivery
 - Book entry
+- Street name
+- Beneficial owner
 ~ Safekeeping and insurance
 
 ## Dividend dates
-- Record date
+> DERP: declaration, ex-dividend, record, payable.
+- Declaration date
 - Ex-dividend date
+- Record date
+- Payable date
+- Qualified dividend
 ~ Shareholder rights and payouts
 
-## Gains, losses and corporate events
-- Capital gain
-- Wash sale
+## Corporate actions
+> A split changes the number of shares and the price. The total value stays the same.
+- Corporate action
+- Stock split
+- Reverse split
+- Stock dividend
+- Buyback
 - Tender offer
+- Exchange offer
+= After a stock split: Shares x ratio, price / ratio
+
+## Gains, losses and returns
+- Cost basis
+- Capital gain
+- Capital loss
 - Realized gain
 - Unrealized gain
-- Cost basis
+- Short-term capital gain
+- Long-term capital gain
+- Wash sale
 - Return of capital
 - Total return
+= Capital gain or loss: Sale proceeds - cost basis
 = Total return: (Income + change in price) / starting value
 
-## Account ownership
-- JTWROS
-- UTMA account
-- Custodian
+## Indexes
+- Benchmark index
+- Dow Jones Industrial Average
+- S&P 500
+- Nasdaq Composite
+- Russell 2000
+- Wilshire 5000
+- VIX
+
+## Kinds of account
+- Cash account
+- Margin account
+- Options account
+- Fee-based account
+- DVP
 
 ## Margin
+> Regulation T: 50% to start. FINRA: 25% to keep a long position.
 - Margin
+- Margin agreement
+- Leverage
 - Regulation T
 - Debit balance
-- Hypothecation
 - Equity, margin
+- Hypothecation
 - Maintenance margin
 - Margin call
 - Minimum equity, margin
 = Margin equity: Market value - debit balance
+= Regulation T deposit: 50% x purchase price
+= Maintenance minimum, long position: 25% x market value
 
-## Retirement accounts
+## Account ownership
+> JTWROS: the survivor takes all. Tenants in common: the share goes to the estate.
+- Individual account
+- Joint account
+- JTWROS
+- Tenants in common
+- Transfer on death
+- Corporate resolution
+- Revocable trust
+- Irrevocable trust
+
+## Accounts for minors
+> One custodian, one minor, the minor's tax number. The gift cannot be taken back.
+- UTMA account
+- Custodian
+
+## Trading authority
+- Limited power of attorney
+- Full power of attorney
+- Durable power of attorney
+~ Who decided the trade
+
+## IRAs
+> Traditional: tax break now, taxed later. Roth: taxed now, tax-free later.
 - IRA
 - Roth IRA
+- Earned income
 - RMD
+- Early withdrawal penalty
+- Rollover
+- Direct transfer
 
-## Customer rules
+## Employer retirement plans
+> Defined benefit: the employer carries the risk. Defined contribution: the employee does.
+- Qualified plan
+- Non-qualified plan
+- ERISA
+- Defined benefit plan
+- Defined contribution plan
+- 401(k) plan
+- 403(b) plan
+- 457(b) plan
+- Profit-sharing plan
+- SEP IRA
+- SIMPLE IRA
+
+## Education accounts
+- Coverdell ESA
+~ Municipal fund securities
+
+## Opening an account
+> No profile, no recommendation.
 - KYC
-- Regulation BI
-- Confirmation
+- CIP
+- Trusted contact person
 
 ## Anti-money laundering
+> CTR: cash over $10,000. SAR: suspicious, $5,000 or more, and secret.
+- Money laundering
+- Placement, money laundering
+- Layering, money laundering
+- Integration, money laundering
+- Structuring
 - CTR
 - SAR
 - OFAC
+- SDN list
+- AML program
+- Bank Secrecy Act
+~ The regulators; The federal securities laws
 
-## Prohibited activities
-- Churning
+## Customer privacy
+- Regulation S-P
+- Nonpublic personal information
+- Privacy notice
+
+## Communications with the public
+> 25 is the line. More than 25 retail investors in 30 days makes it a retail communication.
+- Retail communication
+- Correspondence
+- Institutional communication
+- Cold call
+- Do-not-call list
+
+## Best interest and suitability
+- Regulation BI
+- Form CRS
+- Suitability
+- Reasonable-basis suitability
+- Customer-specific suitability
+- Quantitative suitability
+- Investment objective
+- Risk tolerance
+- Time horizon
+
+## Records and customer paperwork
+> 6 years for blotters, ledgers and account records. 4 for complaints. 3 for most of the rest.
+- Confirmation
+- Account statement
+- Business continuity plan
+- Customer protection rule
+
+## Market manipulation
+> Every form fakes either a price or the amount of trading.
+- Market manipulation
+- Pump and dump
 - Front running
+- Marking the close
+- Marking the open
+- Painting the tape
+- Spoofing
+- Backing away
+- Microcap fraud
+
+## Abusing a customer's account
+- Churning
+- Unauthorized trading
+- Commingling
+- Conversion, of customer assets
+- Borrowing from a customer
+- Sharing in a customer's account
+- Guarantee against loss
+- Freeriding
 
 ## Insider trading
 > Trading on, or passing along, material nonpublic information. The tipper and the tippee are both liable.
@@ -731,9 +896,61 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Insider
 - Tipper
 - Tippee
+- Information barrier
+- Restricted list
+- Watch list
+- Regulation FD
 
-## Registration
+## Protecting seniors
+> The hold: 15 business days, then 10 more, then 30 more.
+- Specified adult
+- Temporary hold
+~ Opening an account
+
+## Other banned sales practices
+- Selling away
+- Selling dividends
+- Signature of convenience
+- Misrepresentation
+~ Ways to cut a sales charge
+
+## Who must register
+- Registered representative
+- Principal, person
+- Associated person
+- Non-registered person
+- Top-off exam
+
+## Registration forms and records
+> U4 in, U5 out, U6 for discipline.
 - Form U4
 - Form U5
-- Principal, person
+- Form U6
+- CRD
+- BrokerCheck
+- Fingerprinting
 - Statutory disqualification
+
+## Continuing education
+- Continuing education
+- Regulatory Element
+- Firm Element
+- CE inactive status
+
+## What a rep must tell the firm
+- Outside business activity
+- Private securities transaction
+~ Other banned sales practices
+
+## Gifts and contributions
+> $300 a year per person. Entertainment has no dollar limit when the rep attends.
+- Gift limit
+- Business entertainment
+- Non-cash compensation
+- Pay to play
+
+## Complaints and disputes
+- Customer complaint
+- Reportable event
+- Arbitration
+- Mediation

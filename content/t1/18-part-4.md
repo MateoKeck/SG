@@ -54,6 +54,30 @@ Passing the SIE does not register anyone. Registration needs a sponsoring firm a
 | **U5** | The firm the person leaves | To end a registration. Filed within 30 days, with a copy to the person. States the reason for leaving. |
 | **U6** | Regulators | To report disciplinary actions |
 
+<figure class="diagram" data-fig="registration-life" style="max-width:600px">
+<svg class="dg r" viewBox="0 0 560 150" role="img" aria-label="The life of a registration. Hired: the firm files Form U4. Any change: update the U4 within 30 days. Leaves: the firm files Form U5 within 30 days. Two years later: the registration lapses.">
+<line class="ln-ink" x1="40" y1="56" x2="520" y2="56" stroke-width="2"/>
+<circle class="fill-acc" cx="70" cy="56" r="6"/>
+<text x="70" y="38" text-anchor="middle" class="b">Hired</text>
+<text x="70" y="80" text-anchor="middle" class="sm">The firm files</text>
+<text x="70" y="96" text-anchor="middle" class="sm">Form U4</text>
+<circle class="fill-acc" cx="210" cy="56" r="6"/>
+<text x="210" y="38" text-anchor="middle" class="b">A change</text>
+<text x="210" y="80" text-anchor="middle" class="sm">Update the U4</text>
+<text x="210" y="96" text-anchor="middle" class="sm">within 30 days</text>
+<circle class="fill-trap" cx="350" cy="56" r="6"/>
+<text x="350" y="38" text-anchor="middle" class="b">Leaves</text>
+<text x="350" y="80" text-anchor="middle" class="sm">The firm files Form U5</text>
+<text x="350" y="96" text-anchor="middle" class="sm">within 30 days</text>
+<circle class="fill-trap" cx="490" cy="56" r="6"/>
+<text x="490" y="38" text-anchor="middle" class="b">2 years on</text>
+<text x="490" y="80" text-anchor="middle" class="sm">Registration</text>
+<text x="490" y="96" text-anchor="middle" class="sm">lapses</text>
+<text x="280" y="140" text-anchor="middle" class="mut sm">The SIE result itself is good for 4 years</text>
+</svg>
+<figcaption>U4 in, U5 out. Both run on a 30-day clock, and the registration itself survives two years away from the industry.</figcaption>
+</figure>
+
 A false statement or an omission on a U4 can lead to a bar from the industry.
 
 ## Statutory disqualification
@@ -106,6 +130,31 @@ From October 25, 2027, a single new rule on outside activities replaces the two 
 | **Disciplinary action** | FINRA may censure, fine, suspend, expel or bar. A decision can be appealed to FINRA's appeals council, then the SEC, then federal court. |
 | **Arbitration** | Binding and final, with no appeal. Mandatory for disputes between industry members, and for customer disputes when the customer agreed to it or asks for it. |
 | **Mediation** | Voluntary and non-binding |
+
+<figure class="diagram" data-fig="appeal-ladder" style="max-width:600px">
+<svg class="dg r" viewBox="0 0 560 126" role="img" aria-label="Where a FINRA disciplinary decision can be appealed, in order: FINRA&#x27;s appeals council, then the SEC, then federal court. An arbitration award cannot be appealed.">
+<rect class="box-acc" x="16" y="14" width="114" height="50" rx="8" stroke-width="1.5"/>
+<text x="73.0" y="34.5" text-anchor="middle" class="b">FINRA</text>
+<text x="73.0" y="52.5" text-anchor="middle" class="b">decision</text>
+<line class="ln-mut" x1="132" y1="39" x2="145.0" y2="39.0" stroke-width="2"/>
+<polygon class="fill-mut" points="152,39 145.0,42.9 145.0,35.1"/>
+<rect class="box" x="154" y="14" width="114" height="50" rx="8" stroke-width="1.5"/>
+<text x="211.0" y="34.5" text-anchor="middle" class="b">FINRA</text>
+<text x="211.0" y="52.5" text-anchor="middle" class="b">appeals council</text>
+<line class="ln-mut" x1="270" y1="39" x2="283.0" y2="39.0" stroke-width="2"/>
+<polygon class="fill-mut" points="290,39 283.0,42.9 283.0,35.1"/>
+<rect class="box" x="292" y="14" width="114" height="50" rx="8" stroke-width="1.5"/>
+<text x="349.0" y="43.5" text-anchor="middle" class="b">SEC</text>
+<line class="ln-mut" x1="408" y1="39" x2="421.0" y2="39.0" stroke-width="2"/>
+<polygon class="fill-mut" points="428,39 421.0,42.9 421.0,35.1"/>
+<rect class="box" x="430" y="14" width="114" height="50" rx="8" stroke-width="1.5"/>
+<text x="487.0" y="34.5" text-anchor="middle" class="b">Federal</text>
+<text x="487.0" y="52.5" text-anchor="middle" class="b">court</text>
+<text x="280" y="90" text-anchor="middle" class="sm">A disciplinary decision can be appealed up this chain</text>
+<text x="280" y="114" text-anchor="middle" class="trap">An arbitration award is final: no appeal</text>
+</svg>
+<figcaption>Discipline can be appealed. Arbitration cannot. That difference is a common test point.</figcaption>
+</figure>
 
 Red flags a supervisor must follow up include repeated complaints against one rep, customer mail sent to a rep's address, and a rep named as a customer's beneficiary.
 
