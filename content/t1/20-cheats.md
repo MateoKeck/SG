@@ -141,6 +141,7 @@ The exam uses these terms interchangeably. If you know one name in each row, you
 | To find | Calculate |
 | --- | --- |
 | Current yield | Annual income / current market price |
+| Bond quote to dollars | Quote x 10. One point = $10, 1/8 point = $1.25. 98 5/8 = $986.25. |
 | Tax-equivalent yield (municipal to taxable) | Municipal yield / (100% - tax bracket) |
 | After-tax yield (taxable to municipal) | Taxable yield x (100% - tax bracket) |
 | Shares outstanding | Issued - treasury |
