@@ -40,7 +40,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Capital gain |  | The profit from selling above cost | [3.1 Trading and settlement](#t1-3-1) |
 | Churning | Excessive trading | Overtrading a customer's account to earn commissions | [3.4 Prohibited activities](#t1-3-4) |
 | Closed-end fund |  | A fund with a fixed number of shares that trade on an exchange | [2.4 Funds and annuities](#t1-2-4) |
-| CMO | Collateralized mortgage obligation | A mortgage pool split into slices called tranches, each with its own expected maturity | [2.2 Debt](#t1-2-2) |
+| CMO | Collateralized mortgage obligation | A mortgage pool split into slices called tranches, each with its own maturity, risk and return | [2.2 Debt](#t1-2-2) |
 | Collateral trust bond |  | A corporate bond secured by securities the issuer owns, held in trust | [2.2 Debt](#t1-2-2) |
 | Commercial paper |  | A short-term unsecured corporate IOU, up to 270 days | [2.2 Debt](#t1-2-2) |
 | Common stock |  | The basic ownership share, with voting rights | [2.1 Equity](#t1-2-1) |
@@ -195,6 +195,7 @@ Every key term in plain English, with its other names and the page that covers i
 | TIPS |  | A Treasury security adjusted for inflation | [2.2 Debt](#t1-2-2) |
 | Tombstone |  | A bare-facts ad for a new issue | [1.4 Offerings](#t1-1-4) |
 | TRAN | Tax and revenue anticipation note | A municipal note repaid from both taxes and revenue | [2.2 Debt](#t1-2-2) |
+| Tranche |  | One slice of an asset-backed security or CMO, with its own maturity, risk and return | [2.2 Debt](#t1-2-2) |
 | Transfer agent |  | The keeper of the list of shareholders | [1.1 Regulators and participants](#t1-1-1) |
 | Treasury stock |  | Shares a company has bought back | [2.1 Equity](#t1-2-1) |
 | Triple tax-free | Triple tax-exempt | Interest that escapes federal, state and local tax | [2.2 Debt](#t1-2-2) |
