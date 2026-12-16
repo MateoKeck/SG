@@ -327,6 +327,7 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Current yield
 - YTM
 - Yield to call
+- Yield to worst
 = Current yield: Annual interest / market price
 ~ Bond basics
 

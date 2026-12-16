@@ -605,5 +605,6 @@ Every key term in plain English, with its other names and the page that covers i
 | Working capital |  | Current assets minus current liabilities. A measure of liquidity | [1.3 Economic factors](#t1-1-3) |
 | Yield curve |  | A graph of yields from short maturities to long | [1.3 Economic factors](#t1-1-3) |
 | Yield to call | YTC | A bond's yearly return if the issuer calls it at the first call date | [2.2 Debt](#t1-2-2) |
+| Yield to worst |  | The lower of yield to maturity and yield to call. The yield a customer is quoted | [2.2 Debt](#t1-2-2) |
 | YTM | Yield to maturity, basis | A bond's total return if held to maturity | [2.2 Debt](#t1-2-2) |
 | Zero-coupon bond |  | A bond sold at a discount that pays no interest until maturity | [2.2 Debt](#t1-2-2) |
