@@ -43,7 +43,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Churning | Excessive trading | Overtrading a customer's account to earn commissions | [3.4 Prohibited activities](#t1-3-4) |
 | Closed-end fund |  | A fund with a fixed number of shares that trade on an exchange | [2.4 Funds and annuities](#t1-2-4) |
 | CMO | Collateralized mortgage obligation | A mortgage pool split into slices called tranches, each with its own maturity, risk and return | [2.2 Debt](#t1-2-2) |
-| Collateral trust bond |  | A corporate bond secured by securities the issuer owns, held in trust | [2.2 Debt](#t1-2-2) |
+| Collateral trust bond |  | A corporate bond secured by a portfolio of securities held in trust. The securities must be liquid, worth more than the loan, and mature no sooner than the bond | [2.2 Debt](#t1-2-2) |
 | Commercial paper | Prime paper | A corporation's short-term unsecured promissory note, up to 270 days | [2.2 Debt](#t1-2-2) |
 | Common stock |  | The basic ownership share, with voting rights | [2.1 Equity](#t1-2-1) |
 | Confirmation |  | The written record of one trade | [3.3 Compliance](#t1-3-3) |
@@ -70,7 +70,7 @@ Every key term in plain English, with its other names and the page that covers i
 | DTCC |  | The central depository and clearinghouse | [1.1 Regulators and participants](#t1-1-1) |
 | Due diligence |  | The underwriter's investigation of the issuer before the sale | [1.4 Offerings](#t1-1-4) |
 | ECN | Electronic communication network | A system that matches buy and sell orders automatically | [1.2 Market structure](#t1-1-2) |
-| Equipment trust certificate | ETC | A corporate bond secured by equipment such as aircraft or railcars | [2.2 Debt](#t1-2-2) |
+| Equipment trust certificate | ETC | A corporate bond secured by equipment such as aircraft or a railroad's rolling stock | [2.2 Debt](#t1-2-2) |
 | Equity, margin |  | The customer's share: market value minus the debit balance | [3.2 Customer accounts](#t1-3-2) |
 | ETF | Exchange-traded fund | A fund, usually tracking an index, that trades all day | [2.4 Funds and annuities](#t1-2-4) |
 | ETN | Exchange-traded note | A bank's unsecured note that tracks an index | [2.4 Funds and annuities](#t1-2-4) |
@@ -98,6 +98,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Guaranteed bond |  | An unsecured corporate bond that a third party, usually the parent company, also promises to pay | [2.2 Debt](#t1-2-2) |
 | Hedge |  | A position that offsets the risk of another | [2.6 Investment risks](#t1-2-6) |
 | Hedge fund |  | A private, lightly regulated pool for wealthy investors | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
+| Held in trust |  | Kept in a separate account that can be used only for the stated purpose, such as backing a loan | [2.2 Debt](#t1-2-2) |
 | High-yield bond | Junk bond, speculative bond, non-investment grade | A bond rated BB or Ba or lower | [2.2 Debt](#t1-2-2) |
 | Hypothecation |  | Pledging securities as collateral for a margin loan | [3.2 Customer accounts](#t1-3-2) |
 | Income bond | Adjustment bond | A bond that pays interest only if the company earns enough | [2.2 Debt](#t1-2-2) |
@@ -190,6 +191,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Rights | Preemptive rights | A short-term right for shareholders to buy new shares below market | [2.1 Equity](#t1-2-1) |
 | Risk-free rate | Risk-free rate of return | The return on the 13-week (91-day) T-bill, used as the yardstick for every riskier investment | [2.2 Debt](#t1-2-2) |
 | RMD | Required minimum distribution | Withdrawals that must start at age 73 | [3.2 Customer accounts](#t1-3-2) |
+| Rolling stock |  | A railroad's locomotives and train cars, often pledged to back an equipment trust certificate | [2.2 Debt](#t1-2-2) |
 | Roth IRA |  | An IRA with after-tax contributions and tax-free withdrawals | [3.2 Customer accounts](#t1-3-2) |
 | SAR | Suspicious activity report | A confidential report of suspicious activity | [3.3 Compliance](#t1-3-3) |
 | SEC |  | The federal securities regulator | [1.1 Regulators and participants](#t1-1-1) |

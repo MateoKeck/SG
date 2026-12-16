@@ -174,7 +174,9 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Secured bond
 - Mortgage bond
 - Equipment trust certificate
+- Rolling stock
 - Collateral trust bond
+- Held in trust
 
 ## Unsecured corporate bonds
 > If the company fails, debentures are paid first and subordinated debentures last. All of them are paid before any stock.
