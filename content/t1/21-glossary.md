@@ -16,10 +16,15 @@ Every key term in plain English, with its other names and the page that covers i
 | After-tax yield | Tax-free equivalent yield | What a taxable bond pays after tax: taxable yield x (100% - tax bracket) | [2.2 Debt](#t1-2-2) |
 | Agency capacity | Broker | The firm arranges a trade for a commission | [3.1 Trading and settlement](#t1-3-1) |
 | Agency security |  | Debt issued by a federal agency or a government-sponsored enterprise | [2.2 Debt](#t1-2-2) |
+| All-or-none underwriting |  | A best efforts deal that is cancelled unless every share is sold | [1.4 Offerings](#t1-1-4) |
 | Annuity |  | An insurance contract with tax-deferred growth and optional lifetime income | [2.4 Funds and annuities](#t1-2-4) |
 | Ask | Offer | The lowest price a seller will accept; the price a customer pays | [3.1 Trading and settlement](#t1-3-1) |
 | Asset-backed security | ABS | A security backed by a pool of loans such as car loans, credit card balances or student loans | [2.2 Debt](#t1-2-2) |
+| ATS | Alternative trading system | An SEC-regulated trading venue that is not an exchange. ECNs and dark pools are both ATSs | [1.2 Market structure](#t1-1-2) |
+| Auction market |  | A market where buyers and sellers compete and the highest bid and lowest offer win. The NYSE model | [1.2 Market structure](#t1-1-2) |
 | Authorized shares |  | The most shares a company's charter lets it issue | [2.1 Equity](#t1-2-1) |
+| Balance of payments |  | The record of all money flowing between a country and the rest of the world | [1.3 Economic factors](#t1-1-3) |
+| Balance of trade |  | Exports minus imports | [1.3 Economic factors](#t1-1-3) |
 | Balance sheet |  | Statement of assets, liabilities and equity on one date | [1.3 Economic factors](#t1-1-3) |
 | Balloon maturity |  | A serial issue in which most of the principal comes due on the final maturity date | [2.2 Debt](#t1-2-2) |
 | BAN | Bond anticipation note | A municipal note repaid from the proceeds of a coming long-term bond sale | [2.2 Debt](#t1-2-2) |
@@ -31,8 +36,10 @@ Every key term in plain English, with its other names and the page that covers i
 | Blue-sky laws | State securities laws | State rules on registering securities and people | [1.1 Regulators and participants](#t1-1-1) |
 | Book entry |  | Ownership recorded electronically, with no certificate | [3.1 Trading and settlement](#t1-3-1) |
 | Breakpoint |  | A volume discount on a mutual fund sales charge | [2.4 Funds and annuities](#t1-2-4) |
+| Broker call loan rate | Call money rate, call loan rate, broker loan rate | The rate banks charge broker-dealers on loans that fund customer margin | [1.3 Economic factors](#t1-1-3) |
 | Broker-dealer |  | A firm that trades as agent or as principal | [1.1 Regulators and participants](#t1-1-1) |
 | Bullish |  | Expecting prices to rise | [3.1 Trading and settlement](#t1-3-1) |
+| Business cycle |  | The economy's repeating pattern: expansion, peak, contraction, trough | [1.3 Economic factors](#t1-1-3) |
 | Business risk |  | The risk that one company does badly because of its management, competition or products | [2.6 Investment risks](#t1-2-6) |
 | Call option |  | The right to buy stock at the strike price | [2.3 Options](#t1-2-3) |
 | Call protection |  | The period after issue during which a bond cannot be called | [2.2 Debt](#t1-2-2) |
@@ -40,27 +47,45 @@ Every key term in plain English, with its other names and the page that covers i
 | Callable bond |  | A bond the issuer may repay early | [2.2 Debt](#t1-2-2) |
 | Capital gain |  | The profit from selling above cost | [3.1 Trading and settlement](#t1-3-1) |
 | Capital market |  | The market for long-term funds: stocks, and bonds with more than one year to maturity | [1.2 Market structure](#t1-1-2) |
+| CBOE | Cboe | An options exchange that is also the SRO for listed options trading | [1.1 Regulators and participants](#t1-1-1) |
 | Churning | Excessive trading | Overtrading a customer's account to earn commissions | [3.4 Prohibited activities](#t1-3-4) |
+| Clearing broker | Carrying firm, clearing firm | A firm that holds customer assets, settles trades and sends confirmations and statements | [1.1 Regulators and participants](#t1-1-1) |
 | Closed-end fund |  | A fund with a fixed number of shares that trade on an exchange | [2.4 Funds and annuities](#t1-2-4) |
 | CMO | Collateralized mortgage obligation | A mortgage pool split into slices called tranches, each with its own maturity, risk and return | [2.2 Debt](#t1-2-2) |
+| Coincident indicator |  | A measure that moves with the economy, such as employment and personal income | [1.3 Economic factors](#t1-1-3) |
 | Collateral trust bond |  | A corporate bond secured by a portfolio of securities held in trust. The securities must be liquid, worth more than the loan, and mature no sooner than the bond | [2.2 Debt](#t1-2-2) |
+| Combined offering | Split offering | New shares and existing shares sold together | [1.4 Offerings](#t1-1-4) |
 | Commercial paper | Prime paper | A corporation's short-term unsecured promissory note, up to 270 days | [2.2 Debt](#t1-2-2) |
 | Common stock |  | The basic ownership share, with voting rights | [2.1 Equity](#t1-2-1) |
+| Competitive bid |  | Underwriters submit sealed bids and the lowest interest cost wins. Typical for general obligation bonds | [1.4 Offerings](#t1-1-4) |
 | Confirmation |  | The written record of one trade | [3.3 Compliance](#t1-3-3) |
+| Contraction |  | The phase of the business cycle when the economy shrinks | [1.3 Economic factors](#t1-1-3) |
+| Control stock |  | Stock owned by an insider: an officer, a director or a holder of 10% or more | [1.4 Offerings](#t1-1-4) |
 | Convertible bond |  | A bond the investor may exchange for a fixed number of common shares | [2.2 Debt](#t1-2-2) |
 | Cooling-off period | Waiting period | The 20 days or more between filing and sale of a new issue | [1.4 Offerings](#t1-1-4) |
 | Cost basis |  | What was paid for a security, including commissions and reinvested dividends. Gain = sale proceeds - cost basis | [3.1 Trading and settlement](#t1-3-1) |
+| Countercyclical industry |  | An industry that does best when the economy is weak, such as gold mining | [1.3 Economic factors](#t1-1-3) |
 | Coupon | Coupon rate, nominal yield, stated yield, stated rate | A bond's fixed annual interest rate, set when it is issued | [2.2 Debt](#t1-2-2) |
+| CPI | Consumer Price Index | The main measure of inflation | [1.3 Economic factors](#t1-1-3) |
 | Credit rating |  | An agency's opinion of how likely a bond issuer is to default | [2.2 Debt](#t1-2-2) |
 | Credit risk | Default risk, financial risk | The risk that an issuer cannot pay interest or principal | [2.6 Investment risks](#t1-2-6) |
+| Credit spread | Yield spread | The gap between corporate and Treasury yields of the same maturity. It widens when investors fear defaults | [1.3 Economic factors](#t1-1-3) |
 | CTR | Currency transaction report | A report of cash transactions over $10,000 | [3.3 Compliance](#t1-3-3) |
 | Cumulative preferred |  | Preferred stock whose missed dividends must be made up | [2.1 Equity](#t1-2-1) |
 | Currency risk | Exchange-rate risk | The risk that a foreign currency weakens against the dollar | [2.6 Investment risks](#t1-2-6) |
+| Current assets |  | Cash and things that become cash within a year, such as receivables and inventory | [1.3 Economic factors](#t1-1-3) |
+| Current liabilities |  | Debts due within a year | [1.3 Economic factors](#t1-1-3) |
 | Current yield |  | Annual interest divided by the current market price. The same measure for a stock is called the dividend yield. | [2.2 Debt](#t1-2-2) |
 | Custodian |  | A bank holding assets, or an adult managing a minor's account | [3.2 Customer accounts](#t1-3-2) |
+| Cyclical industry |  | An industry that rises and falls with the economy, such as autos and steel | [1.3 Economic factors](#t1-1-3) |
+| Dark pool |  | A private ATS that does not display its quotes, used by institutions for large trades | [1.2 Market structure](#t1-1-2) |
+| Dealer market | Negotiated market | A market where market makers post quotes and negotiate prices. The over-the-counter model | [1.2 Market structure](#t1-1-2) |
 | Debenture | Senior debt | An unsecured corporate bond, with the highest claim of the unsecured bonds | [2.2 Debt](#t1-2-2) |
 | Debit balance | Margin loan | The amount borrowed in a margin account | [3.2 Customer accounts](#t1-3-2) |
+| Defensive industry | Non-cyclical industry | An industry that stays steady in any economy, such as food and utilities | [1.3 Economic factors](#t1-1-3) |
+| Deflation |  | A general fall in prices | [1.3 Economic factors](#t1-1-3) |
 | Depression |  | GDP falls for six straight quarters (18 months) | [1.3 Economic factors](#t1-1-3) |
+| Designated market maker | DMM, specialist | The NYSE member that keeps a fair and orderly market in a stock | [1.2 Market structure](#t1-1-2) |
 | Discount |  | A bond price below par | [2.2 Debt](#t1-2-2) |
 | Discount rate |  | The rate the Fed charges banks | [1.3 Economic factors](#t1-1-3) |
 | Discretionary account |  | An account where the rep may choose trades without asking first | [3.1 Trading and settlement](#t1-3-1) |
@@ -69,24 +94,41 @@ Every key term in plain English, with its other names and the page that covers i
 | DPP | Direct participation program, limited partnership | A business that passes income and losses to its investors | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | DTCC |  | The central depository and clearinghouse | [1.1 Regulators and participants](#t1-1-1) |
 | Due diligence |  | The underwriter's investigation of the issuer before the sale | [1.4 Offerings](#t1-1-4) |
+| Easing | Expansionary policy, loosening, accommodative policy | Fed action to stimulate the economy: buy securities and lower rates | [1.3 Economic factors](#t1-1-3) |
 | ECN | Electronic communication network | A system that matches buy and sell orders automatically | [1.2 Market structure](#t1-1-2) |
+| Effective date |  | The day a registration takes effect and sales may begin | [1.4 Offerings](#t1-1-4) |
+| EPS | Earnings per share | Net income minus preferred dividends, divided by the common shares outstanding | [1.3 Economic factors](#t1-1-3) |
 | Equipment trust certificate | ETC | A corporate bond secured by equipment such as aircraft or a railroad's rolling stock | [2.2 Debt](#t1-2-2) |
 | Equity, margin |  | The customer's share: market value minus the debit balance | [3.2 Customer accounts](#t1-3-2) |
 | ETF | Exchange-traded fund | A fund, usually tracking an index, that trades all day | [2.4 Funds and annuities](#t1-2-4) |
 | ETN | Exchange-traded note | A bank's unsecured note that tracks an index | [2.4 Funds and annuities](#t1-2-4) |
 | Ex-dividend date | Ex-date | The first day a stock trades without its dividend | [3.1 Trading and settlement](#t1-3-1) |
+| Exempt security |  | A security that never needs 1933 Act registration because of who issues it, such as Treasuries and municipals | [1.4 Offerings](#t1-1-4) |
+| Exempt transaction |  | A sale that skips registration because of how it is made, such as a private placement | [1.4 Offerings](#t1-1-4) |
+| Expansion |  | The phase of the business cycle when the economy grows. Also called recovery | [1.3 Economic factors](#t1-1-3) |
 | Extension risk |  | The risk that rising rates slow mortgage prepayments, leaving the investor in a below-market rate for longer | [2.2 Debt](#t1-2-2) |
 | Farm Credit System | FCS | A privately owned government-sponsored network of lenders that finances farming | [2.2 Debt](#t1-2-2) |
+| FDIC | Federal Deposit Insurance Corporation | Insures bank deposits up to $250,000 per depositor, per bank, per ownership category. Never covers securities | [1.1 Regulators and participants](#t1-1-1) |
 | Federal funds | Fed funds, excess reserves | The reserves a bank holds at the Federal Reserve above its requirement, lent overnight to other banks | [1.3 Economic factors](#t1-1-3) |
 | Federal funds rate | Fed funds rate | The overnight rate at which banks lend their excess reserves to each other | [1.3 Economic factors](#t1-1-3) |
+| Federal Reserve | The Fed | The US central bank. Runs monetary policy and sets margin rules through Regulation T | [1.1 Regulators and participants](#t1-1-1) |
 | FHLMC | Freddie Mac | A government-sponsored enterprise that buys mortgages and issues mortgage-backed securities. Owned by investors. | [2.2 Debt](#t1-2-2) |
+| Final prospectus | Statutory prospectus | The disclosure document with the final price, delivered no later than the confirmation | [1.4 Offerings](#t1-1-4) |
+| FinCEN | Financial Crimes Enforcement Network | The Treasury bureau that receives anti-money laundering reports | [1.1 Regulators and participants](#t1-1-1) |
 | FINRA |  | The self-regulatory organization for broker-dealers | [1.1 Regulators and participants](#t1-1-1) |
 | Firm commitment |  | An underwriting where the underwriter buys the whole issue | [1.4 Offerings](#t1-1-4) |
+| First market | Exchange market, listed market | Listed securities trading on an exchange such as the NYSE | [1.2 Market structure](#t1-1-2) |
 | Fiscal policy |  | Taxing and spending by Congress and the President | [1.3 Economic factors](#t1-1-3) |
+| Fixed assets |  | Property, plant and equipment | [1.3 Economic factors](#t1-1-3) |
+| Flat yield curve |  | Short-term and long-term yields about equal. A turning point | [1.3 Economic factors](#t1-1-3) |
 | FNMA | Fannie Mae | A government-sponsored enterprise that buys mortgages and issues mortgage-backed securities. Owned by investors. | [2.2 Debt](#t1-2-2) |
+| Follow-on offering | Additional public offering, subsequent primary offering | A company that is already public sells more new shares. The issuer gets the money | [1.4 Offerings](#t1-1-4) |
+| FOMC | Federal Open Market Committee | The Federal Reserve committee that buys and sells Treasury securities to steer interest rates | [1.3 Economic factors](#t1-1-3) |
 | Form U4 |  | The application to register a person | [4 Regulatory framework](#t1-part-4) |
 | Form U5 |  | The notice that ends a registration | [4 Regulatory framework](#t1-part-4) |
 | Forward pricing |  | Fund orders are filled at the next calculated NAV | [2.4 Funds and annuities](#t1-2-4) |
+| Fourth market |  | Institutions trading large blocks directly with each other, with no broker-dealer in the middle | [1.2 Market structure](#t1-1-2) |
+| Free writing prospectus | FWP | Any other written offer, such as a term sheet, allowed once the registration is filed | [1.4 Offerings](#t1-1-4) |
 | Front running |  | Trading ahead of a customer's large order | [3.4 Prohibited activities](#t1-3-4) |
 | GAN | Grant anticipation note | A municipal note repaid from expected grant money, usually federal | [2.2 Debt](#t1-2-2) |
 | GDP | Gross domestic product | Everything produced inside US borders | [1.3 Economic factors](#t1-1-3) |
@@ -94,6 +136,7 @@ Every key term in plain English, with its other names and the page that covers i
 | GNMA | Ginnie Mae | A government agency whose mortgage-backed securities carry the full faith and credit of the US government | [2.2 Debt](#t1-2-2) |
 | GNP | gross national product | Everything produced by US residents, wherever located | [1.3 Economic factors](#t1-1-3) |
 | Greenshoe | Overallotment option | The underwriters' right to sell 15% more shares | [1.4 Offerings](#t1-1-4) |
+| Growth industry |  | An industry growing faster than the economy, which keeps its earnings instead of paying dividends | [1.3 Economic factors](#t1-1-3) |
 | GSE | Government-sponsored enterprise | A company the government helped set up and oversees but does not own, such as FNMA and FHLMC | [2.2 Debt](#t1-2-2) |
 | Guaranteed bond |  | An unsecured corporate bond that a third party, usually the parent company, also promises to pay | [2.2 Debt](#t1-2-2) |
 | Hedge |  | A position that offsets the risk of another | [2.6 Investment risks](#t1-2-6) |
@@ -104,18 +147,28 @@ Every key term in plain English, with its other names and the page that covers i
 | Income bond | Adjustment bond | A bond that pays interest only if the company earns enough | [2.2 Debt](#t1-2-2) |
 | Income statement |  | Statement of revenue, expenses and profit over a period | [1.3 Economic factors](#t1-1-3) |
 | Indenture |  | The bond contract between issuer and bondholders | [2.2 Debt](#t1-2-2) |
+| Indication of interest | IOI | A non-binding expression of interest taken during the cooling-off period | [1.4 Offerings](#t1-1-4) |
+| Inflation |  | A general rise in prices, measured by the CPI | [1.3 Economic factors](#t1-1-3) |
 | Insider |  | An officer, director or owner of 10% or more, and anyone given confidential information for work, such as a lawyer or banker | [3.4 Prohibited activities](#t1-3-4) |
 | Insider trading |  | Trading on material nonpublic information | [3.4 Prohibited activities](#t1-3-4) |
 | Institutional investor |  | A bank, fund or insurer, or anyone with $50 million in assets | [1.1 Regulators and participants](#t1-1-1) |
 | Interest rate risk |  | The risk that rising rates push down the price of bonds and preferred stock | [2.6 Investment risks](#t1-2-6) |
 | Intrinsic value |  | The amount an option is in the money | [2.3 Options](#t1-2-3) |
+| Introducing broker | Correspondent firm, introducing firm | A firm that owns the customer relationship and takes orders but does not hold customer assets | [1.1 Regulators and participants](#t1-1-1) |
+| Inverted yield curve | Negative yield curve, descending yield curve | Short-term yields above long-term yields. Often comes before a recession | [1.3 Economic factors](#t1-1-3) |
+| Investment adviser |  | A firm or person paid a fee for investment advice, owing a fiduciary duty to clients | [1.1 Regulators and participants](#t1-1-1) |
+| Investment Advisers Act of 1940 |  | The law that makes advisers register and act as fiduciaries | [1.1 Regulators and participants](#t1-1-1) |
+| Investment Company Act of 1940 |  | The law that regulates mutual funds, closed-end funds and UITs | [1.1 Regulators and participants](#t1-1-1) |
 | Investment grade |  | Rated BBB or higher by S&P or Fitch, or Baa or higher by Moody's | [2.2 Debt](#t1-2-2) |
 | IPO | Initial public offering | A company's first sale of stock to the public | [1.4 Offerings](#t1-1-4) |
 | IRA | Individual retirement account | A personal tax-advantaged retirement account | [3.2 Customer accounts](#t1-3-2) |
 | Issued shares |  | Shares that have actually been sold to investors | [2.1 Equity](#t1-2-1) |
 | Issuer |  | The entity selling its own securities to raise money | [1.1 Regulators and participants](#t1-1-1) |
 | JTWROS | Joint tenants with right of survivorship | A joint account where the survivors inherit | [3.2 Customer accounts](#t1-3-2) |
+| Keynesian theory | Demand-side theory | The view that government taxing and spending should steer the economy | [1.3 Economic factors](#t1-1-3) |
 | KYC | Know your customer | The duty to learn each customer's essential facts | [3.3 Compliance](#t1-3-3) |
+| Lagging indicator |  | A measure that turns after the economy does, such as corporate profits and the prime rate | [1.3 Economic factors](#t1-1-3) |
+| Leading indicator |  | A measure that turns before the economy does, such as stock prices and building permits | [1.3 Economic factors](#t1-1-3) |
 | Legislative risk | Regulatory risk | The risk that a change in law, often tax law, hurts an investment | [2.6 Investment risks](#t1-2-6) |
 | Letter of intent | LOI | A 13-month promise to invest enough for a breakpoint | [2.4 Funds and annuities](#t1-2-4) |
 | Limit order |  | An order to trade at a set price or better | [3.1 Trading and settlement](#t1-3-1) |
@@ -124,6 +177,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Load | Sales charge | The fee paid to buy or sell fund shares | [2.4 Funds and annuities](#t1-2-4) |
 | Lock-up |  | Insiders agree not to sell for a period after the IPO, commonly 180 days | [1.4 Offerings](#t1-1-4) |
 | Long |  | Owning a security | [3.1 Trading and settlement](#t1-3-1) |
+| Long-term liabilities |  | Debts due later than a year, such as bonds | [1.3 Economic factors](#t1-1-3) |
 | Maintenance margin |  | The minimum equity FINRA requires afterwards: 25% of market value for long positions | [3.2 Customer accounts](#t1-3-2) |
 | Margin |  | Buying securities with money borrowed from the firm | [3.2 Customer accounts](#t1-3-2) |
 | Margin call |  | A demand for more money when equity falls below the minimum | [3.2 Customer accounts](#t1-3-2) |
@@ -132,28 +186,40 @@ Every key term in plain English, with its other names and the page that covers i
 | Markup |  | A dealer's pay when selling from its own inventory | [3.1 Trading and settlement](#t1-3-1) |
 | Material information |  | A reasonable investor would consider it important: earnings, a merger, a new product, a change in management | [3.4 Prohibited activities](#t1-3-4) |
 | Maturity |  | The date a bond's principal is repaid | [2.2 Debt](#t1-2-2) |
+| Mini-max underwriting |  | A best efforts deal that is cancelled unless a stated minimum is sold | [1.4 Offerings](#t1-1-4) |
 | Minimum equity, margin |  | $2,000 to borrow at all | [3.2 Customer accounts](#t1-3-2) |
+| Monetarist theory |  | The view that the money supply drives the economy | [1.3 Economic factors](#t1-1-3) |
 | Monetary policy |  | The Fed's control of money supply and interest rates | [1.3 Economic factors](#t1-1-3) |
 | Money market |  | The market for debt with one year or less left to maturity | [2.2 Debt](#t1-2-2) |
 | Mortgage bond |  | A corporate bond secured by real estate | [2.2 Debt](#t1-2-2) |
 | Mortgage-backed security | MBS, pass-through, pass-through certificate | A security built on a pool of mortgages that passes homeowners' monthly payments to investors | [2.2 Debt](#t1-2-2) |
 | MSRB |  | The rule writer for municipal securities | [1.1 Regulators and participants](#t1-1-1) |
+| Municipal advisor |  | Advises a city or state on issuing its bonds, as a fiduciary to the municipality | [1.1 Regulators and participants](#t1-1-1) |
 | Municipal bond | Muni | A state or local bond whose interest is free of federal tax | [2.2 Debt](#t1-2-2) |
 | Municipal note | Muni note | Short-term municipal borrowing repaid when expected money arrives, usually within 12 months | [2.2 Debt](#t1-2-2) |
 | Mutual fund | Open-end fund | A fund that issues and redeems its own shares at NAV | [2.4 Funds and annuities](#t1-2-4) |
+| NASAA | North American Securities Administrators Association | The association of state securities regulators | [1.1 Regulators and participants](#t1-1-1) |
 | NAV | Net asset value | A fund's value per share | [2.4 Funds and annuities](#t1-2-4) |
 | Negotiable CD | Jumbo CD | A bank's unsecured promissory note of $100,000 or more that trades in the secondary market | [2.2 Debt](#t1-2-2) |
+| Negotiated underwriting | Negotiated sale | The issuer picks its underwriter and negotiates the terms. Typical for revenue bonds | [1.4 Offerings](#t1-1-4) |
+| Net income |  | Profit after operating costs, interest and taxes | [1.3 Economic factors](#t1-1-3) |
 | New issue rule | FINRA Rule 5130 | Broker-dealer employees and their immediate family may not buy IPO shares of common stock | [1.4 Offerings](#t1-1-4) |
 | Nonpublic information |  | Not yet released to the market as a whole | [3.4 Prohibited activities](#t1-3-4) |
 | Nonrated bond | NR, unrated bond | A bond no agency has rated, which says nothing about its quality | [2.2 Debt](#t1-2-2) |
+| Normal yield curve | Positive yield curve, ascending yield curve | Long-term yields above short-term yields. Signals expansion | [1.3 Economic factors](#t1-1-3) |
 | OCC | Options Clearing Corporation | The issuer and guarantor of listed options | [2.3 Options](#t1-2-3) |
 | OFAC |  | The Treasury office that keeps the sanctions list | [3.3 Compliance](#t1-3-3) |
+| Offering circular |  | The disclosure document for a Regulation A offering | [1.4 Offerings](#t1-1-4) |
+| Official statement |  | The disclosure document for a municipal bond issue | [1.4 Offerings](#t1-1-4) |
+| Open market operations |  | The FOMC buying or selling Treasury securities. The Fed's most used tool | [1.3 Economic factors](#t1-1-3) |
 | Option |  | A contract to buy or sell at a fixed price | [2.3 Options](#t1-2-3) |
 | OTC | Over-the-counter | Trading through dealers instead of on an exchange | [1.2 Market structure](#t1-1-2) |
 | Outstanding shares |  | Shares held by investors: issued minus treasury | [2.1 Equity](#t1-2-1) |
 | Par | Face value, principal | The $1,000 a bond repays at maturity | [2.2 Debt](#t1-2-2) |
+| Peak |  | The top of the business cycle | [1.3 Economic factors](#t1-1-3) |
 | Penny stock |  | An unlisted stock priced under $5 | [2.1 Equity](#t1-2-1) |
 | Phantom income | Annual accretion of the discount | Income taxed before any cash arrives, such as the yearly growth of a zero-coupon bond | [2.2 Debt](#t1-2-2) |
+| Pink sheets | OTC Markets Group | The quotation tiers where unlisted stocks, many of them penny stocks, trade | [1.2 Market structure](#t1-1-2) |
 | Political risk | Sovereign risk | The risk that a foreign government is unstable or seizes assets | [2.6 Investment risks](#t1-2-6) |
 | POP | Public offering price | A fund's NAV plus its sales charge | [2.4 Funds and annuities](#t1-2-4) |
 | Preferred stock |  | Stock with a fixed dividend and priority over common | [2.1 Equity](#t1-2-1) |
@@ -161,9 +227,14 @@ Every key term in plain English, with its other names and the page that covers i
 | Premium, option |  | The price of an option | [2.3 Options](#t1-2-3) |
 | Prepayment risk |  | The risk that mortgages are paid off early, returning principal sooner than expected | [2.6 Investment risks](#t1-2-6) |
 | Primary market |  | Where issuers sell new securities | [1.2 Market structure](#t1-1-2) |
+| Prime broker |  | A firm that bundles clearing, custody, lending and financing for hedge funds and other large clients | [1.1 Regulators and participants](#t1-1-1) |
+| Prime rate |  | The rate banks charge their best corporate customers | [1.3 Economic factors](#t1-1-3) |
 | Principal capacity | Dealer | The firm trades with the customer from its own account | [3.1 Trading and settlement](#t1-3-1) |
 | Principal, person |  | A supervisor who approves accounts and communications | [4 Regulatory framework](#t1-part-4) |
+| Private placement |  | A sale of unregistered securities, mostly to accredited and institutional investors | [1.4 Offerings](#t1-1-4) |
+| Private placement memorandum | PPM, offering memorandum | The disclosure document for a private placement | [1.4 Offerings](#t1-1-4) |
 | Private sector |  | Businesses, as opposed to government. Corporations that issue stocks and bonds. | [1.2 Market structure](#t1-1-2) |
+| Program disclosure document |  | The disclosure document for a 529 plan | [1.4 Offerings](#t1-1-4) |
 | Prospectus |  | The disclosure document for a new issue | [1.4 Offerings](#t1-1-4) |
 | Proxy |  | A shareholder's absentee ballot | [2.1 Equity](#t1-2-1) |
 | Public sector |  | Government: the federal government, its agencies, states and cities | [1.2 Market structure](#t1-1-2) |
@@ -177,40 +248,65 @@ Every key term in plain English, with its other names and the page that covers i
 | Recession |  | GDP falls for two straight quarters (6 months) | [1.3 Economic factors](#t1-1-3) |
 | Record date |  | The date the company checks who owns its shares | [3.1 Trading and settlement](#t1-3-1) |
 | Red herring | Preliminary prospectus | The prospectus used before the price and date are final | [1.4 Offerings](#t1-1-4) |
+| Registrar |  | Checks that an issuer never has more shares outstanding than it has authorized. Independent of the issuer | [1.1 Regulators and participants](#t1-1-1) |
+| Registration statement | Form S-1 | The full disclosure filed with the SEC for a new issue. The prospectus is part of it | [1.4 Offerings](#t1-1-4) |
+| Regulation A |  | A small public offering with an offering circular: up to $20 million (Tier 1) or $75 million (Tier 2) in 12 months | [1.4 Offerings](#t1-1-4) |
 | Regulation BI | Best interest rule | The standard for recommendations to retail customers | [3.3 Compliance](#t1-3-3) |
+| Regulation Crowdfunding |  | Raising up to $5 million in 12 months online through a funding portal or broker-dealer | [1.4 Offerings](#t1-1-4) |
 | Regulation D | Private placement rule | The exemption for private offerings | [1.4 Offerings](#t1-1-4) |
+| Regulation S |  | The exemption for offshore sales to non-US investors | [1.4 Offerings](#t1-1-4) |
 | Regulation T |  | The Fed rule setting 50% initial margin and payment deadlines | [3.2 Customer accounts](#t1-3-2) |
 | Reinvestment risk |  | The risk that income must be reinvested at lower rates after rates fall | [2.6 Investment risks](#t1-2-6) |
 | REIT | Real estate investment trust | A company that owns real estate or mortgages and pays out 90% | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | Repurchase agreement | Repo | A sale of securities with an agreement to buy them back later at a slightly higher price: in effect a short-term loan | [2.2 Debt](#t1-2-2) |
+| Reserve requirement |  | The share of deposits a bank must hold and not lend. The Fed's most powerful and least used tool | [1.3 Economic factors](#t1-1-3) |
 | Restricted stock | Legend stock | Unregistered stock with a holding period | [2.1 Equity](#t1-2-1) |
 | Retail CD |  | An ordinary bank certificate of deposit that cannot be traded and is not a money market instrument | [2.2 Debt](#t1-2-2) |
+| Retail investor |  | Any investor who is not institutional. Gets the most protection under the rules | [1.1 Regulators and participants](#t1-1-1) |
 | Return of capital |  | Getting part of the original investment back. Not taxed; it lowers the cost basis | [3.1 Trading and settlement](#t1-3-1) |
 | Revenue bond |  | A municipal bond repaid from one project's income | [2.2 Debt](#t1-2-2) |
 | Reverse repo | Reverse repurchase agreement | A dealer buys securities from an investor and agrees to sell them back later at a higher price | [2.2 Debt](#t1-2-2) |
 | Rights | Preemptive rights | A short-term right for shareholders to buy new shares below market | [2.1 Equity](#t1-2-1) |
+| Rights offering |  | New shares offered first to existing shareholders | [1.4 Offerings](#t1-1-4) |
 | Risk-free rate | Risk-free rate of return | The return on the 13-week (91-day) T-bill, used as the yardstick for every riskier investment | [2.2 Debt](#t1-2-2) |
 | RMD | Required minimum distribution | Withdrawals that must start at age 73 | [3.2 Customer accounts](#t1-3-2) |
 | Rolling stock |  | A railroad's locomotives and train cars, often pledged to back an equipment trust certificate | [2.2 Debt](#t1-2-2) |
 | Roth IRA |  | An IRA with after-tax contributions and tax-free withdrawals | [3.2 Customer accounts](#t1-3-2) |
+| Rule 144 |  | The rule for selling restricted stock and control stock to the public | [1.4 Offerings](#t1-1-4) |
+| Rule 144A |  | The rule for reselling restricted securities to QIBs, with no holding period | [1.4 Offerings](#t1-1-4) |
+| Rule 147 | Intrastate offering, Rule 147A | An offering sold only to residents of one state | [1.4 Offerings](#t1-1-4) |
 | SAR | Suspicious activity report | A confidential report of suspicious activity | [3.3 Compliance](#t1-3-3) |
 | SEC |  | The federal securities regulator | [1.1 Regulators and participants](#t1-1-1) |
+| Second market | Unlisted market | Unlisted securities trading over the counter between dealers | [1.2 Market structure](#t1-1-2) |
 | Secondary market |  | Where investors trade with each other | [1.2 Market structure](#t1-1-2) |
+| Secondary offering |  | Existing large shareholders sell their own shares. The sellers get the money, not the issuer | [1.4 Offerings](#t1-1-4) |
 | Secured bond |  | A bond backed by a pledged asset that holders can claim on default | [2.2 Debt](#t1-2-2) |
+| Securities Act of 1933 | Paper Act, Truth in Securities Act, Prospectus Act | The law for new issues: registration with the SEC and a prospectus | [1.1 Regulators and participants](#t1-1-1) |
+| Securities Exchange Act of 1934 | People Act, Exchange Act | The law for trading: created the SEC, registers exchanges and broker-dealers, and bans manipulation | [1.1 Regulators and participants](#t1-1-1) |
+| Selling group |  | Firms that help sell a new issue but take no financial risk | [1.4 Offerings](#t1-1-4) |
 | Serial bonds | Serial issue, serial maturity | An issue that matures in slices, a part each year | [2.2 Debt](#t1-2-2) |
 | Settlement |  | When cash and securities change hands: the next business day | [3.1 Trading and settlement](#t1-3-1) |
+| Shareholders' equity |  | Assets minus liabilities: what is left for the owners. Also called net worth | [1.3 Economic factors](#t1-1-3) |
+| Shelf offering | Shelf registration | Register once, then sell in pieces for up to three years under Rule 415 | [1.4 Offerings](#t1-1-4) |
 | Short sale |  | Selling borrowed shares to profit from a fall | [3.1 Trading and settlement](#t1-3-1) |
 | Sinking fund |  | Money an issuer sets aside to retire its bonds | [2.2 Debt](#t1-2-2) |
+| SIPA | Securities Investor Protection Act of 1970 | The law that created SIPC | [1.1 Regulators and participants](#t1-1-1) |
 | SIPC |  | The insurer of customer accounts at failed broker-dealers | [1.1 Regulators and participants](#t1-1-1) |
 | SLMA | Sallie Mae | A student loan company that began as a government-sponsored enterprise and is now fully private | [2.2 Debt](#t1-2-2) |
 | Spread |  | Ask minus bid | [3.1 Trading and settlement](#t1-3-1) |
 | SRO | Self-regulatory organization | An industry body that polices its own members | [1.1 Regulators and participants](#t1-1-1) |
 | Stabilization |  | The syndicate manager bids for the new stock at or below the offering price to stop it sliding. The only legal form of price support; it must be disclosed in the prospectus | [1.4 Offerings](#t1-1-4) |
+| Stagflation |  | Inflation and high unemployment at the same time | [1.3 Economic factors](#t1-1-3) |
+| Standby underwriting |  | The underwriter agrees to buy whatever shareholders leave unbought in a rights offering | [1.4 Offerings](#t1-1-4) |
+| State administrator | Administrator | A state's securities regulator, enforcing that state's securities law | [1.1 Regulators and participants](#t1-1-1) |
 | Statutory disqualification |  | A legal bar from working in the industry | [4 Regulatory framework](#t1-part-4) |
 | Stop order | Stop-loss order | An order that becomes a market order at a set price | [3.1 Trading and settlement](#t1-3-1) |
 | Strike price | Exercise price | The fixed price in an option contract | [2.3 Options](#t1-2-3) |
 | STRIPS | Treasury zero-coupon bonds | Zero-coupon bonds the Treasury creates from its notes and bonds. A direct obligation of the US government | [2.2 Debt](#t1-2-2) |
 | Subordinated debenture | Subordinated debt, junior debt | An unsecured bond paid after all other bonds of the issuer | [2.2 Debt](#t1-2-2) |
+| Supply-side theory |  | The view that lower taxes and less regulation let businesses produce more | [1.3 Economic factors](#t1-1-3) |
+| Syndicate |  | A group of underwriters sharing the risk of one deal, led by the syndicate manager | [1.4 Offerings](#t1-1-4) |
+| Syndicate manager | Lead underwriter, managing underwriter, book runner | The underwriter that runs the deal for the syndicate | [1.4 Offerings](#t1-1-4) |
 | Systematic risk | Market risk | Risk that diversification cannot remove | [2.6 Investment risks](#t1-2-6) |
 | T-bill | Treasury bill | Treasury debt of one year or less, sold at a discount | [2.2 Debt](#t1-2-2) |
 | T-bond | Treasury bond | Treasury debt of more than 10 years that pays interest twice a year | [2.2 Debt](#t1-2-2) |
@@ -220,6 +316,8 @@ Every key term in plain English, with its other names and the page that covers i
 | Tender offer |  | An offer to buy shareholders' stock at a set price | [3.1 Trading and settlement](#t1-3-1) |
 | Term bonds | Term issue | An issue in which every bond matures on the same date | [2.2 Debt](#t1-2-2) |
 | Territory bond |  | A bond of Puerto Rico, Guam or the US Virgin Islands, whose interest is free of federal, state and local tax in every state | [2.2 Debt](#t1-2-2) |
+| Third market | OTC-listed | Exchange-listed securities trading away from the exchange through OTC market makers | [1.2 Market structure](#t1-1-2) |
+| Tightening | Contractionary policy, restrictive policy | Fed action to fight inflation: sell securities and raise rates | [1.3 Economic factors](#t1-1-3) |
 | Tippee |  | The person who receives the tip and trades. Also liable | [3.4 Prohibited activities](#t1-3-4) |
 | Tipper |  | The person who passes the information on. Liable even without trading | [3.4 Prohibited activities](#t1-3-4) |
 | TIPS |  | A Treasury security adjusted for inflation | [2.2 Debt](#t1-2-2) |
@@ -228,18 +326,25 @@ Every key term in plain English, with its other names and the page that covers i
 | TRAN | Tax and revenue anticipation note | A municipal note repaid from both taxes and revenue | [2.2 Debt](#t1-2-2) |
 | Tranche |  | One slice of an asset-backed security or CMO, with its own maturity, risk and return | [2.2 Debt](#t1-2-2) |
 | Transfer agent |  | The keeper of the list of shareholders | [1.1 Regulators and participants](#t1-1-1) |
+| Treasury Department |  | The federal department that issues Treasury securities and houses the IRS, FinCEN and OFAC | [1.1 Regulators and participants](#t1-1-1) |
 | Treasury receipt |  | A zero-coupon bond a brokerage firm creates from Treasury notes and bonds. Not backed by the US government | [2.2 Debt](#t1-2-2) |
 | Treasury stock |  | Shares a company has bought back | [2.1 Equity](#t1-2-1) |
 | Triple tax-free | Triple tax-exempt | Interest that escapes federal, state and local tax | [2.2 Debt](#t1-2-2) |
+| Trough |  | The bottom of the business cycle | [1.3 Economic factors](#t1-1-3) |
+| Trust Indenture Act of 1939 |  | Requires a written indenture and an independent trustee for corporate bond issues above $50 million | [1.1 Regulators and participants](#t1-1-1) |
+| Trustee |  | Someone who acts for the benefit of another, such as a bond trustee protecting bondholders | [1.1 Regulators and participants](#t1-1-1) |
 | UIT | Unit investment trust | An unmanaged fund with a fixed portfolio | [2.4 Funds and annuities](#t1-2-4) |
 | Underwriter | Investment banker | A firm that distributes a new issue | [1.4 Offerings](#t1-1-4) |
+| Underwriting spread |  | The underwriters' pay: the public offering price minus the price paid to the issuer | [1.4 Offerings](#t1-1-4) |
 | Unrealized gain | paper gain | A profit on something still owned. Not taxable yet | [3.1 Trading and settlement](#t1-3-1) |
 | Unsystematic risk | Nonsystematic risk, diversifiable risk | Risk tied to one company or industry, which diversification reduces | [2.6 Investment risks](#t1-2-6) |
+| USA PATRIOT Act |  | The 2001 law that requires customer identification and anti-money laundering programs | [1.1 Regulators and participants](#t1-1-1) |
 | UTMA account | UGMA, custodial account | An account an adult manages for a minor | [3.2 Customer accounts](#t1-3-2) |
 | Variable annuity |  | An annuity whose value follows the investments chosen | [2.4 Funds and annuities](#t1-2-4) |
 | Variable-rate demand note | VRDN | A municipal note with a floating rate that the investor can usually put back to the issuer at set intervals | [2.2 Debt](#t1-2-2) |
 | Warrant |  | A long-term right to buy stock above today's price | [2.1 Equity](#t1-2-1) |
 | Wash sale |  | A loss disallowed because the security was rebought within 30 days | [3.1 Trading and settlement](#t1-3-1) |
+| Working capital |  | Current assets minus current liabilities. A measure of liquidity | [1.3 Economic factors](#t1-1-3) |
 | Yield curve |  | A graph of yields from short maturities to long | [1.3 Economic factors](#t1-1-3) |
 | Yield to call | YTC | A bond's yearly return if the issuer calls it at the first call date | [2.2 Debt](#t1-2-2) |
 | YTM | Yield to maturity, basis | A bond's total return if held to maturity | [2.2 Debt](#t1-2-2) |

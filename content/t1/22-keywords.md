@@ -15,18 +15,42 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - FINRA
 - MSRB
 - Blue-sky laws
+- Federal Reserve
+- Treasury Department
+- FinCEN
+- State administrator
+- NASAA
+- CBOE
+
+## The federal securities laws
+> The 1933 Act covers the paper: new issues and the prospectus. The 1934 Act covers the people and places: trading, firms and exchanges.
+- Securities Act of 1933
+- Securities Exchange Act of 1934
+- Trust Indenture Act of 1939
+- Investment Company Act of 1940
+- Investment Advisers Act of 1940
+- SIPA
+- USA PATRIOT Act
 
 ## Safekeeping and insurance
 > These hold, record and insure securities. None of them protects against a fall in price.
 - SIPC
 - DTCC
 - Transfer agent
+- FDIC
+- Registrar
+- Trustee
 ~ Settling a trade
 
 ## Firms and issuers
 - Issuer
 - Broker-dealer
 - Market maker
+- Introducing broker
+- Clearing broker
+- Prime broker
+- Investment adviser
+- Municipal advisor
 ~ Acting as agent or as principal
 
 ## Kinds of investor
@@ -34,7 +58,8 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Accredited investor
 - QIB
 - Institutional investor
-~ Selling without registering
+- Retail investor
+~ Exemptions from registration
 
 ## The markets
 > Capital against money is about how long the money is tied up. Primary against secondary is about who gets it.
@@ -42,8 +67,26 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Primary market
 - Secondary market
 - OTC
-- ECN
 ~ Money market instruments
+
+## The four secondary markets
+> Third market: listed stock traded over the counter. Fourth market: institutions only, with no broker-dealer.
+- First market
+- Second market
+- Third market
+- Fourth market
+
+## How prices are set
+> An exchange is an auction. The over-the-counter market is a negotiation between dealers.
+- Auction market
+- Dealer market
+- Designated market maker
+
+## Electronic markets
+- ATS
+- ECN
+- Dark pool
+- Pink sheets
 
 ## Who takes part in the markets
 - Public sector
@@ -54,46 +97,161 @@ Every word and formula in this guide on one sheet. Words that belong together si
 > Monetary policy belongs to the Federal Reserve. Fiscal policy belongs to Congress and the President.
 - Monetary policy
 - Fiscal policy
+- FOMC
+- Easing
+- Tightening
+
+## The Fed's tools
+> To ease, the Fed buys securities and lowers rates. To tighten, it sells and raises them.
+- Open market operations
+- Reserve requirement
+- Discount rate
+~ Margin
+
+## Interest rates between lenders
+> Each rate answers who is lending to whom.
 - Federal funds
 - Federal funds rate
-- Discount rate
+- Broker call loan rate
+- Prime rate
 
-## Reading the economy
-- GDP
-- Yield curve
-- GNP
-- Real GDP
+## Schools of economic thought
+- Keynesian theory
+- Monetarist theory
+- Supply-side theory
+
+## The business cycle
+> Always in this order: expansion, peak, contraction, trough.
+- Business cycle
+- Expansion
+- Peak
+- Contraction
+- Trough
 - Recession
 - Depression
+- GDP
+- GNP
+- Real GDP
+
+## Prices
+- Inflation
+- Deflation
+- Stagflation
+- CPI
+~ Risks that hit the whole market
+
+## Economic indicators
+> Leading turns before the economy, coincident with it, lagging after it.
+- Leading indicator
+- Coincident indicator
+- Lagging indicator
+
+## Industries and the cycle
+- Cyclical industry
+- Defensive industry
+- Growth industry
+- Countercyclical industry
+
+## Yield curves
+- Yield curve
+- Normal yield curve
+- Inverted yield curve
+- Flat yield curve
+- Credit spread
+
+## Trade and the dollar
+- Balance of trade
+- Balance of payments
 
 ## Company financial statements
+> The balance sheet is a snapshot of one date. The income statement covers a period.
 - Balance sheet
+- Current assets
+- Fixed assets
+- Current liabilities
+- Long-term liabilities
+- Shareholders' equity
+- Working capital
 - Income statement
+- Net income
+- EPS
 = Balance sheet: Assets = liabilities + shareholders' equity
 = Working capital: Current assets - current liabilities
+= Net income: Revenue - expenses
 = Earnings per share: (Net income - preferred dividends) / common shares
 
 ## Bringing a new issue to market
-> The steps run in order: an underwriter is hired, the registration is filed, the cooling-off period passes, and the sale begins.
-- IPO
+> An issuer hires underwriters, who form a syndicate to share the risk and may add a selling group to help.
 - Underwriter
+- Syndicate
+- Syndicate manager
+- Selling group
+- Underwriting spread
+- Due diligence
+
+## Underwriting commitments
+> Firm commitment and standby: the underwriter takes the risk. Best efforts and its two variants: the issuer keeps it.
 - Firm commitment
 - Best efforts
-- Greenshoe
-- Due diligence
-- Stabilization
-- Lock-up
-- New issue rule
+- All-or-none underwriting
+- Mini-max underwriting
+- Standby underwriting
+
+## Kinds of offering
+> Ask who gets the money. In a secondary offering it is the selling shareholders, not the issuer.
+- IPO
+- Follow-on offering
+- Secondary offering
+- Combined offering
+- Rights offering
+- Shelf offering
+- Private placement
+
+## The registration timeline
+> Pre-filing: say nothing. Cooling-off: talk, but no sales. Post-effective: sell.
+- Registration statement
+- Cooling-off period
+- Indication of interest
+- Effective date
 
 ## Offering documents
 - Prospectus
 - Red herring
+- Final prospectus
+- Free writing prospectus
 - Tombstone
-- Cooling-off period
+- Official statement
+- Private placement memorandum
+- Offering circular
+- Program disclosure document
 
-## Selling without registering
+## Deal terms
+- Stabilization
+- Greenshoe
+- Lock-up
+- New issue rule
+
+## Exemptions from registration
+> An exempt security is exempt because of who issues it. An exempt transaction is exempt because of how it is sold.
+- Exempt security
+- Exempt transaction
 - Regulation D
+- Regulation A
+- Rule 147
+- Regulation Crowdfunding
+- Regulation S
 ~ Kinds of investor
+
+## Reselling restricted and control stock
+> Restricted describes the stock: it is unregistered. Control describes the owner: an insider.
+- Rule 144
+- Rule 144A
+- Control stock
+~ Kinds of stock
+
+## Municipal underwriting
+- Competitive bid
+- Negotiated underwriting
 
 ## Kinds of stock
 - Common stock
