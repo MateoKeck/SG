@@ -254,28 +254,61 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Negotiated underwriting
 
 ## Kinds of stock
+> Common stock votes. Preferred stock is paid first.
 - Common stock
 - Preferred stock
-- Cumulative preferred
 - ADR
 - Penny stock
 - Restricted stock
+- Form 144
+~ Reselling restricted and control stock
+
+## Owning common stock
+- Limited liability
+- Residual claim
+- Capital appreciation
+- Board of directors
 
 ## Counting shares
 > Authorized is the ceiling. Issued is what has been sold. Outstanding is what investors still hold.
 - Authorized shares
+- Issued shares
 - Outstanding shares
 - Treasury stock
-- Issued shares
 = Shares outstanding: Issued shares - treasury stock
 = After a stock split: Shares x ratio, price / ratio
 
-## Shareholder rights and payouts
-- Dividend
+## Voting
+> Cumulative voting lets a small shareholder put every vote on one candidate.
+- Statutory voting
+- Cumulative voting
 - Proxy
+= Cumulative votes: Shares x open board seats
+
+## The three values of a share
+- Par value, stock
+- Book value
+- Market value
+- Market capitalization
+- Dividend yield
+= Market capitalization: Outstanding shares x market price
+= Dividend yield: Annual dividend / market price
+
+## Kinds of preferred stock
+> A feature that helps the investor lowers the dividend rate. A feature that helps the issuer raises it.
+- Straight preferred
+- Cumulative preferred
+- Dividends in arrears
+- Participating preferred
+- Convertible preferred
+- Callable preferred
+- Adjustable-rate preferred
+
+## Shareholder rights and payouts
+> Rights are short and priced below the market. Warrants are long and priced above it.
+- Dividend
 - Rights
 - Warrant
-= Cumulative votes: Shares x open board seats
 ~ Dividend dates
 
 ## Bond basics
@@ -408,48 +441,173 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Reverse repo
 ~ The markets
 
-## Options
+## Option basics
 > A call is a right to buy. A put is a right to sell. The buyer pays the premium and the seller takes on the obligation.
 - Option
 - Call option
 - Put option
 - Strike price
 - Premium, option
-- Intrinsic value
+- Option holder
+- Option writer
 - OCC
+
+## The four option positions
+> Bullish: buy calls or sell puts. Bearish: buy puts or sell calls.
+- Long call
+- Short call
+- Long put
+- Short put
+- Breakeven, option
 = Call breakeven: Strike + premium
 = Put breakeven: Strike - premium
+
+## What a premium is made of
+> Premium = intrinsic value + time value.
+- Intrinsic value
+- Time value
+- In the money
+- At the money
+- Out of the money
 = Call intrinsic value: Stock price - strike, if positive
 = Put intrinsic value: Strike - stock price, if positive
 = Time value: Premium - intrinsic value
 
+## The life of an option
+- Exercise, of an option
+- Assignment, option
+- Expiration, option
+- American style
+- European style
+- LEAPS
+- Index option
+- Options disclosure document
+
+## Options used with stock
+- Covered call
+- Uncovered call
+- Protective put
+- Cash-secured put
+
 ## Kinds of fund
+> Open-end funds trade with the fund at NAV. Closed-end funds and ETFs trade between investors at a market price.
 - Mutual fund
 - Closed-end fund
+- UIT
 - ETF
 - ETN
-- UIT
+- Leveraged ETF
+- Inverse ETF
 
-## Fund pricing and sales charges
+## Fund pricing
 > A mutual fund is bought at the POP and sold back at the NAV, and both are set at the next calculation.
 - NAV
 - POP
-- Load
 - Forward pricing
-- Breakpoint
-- Letter of intent
+- Redemption, fund
 = NAV per share: (Assets - liabilities) / shares outstanding
 = Public offering price: NAV + sales charge
 = Sales charge percentage: (POP - NAV) / POP
 
-## Annuities
-- Annuity
-- Variable annuity
+## Sales charges and share classes
+> Class A pays up front, Class B on the way out, Class C a little every year.
+- Load
+- Class A shares
+- Class B shares
+- Class C shares
+- CDSC
+- No-load fund
 
-## Alternative investments
+## Ways to cut a sales charge
+- Breakpoint
+- Letter of intent
+- Rights of accumulation
+- Exchange privilege
+- Breakpoint sale
+
+## Fund expenses
+- 12b-1 fee
+- Management fee
+- Expense ratio
+= Expense ratio: Total annual operating expenses / average net assets
+
+## Funds by objective
+- Money market fund
+- Index fund
+- Balanced fund
+- Sector fund
+- Target-date fund
+
+## Fund taxes and documents
+- Conduit theory
+- SAI
+
+## Annuities
+> Variable means the investor carries the risk, so it is a security. Fixed leaves the risk with the insurer.
+- Annuity
+- Fixed annuity
+- Variable annuity
+- Indexed annuity
+- General account
+- Separate account
+- Subaccount
+
+## The two phases of an annuity
+> Accumulation units while paying in. Annuity units while being paid.
+- Accumulation phase
+- Accumulation unit
+- Annuitization
+- Annuity unit
+- Surrender charge
+- Death benefit
+- 1035 exchange
+
+## Annuity payout options
+> The longer the payments might last, the smaller each one is.
+- Life only
+- Life with period certain
+- Joint and last survivor
+
+## Municipal fund securities
+- Municipal fund security
+- 529 plan
+- Prepaid tuition plan
+- ABLE account
+- LGIP
+
+## Direct participation programs
+> The general partner manages and has unlimited liability. A limited partner only invests and can lose only that investment.
 - DPP
+- Limited partnership
+- General partner
+- Limited partner
+- Flow-through
+- Passive loss
+- Wildcatting
+- Tenants in common program
+
+## Partnership documents
+- Certificate of limited partnership
+- Partnership agreement
+- Subscription agreement
+
+## REITs
+> A REIT passes through income, never losses. 75% from real estate, 90% paid out.
 - REIT
+- Equity REIT
+- Mortgage REIT
+- Hybrid REIT
+- Non-traded REIT
+- Private REIT
+
+## Private funds and structured products
 - Hedge fund
+- Fund of hedge funds
+- Lock-up period
+- Performance fee
+- Private equity
+- Venture capital
+- Structured product
 
 ## Risks that hit the whole market
 > These are the systematic risks. Diversifying does not remove them.
@@ -458,6 +616,7 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Purchasing power risk
 - Reinvestment risk
 - Currency risk
+- Beta
 
 ## Risks tied to one investment
 > These are the unsystematic risks. A diversified portfolio shrinks them.
@@ -470,10 +629,16 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Liquidity
 - Political risk
 - Legislative risk
+- Capital risk
+- Timing risk
 
 ## Reducing risk
 - Diversification
 - Hedge
+- Asset allocation
+- Rebalancing
+- Dollar cost averaging
+- Laddering
 
 ## Quotes
 > A customer buys at the ask and sells at the bid.
