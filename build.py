@@ -146,7 +146,7 @@ def hide_answers(h):
 def polish(h):
     def wrap_table(m):
         head = m.group(0).split("</thead>")[0]
-        wide = " wide" if head.count("<th") >= 4 else ""
+        wide = " wide" if len(re.findall(r"<th[\s>]", head)) >= 4 else ""
         return f'<div class="tablewrap{wide}">{m.group(0)}</div>'
     h = re.sub(r"<table>.*?</table>", wrap_table, h, flags=re.S)
     h = h.replace("<p>Worked example", '<p class="example">Worked example')
@@ -244,7 +244,7 @@ def render_group(g, jump):
     return "".join(out)
 
 
-def render_keywords(intro, groups, pages, order):
+def render_keywords(intro, groups, pages, order, gid=""):
     out, toc = [md.render(intro).replace("<p>", '<p class="lead">', 1)], []
     for pid in order + [""]:
         mine = [g for g in groups if g["page"] == pid]
@@ -261,9 +261,11 @@ def render_keywords(intro, groups, pages, order):
         body = "".join(
             f'<tr><td>{esc(n)}</td><td>{esc(f)}</td><td>'
             + (f'<a href="#{pid}">{esc(pages[pid]["n"])}</a>' if pid else "") + "</td></tr>" for n, f, pid in rows)
-        out.append('<section><h2 id="h-formulas">Every formula in one place</h2><div class="tablewrap"><table><thead><tr>'
-                   f'<th>Formula</th><th>How to work it</th><th>Page</th></tr></thead><tbody>{body}</tbody></table></div></section>')
-        toc.append(["h-formulas", "Every formula in one place"])
+        ft, c1, c2 = (("Every number in one place", "Rule", "The number") if gid == "t2"
+                      else ("Every formula in one place", "Formula", "How to work it"))
+        out.append(f'<section><h2 id="h-formulas">{ft}</h2><div class="tablewrap"><table><thead><tr>'
+                   f'<th>{c1}</th><th>{c2}</th><th>Page</th></tr></thead><tbody>{body}</tbody></table></div></section>')
+        toc.append(["h-formulas", ft])
     return "".join(out), toc
 
 
@@ -388,7 +390,7 @@ def main():
         pages[f"{gid}-glossary"]["h"] = render_glossary(gloss_intro[gid], all_terms[gid], pages)
         if f"{gid}-keywords" in pages:
             order = [p for p in next(x for x in out_guides if x["id"] == gid)["pages"] if not pages[p].get("r")]
-            h, toc = render_keywords(kw_intro[gid], kw_groups[gid], pages, order)
+            h, toc = render_keywords(kw_intro[gid], kw_groups[gid], pages, order, gid)
             pages[f"{gid}-keywords"]["h"], pages[f"{gid}-keywords"]["toc"] = polish(h), toc
 
     terms = {t["key"]: [t["term"], t["aka"], t["def"], t["page"]] for gid in all_terms for t in all_terms[gid]}
