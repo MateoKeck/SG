@@ -114,6 +114,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Confirmation |  | The written record of one trade | [3.3 Compliance](#t1-3-3) |
 | Continuing education |  | Yearly training in two parts: the Regulatory Element and the Firm Element | [4 Regulatory framework](#t1-part-4) |
 | Contraction |  | The phase of the business cycle when the economy shrinks | [1.3 Economic factors](#t1-1-3) |
+| Contractual plan |  | A unit investment trust whose portfolio is not fixed. Rarely if ever tested | [2.4 Funds and annuities](#t1-2-4) |
 | Control stock |  | Stock owned by an insider: an officer, a director or a holder of 10% or more | [1.4 Offerings](#t1-1-4) |
 | Conversion, of customer assets | Misappropriation | Using a customer's assets for your own purposes. Theft | [3.4 Prohibited activities](#t1-3-4) |
 | Convertible bond |  | A bond the investor may exchange for a fixed number of common shares | [2.2 Debt](#t1-2-2) |
@@ -197,6 +198,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Expense ratio |  | A fund's total yearly operating expenses divided by its average net assets. Sales charges are not included | [2.4 Funds and annuities](#t1-2-4) |
 | Expiration, option |  | The date an option ends. Stock options expire on the third Friday of the month | [2.3 Options](#t1-2-3) |
 | Extension risk |  | The risk that rising rates slow mortgage prepayments, leaving the investor in a below-market rate for longer | [2.2 Debt](#t1-2-2) |
+| Face-amount certificate company | FAC | An investment company that issues certificates promising a stated sum on a set future date, paid for in a lump sum or in installments. Not managed, and redeemed only with the issuer. Rare today | [2.4 Funds and annuities](#t1-2-4) |
 | Farm Credit System | FCS | A privately owned government-sponsored network of lenders that finances farming | [2.2 Debt](#t1-2-2) |
 | FDIC | Federal Deposit Insurance Corporation | Insures bank deposits up to $250,000 per depositor, per bank, per ownership category. Never covers securities | [1.1 Regulators and participants](#t1-1-1) |
 | Federal funds | Fed funds, excess reserves | The reserves a bank holds at the Federal Reserve above its requirement, lent overnight to other banks | [1.3 Economic factors](#t1-1-3) |
@@ -276,7 +278,8 @@ Every key term in plain English, with its other names and the page that covers i
 | Inverted yield curve | Negative yield curve, descending yield curve | Short-term yields above long-term yields. Often comes before a recession | [1.3 Economic factors](#t1-1-3) |
 | Investment adviser |  | A firm or person paid a fee for investment advice, owing a fiduciary duty to clients | [1.1 Regulators and participants](#t1-1-1) |
 | Investment Advisers Act of 1940 |  | The law that makes advisers register and act as fiduciaries | [1.1 Regulators and participants](#t1-1-1) |
-| Investment Company Act of 1940 |  | The law that regulates mutual funds, closed-end funds and UITs | [1.1 Regulators and participants](#t1-1-1) |
+| Investment company |  | A company that pools investors' money and invests it in securities. Three types: face-amount certificate company, unit investment trust, management company | [2.4 Funds and annuities](#t1-2-4) |
+| Investment Company Act of 1940 |  | The law that regulates investment companies: face-amount certificate companies, UITs and management companies (mutual funds and closed-end funds) | [1.1 Regulators and participants](#t1-1-1) |
 | Investment grade |  | Rated BBB or higher by S&P or Fitch, or Baa or higher by Moody's | [2.2 Debt](#t1-2-2) |
 | Investment objective |  | What the customer wants from the money: safety, income, growth, tax relief, liquidity or speculation | [3.3 Compliance](#t1-3-3) |
 | IOC order | Immediate-or-cancel order | Fill whatever is possible now and cancel the rest | [3.1 Trading and settlement](#t1-3-1) |
@@ -318,6 +321,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Long-term capital gain |  | A gain on something held more than one year. Taxed at lower rates | [3.1 Trading and settlement](#t1-3-1) |
 | Long-term liabilities |  | Debts due later than a year, such as bonds | [1.3 Economic factors](#t1-1-3) |
 | Maintenance margin |  | The minimum equity FINRA requires afterwards: 25% of market value for long positions | [3.2 Customer accounts](#t1-3-2) |
+| Management company |  | An investment company whose portfolio a manager trades. Open-end, which is the mutual fund, or closed-end | [2.4 Funds and annuities](#t1-2-4) |
 | Management fee |  | The fee paid to a fund's investment adviser, a percentage of the assets managed | [2.4 Funds and annuities](#t1-2-4) |
 | Margin |  | Buying securities with money borrowed from the firm | [3.2 Customer accounts](#t1-3-2) |
 | Margin account |  | An account that can borrow from the firm to buy securities. Required for short sales | [3.2 Customer accounts](#t1-3-2) |
@@ -583,7 +587,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Trust Indenture Act of 1939 |  | Requires a written indenture and an independent trustee for corporate bond issues above $50 million | [1.1 Regulators and participants](#t1-1-1) |
 | Trusted contact person |  | An adult the firm may contact if it suspects exploitation or cannot reach the customer. The firm must ask; the customer may decline | [3.3 Compliance](#t1-3-3) |
 | Trustee |  | Someone who acts for the benefit of another, such as a bond trustee protecting bondholders | [1.1 Regulators and participants](#t1-1-1) |
-| UIT | Unit investment trust | An unmanaged fund with a fixed portfolio | [2.4 Funds and annuities](#t1-2-4) |
+| UIT | Unit investment trust | An unmanaged investment company with a fixed portfolio. Units are redeemed with the trust and do not trade in the secondary market | [2.4 Funds and annuities](#t1-2-4) |
 | Unauthorized trading |  | Placing a trade the customer did not approve, without discretionary authority | [3.4 Prohibited activities](#t1-3-4) |
 | Uncovered call | Naked call | Writing a call without owning the stock. The loss is unlimited | [2.3 Options](#t1-2-3) |
 | Underwriter | Investment banker | A firm that distributes a new issue | [1.4 Offerings](#t1-1-4) |

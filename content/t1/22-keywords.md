@@ -489,6 +489,14 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Protective put
 - Cash-secured put
 
+## Types of investment company
+> Three types under the Investment Company Act of 1940: face-amount certificate company, UIT, management company.
+- Investment company
+- Face-amount certificate company
+- Management company
+- Contractual plan
+~ Kinds of fund
+
 ## Kinds of fund
 > Open-end funds trade with the fund at NAV. Closed-end funds and ETFs trade between investors at a market price.
 - Mutual fund
