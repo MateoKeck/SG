@@ -39,6 +39,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Call risk |  | The risk that an issuer repays a bond early, usually after rates fall | [2.6 Investment risks](#t1-2-6) |
 | Callable bond |  | A bond the issuer may repay early | [2.2 Debt](#t1-2-2) |
 | Capital gain |  | The profit from selling above cost | [3.1 Trading and settlement](#t1-3-1) |
+| Capital market |  | The market for long-term funds: stocks, and bonds with more than one year to maturity | [1.2 Market structure](#t1-1-2) |
 | Churning | Excessive trading | Overtrading a customer's account to earn commissions | [3.4 Prohibited activities](#t1-3-4) |
 | Closed-end fund |  | A fund with a fixed number of shares that trade on an exchange | [2.4 Funds and annuities](#t1-2-4) |
 | CMO | Collateralized mortgage obligation | A mortgage pool split into slices called tranches, each with its own maturity, risk and return | [2.2 Debt](#t1-2-2) |

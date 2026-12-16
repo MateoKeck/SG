@@ -222,6 +222,7 @@ The exam uses these terms interchangeably. If you know one name in each row, you
 | --- | --- |
 | SIPC and FDIC | Failed broker-dealer versus failed bank |
 | 1933 Act and 1934 Act | New issues versus trading |
+| Capital market and money market | Stocks and long-term bonds versus debt with a year or less to maturity |
 | Secondary market and secondary offering | Ordinary trading versus an organized sale by existing holders |
 | Third market and fourth market | Listed stock through an OTC dealer versus institution to institution |
 | Firm commitment and best efforts | Underwriter bears the risk versus issuer bears the risk |
