@@ -40,6 +40,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Asset-backed security | ABS | A security backed by a pool of loans such as car loans, credit card balances or student loans | [2.2 Debt](#t1-2-2) |
 | Assignment, option |  | The OCC's random notice to a writer that the option has been exercised | [2.3 Options](#t1-2-3) |
 | Associated person |  | Anyone who works for a member firm in its securities business, registered or not | [4 Regulatory framework](#t1-part-4) |
+| Assumed interest rate | AIR | The earnings estimate used to set a variable annuity's first payment. Later payments rise if the separate account beats it and fall if it does not | [2.4 Funds and annuities](#t1-2-4) |
 | At the money |  | The stock price equals the strike price | [2.3 Options](#t1-2-3) |
 | ATS | Alternative trading system | An SEC-regulated trading venue that is not an exchange. ECNs and dark pools are both ATSs | [1.2 Market structure](#t1-1-2) |
 | Auction market |  | A market where buyers and sellers compete and the highest bid and lowest offer win. The NYSE model | [1.2 Market structure](#t1-1-2) |
@@ -158,6 +159,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Debit balance | Margin loan | The amount borrowed in a margin account | [3.2 Customer accounts](#t1-3-2) |
 | Declaration date |  | The day the board announces a dividend | [3.1 Trading and settlement](#t1-3-1) |
 | Defensive industry | Non-cyclical industry | An industry that stays steady in any economy, such as food and utilities | [1.3 Economic factors](#t1-1-3) |
+| Deferred annuity |  | An annuity that grows first and pays out later. Bought with a lump sum or with periodic payments | [2.4 Funds and annuities](#t1-2-4) |
 | Defined benefit plan | Pension plan | A plan that promises a set retirement benefit. The employer bears the investment risk | [3.2 Customer accounts](#t1-3-2) |
 | Defined contribution plan |  | A plan that fixes what goes in, not what comes out. The employee bears the investment risk | [3.2 Customer accounts](#t1-3-2) |
 | Deflation |  | A general fall in prices | [1.3 Economic factors](#t1-1-3) |
@@ -198,6 +200,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Ex-dividend date | Ex-date | The first day a stock trades without its dividend | [3.1 Trading and settlement](#t1-3-1) |
 | Exchange offer |  | A voluntary offer to swap existing securities for different ones | [3.1 Trading and settlement](#t1-3-1) |
 | Exchange privilege |  | Moving between funds in one family with no new sales charge. Still a taxable sale | [2.4 Funds and annuities](#t1-2-4) |
+| Exclusion ratio |  | The share of each annuity payment that is return of basis and so is not taxed | [2.4 Funds and annuities](#t1-2-4) |
 | Exempt security |  | A security that never needs 1933 Act registration because of who issues it, such as Treasuries and municipals | [1.4 Offerings](#t1-1-4) |
 | Exempt transaction |  | A sale that skips registration because of how it is made, such as a private placement | [1.4 Offerings](#t1-1-4) |
 | Exercise, of an option |  | Using the option's right to buy or sell the stock at the strike price | [2.3 Options](#t1-2-3) |
@@ -267,6 +270,7 @@ Every key term in plain English, with its other names and the page that covers i
 | High-yield bond | Junk bond, speculative bond, non-investment grade | A bond rated BB or Ba or lower | [2.2 Debt](#t1-2-2) |
 | Hybrid REIT |  | A REIT that owns both properties and mortgages | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | Hypothecation |  | Pledging securities as collateral for a margin loan | [3.2 Customer accounts](#t1-3-2) |
+| Immediate annuity |  | An annuity bought with one lump sum that starts paying right away | [2.4 Funds and annuities](#t1-2-4) |
 | In the money |  | A call when the stock is above the strike, or a put when the stock is below it | [2.3 Options](#t1-2-3) |
 | Income bond | Adjustment bond | A bond that pays interest only if the company earns enough | [2.2 Debt](#t1-2-2) |
 | Income statement |  | Statement of revenue, expenses and profit over a period | [1.3 Economic factors](#t1-1-3) |
@@ -318,6 +322,7 @@ Every key term in plain English, with its other names and the page that covers i
 | LGIP | Local government investment pool | A state-run pool where local governments invest spare cash | [2.4 Funds and annuities](#t1-2-4) |
 | Life only | Straight life | An annuity payout that lasts until the annuitant dies, then stops. The largest payment | [2.4 Funds and annuities](#t1-2-4) |
 | Life with period certain |  | A lifetime payout guaranteed for at least a stated number of years | [2.4 Funds and annuities](#t1-2-4) |
+| LIFO, annuity | Last in, first out | Withdrawals from an annuity take the earnings out first, so they are taxed first | [2.4 Funds and annuities](#t1-2-4) |
 | Limit order |  | An order to trade at a set price or better | [3.1 Trading and settlement](#t1-3-1) |
 | Limited liability |  | A stockholder can lose no more than the amount invested | [2.1 Equity](#t1-2-1) |
 | Limited partner |  | A passive investor in a partnership, whose loss is limited to the amount invested | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
@@ -382,6 +387,7 @@ Every key term in plain English, with its other names and the page that covers i
 | No-load fund |  | A fund with no sales charge. It may still charge a 12b-1 fee of up to 0.25% | [2.4 Funds and annuities](#t1-2-4) |
 | Non-cash compensation |  | Gifts, meals and events tied to selling funds, variable products and partnerships. Limited, and no product-specific sales contests | [4 Regulatory framework](#t1-part-4) |
 | Non-diversified company |  | A management company that does not meet the 75-5-10 test | [2.4 Funds and annuities](#t1-2-4) |
+| Non-qualified annuity |  | An annuity bought with after-tax money. Only the earnings are taxed when money comes out | [2.4 Funds and annuities](#t1-2-4) |
 | Non-qualified plan |  | An employer plan outside ERISA: after-tax contributions, and the employer may choose who is covered | [3.2 Customer accounts](#t1-3-2) |
 | Non-registered person |  | Clerical staff. May invite prospects to events and offer literature. May not solicit, recommend or take orders | [4 Regulatory framework](#t1-part-4) |
 | Non-traded REIT | Non-listed REIT | A registered REIT that is not listed on an exchange. Hard to sell and hard to value | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
@@ -449,6 +455,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Put option |  | The right to sell stock at the strike price | [2.3 Options](#t1-2-3) |
 | Putable bond | Put bond | A bond the investor may sell back to the issuer at par, usually after rates rise | [2.2 Debt](#t1-2-2) |
 | QIB | Qualified institutional buyer | An institution with $100 million invested in securities | [1.1 Regulators and participants](#t1-1-1) |
+| Qualified annuity |  | An annuity held in a retirement plan and funded with pre-tax money. Everything that comes out is taxed | [2.4 Funds and annuities](#t1-2-4) |
 | Qualified dividend |  | An ordinary cash dividend on stock held long enough to be taxed at the lower long-term capital gains rates | [3.1 Trading and settlement](#t1-3-1) |
 | Qualified plan |  | An employer retirement plan covered by ERISA: pre-tax contributions, all eligible employees covered | [3.2 Customer accounts](#t1-3-2) |
 | Quantitative suitability |  | A series of trades must not be excessive when taken together | [3.3 Compliance](#t1-3-3) |

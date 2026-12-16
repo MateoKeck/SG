@@ -589,6 +589,10 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - General account
 - Separate account
 - Subaccount
+- Deferred annuity
+- Immediate annuity
+- Non-qualified annuity
+- Qualified annuity
 
 ## The two phases of an annuity
 > Accumulation units while paying in. Annuity units while being paid.
@@ -599,12 +603,21 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Surrender charge
 - Death benefit
 - 1035 exchange
+- Assumed interest rate
 
 ## Annuity payout options
 > The longer the payments might last, the smaller each one is.
 - Life only
 - Life with period certain
 - Joint and last survivor
+
+## Annuity taxes
+> Earnings come out first and are taxed as ordinary income, never as capital gains.
+- LIFO, annuity
+- Exclusion ratio
+= Annuity earnings: Contract value - amount paid in
+= Early withdrawal: Ordinary income tax + 10% penalty on the earnings, under age 59 1/2
+~ The two phases of an annuity; IRAs
 
 ## Municipal fund securities
 - Municipal fund security
