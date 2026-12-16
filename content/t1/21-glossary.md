@@ -359,7 +359,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Mutual fund | Open-end fund | A fund that issues and redeems its own shares at NAV | [2.4 Funds and annuities](#t1-2-4) |
 | NASAA | North American Securities Administrators Association | The association of state securities regulators | [1.1 Regulators and participants](#t1-1-1) |
 | Nasdaq Composite |  | An index of every stock listed on Nasdaq. Heavy in technology | [3.1 Trading and settlement](#t1-3-1) |
-| NAV | Net asset value | A fund's value per share | [2.4 Funds and annuities](#t1-2-4) |
+| NAV | Net asset value | An investment company's value per share: (assets - liabilities) / shares outstanding | [2.4 Funds and annuities](#t1-2-4) |
 | Negotiable CD | Jumbo CD | A bank's unsecured promissory note of $100,000 or more that trades in the secondary market | [2.2 Debt](#t1-2-2) |
 | Negotiated underwriting | Negotiated sale | The issuer picks its underwriter and negotiates the terms. Typical for revenue bonds | [1.4 Offerings](#t1-1-4) |
 | Net income |  | Profit after operating costs, interest and taxes | [1.3 Economic factors](#t1-1-3) |
