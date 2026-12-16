@@ -135,12 +135,12 @@ From October 25, 2027, a single new rule on outside activities replaces the two 
 <svg class="dg r" viewBox="0 0 560 126" role="img" aria-label="Where a FINRA disciplinary decision can be appealed, in order: FINRA&#x27;s appeals council, then the SEC, then federal court. An arbitration award cannot be appealed.">
 <rect class="box-acc" x="16" y="14" width="114" height="50" rx="8" stroke-width="1.5"/>
 <text x="73.0" y="34.5" text-anchor="middle" class="b">FINRA</text>
-<text x="73.0" y="52.5" text-anchor="middle" class="b">decision</text>
+<text x="73.0" y="52.5" text-anchor="middle" class="sm">decision</text>
 <line class="ln-mut" x1="132" y1="39" x2="145.0" y2="39.0" stroke-width="2"/>
 <polygon class="fill-mut" points="152,39 145.0,42.9 145.0,35.1"/>
 <rect class="box" x="154" y="14" width="114" height="50" rx="8" stroke-width="1.5"/>
 <text x="211.0" y="34.5" text-anchor="middle" class="b">FINRA</text>
-<text x="211.0" y="52.5" text-anchor="middle" class="b">appeals council</text>
+<text x="211.0" y="52.5" text-anchor="middle" class="sm">appeals council</text>
 <line class="ln-mut" x1="270" y1="39" x2="283.0" y2="39.0" stroke-width="2"/>
 <polygon class="fill-mut" points="290,39 283.0,42.9 283.0,35.1"/>
 <rect class="box" x="292" y="14" width="114" height="50" rx="8" stroke-width="1.5"/>
@@ -149,7 +149,7 @@ From October 25, 2027, a single new rule on outside activities replaces the two 
 <polygon class="fill-mut" points="428,39 421.0,42.9 421.0,35.1"/>
 <rect class="box" x="430" y="14" width="114" height="50" rx="8" stroke-width="1.5"/>
 <text x="487.0" y="34.5" text-anchor="middle" class="b">Federal</text>
-<text x="487.0" y="52.5" text-anchor="middle" class="b">court</text>
+<text x="487.0" y="52.5" text-anchor="middle" class="sm">court</text>
 <text x="280" y="90" text-anchor="middle" class="sm">A disciplinary decision can be appealed up this chain</text>
 <text x="280" y="114" text-anchor="middle" class="trap">An arbitration award is final: no appeal</text>
 </svg>
