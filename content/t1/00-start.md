@@ -92,9 +92,9 @@ Each of Kaplan's 19 units has a home in this guide. After you finish a Kaplan un
 | 1. Equity Securities | [2.1 Equity](#t1-2-1) | Common stock and shareholder rights |
 | 2. Other Types of Equities and Corporate Actions | [2.1 Equity](#t1-2-1) and [3.1 Trading and settlement](#t1-3-1) | Preferred stock, rights, warrants and ADRs in 2.1. Splits, dividends and tender offers in 3.1. |
 | 3. Debt Securities | [2.2 Debt](#t1-2-2) | The whole page |
-| 4. Investment Companies | [2.4 Funds and annuities](#t1-2-4) | Mutual funds, closed-end funds, ETFs and unit investment trusts |
+| 4. Investment Companies | [2.4 Funds and annuities](#t1-2-4) | The page follows the unit in order: types of investment company, who runs a fund, share classes, reducing the sales charge, NAV and forward pricing, distributions, fund documents and tax, annuities |
 | 5. Options | [2.3 Options](#t1-2-3) | The whole page |
-| 6. Other Investment Types | [2.5 DPPs, REITs, alternatives](#t1-2-5) and [2.4 Funds and annuities](#t1-2-4) | Partnerships, REITs and hedge funds in 2.5. Annuities and 529 plans in 2.4. |
+| 6. Other Investment Types | [2.5 DPPs, REITs, alternatives](#t1-2-5) and [2.4 Funds and annuities](#t1-2-4) | Partnerships, REITs and hedge funds in 2.5. ETFs, ETNs and municipal fund securities such as 529 plans at the end of 2.4. |
 | 7. Issuing Securities | [1.4 Offerings](#t1-1-4) | The whole page |
 | 8. Trading Securities | [1.2 Market structure](#t1-1-2) and [3.1 Trading and settlement](#t1-3-1) | Markets and their participants in 1.2. Orders and settlement in 3.1. |
 | 9. Basic Accounts | [3.2 Customer accounts](#t1-3-2) | Account types and registrations |
