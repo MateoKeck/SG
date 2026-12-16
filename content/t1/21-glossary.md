@@ -21,6 +21,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Asset-backed security | ABS | A security backed by a pool of loans such as car loans, credit card balances or student loans | [2.2 Debt](#t1-2-2) |
 | Authorized shares |  | The most shares a company's charter lets it issue | [2.1 Equity](#t1-2-1) |
 | Balance sheet |  | Statement of assets, liabilities and equity on one date | [1.3 Economic factors](#t1-1-3) |
+| Balloon maturity |  | A serial issue in which most of the principal comes due on the final maturity date | [2.2 Debt](#t1-2-2) |
 | BAN | Bond anticipation note | A municipal note repaid from the proceeds of a coming long-term bond sale | [2.2 Debt](#t1-2-2) |
 | Bankers' acceptance | BA | A short-term draft guaranteed by a bank, used to finance imports and exports | [2.2 Debt](#t1-2-2) |
 | Basis point |  | One hundredth of one percent | [2.2 Debt](#t1-2-2) |
@@ -172,6 +173,7 @@ Every key term in plain English, with its other names and the page that covers i
 | SEC |  | The federal securities regulator | [1.1 Regulators and participants](#t1-1-1) |
 | Secondary market |  | Where investors trade with each other | [1.2 Market structure](#t1-1-2) |
 | Secured bond |  | A bond backed by a pledged asset that holders can claim on default | [2.2 Debt](#t1-2-2) |
+| Serial bonds | Serial issue, serial maturity | An issue that matures in slices, a part each year | [2.2 Debt](#t1-2-2) |
 | Settlement |  | When cash and securities change hands: the next business day | [3.1 Trading and settlement](#t1-3-1) |
 | Short sale |  | Selling borrowed shares to profit from a fall | [3.1 Trading and settlement](#t1-3-1) |
 | Sinking fund |  | Money an issuer sets aside to retire its bonds | [2.2 Debt](#t1-2-2) |
@@ -191,6 +193,7 @@ Every key term in plain English, with its other names and the page that covers i
 | TAN | Tax anticipation note | A municipal note repaid from coming tax receipts | [2.2 Debt](#t1-2-2) |
 | Tax-equivalent yield | Taxable-equivalent yield, TEY | The taxable yield that matches a municipal bond: municipal yield / (100% - tax bracket) | [2.2 Debt](#t1-2-2) |
 | Tender offer |  | An offer to buy shareholders' stock at a set price | [3.1 Trading and settlement](#t1-3-1) |
+| Term bonds | Term issue | An issue in which every bond matures on the same date | [2.2 Debt](#t1-2-2) |
 | Territory bond |  | A bond of Puerto Rico, Guam or the US Virgin Islands, whose interest is free of federal, state and local tax in every state | [2.2 Debt](#t1-2-2) |
 | TIPS |  | A Treasury security adjusted for inflation | [2.2 Debt](#t1-2-2) |
 | Tombstone |  | A bare-facts ad for a new issue | [1.4 Offerings](#t1-1-4) |
