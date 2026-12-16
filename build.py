@@ -158,13 +158,116 @@ def polish(h):
 HOW = """<section class="card how"><h2 id="h-how-this-site-works">How this site works</h2><ul>
 <li><strong>Dotted words are defined.</strong> Tap or hover one to see what it means and where it is explained.</li>
 <li><strong>Yellow boxes hold the tricks and traps.</strong> Read them before a page and again after it.</li>
-<li><strong>Every topic page opens with its key terms.</strong> Learn those words first and the rest reads faster.</li>
+<li><strong>Every topic page opens with its key words.</strong> Related words sit together, with their other names beside them.</li>
+<li><strong>The Key words sheet holds every definition and formula for the guide.</strong> It is the first item under Review.</li>
 <li><strong>Search covers every guide.</strong> Press / to jump to it.</li>
 <li><strong>Flashcards drill the glossary.</strong> They are under Review in the side menu.</li>
 </ul></section>"""
 
 
-def render_page(meta, body, page_terms):
+def parse_keywords(gid, body, terms, pages_order, nav):
+    """Key words file: intro, then '## Group title', '> note', '- Term', '= Name: formula', '~ Goes with; Goes with'."""
+    by_name = {t["term"].lower(): t for t in terms}
+    intro, groups, cur, seen = [], [], None, set()
+    for line in body.splitlines():
+        line = line.rstrip()
+        if line.startswith("## "):
+            title, _, page = line[3:].partition(" @")
+            cur = {"title": title.strip(), "page": page.strip(), "note": "", "terms": [], "formulas": [], "see": []}
+            groups.append(cur)
+        elif cur is None:
+            if line.strip():
+                intro.append(line)
+        elif line.startswith("> "):
+            cur["note"] = (cur["note"] + " " + line[2:]).strip()
+        elif line.startswith("- "):
+            t = by_name.get(line[2:].strip().lower())
+            if not t:
+                print(f"WARNING: {gid} key words: unknown term '{line[2:].strip()}' in '{cur['title']}'")
+            elif t["key"] in seen:
+                print(f"WARNING: {gid} key words: '{t['term']}' is listed twice")
+            else:
+                seen.add(t["key"])
+                cur["terms"].append(t)
+        elif line.startswith("= "):
+            name, _, formula = line[2:].partition(": ")
+            cur["formulas"].append((name.strip(), formula.strip()))
+        elif line.startswith("~ "):
+            cur["see"] += [x.strip() for x in line[2:].split(";") if x.strip()]
+    titles = {g["title"] for g in groups}
+    for g in groups:
+        if not g["page"]:
+            pg = [t["page"] for t in g["terms"]]
+            g["page"] = max(set(pg), key=pg.count) if pg else ""
+        g["id"] = "kw-" + slug(g["title"])
+        for x in g["see"]:
+            if x not in titles:
+                print(f"WARNING: {gid} key words: '{g['title']}' goes with unknown group '{x}'")
+    left = [t for t in terms if t["key"] not in seen]
+    if left:
+        print(f"NOTE: {gid} key words: {len(left)} terms not placed in a group yet")
+    for pid in pages_order:
+        rest = [t for t in left if t["page"] == pid]
+        if rest:
+            title = "Other key words" if any(g["page"] == pid for g in groups) else "Key words"
+            groups.append({"title": title, "page": pid, "note": "", "terms": rest, "formulas": [],
+                           "see": [], "id": "kw-other-" + pid})
+    stray = [t for t in left if t["page"] not in pages_order]
+    if stray:
+        groups.append({"title": "Other key words", "page": "", "note": "", "terms": stray, "formulas": [],
+                       "see": [], "id": "kw-other"})
+    return "\n\n".join(intro), groups
+
+
+def esc(s):
+    return html.escape(s, quote=False)
+
+
+def render_group(g, jump):
+    head = "" if g["title"] == "Key words" else f'<h3>{esc(g["title"])}</h3>'
+    out = [f'<div class="kw" id="{g["id"]}">{head}']
+    if g["note"]:
+        out.append(f'<p class="kwnote">{esc(g["note"])}</p>')
+    if g["terms"]:
+        out.append("<dl>" + "".join(
+            f'<div><dt>{esc(t["term"])}'
+            + (f' <span class="aka">same as {esc(t["aka"])}</span>' if t["aka"] else "")
+            + f'</dt><dd>{esc(t["def"])}</dd></div>' for t in g["terms"]) + "</dl>")
+    if g["formulas"]:
+        out.append('<ul class="kwf">' + "".join(
+            f'<li><span class="fn">{esc(n)}</span><span class="fx">{esc(f)}</span></li>' for n, f in g["formulas"]) + "</ul>")
+    if g["see"]:
+        links = ", ".join(
+            f'<button type="button" data-jump="kw-{slug(x)}">{esc(x)}</button>' if jump else esc(x) for x in g["see"])
+        out.append(f'<p class="kwsee">Goes with: {links}</p>')
+    out.append("</div>")
+    return "".join(out)
+
+
+def render_keywords(intro, groups, pages, order):
+    out, toc = [md.render(intro).replace("<p>", '<p class="lead">', 1)], []
+    for pid in order + [""]:
+        mine = [g for g in groups if g["page"] == pid]
+        if not mine:
+            continue
+        name = pages[pid]["n"] if pid else "Other"
+        hid = "h-" + (pid or "other")
+        link = f' <a class="kwgo" href="#{pid}">Open the page</a>' if pid else ""
+        out.append(f'<section class="card terms kwcard"><h2 id="{hid}">{esc(name)}{link}</h2>'
+                   + "".join(render_group(g, True) for g in mine) + "</section>")
+        toc.append([hid, name])
+    rows = [(n, f, g["page"]) for g in groups for n, f in g["formulas"]]
+    if rows:
+        body = "".join(
+            f'<tr><td>{esc(n)}</td><td>{esc(f)}</td><td>'
+            + (f'<a href="#{pid}">{esc(pages[pid]["n"])}</a>' if pid else "") + "</td></tr>" for n, f, pid in rows)
+        out.append('<section><h2 id="h-formulas">Every formula in one place</h2><div class="tablewrap"><table><thead><tr>'
+                   f'<th>Formula</th><th>How to work it</th><th>Page</th></tr></thead><tbody>{body}</tbody></table></div></section>')
+        toc.append(["h-formulas", "Every formula in one place"])
+    return "".join(out), toc
+
+
+def render_page(meta, body, page_groups):
     raw = md.render(body)
     parts = re.split(r"(?=<h2>)", raw)
     lead = parts[0].replace("<p>", '<p class="lead">', 1)
@@ -201,13 +304,10 @@ def render_page(meta, body, page_terms):
             toc.append([hid, text])
 
     terms_block = ""
-    if page_terms:
-        items = "".join(
-            f'<div><dt>{html.escape(t["term"], quote=False)}'
-            + (f' <span class="aka">also {html.escape(t["aka"], quote=False)}</span>' if t["aka"] else "")
-            + f'</dt><dd>{html.escape(t["def"], quote=False)}</dd></div>' for t in page_terms)
-        terms_block = f'<section class="card terms"><h2 id="h-key-terms">Key terms</h2><dl>{items}</dl></section><!--terms-->'
-        toc.insert(1 if tricks_block else 0, ["h-key-terms", "Key terms"])
+    if page_groups:
+        terms_block = ('<section class="card terms"><h2 id="h-key-words">Key words</h2>'
+                       + "".join(render_group(g, False) for g in page_groups) + "</section><!--terms-->")
+        toc.insert(1 if tricks_block else 0, ["h-key-words", "Key words"])
 
     how = ""
     if meta["kind"] == "start":
@@ -246,6 +346,14 @@ def main():
             if meta["kind"] == "glossary":
                 gloss_intro[gid], all_terms[gid] = parse_glossary(gid, body)
 
+    kw_intro, kw_groups = {}, {}
+    for g in guides:
+        gid = g["id"]
+        order = [f'{gid}-{m["id"]}' for m, _ in raw_pages[gid] if m["kind"] not in ("cheats", "glossary", "exam", "keywords")]
+        nav = {f'{gid}-{m["id"]}': m["nav"] for m, _ in raw_pages[gid]}
+        src = [b for m, b in raw_pages[gid] if m["kind"] == "keywords"]
+        kw_intro[gid], kw_groups[gid] = parse_keywords(gid, src[0] if src else "", all_terms[gid], order, nav)
+
     pages, out_guides = {}, []
     for g in guides:
         gid = g["id"]
@@ -255,15 +363,15 @@ def main():
             pid = f'{gid}-{meta["id"]}'
             page = {"g": gid, "t": meta["title"], "n": meta["nav"], "l": int(meta["level"]),
                     "k": meta["kind"], "w": meta.get("weight", "")}
-            if meta["kind"] == "glossary":
+            if meta["kind"] in ("glossary", "keywords"):
                 page["h"], page["toc"] = "", []
             else:
-                mine = [t for t in all_terms[gid] if t["page"] == pid]
+                mine = [g2 for g2 in kw_groups[gid] if g2["page"] == pid]
                 h, toc = render_page(meta, body, mine)
                 page["h"] = h if meta["kind"] == "exam" else wrap_terms(h, matcher)
                 page["toc"] = toc
             pages[pid] = page
-            if meta["kind"] in ("cheats", "glossary", "exam"):
+            if meta["kind"] in ("cheats", "glossary", "exam", "keywords"):
                 page["r"] = 1
                 order_review[meta["kind"]] = pid
             else:
@@ -271,12 +379,17 @@ def main():
         cards = f"{gid}-cards"
         pages[cards] = {"g": gid, "t": "Flashcards", "n": "Flashcards", "l": 0, "k": "cards", "w": "", "r": 1,
                         "h": "", "toc": []}
-        review = [order_review.get("cheats"), order_review.get("glossary"), cards, order_review.get("exam")]
+        review = [order_review.get("keywords"), order_review.get("cheats"), order_review.get("glossary"), cards,
+                  order_review.get("exam")]
         out_guides.append({**g, "pages": order_main + [p for p in review if p]})
 
     for g in guides:
         gid = g["id"]
         pages[f"{gid}-glossary"]["h"] = render_glossary(gloss_intro[gid], all_terms[gid], pages)
+        if f"{gid}-keywords" in pages:
+            order = [p for p in next(x for x in out_guides if x["id"] == gid)["pages"] if not pages[p].get("r")]
+            h, toc = render_keywords(kw_intro[gid], kw_groups[gid], pages, order)
+            pages[f"{gid}-keywords"]["h"], pages[f"{gid}-keywords"]["toc"] = polish(h), toc
 
     terms = {t["key"]: [t["term"], t["aka"], t["def"], t["page"]] for gid in all_terms for t in all_terms[gid]}
 

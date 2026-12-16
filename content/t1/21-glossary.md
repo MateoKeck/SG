@@ -49,13 +49,13 @@ Every key term in plain English, with its other names and the page that covers i
 | Confirmation |  | The written record of one trade | [3.3 Compliance](#t1-3-3) |
 | Convertible bond |  | A bond the investor may exchange for a fixed number of common shares | [2.2 Debt](#t1-2-2) |
 | Cooling-off period | Waiting period | The 20 days or more between filing and sale of a new issue | [1.4 Offerings](#t1-1-4) |
-| Coupon | Nominal yield, stated rate | A bond's fixed annual interest rate | [2.2 Debt](#t1-2-2) |
+| Coupon | Coupon rate, nominal yield, stated yield, stated rate | A bond's fixed annual interest rate, set when it is issued | [2.2 Debt](#t1-2-2) |
 | Credit rating |  | An agency's opinion of how likely a bond issuer is to default | [2.2 Debt](#t1-2-2) |
 | Credit risk | Default risk, financial risk | The risk that an issuer cannot pay interest or principal | [2.6 Investment risks](#t1-2-6) |
 | CTR | Currency transaction report | A report of cash transactions over $10,000 | [3.3 Compliance](#t1-3-3) |
 | Cumulative preferred |  | Preferred stock whose missed dividends must be made up | [2.1 Equity](#t1-2-1) |
 | Currency risk | Exchange-rate risk | The risk that a foreign currency weakens against the dollar | [2.6 Investment risks](#t1-2-6) |
-| Current yield | Dividend yield | Annual income divided by current price | [2.2 Debt](#t1-2-2) |
+| Current yield |  | Annual interest divided by the current market price. The same measure for a stock is called the dividend yield. | [2.2 Debt](#t1-2-2) |
 | Custodian |  | A bank holding assets, or an adult managing a minor's account | [3.2 Customer accounts](#t1-3-2) |
 | Debenture | Senior debt | An unsecured corporate bond, with the highest claim of the unsecured bonds | [2.2 Debt](#t1-2-2) |
 | Debit balance | Margin loan | The amount borrowed in a margin account | [3.2 Customer accounts](#t1-3-2) |
@@ -214,5 +214,6 @@ Every key term in plain English, with its other names and the page that covers i
 | Warrant |  | A long-term right to buy stock above today's price | [2.1 Equity](#t1-2-1) |
 | Wash sale |  | A loss disallowed because the security was rebought within 30 days | [3.1 Trading and settlement](#t1-3-1) |
 | Yield curve |  | A graph of yields from short maturities to long | [1.3 Economic factors](#t1-1-3) |
+| Yield to call | YTC | A bond's yearly return if the issuer calls it at the first call date | [2.2 Debt](#t1-2-2) |
 | YTM | Yield to maturity, basis | A bond's total return if held to maturity | [2.2 Debt](#t1-2-2) |
 | Zero-coupon bond |  | A bond sold at a discount that pays no interest until maturity | [2.2 Debt](#t1-2-2) |

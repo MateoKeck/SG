@@ -52,8 +52,22 @@ Link to another page with its id: `[2.2 Debt](#t1-2-2)`. The id is the guide plu
 The glossary file in each guide (`*-glossary.md`) is one table. Every row becomes:
 
 - a dotted word wherever the term appears, with its definition on tap or hover
-- an entry in the Key terms box of the page named in its last column
+- an entry in the Key words box of the page named in its last column, and on the Key words sheet
 - a flashcard
+
+The key words file in each guide (`*-keywords.md`) groups the glossary terms into the Key words sheet and the
+Key words box on each topic page. Definitions come from the glossary, so a term is written once.
+
+```
+## Group title
+> One line on how these words fit together (optional).
+- Term name, exactly as in the glossary
+= Formula name: how to work it (optional)
+~ Another group title; a second group title (optional "goes with" links)
+```
+
+A glossary term that is not listed in any group still shows up, under "Other key words" for its page. The build
+prints how many terms are waiting to be grouped.
 
 ## Put it on GitHub
 

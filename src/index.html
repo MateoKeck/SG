@@ -139,6 +139,20 @@ tbody tr:nth-child(odd){background:var(--bar)}
 .terms dt{font-weight:600}
 .terms dd{margin:0;color:var(--muted);font-size:.93rem;line-height:1.45}
 .aka{font-weight:400;font-size:.86rem;color:var(--muted)}
+.kw{padding:2px 0 8px}
+.kw+.kw{border-top:1px solid var(--rule)}
+.terms .kw h3{margin:.9em 0 .1em;font-size:.98rem;color:var(--ink)}
+.kw .aka{color:var(--accent)}
+.kwnote{margin:.2em 0 .4em;font-size:.9rem;color:var(--muted);max-width:78ch}
+.kwf{list-style:none;margin:.6em 0 .3em;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:6px 12px}
+.card .kwf{padding-left:0}
+.kwf li{padding:7px 11px;border-radius:7px;background:var(--accent-soft);font-size:.92rem;line-height:1.4}
+.kwf .fn{display:block;font-weight:600}
+.kwf .fx{font-variant-numeric:tabular-nums}
+.kwsee{margin:.5em 0 0;font-size:.86rem;color:var(--muted)}
+.kwsee button{padding:0;border:0;background:none;color:var(--accent);font:inherit;text-decoration:underline;cursor:pointer}
+.kwcard h2{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.kwgo{font-weight:400;font-size:.86rem;white-space:nowrap}
 .same{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:0 10px 10px 0}
 .confuse{background:var(--trap-soft);border-left:4px solid var(--trap);border-radius:0 10px 10px 0}
 .same tbody tr,.confuse tbody tr{background:none}
@@ -325,6 +339,11 @@ figure.diagram figcaption{margin-top:6px;color:var(--muted);font-size:.9rem}
     render(id);
   }
   window.addEventListener('hashchange', route);
+  main.addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-jump]');
+    var el = b && document.getElementById(b.dataset.jump);
+    if (el) el.scrollIntoView();
+  });
   toc.addEventListener('click', function (e) {
     var b = e.target.closest('button[data-s]');
     var el = b && document.getElementById(b.dataset.s);
