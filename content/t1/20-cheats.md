@@ -46,6 +46,7 @@ The exam uses these terms interchangeably. If you know one name in each row, you
 | Mortgage-backed security | Pass-through |
 | Property tax | Ad valorem tax |
 | Large bank CD that trades | Negotiable CD, jumbo CD |
+| Corporation's short-term unsecured note | Commercial paper, prime paper |
 | Option buyer | Holder, owner, long |
 | Option seller | Writer, short |
 | Option's fixed price | Strike price, exercise price |

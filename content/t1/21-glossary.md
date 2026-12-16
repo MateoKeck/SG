@@ -44,7 +44,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Closed-end fund |  | A fund with a fixed number of shares that trade on an exchange | [2.4 Funds and annuities](#t1-2-4) |
 | CMO | Collateralized mortgage obligation | A mortgage pool split into slices called tranches, each with its own maturity, risk and return | [2.2 Debt](#t1-2-2) |
 | Collateral trust bond |  | A corporate bond secured by securities the issuer owns, held in trust | [2.2 Debt](#t1-2-2) |
-| Commercial paper |  | A short-term unsecured corporate IOU, up to 270 days | [2.2 Debt](#t1-2-2) |
+| Commercial paper | Prime paper | A corporation's short-term unsecured promissory note, up to 270 days | [2.2 Debt](#t1-2-2) |
 | Common stock |  | The basic ownership share, with voting rights | [2.1 Equity](#t1-2-1) |
 | Confirmation |  | The written record of one trade | [3.3 Compliance](#t1-3-3) |
 | Convertible bond |  | A bond the investor may exchange for a fixed number of common shares | [2.2 Debt](#t1-2-2) |
@@ -128,7 +128,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Municipal note | Muni note | Short-term municipal borrowing repaid when expected money arrives, usually within 12 months | [2.2 Debt](#t1-2-2) |
 | Mutual fund | Open-end fund | A fund that issues and redeems its own shares at NAV | [2.4 Funds and annuities](#t1-2-4) |
 | NAV | Net asset value | A fund's value per share | [2.4 Funds and annuities](#t1-2-4) |
-| Negotiable CD | Jumbo CD | A bank certificate of deposit of $100,000 or more that trades in the secondary market | [2.2 Debt](#t1-2-2) |
+| Negotiable CD | Jumbo CD | A bank's unsecured promissory note of $100,000 or more that trades in the secondary market | [2.2 Debt](#t1-2-2) |
 | Nonrated bond | NR, unrated bond | A bond no agency has rated, which says nothing about its quality | [2.2 Debt](#t1-2-2) |
 | OCC | Options Clearing Corporation | The issuer and guarantor of listed options | [2.3 Options](#t1-2-3) |
 | OFAC |  | The Treasury office that keeps the sanctions list | [3.3 Compliance](#t1-3-3) |
