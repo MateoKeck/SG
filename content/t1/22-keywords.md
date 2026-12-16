@@ -500,6 +500,13 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Non-diversified company
 ~ Kinds of fund
 
+## Who runs a mutual fund
+> The adviser picks, the custodian holds, the transfer agent keeps the shareholder list, the underwriter sells.
+- Fund manager
+- Fund custodian
+- Fund underwriter
+~ Owning common stock; Safekeeping and insurance
+
 ## Kinds of fund
 > Open-end funds trade with the fund at NAV. Closed-end funds and ETFs trade between investors at a market price.
 - Mutual fund
@@ -530,6 +537,12 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Class C shares
 - CDSC
 - No-load fund
+- Front-end load
+- Back-end load
+- Level load
+- Net transaction
+= Public offering price from NAV: NAV / (1 - sales charge percentage)
+= Largest sales charge allowed: 8.5% of the POP
 
 ## Ways to cut a sales charge
 - Breakpoint
@@ -537,6 +550,9 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Rights of accumulation
 - Exchange privilege
 - Breakpoint sale
+- Combination privilege
+- Escrowed shares
+= Letter of intent: 13 months to invest, may be backdated 90 days
 
 ## Fund expenses
 - 12b-1 fee
@@ -554,6 +570,15 @@ Every word and formula in this guide on one sheet. Words that belong together si
 ## Fund taxes and documents
 - Conduit theory
 - SAI
+- Net investment income
+- Dividend distribution
+- Capital gains distribution
+- Regulated investment company
+- Summary prospectus
+- Shareholder report
+= Net investment income: Dividends + interest - expenses
+= Conduit test: Pass on at least 90% of net investment income
+= Redemption paid: Within 7 calendar days
 
 ## Annuities
 > Variable means the investor carries the risk, so it is a security. Fixed leaves the risk with the insurer.

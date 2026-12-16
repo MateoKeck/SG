@@ -44,6 +44,7 @@ Every key term in plain English, with its other names and the page that covers i
 | ATS | Alternative trading system | An SEC-regulated trading venue that is not an exchange. ECNs and dark pools are both ATSs | [1.2 Market structure](#t1-1-2) |
 | Auction market |  | A market where buyers and sellers compete and the highest bid and lowest offer win. The NYSE model | [1.2 Market structure](#t1-1-2) |
 | Authorized shares |  | The most shares a company's charter lets it issue | [2.1 Equity](#t1-2-1) |
+| Back-end load |  | A sales charge paid at sale, shrinking each year held. Class B shares | [2.4 Funds and annuities](#t1-2-4) |
 | Backing away |  | A market maker refusing to honor its own firm quote | [3.4 Prohibited activities](#t1-3-4) |
 | Balance of payments |  | The record of all money flowing between a country and the rest of the world | [1.3 Economic factors](#t1-1-3) |
 | Balance of trade |  | Exports minus imports | [1.3 Economic factors](#t1-1-3) |
@@ -66,7 +67,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Book value |  | Assets minus liabilities, per share: the theoretical liquidation value | [2.1 Equity](#t1-2-1) |
 | Borrowing from a customer |  | Banned unless firm procedures allow it and the customer is family, a lender, a colleague at the same firm, or has a personal or business relationship with the rep | [3.4 Prohibited activities](#t1-3-4) |
 | Breakeven, option |  | The stock price at which an option position neither gains nor loses: strike plus premium for a call, strike minus premium for a put | [2.3 Options](#t1-2-3) |
-| Breakpoint |  | A volume discount on a mutual fund sales charge | [2.4 Funds and annuities](#t1-2-4) |
+| Breakpoint |  | A dollar level at which a Class A sales charge steps down. Not available to investment clubs | [2.4 Funds and annuities](#t1-2-4) |
 | Breakpoint sale |  | The violation of selling just under the amount that would earn the customer a lower sales charge | [2.4 Funds and annuities](#t1-2-4) |
 | Broker call loan rate | Call money rate, call loan rate, broker loan rate | The rate banks charge broker-dealers on loans that fund customer margin | [1.3 Economic factors](#t1-1-3) |
 | Broker-dealer |  | A firm that trades as agent or as principal | [1.1 Regulators and participants](#t1-1-1) |
@@ -84,6 +85,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Callable preferred |  | Preferred stock the issuer may buy back at a set price. Pays a higher rate | [2.1 Equity](#t1-2-1) |
 | Capital appreciation |  | A rise in the price of an investment. The growth part of a stock's return | [2.1 Equity](#t1-2-1) |
 | Capital gain |  | The profit from selling above cost | [3.1 Trading and settlement](#t1-3-1) |
+| Capital gains distribution |  | A fund's payout of net profits from selling portfolio securities. No more than once a year, and always long-term to the shareholder | [2.4 Funds and annuities](#t1-2-4) |
 | Capital loss |  | Selling for less than the cost basis. Offsets gains, then up to $3,000 of ordinary income a year | [3.1 Trading and settlement](#t1-3-1) |
 | Capital market |  | The market for long-term funds: stocks, and bonds with more than one year to maturity | [1.2 Market structure](#t1-1-2) |
 | Capital risk |  | The risk of losing the money invested, as when an option expires worthless | [2.6 Investment risks](#t1-2-6) |
@@ -104,6 +106,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Coincident indicator |  | A measure that moves with the economy, such as employment and personal income | [1.3 Economic factors](#t1-1-3) |
 | Cold call | Telemarketing call | An unrequested sales call. Allowed from 8 am to 9 pm in the time zone of the person called | [3.3 Compliance](#t1-3-3) |
 | Collateral trust bond |  | A corporate bond secured by a portfolio of securities held in trust. The securities must be liquid, worth more than the loan, and mature no sooner than the bond | [2.2 Debt](#t1-2-2) |
+| Combination privilege |  | Purchases in different funds of the same family are added together to reach a breakpoint | [2.4 Funds and annuities](#t1-2-4) |
 | Combined offering | Split offering | New shares and existing shares sold together | [1.4 Offerings](#t1-1-4) |
 | Commercial paper | Prime paper | A corporation's short-term unsecured promissory note, up to 270 days | [2.2 Debt](#t1-2-2) |
 | Commingling |  | Mixing customer assets with the firm's or the rep's own | [3.4 Prohibited activities](#t1-3-4) |
@@ -167,6 +170,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Diversification |  | Spreading money around to cut company-specific risk | [2.6 Investment risks](#t1-2-6) |
 | Diversified company | 75-5-10 test | A management company with 75% of its assets spread so that no more than 5% is in any one issuer and it owns no more than 10% of any issuer's voting stock | [2.4 Funds and annuities](#t1-2-4) |
 | Dividend |  | A company's payment of profit to its shareholders | [2.1 Equity](#t1-2-1) |
+| Dividend distribution |  | A fund's payout of its net investment income | [2.4 Funds and annuities](#t1-2-4) |
 | Dividend yield |  | A stock's annual dividend divided by its current market price | [2.1 Equity](#t1-2-1) |
 | Dividends in arrears |  | Missed dividends on cumulative preferred, which must be paid before common stock gets anything | [2.1 Equity](#t1-2-1) |
 | Do-not-call list |  | The national registry and each firm's own list of people who must not be cold called | [3.3 Compliance](#t1-3-3) |
@@ -187,6 +191,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Equity REIT |  | A REIT that owns properties and earns rent | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | Equity, margin |  | The customer's share: market value minus the debit balance | [3.2 Customer accounts](#t1-3-2) |
 | ERISA | Employee Retirement Income Security Act | The federal law protecting participants in private-sector retirement plans. It does not cover government plans | [3.2 Customer accounts](#t1-3-2) |
+| Escrowed shares |  | Shares a fund holds back under a letter of intent. They are sold to collect the higher sales charge if the customer falls short | [2.4 Funds and annuities](#t1-2-4) |
 | ETF | Exchange-traded fund | A fund, usually tracking an index, that trades all day | [2.4 Funds and annuities](#t1-2-4) |
 | ETN | Exchange-traded note | A bank's unsecured note that tracks an index | [2.4 Funds and annuities](#t1-2-4) |
 | European style |  | An option that can be exercised only at expiration. Most index options | [2.3 Options](#t1-2-3) |
@@ -235,8 +240,12 @@ Every key term in plain English, with its other names and the page that covers i
 | Free writing prospectus | FWP | Any other written offer, such as a term sheet, allowed once the registration is filed | [1.4 Offerings](#t1-1-4) |
 | Freeriding |  | Buying a security and selling it without paying for the purchase. The account is frozen for 90 days | [3.4 Prohibited activities](#t1-3-4) |
 | Front running |  | Trading ahead of a customer's large order | [3.4 Prohibited activities](#t1-3-4) |
+| Front-end load |  | A sales charge paid at purchase. Class A shares | [2.4 Funds and annuities](#t1-2-4) |
 | Full power of attorney | Full trading authorization | Authority to buy, sell and withdraw money from someone else's account | [3.2 Customer accounts](#t1-3-2) |
+| Fund custodian | Custodian bank | Usually a bank. Holds a fund's cash and securities for safekeeping. It does not manage or guarantee them | [2.4 Funds and annuities](#t1-2-4) |
+| Fund manager | Fund's investment adviser, portfolio manager | The firm that picks a fund's investments, within the objective in the prospectus. Paid the management fee | [2.4 Funds and annuities](#t1-2-4) |
 | Fund of hedge funds |  | A registered fund that invests in several hedge funds, with lower minimums | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
+| Fund underwriter | Fund sponsor, fund distributor | Sells a fund's shares to the public, directly or through broker-dealers. Paid from the sales charge | [2.4 Funds and annuities](#t1-2-4) |
 | GAN | Grant anticipation note | A municipal note repaid from expected grant money, usually federal | [2.2 Debt](#t1-2-2) |
 | GDP | Gross domestic product | Everything produced inside US borders | [1.3 Economic factors](#t1-1-3) |
 | General account |  | The insurer's own investment account, which backs fixed annuities | [2.4 Funds and annuities](#t1-2-4) |
@@ -302,7 +311,8 @@ Every key term in plain English, with its other names and the page that covers i
 | Leading indicator |  | A measure that turns before the economy does, such as stock prices and building permits | [1.3 Economic factors](#t1-1-3) |
 | LEAPS |  | Long-term options with expirations up to about three years out | [2.3 Options](#t1-2-3) |
 | Legislative risk | Regulatory risk | The risk that a change in law, often tax law, hurts an investment | [2.6 Investment risks](#t1-2-6) |
-| Letter of intent | LOI | A 13-month promise to invest enough for a breakpoint | [2.4 Funds and annuities](#t1-2-4) |
+| Letter of intent | LOI | A statement that the customer will invest enough to reach a breakpoint within 13 months. May be backdated 90 days. Growth in value does not count | [2.4 Funds and annuities](#t1-2-4) |
+| Level load |  | Little or no sales charge at purchase, with the highest yearly 12b-1 fee. Class C shares | [2.4 Funds and annuities](#t1-2-4) |
 | Leverage |  | Using borrowed money to control a larger position. It magnifies gains and losses alike | [3.2 Customer accounts](#t1-3-2) |
 | Leveraged ETF |  | A fund aiming for 2 or 3 times its index's daily return. For short-term trading only | [2.4 Funds and annuities](#t1-2-4) |
 | LGIP | Local government investment pool | A state-run pool where local governments invest spare cash | [2.4 Funds and annuities](#t1-2-4) |
@@ -366,6 +376,8 @@ Every key term in plain English, with its other names and the page that covers i
 | Negotiable CD | Jumbo CD | A bank's unsecured promissory note of $100,000 or more that trades in the secondary market | [2.2 Debt](#t1-2-2) |
 | Negotiated underwriting | Negotiated sale | The issuer picks its underwriter and negotiates the terms. Typical for revenue bonds | [1.4 Offerings](#t1-1-4) |
 | Net income |  | Profit after operating costs, interest and taxes | [1.3 Economic factors](#t1-1-3) |
+| Net investment income | NII | The dividends and interest a fund's portfolio collects, minus the fund's expenses. Capital gains are not part of it | [2.4 Funds and annuities](#t1-2-4) |
+| Net transaction |  | A purchase or sale at NAV with no sales charge added | [2.4 Funds and annuities](#t1-2-4) |
 | New issue rule | FINRA Rule 5130 | Broker-dealer employees and their immediate family may not buy IPO shares of common stock | [1.4 Offerings](#t1-1-4) |
 | No-load fund |  | A fund with no sales charge. It may still charge a 12b-1 fee of up to 0.25% | [2.4 Funds and annuities](#t1-2-4) |
 | Non-cash compensation |  | Gifts, meals and events tied to selling funds, variable products and partnerships. Limited, and no product-specific sales contests | [4 Regulatory framework](#t1-part-4) |
@@ -454,6 +466,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Registrar |  | Checks that an issuer never has more shares outstanding than it has authorized. Independent of the issuer | [1.1 Regulators and participants](#t1-1-1) |
 | Registration statement | Form S-1 | The full disclosure filed with the SEC for a new issue. The prospectus is part of it | [1.4 Offerings](#t1-1-4) |
 | Regular-way settlement | Regular way | The standard settlement cycle: T+1, the next business day | [3.1 Trading and settlement](#t1-3-1) |
+| Regulated investment company | RIC | A fund that passes on at least 90% of its net investment income and so pays tax only on what it keeps | [2.4 Funds and annuities](#t1-2-4) |
 | Regulation A |  | A small public offering with an offering circular: up to $20 million (Tier 1) or $75 million (Tier 2) in 12 months | [1.4 Offerings](#t1-1-4) |
 | Regulation BI | Best interest rule | The standard for recommendations to retail customers | [3.3 Compliance](#t1-3-3) |
 | Regulation Crowdfunding |  | Raising up to $5 million in 12 months online through a funding portal or broker-dealer | [1.4 Offerings](#t1-1-4) |
@@ -480,7 +493,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Reverse split |  | Fewer shares at a higher price. The total value does not change | [3.1 Trading and settlement](#t1-3-1) |
 | Revocable trust | Living trust | A trust the creator can change or cancel. Its assets stay in the creator's taxable estate | [3.2 Customer accounts](#t1-3-2) |
 | Rights | Preemptive rights | A short-term right for shareholders to buy new shares below market | [2.1 Equity](#t1-2-1) |
-| Rights of accumulation | ROA | A breakpoint discount based on the total already held in the fund family, with no time limit | [2.4 Funds and annuities](#t1-2-4) |
+| Rights of accumulation | ROA | A breakpoint discount based on the value already held in the fund family plus the new purchase. No time limit, and growth counts | [2.4 Funds and annuities](#t1-2-4) |
 | Rights offering |  | New shares offered first to existing shareholders | [1.4 Offerings](#t1-1-4) |
 | Risk tolerance |  | How much loss a customer is willing and able to bear | [3.3 Compliance](#t1-3-3) |
 | Risk-free rate | Risk-free rate of return | The return on the 13-week (91-day) T-bill, used as the yardstick for every riskier investment | [2.2 Debt](#t1-2-2) |
@@ -513,6 +526,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Serial bonds | Serial issue, serial maturity | An issue that matures in slices, a part each year | [2.2 Debt](#t1-2-2) |
 | Settlement |  | When cash and securities change hands: the next business day | [3.1 Trading and settlement](#t1-3-1) |
 | Settlement date |  | The day cash and securities change hands and the buyer becomes the owner of record | [3.1 Trading and settlement](#t1-3-1) |
+| Shareholder report | Annual report, semiannual report | Sent to fund shareholders twice a year, with the fund's holdings and results. The annual report is audited | [2.4 Funds and annuities](#t1-2-4) |
 | Shareholders' equity |  | Assets minus liabilities: what is left for the owners. Also called net worth | [1.3 Economic factors](#t1-1-3) |
 | Sharing in a customer's account |  | Allowed only with written consent from the firm and the customer, in proportion to the rep's own contribution | [3.4 Prohibited activities](#t1-3-4) |
 | Shelf offering | Shelf registration | Register once, then sell in pieces for up to three years under Rule 415 | [1.4 Offerings](#t1-1-4) |
@@ -551,6 +565,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Subordinated debenture | Subordinated debt, junior debt | An unsecured bond paid after all other bonds of the issuer | [2.2 Debt](#t1-2-2) |
 | Subscription agreement |  | An investor's application to join a partnership, effective when the general partner signs it | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | Suitability |  | FINRA's standard for recommendations: reasonable-basis, customer-specific and quantitative | [3.3 Compliance](#t1-3-3) |
+| Summary prospectus |  | A short version of a fund prospectus with the key facts. It may be used to make the sale if the full prospectus is available online | [2.4 Funds and annuities](#t1-2-4) |
 | Supply-side theory |  | The view that lower taxes and less regulation let businesses produce more | [1.3 Economic factors](#t1-1-3) |
 | Surrender charge |  | A fee for withdrawing from an annuity in its early years | [2.4 Funds and annuities](#t1-2-4) |
 | Syndicate |  | A group of underwriters sharing the risk of one deal, led by the syndicate manager | [1.4 Offerings](#t1-1-4) |
