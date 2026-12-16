@@ -147,8 +147,10 @@ Every key term in plain English, with its other names and the page that covers i
 | Primary market |  | Where issuers sell new securities | [1.2 Market structure](#t1-1-2) |
 | Principal capacity | Dealer | The firm trades with the customer from its own account | [3.1 Trading and settlement](#t1-3-1) |
 | Principal, person |  | A supervisor who approves accounts and communications | [4 Regulatory framework](#t1-part-4) |
+| Private sector |  | Businesses, as opposed to government. Corporations that issue stocks and bonds. | [1.2 Market structure](#t1-1-2) |
 | Prospectus |  | The disclosure document for a new issue | [1.4 Offerings](#t1-1-4) |
 | Proxy |  | A shareholder's absentee ballot | [2.1 Equity](#t1-2-1) |
+| Public sector |  | Government: the federal government, its agencies, states and cities | [1.2 Market structure](#t1-1-2) |
 | Purchasing power risk | Inflation risk | The risk that rising prices shrink what a fixed payment buys | [2.6 Investment risks](#t1-2-6) |
 | Put option |  | The right to sell stock at the strike price | [2.3 Options](#t1-2-3) |
 | Putable bond | Put bond | A bond the investor may sell back to the issuer at par, usually after rates rise | [2.2 Debt](#t1-2-2) |
