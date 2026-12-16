@@ -25,6 +25,7 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Mini-max
 - Market-out clause
 - Due diligence
+- Due diligence meeting
 
 ## The underwriting spread
 > The takedown is a member's whole share of the spread. It splits into the selling concession and the additional takedown.
@@ -43,6 +44,8 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Designated order
 - Legal opinion
 - Official statement
+- Good faith deposit
+- Municipal advisor
 
 ## Refunding
 - Advance refunding
@@ -55,11 +58,22 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Indication of interest
 - Shelf registration
 - When-issued
+- Final prospectus
+- Tombstone
+- Deficiency letter
+- Free writing prospectus
+- Rule 134 communication
+- Rule 135 notice
+- Emerging growth company
+- Well-known seasoned issuer
+- Blue-sky registration
 
 ## Supporting the price of a new issue
 - Stabilization
 - Penalty bid
 - Greenshoe
+- Lock-up
+- Regulation M
 
 ## New issue restrictions
 - New issue rule
@@ -70,6 +84,7 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Accredited investor
 - Rule 144A
 - Qualified institutional buyer (QIB)
+- Form D
 ~ Restricted and control stock
 
 ## Opening and protecting accounts
@@ -118,6 +133,13 @@ Every word and formula in this guide on one sheet. Words that belong together si
 ## Charts and curves
 - Head and shoulders
 - Yield curve
+- Trendline
+- Support level
+- Resistance level
+- Breakout
+- Consolidation
+- Moving average
+- Overbought, oversold
 
 ## Restricted and control stock
 - Restricted stock
@@ -128,6 +150,14 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Treasury stock
 - Penny stock
 - Cum rights
+- Authorized shares
+- Issued shares
+- Outstanding shares
+- Preemptive right
+- Subscription price
+- Ex rights
+- Standby underwriter
+- Proxy
 = Right, cum rights: (Market price - subscription price) / (rights needed + 1)
 = Right, ex rights: (Market price - subscription price) / rights needed
 
@@ -136,6 +166,16 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Yield to call
 - Yield to worst
 = Current yield: Annual interest / market price
+
+## Bond contracts and features
+- Indenture
+- Open-end indenture
+- Closed-end indenture
+- Call protection
+- Call premium, bond
+- Sinking fund
+- Put bond
+- Basis point
 
 ## Bond price sensitivity
 > Longer duration means bigger price swings when rates move.
@@ -177,6 +217,15 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Coverage ratio
 - Private activity bond
 = Debt service coverage: Net revenue / (interest + principal)
+
+## Municipal maturities and redemption
+- Serial bonds
+- Term bonds
+- Mandatory redemption
+- Extraordinary call
+- Bond insurance
+- Taxable municipal bond
+- De minimis rule
 
 ## Municipal notes and market terms
 - Bond anticipation note (BAN)
@@ -220,6 +269,11 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - European style
 - LEAPS
 - Yield-based option
+- American style
+- Opening transaction
+- Closing transaction
+- Broad-based index
+- Narrow-based index
 
 ## Fund pricing and discounts
 - Forward pricing
@@ -277,6 +331,11 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Interpositioning
 - Net transaction
 - Proceeds transaction
+- Bid
+- Ask
+- Spread, bid-ask
+- Subject quote
+- NBBO
 
 ## Settlement and delivery
 - Good delivery
@@ -284,6 +343,9 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - DK notice
 - Due bill
 - Registrar
+- Rejection of delivery
+- Buy-in
+- Sell-out
 
 ## Market-wide halts
 - Circuit breaker
@@ -298,6 +360,8 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Maintenance margin
 - Excess equity
 - Special memorandum account (SMA)
+- Long market value
+- Equity, margin
 = Long equity: Market value - debit balance
 = Regulation T requirement: 50% of market value
 = Excess equity: Equity - Regulation T requirement

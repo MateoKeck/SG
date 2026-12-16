@@ -54,12 +54,17 @@ Every word and formula in this guide on one sheet. Words that belong together si
 > Monetary policy belongs to the Federal Reserve. Fiscal policy belongs to Congress and the President.
 - Monetary policy
 - Fiscal policy
+- Federal funds
 - Federal funds rate
 - Discount rate
 
 ## Reading the economy
 - GDP
 - Yield curve
+- GNP
+- Real GDP
+- Recession
+- Depression
 
 ## Company financial statements
 - Balance sheet
@@ -75,6 +80,10 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Firm commitment
 - Best efforts
 - Greenshoe
+- Due diligence
+- Stabilization
+- Lock-up
+- New issue rule
 
 ## Offering documents
 - Prospectus
@@ -99,6 +108,7 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Authorized shares
 - Outstanding shares
 - Treasury stock
+- Issued shares
 = Shares outstanding: Issued shares - treasury stock
 = After a stock split: Shares x ratio, price / ratio
 
@@ -303,7 +313,6 @@ Every word and formula in this guide on one sheet. Words that belong together si
 ## Reducing risk
 - Diversification
 - Hedge
-= Total return: (Income + change in price) / starting value
 
 ## Quotes
 > A customer buys at the ask and sells at the bid.
@@ -346,6 +355,12 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Capital gain
 - Wash sale
 - Tender offer
+- Realized gain
+- Unrealized gain
+- Cost basis
+- Return of capital
+- Total return
+= Total return: (Income + change in price) / starting value
 
 ## Account ownership
 - JTWROS
@@ -357,6 +372,10 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Regulation T
 - Debit balance
 - Hypothecation
+- Equity, margin
+- Maintenance margin
+- Margin call
+- Minimum equity, margin
 = Margin equity: Market value - debit balance
 
 ## Retirement accounts
@@ -377,7 +396,15 @@ Every word and formula in this guide on one sheet. Words that belong together si
 ## Prohibited activities
 - Churning
 - Front running
+
+## Insider trading
+> Trading on, or passing along, material nonpublic information. The tipper and the tippee are both liable.
 - Insider trading
+- Material information
+- Nonpublic information
+- Insider
+- Tipper
+- Tippee
 
 ## Registration
 - Form U4
