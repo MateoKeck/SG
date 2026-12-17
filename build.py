@@ -8,6 +8,7 @@ Reads the Markdown pages in content/ and writes two files into docs/:
 Run:  python3 build.py        (needs: pip install markdown-it-py)
 Open: docs/index.html         (double-click it, no server needed)
 """
+import hashlib
 import html
 import json
 import pathlib
@@ -163,6 +164,7 @@ HOW = """<section class="card how"><h2 id="h-how-this-site-works">How this site 
 <li><strong>Topic pages open one section at a time.</strong> Pick a section from the list or from the side menu, and use Next section to move on. The Whole page button shows everything at once.</li>
 <li><strong>Search covers every guide.</strong> Press / to jump to it.</li>
 <li><strong>Flashcards drill the glossary.</strong> They are under Review in the side menu.</li>
+<li><strong>Question bank builds a quiz from the topics you pick.</strong> It scores you, explains every answer and keeps the ones you missed for another go. It is under Review too, in the guides that have one.</li>
 </ul></section>"""
 
 
@@ -341,6 +343,74 @@ def render_glossary(intro, terms, pages):
             + f'<dl class="gl">{"".join(items)}</dl>')
 
 
+def parse_bank(gid, pages):
+    """content/<gid>/bank/*.q -> [[id, page, section, stem, [right, wrong x3], reason], ...]
+
+    File format, one blank line between questions:
+        @ 2-4 | Share classes and fees      page id and (optional) section title, for the lines below
+        Q the question
+        + the right answer
+        - a wrong answer                    (three of these)
+        ! why the right answer is right
+    """
+    folder = CONTENT / gid / "bank"
+    out, stems = [], {}
+    if not folder.is_dir():
+        return out
+    inline = lambda s: md.renderInline(s.strip())
+    for path in sorted(folder.glob("*.q")):
+        pid, sec, cur = None, "", None
+
+        def close():
+            nonlocal cur
+            if cur is None:
+                return
+            at = f"{path.name}:{cur['line']}"
+            if len(cur["right"]) != 1 or len(cur["wrong"]) != 3 or not cur["why"] or not pid:
+                print(f"WARNING: bank {at} needs a page, one + line, three - lines and a ! line")
+            elif len(set(cur["right"] + cur["wrong"])) != 4:
+                print(f"WARNING: bank {at} repeats an answer choice")
+            elif cur["q"] in stems:
+                print(f"WARNING: bank {at} repeats the question at {stems[cur['q']]}")
+            else:
+                stems[cur["q"]] = at
+                qid = hashlib.md5(f"{gid}|{cur['q']}".encode("utf8")).hexdigest()[:8]
+                out.append([qid, pid, sec, inline(cur["q"]), [inline(c) for c in cur["right"] + cur["wrong"]], inline(cur["why"])])
+            cur = None
+
+        for n, line in enumerate(path.read_text(encoding="utf8").splitlines() + [""], 1):
+            tag, rest = line[:1], line[1:].strip()
+            if not line.strip():
+                close()
+            elif tag == "#":
+                continue
+            elif tag == "@":
+                close()
+                name, _, title = (x.strip() for x in rest.partition("|"))
+                pid, sec = f"{gid}-{name}", ""
+                if pid not in pages:
+                    print(f"WARNING: bank {path.name}:{n} names a page that does not exist: {name}")
+                    pid = None
+                elif title:
+                    hit = [t[0] for t in pages[pid]["toc"] if t[1].lower() == title.lower()]
+                    if hit:
+                        sec = hit[0]
+                    else:
+                        print(f"WARNING: bank {path.name}:{n} section not found on {name}: {title}")
+            elif tag == "Q":
+                close()
+                cur = {"line": n, "q": rest, "right": [], "wrong": [], "why": ""}
+            elif cur is not None and tag == "+":
+                cur["right"].append(rest)
+            elif cur is not None and tag == "-":
+                cur["wrong"].append(rest)
+            elif cur is not None and tag == "!":
+                cur["why"] = rest
+            else:
+                print(f"WARNING: bank {path.name}:{n} line not understood: {line[:60]}")
+    return out
+
+
 def main():
     guides = json.loads((CONTENT / "guides.json").read_text(encoding="utf8"))
     raw_pages, all_terms, gloss_intro = {}, {}, {}
@@ -359,7 +429,7 @@ def main():
         src = [b for m, b in raw_pages[gid] if m["kind"] == "keywords"]
         kw_intro[gid], kw_groups[gid] = parse_keywords(gid, src[0] if src else "", all_terms[gid], order, nav)
 
-    pages, out_guides = {}, []
+    pages, out_guides, bank = {}, [], {}
     for g in guides:
         gid = g["id"]
         matcher = build_matcher(gid, all_terms)
@@ -384,8 +454,14 @@ def main():
         cards = f"{gid}-cards"
         pages[cards] = {"g": gid, "t": "Flashcards", "n": "Flashcards", "l": 0, "k": "cards", "w": "", "r": 1,
                         "h": "", "toc": []}
+        quiz = None
+        questions = parse_bank(gid, pages)
+        if questions:
+            bank[gid], quiz = questions, f"{gid}-quiz"
+            pages[quiz] = {"g": gid, "t": "Question bank", "n": "Question bank", "l": 0, "k": "quiz", "w": "", "r": 1,
+                           "h": "", "toc": []}
         review = [order_review.get("keywords"), order_review.get("cheats"), order_review.get("glossary"), cards,
-                  order_review.get("exam")]
+                  quiz, order_review.get("exam")]
         out_guides.append({**g, "pages": order_main + [p for p in review if p]})
 
     for g in guides:
@@ -408,12 +484,17 @@ def main():
         print(f"WARNING: {pid} links to missing page #{target}")
 
     OUT.mkdir(exist_ok=True)
-    data = json.dumps({"guides": out_guides, "pages": pages, "terms": terms}, ensure_ascii=False, separators=(",", ":"))
+    data = json.dumps({"guides": out_guides, "pages": pages, "terms": terms, "bank": bank}, ensure_ascii=False, separators=(",", ":"))
     (OUT / "content.js").write_text("window.SG=" + data + ";\n", encoding="utf8")
     shutil.copyfile(ROOT / "src" / "index.html", OUT / "index.html")
     linked = sum(p["h"].count('class="t"') for p in pages.values())
     print(f"Built {len(pages)} pages, {len(terms)} terms, {linked} linked terms -> docs/ "
           f"({(OUT / 'content.js').stat().st_size // 1024} KB content.js)")
+    for gid, qs in bank.items():
+        per = {}
+        for q in qs:
+            per[q[1]] = per.get(q[1], 0) + 1
+        print(f"Bank {gid}: {len(qs)} questions | " + ", ".join(f"{k.split('-', 1)[1]} {v}" for k, v in per.items()))
 
 
 if __name__ == "__main__":

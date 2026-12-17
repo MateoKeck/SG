@@ -1,0 +1,414 @@
+# Section 2, part one: equity and debt. Original questions written for this guide.
+
+@ 2-1 | Common stock
+Q The most a common stockholder can lose if the company fails is:
++ The amount paid for the shares
+- The amount paid plus a share of the company's unpaid debts
+- Nothing, because stockholders are repaid before creditors
+- The par value of the shares
+! Stockholders have limited liability. Creditors of the company cannot come after the owners' personal assets.
+
+Q A company plans to issue new common shares. The right that lets existing stockholders buy enough of them to keep the same percentage of ownership is the:
++ Preemptive right
+- Residual right
+- Conversion right
+- Cumulative right
+! The preemptive right protects stockholders from dilution. It is delivered through a rights offering.
+
+Q Dividends on common stock are:
++ Paid only if the board of directors declares them
+- Guaranteed every quarter
+- Set by a vote of the stockholders
+- Required whenever the company earns a profit
+! The board decides whether to pay a dividend and how much. Stockholders do not vote on it, and nothing obliges a company to pay one.
+
+@ 2-1 | Counting shares
+Q Treasury stock is stock that:
++ The company issued and later bought back
+- The US Treasury issued to the public
+- Has been authorized but never issued
+- Is held by the company's officers and directors
+! Treasury shares are issued but no longer outstanding. They have no vote and receive no dividends.
+
+@ 2-1 | Voting
+Q An investor owns 200 shares. Four directors are being elected under cumulative voting. The most votes she can cast for one candidate is:
++ 800
+- 200
+- 400
+- 600
+! She has 200 shares x 4 seats = 800 votes. Cumulative voting lets her put all of them on one candidate. Statutory voting would cap her at 200 per seat.
+
+Q Cumulative voting is an advantage for:
++ Minority stockholders
+- The board of directors
+- Preferred stockholders
+- Bondholders
+! Piling every vote on one candidate gives small holders a better chance of electing a director.
+
+@ 2-1 | Three values of a share
+Q The market value of a share of common stock is set by:
++ Supply and demand in the market
+- The par value in the corporate charter
+- The company's book value per share
+- A vote of the board of directors
+! Market price is whatever buyers and sellers agree on. Par is an accounting figure, and book value is what the balance sheet says.
+
+@ 2-1 | Preferred stock
+Q Compared with common stock, preferred stock usually:
++ Pays a fixed dividend and has no voting rights
+- Pays a variable dividend and has voting rights
+- Has more room to grow in price
+- Is paid after common stock in a liquidation
+! Preferred is bought for income. Its dividend is a stated rate, it ranks ahead of common, and it normally does not vote.
+
+Q Interest rates rise sharply. The market price of an outstanding fixed-rate preferred stock will most likely:
++ Fall
+- Rise
+- Stay the same
+- Move to its par value
+! A fixed dividend makes preferred behave like a bond. When new issues pay more, existing ones are worth less.
+
+Q A $100 par preferred stock is convertible into common at $25. Each preferred share converts into:
++ 4 common shares
+- 2.5 common shares
+- 25 common shares
+- 40 common shares
+! Conversion ratio = par / conversion price = $100 / $25 = 4 shares.
+
+Q Which feature of a preferred stock favors the issuer, so that the stock has to pay a higher dividend rate?
++ It is callable
+- It is cumulative
+- It is convertible
+- It is participating
+! A call feature lets the issuer buy the shares back, usually after rates fall. Investors want a higher rate for taking that risk. The other three features favor the investor.
+
+@ 2-1 | Who gets paid first in liquidation
+Q A corporation is liquidated. Which of these is paid first?
++ Holders of mortgage bonds
+- Holders of debentures
+- Preferred stockholders
+- Common stockholders
+! Secured creditors come first, then unsecured creditors such as debenture holders, then subordinated debt, then preferred, and common last.
+
+@ 2-1 | Rights and warrants
+Q In a rights offering, existing stockholders may buy new shares:
++ Below the current market price, for a short time
+- Above the current market price, for several years
+- At the current market price, with no time limit
+- Only by first selling the shares they own
+! Rights carry a subscription price under the market and usually expire in weeks. Warrants are the long-term version, priced above the market when issued.
+
+Q Warrants are most often issued:
++ With a new bond issue, to make it more attractive
+- To existing stockholders, to prevent dilution
+- By the Options Clearing Corporation, in standard sizes
+- To stockholders, in place of a cash dividend
+! A warrant is a sweetener. It lets the issuer pay a lower rate on the bond or preferred it comes with.
+
+@ 2-1 | ADRs
+Q A US investor who owns an American depositary receipt (ADR):
++ Receives dividends in US dollars but still bears currency risk
+- Receives dividends in the foreign currency
+- Has no currency risk, because the ADR trades in dollars
+- Owns shares that trade only on a foreign exchange
+! An ADR trades and pays in dollars in the US market. The dividend starts in the foreign currency, so a weaker foreign currency means fewer dollars.
+
+@ 2-1 | Control and restricted stock
+Q Under Rule 144, restricted stock of a reporting company must be held for at least how long before it can be sold to the public?
++ 6 months
+- 30 days
+- 90 days
+- 2 years
+! Restricted (unregistered) stock has a six-month holding period. After that, sales are subject to the Rule 144 volume limits.
+
+Q A director buys shares of her own company on the open market. Those shares are:
++ Control stock
+- Restricted stock
+- Treasury stock
+- Exempt from Rule 144
+! Control stock is any stock held by an insider: an officer, a director or a holder of 10% or more. It is registered, so it has no holding period, but the volume limits apply.
+
+@ 2-1 | Penny stocks
+Q A penny stock is an unlisted stock priced:
++ Under $5 a share
+- Under $1 a share
+- Under $10 a share
+- Under its par value
+! Penny stock rules apply to unlisted equities under $5. They carry extra disclosure and suitability steps because of their risk.
+
+@ 2-2 | Bond basics
+Q A corporate bond is quoted at 98 1/2. Its price is:
++ $985.00
+- $98.50
+- $980.50
+- $9,850.00
+! Bond quotes are a percentage of the $1,000 par. 98 1/2% of $1,000 is $985.
+
+Q A bond with a 5% coupon pays how much interest every six months for each $1,000 of face value?
++ $25
+- $5
+- $50
+- $100
+! 5% of $1,000 is $50 a year. Bonds pay twice a year, so each payment is $25.
+
+Q A bond issue in which part of the principal comes due each year over a run of years is a:
++ Serial issue
+- Term issue
+- Balloon issue
+- Zero-coupon issue
+! Serial bonds mature a slice at a time. A term issue matures all on one date, and a balloon is a serial issue with most of the principal at the end.
+
+@ 2-2 | Price and interest rates move in opposite directions
+Q Two bonds have the same rating and the same maturity. One has a 3% coupon and the other a 7% coupon. If interest rates rise:
++ The 3% bond's price will fall by a larger percentage
+- The 7% bond's price will fall by a larger percentage
+- Both prices will fall by the same percentage
+- Both prices will rise
+! Low coupons and long maturities make a bond more sensitive to rate changes. With maturity equal, the lower coupon moves more.
+
+Q A 6% bond is trading at 104. Current market rates for similar bonds must be:
++ Below 6%
+- Exactly 6%
+- Above 6%
+- Unrelated to the bond's price
+! Buyers pay a premium only for a coupon that beats what new bonds offer. So rates have fallen below 6%.
+
+@ 2-2 | The four yields
+Q For a callable bond bought at a premium, which yield is the lowest?
++ Yield to call
+- Nominal yield
+- Current yield
+- Yield to maturity
+! At a premium the order from high to low is nominal, current, yield to maturity, yield to call. An early call gives less time to spread the premium paid.
+
+Q A 6% bond trades at 120. What is its current yield?
++ 5%
+- 4%
+- 6%
+- 7.2%
+! Current yield = annual interest / price = $60 / $1,200 = 5%.
+
+Q For a callable bond trading at a discount, which yield is the highest?
++ Yield to call
+- Nominal yield
+- Current yield
+- Yield to maturity
+! At a discount the order from low to high is nominal, current, yield to maturity, yield to call. A call hands the investor par early, so the gain arrives sooner.
+
+Q A bond is bought at par. Which statement is true?
++ Its nominal yield, current yield and yield to maturity are all equal
+- Its current yield is higher than its nominal yield
+- Its yield to maturity is higher than its current yield
+- Its yield to maturity is lower than its nominal yield
+! With no premium or discount there is nothing to gain or lose at maturity, so every yield equals the coupon.
+
+Q A bond's yield rises from 4.25% to 4.75%. The yield has risen by:
++ 50 basis points
+- 0.5 basis points
+- 5 basis points
+- 500 basis points
+! One basis point is 1/100 of 1%, so 100 basis points make 1%. Half a percent is 50 basis points.
+
+@ 2-2 | Bond features
+Q An issuer is most likely to call its bonds after interest rates have:
++ Fallen, so it can borrow again at a lower rate
+- Risen, so it can borrow again at a higher rate
+- Stayed flat for several years
+- Risen above the bond's coupon
+! Calling is refinancing. The issuer retires expensive debt when new debt is cheaper, which is why a call feature is a risk for the investor.
+
+Q A put feature on a bond benefits:
++ The bondholder, who can sell the bond back at par
+- The issuer, who can retire the bond early
+- The trustee, who can demand more collateral
+- The underwriter, who can return unsold bonds
+! A put bond lets the holder demand repayment early, which is valuable when rates rise. For that protection the bond pays a lower rate.
+
+Q A bond is convertible into common stock at $50 a share. How many shares does one $1,000 bond convert into?
++ 20
+- 5
+- 50
+- 200
+! Conversion ratio = par / conversion price = $1,000 / $50 = 20 shares.
+
+Q The owner of a taxable zero-coupon bond:
++ Owes tax each year on interest not yet received
+- Owes no tax until the bond matures
+- Receives an interest payment every six months
+- Has reinvestment risk on each payment
+! The yearly growth in a zero's value is taxed as it accrues. This is called phantom income. There are no payments to reinvest.
+
+@ 2-2 | Credit ratings
+Q Which S&P rating is the lowest that still counts as investment grade?
++ BBB
+- A
+- BB
+- B
+! BBB (Baa at Moody's) is the bottom of investment grade. BB (Ba) and below is speculative, also called high yield or junk.
+
+Q A bond rated Ba by Moody's is:
++ Speculative
+- Investment grade
+- In default
+- Backed by the US government
+! Ba is the first rating below investment grade. Such bonds pay higher yields to make up for a greater chance of default.
+
+@ 2-2 | Corporate bonds
+Q A debenture is backed by:
++ The issuer's general credit only
+- A mortgage on real estate
+- Securities held by a trustee
+- A guarantee from the federal government
+! A debenture is an unsecured corporate bond. If the issuer fails, debenture holders are general creditors.
+
+Q An airline pays for new aircraft with bonds that are secured by the planes themselves. These bonds are:
++ Equipment trust certificates
+- Mortgage bonds
+- Collateral trust bonds
+- Debentures
+! Name the collateral and you name the bond. Equipment backs an equipment trust certificate.
+
+Q A collateral trust bond is secured by:
++ Securities of other companies that the issuer owns
+- A mortgage on the issuer's land and buildings
+- The issuer's machinery and rolling stock
+- Nothing except the issuer's promise to pay
+! The issuer deposits securities it owns with a trustee as collateral.
+
+Q Compared with the same company's debentures, its subordinated debentures:
++ Pay a higher yield, because they are repaid later
+- Pay a lower yield, because they are safer
+- Are secured by specific assets of the company
+- Are repaid before the company's secured bonds
+! Subordinated means lower in line. The only difference from a debenture is priority, and investors are paid extra yield for standing further back.
+
+Q A guaranteed bond is:
++ Backed by a second company's promise to pay
+- Secured by a mortgage on the issuer's real estate
+- Insured by the federal government
+- Certain to be repaid, whatever happens to the issuer
+! Guaranteed means another company, often the parent, promises to pay if the issuer cannot. No asset is pledged, so the bond is still unsecured.
+
+@ 2-2 | US Treasury securities
+Q Treasury bills:
++ Are issued at a discount and pay no periodic interest
+- Pay interest every six months
+- Mature in 2 to 10 years
+- Are issued at par and repaid at a premium
+! A bill is bought below face value and matures at face value in one year or less. The difference is the interest.
+
+Q A Treasury security issued with a seven-year maturity is a:
++ Treasury note
+- Treasury bill
+- Treasury bond
+- Treasury receipt
+! Notes are issued with maturities from 2 to 10 years. Bills run a year or less, and bonds run longer than 10 years.
+
+Q What sets Treasury Inflation-Protected Securities (TIPS) apart?
++ The principal is adjusted for changes in the consumer price index
+- The interest rate is reset every six months
+- They are sold only at a discount and pay no interest
+- Their interest is exempt from federal income tax
+! The coupon rate on TIPS is fixed, but it is paid on a principal that rises with inflation. That protects purchasing power.
+
+Q Which statement about Treasury STRIPS and Treasury receipts is true?
++ Only STRIPS are backed by the US government
+- Both are backed by the full faith and credit of the US government
+- Only Treasury receipts are backed by the US government
+- Both pay interest every six months
+! Both are zero-coupon securities made from Treasury bonds. STRIPS are the Treasury's own obligation. Receipts are issued by broker-dealers.
+
+Q A Treasury note is quoted at 99.16. Its price for each $1,000 of face value is:
++ $995.00
+- $990.16
+- $991.60
+- $999.16
+! Treasury notes and bonds are quoted in 32nds. 99.16 means 99 and 16/32, or 99.5% of $1,000.
+
+@ 2-2 | Agency and mortgage-backed securities
+Q Which of these issues securities backed by the full faith and credit of the US government?
++ Ginnie Mae (GNMA)
+- Fannie Mae (FNMA)
+- Freddie Mac (FHLMC)
+- The Federal Farm Credit Banks
+! GNMA is a government agency, and its pass-throughs carry the government's direct backing. The others are government-sponsored enterprises.
+
+Q Interest rates rise sharply. The holder of a mortgage-backed security is now most exposed to:
++ Extension risk
+- Prepayment risk
+- Call risk
+- Credit risk
+! When rates rise, homeowners stop refinancing, so principal comes back more slowly and the investor is stuck at the old rate for longer. Prepayment risk is the opposite problem, when rates fall.
+
+@ 2-2 | Municipal bonds
+Q A general obligation bond is backed by:
++ The taxing power of the issuer
+- Revenue from the project it pays for
+- A mortgage on public buildings
+- The federal government
+! GO bonds are paid from taxes, which is why they need voter approval and count against the issuer's debt limit.
+
+Q Which statement about municipal revenue bonds is true?
++ They do not need voter approval and are not subject to debt limits
+- They are backed by property taxes
+- They are safer than general obligation bonds of the same issuer
+- They may be issued only by states
+! Revenue bonds are repaid only from the income of the project, such as tolls or fees, so taxpayers are not on the hook and no vote is needed.
+
+Q A city expects to collect property taxes in four months but needs cash now. It would most likely issue:
++ A tax anticipation note
+- A bond anticipation note
+- A general obligation bond
+- A revenue bond
+! Municipal notes are named for the money that will repay them. Taxes repay a TAN.
+
+Q For which investor are municipal bonds least suitable?
++ One who is buying inside a traditional IRA
+- One in the highest federal tax bracket
+- One who wants income exempt from federal tax
+- One who lives in a state with a high income tax
+! An IRA is already tax-deferred, so the lower yield of a municipal bond buys nothing, and withdrawals are taxed anyway.
+
+Q An investor in the 30% tax bracket can buy a corporate bond yielding 5%. To give the same after-tax return, a municipal bond must yield at least:
++ 3.5%
+- 1.5%
+- 5%
+- 7.1%
+! After-tax yield = taxable yield x (1 - tax rate) = 5% x 0.70 = 3.5%.
+
+Q A New York resident buys a bond issued by Puerto Rico. The interest is:
++ Exempt from federal, state and local income tax
+- Exempt from federal income tax only
+- Exempt from New York state tax only
+- Taxable at the federal, state and local levels
+! Bonds of US territories (Puerto Rico, Guam, the US Virgin Islands) are triple tax-free for residents of every state.
+
+@ 2-2 | How bond interest is taxed and paid
+Q Interest on a corporate bond is:
++ Taxable at the federal, state and local levels
+- Taxable at the federal level only
+- Taxable at the state level only
+- Exempt from all income tax
+! Corporate interest is fully taxable. Treasury interest is taxed federally only, and municipal interest is generally exempt from federal tax.
+
+@ 2-2 | Money market instruments
+Q Which money market instrument is used to finance imports and exports?
++ A bankers' acceptance
+- Commercial paper
+- A repurchase agreement
+- A Treasury bill
+! A bankers' acceptance is a bank's guarantee of a company's future payment, which makes it useful in international trade.
+
+Q Commercial paper is:
++ An unsecured, short-term promissory note issued by a corporation
+- A short-term loan secured by Treasury securities
+- A bank deposit insured by the FDIC
+- A long-term corporate bond
+! Corporations with strong credit borrow for up to 270 days by selling commercial paper at a discount. Nothing is pledged behind it.
+
+Q In a repurchase agreement, a dealer:
++ Sells securities and agrees to buy them back later at a higher price
+- Buys securities and agrees to sell them back later at a lower price
+- Borrows from the Federal Reserve at the discount rate
+- Lends stock to a short seller
+! A repo is a short-term loan dressed as a sale. The gap between the two prices is the interest.

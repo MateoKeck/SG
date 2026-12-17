@@ -83,6 +83,8 @@ The guide has 15 topic pages grouped under FINRA's four exam sections, plus two 
 
 The full mock exam is in [Practice exam](#t1-exam): 75 questions weighted like the real test, with an answer and a reason under each.
 
+For more practice, [Question bank](#t1-quiz) holds over 300 further questions. Build a quiz from any mix of topics, drill the ones you missed, or take a timed 75-question mock drawn from the bank. None of them repeat the Practice exam.
+
 ## Rules that changed recently
 
 Seven rules have changed since 2023, and older study materials may still show the old versions. Learn the current rule and recognize the old one as a wrong answer.

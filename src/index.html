@@ -261,6 +261,99 @@ figure.diagram figcaption{margin-top:6px;color:var(--muted);font-size:.9rem}
 .b{height:38px;padding:0 16px;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--ink);font:500 .95rem var(--body);cursor:pointer}
 .b.primary{border-color:var(--accent);background:var(--accent);color:var(--surface)}
 
+/* question bank */
+.quizme{display:flex;align-items:baseline;gap:10px;max-width:70ch;margin:22px 0 0;padding:11px 14px;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--ink);font-weight:600;text-decoration:none}
+.quizme:hover{border-color:var(--accent)}
+.quizme span{margin-left:auto;font-weight:400;font-size:.88rem;color:var(--muted)}
+#quiz h2{margin:1.7em 0 .55em;font:600 1.05rem/1.3 var(--body)}
+.qresume{display:flex;flex-wrap:wrap;align-items:center;gap:10px;max-width:70ch;margin:16px 0;padding:12px 16px;border:1px solid var(--accent);border-radius:10px;background:var(--accent-soft)}
+.qresume p{flex:1 1 220px;margin:0}
+.qquick{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.chip{padding:5px 13px;border:1px solid var(--rule);border-radius:999px;background:var(--surface);color:var(--ink);font:inherit;font-size:.9rem;cursor:pointer}
+.chip.on{border-color:var(--accent);background:var(--accent);color:var(--surface);font-weight:600}
+.qgroup{max-width:70ch;margin:0 0 12px;border:1px solid var(--rule);border-radius:10px;background:var(--surface);overflow:hidden}
+.qgroup label{display:flex;align-items:baseline;gap:10px;padding:9px 14px;cursor:pointer}
+.qgroup label+label{border-top:1px solid var(--rule)}
+.qgroup .gh{font-weight:600;background:var(--bar)}
+.qgroup .tn{flex:1}
+.qgroup .tc{font-size:.84rem;font-weight:400;color:var(--muted);font-variant-numeric:tabular-nums;text-align:right}
+.qgroup input,.qopt input{flex:none;accent-color:var(--accent);transform:translateY(1px)}
+.qopts{display:grid;gap:8px;max-width:70ch}
+.qopt{display:flex;align-items:baseline;gap:10px;padding:10px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--surface);cursor:pointer}
+.qopt.on{border-color:var(--accent)}
+.qopt b{font-weight:600}
+.qopt small{display:block;color:var(--muted);font-size:.88rem}
+.qgo{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:24px 0 0}
+.qgo.stick{position:sticky;bottom:0;z-index:4;max-width:70ch;margin-top:18px;padding:12px 0;border-top:1px solid var(--rule);background:var(--paper)}
+.b.big{height:46px;padding:0 22px;font-size:1.02rem;font-weight:600}
+.b:disabled{opacity:.5;cursor:default}
+.b.flagged{border-color:var(--hi-edge);background:var(--hi-soft)}
+.qnote{max-width:70ch;color:var(--muted);font-size:.9rem}
+.qlink{padding:0;border:0;background:none;color:var(--accent);font:inherit;text-decoration:underline;cursor:pointer}
+.qmock{max-width:70ch;padding:4px 16px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--surface)}
+.qhist{max-width:70ch;margin:0;padding:0;list-style:none;font-size:.93rem}
+.qhist li{display:flex;gap:12px;padding:7px 2px;border-bottom:1px solid var(--rule)}
+.qhist .hd{flex:1;color:var(--muted)}
+.qhist .hs{font-weight:600;font-variant-numeric:tabular-nums}
+body.quizrun article>h1,body.quizrun article>.pager,body.quizrun article>.disclaimer{display:none}
+.qbar{display:flex;align-items:center;gap:14px;max-width:760px;font-size:.92rem;color:var(--muted)}
+.qbar .qpos{font-weight:600;color:var(--ink)}
+.qbar .qclock b{color:var(--ink);font-variant-numeric:tabular-nums}
+.qbar .qend{margin-left:auto;padding:6px 0;border:0;background:none;color:var(--accent);font:inherit;font-weight:600;cursor:pointer}
+.qprog{max-width:760px;height:4px;margin:6px 0 22px;border-radius:2px;background:var(--rule);overflow:hidden}
+.qprog i{display:block;height:100%;background:var(--accent)}
+.qq,.qrev{max-width:760px}
+.qstem{margin:0 0 18px;font:500 1.22rem/1.45 var(--display)}
+.qchoices{display:grid;gap:9px}
+.qc{display:flex;align-items:baseline;gap:12px;width:100%;min-height:50px;padding:11px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--surface);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.qc:hover:not(:disabled){border-color:var(--accent)}
+.qc .ql{flex:none;width:1.75em;height:1.75em;border:1px solid var(--rule);border-radius:50%;color:var(--muted);font-size:.85rem;font-weight:600;line-height:1.65em;text-align:center}
+.qc.picked{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.qc.picked .ql{border-color:var(--accent);background:var(--accent);color:var(--surface)}
+.qc:disabled{cursor:default;color:var(--ink)}
+.qc.right{border-color:var(--a1);background:var(--a1s)}
+.qc.right .ql{border-color:var(--a1);background:var(--a1);color:var(--surface)}
+.qc.wrong{border-color:var(--trap);background:var(--trap-soft)}
+.qc.wrong .ql{border-color:var(--trap);background:var(--trap);color:var(--surface)}
+.qc.dim{opacity:.6}
+.qwhy{margin:16px 0 0;padding:10px 16px;border-left:4px solid var(--a1);border-radius:0 10px 10px 0;background:var(--surface)}
+.qwhy.no{border-left-color:var(--trap)}
+.qwhy p,.qitem p{margin:.4em 0}
+.qwhy .qv{font-weight:600;color:var(--a1)}
+.qwhy.no .qv{color:var(--trap)}
+.qsrc{font-size:.9rem}
+.qwarn{max-width:760px;margin:16px 0 0;padding:6px 16px 14px;border:1px solid var(--trap);border-radius:10px;background:var(--trap-soft)}
+.qnav{display:flex;gap:10px;max-width:760px;margin:22px 0 0}
+.qnav .primary{margin-left:auto}
+.qmap{display:flex;flex-wrap:wrap;gap:6px;max-width:760px;margin:26px 0 0;padding-top:16px;border-top:1px solid var(--rule)}
+.qmap button{width:36px;height:32px;border:1px solid var(--rule);border-radius:6px;background:var(--surface);color:var(--muted);font:inherit;font-size:.8rem;font-variant-numeric:tabular-nums;cursor:pointer}
+.qmap .ans{border-color:var(--accent);background:var(--accent-soft);color:var(--ink)}
+.qmap .ok{border-color:var(--a1);background:var(--a1s);color:var(--ink)}
+.qmap .no{border-color:var(--trap);background:var(--trap-soft);color:var(--ink)}
+.qmap .fl{border-style:dashed;border-width:2px}
+.qmap .cur{box-shadow:0 0 0 2px var(--ink)}
+.qscore{max-width:760px;padding:18px 22px;border:1px solid var(--rule);border-radius:12px;background:var(--surface)}
+.qbig{margin:0;font:600 2.3rem/1.1 var(--display)}
+.qbig span{margin-left:14px;color:var(--accent)}
+.qscore p+p{margin:.5em 0 0;color:var(--muted)}
+.qtopics{max-width:760px;margin:0;padding:0;list-style:none}
+.qtopics li{display:grid;grid-template-columns:minmax(0,1fr) 120px 64px;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--rule);font-size:.95rem}
+.qtopics .tb{height:8px;border-radius:4px;background:var(--trap-soft);overflow:hidden}
+.qtopics .tb i{display:block;height:100%;background:var(--a1)}
+.qtopics .tv{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.qitem{margin:0 0 14px;padding:10px 16px;border:1px solid var(--rule);border-radius:10px;background:var(--surface)}
+.qitem .qstem{margin:.2em 0 .5em;font-size:1.05rem}
+.qitem .qn{color:var(--muted);font-size:.85rem}
+.qitem ul{margin:0 0 8px;padding:0;list-style:none}
+.qitem li{position:relative;padding:3px 0 3px 1.6em}
+.qitem li.r{font-weight:600}
+.qitem li.w{color:var(--trap)}
+.qitem li.r::before,.qitem li.w::before{position:absolute;left:0;font-weight:700}
+.qitem li.r::before{content:"\2713";color:var(--a1)}
+.qitem li.w::before{content:"\2717"}
+.onlymiss .hit{display:none}
+@media (max-width:600px){.qstem{font-size:1.1rem}.qbig{font-size:1.9rem}.qtopics li{grid-template-columns:minmax(0,1fr) 56px auto}.qgroup label{flex-wrap:wrap}.qgroup .tc{flex-basis:100%;padding-left:26px;text-align:left}}
+
 @media (max-width:1180px){.shell{grid-template-columns:270px minmax(0,1fr)}.toc{display:none}}
 @media (max-width:860px){
   .shell{grid-template-columns:minmax(0,1fr)}
@@ -371,6 +464,7 @@ figure.diagram figcaption{margin-top:6px;color:var(--muted);font-size:.9rem}
     store.set('sg1-last', id);
     renderGuides(p.g);
     if (fresh) {
+      stopTimer(); quizKey = null; document.body.classList.remove('quizrun');
       var i = g.pages.indexOf(id), prev = g.pages[i - 1], next = g.pages[i + 1];
       var h = '<article><h1>' + esc(p.t) + '</h1>' + (p.w ? '<p class="weight"><b>' + p.w + '</b> of the exam</p>' : '');
       if (p.k === 'topic' && secs(p).learn.length > 1) {
@@ -378,7 +472,8 @@ figure.diagram figcaption{margin-top:6px;color:var(--muted);font-size:.9rem}
           '<button type="button" data-view="sections"' + (by ? ' class="on" aria-pressed="true"' : ' aria-pressed="false"') + '>One section at a time</button>' +
           '<button type="button" data-view="page"' + (by ? ' aria-pressed="false"' : ' class="on" aria-pressed="true"') + '>Whole page</button></div>';
       }
-      h += '<div id="sechead"></div>' + (p.k === 'cards' ? cardsHTML() : p.h) + '<div id="secfoot"></div>';
+      h += '<div id="sechead"></div>' + (p.k === 'cards' ? cardsHTML() : p.k === 'quiz' ? '<div id="quiz"></div>' : p.h) + '<div id="secfoot"></div>';
+      if (p.k === 'topic' || p.k === 'part') h += quizLink(id);
       if (p.k === 'topic' || (p.k === 'part' && p.toc.length > 2)) {
         h += '<label class="studied pg" for="studied"><input type="checkbox" id="studied"' + (done.has(id) ? ' checked' : '') + '> I have studied this page</label>';
       }
@@ -400,6 +495,7 @@ figure.diagram figcaption{margin-top:6px;color:var(--muted);font-size:.9rem}
       });
       if (p.k === 'glossary') bindGlossary();
       if (p.k === 'cards') bindCards(p.g);
+      if (p.k === 'quiz') bindQuiz(p.g);
       var el = $('#sechead').nextElementSibling;
       while (el && el.id !== 'secfoot' && el.tagName !== 'SECTION' && !(el.tagName === 'DETAILS' && el.classList.contains('recall'))) {
         el.classList.add('leadpart'); el = el.nextElementSibling;
@@ -478,6 +574,8 @@ figure.diagram figcaption{margin-top:6px;color:var(--muted);font-size:.9rem}
     if (v) { view = v.dataset.view === 'page' ? 'page' : 'sections'; store.set('sg1-view', view); render(current, currentSec); return; }
     var b = e.target.closest('button[data-jump]');
     if (b) go(current, b.dataset.jump);
+    var qz = e.target.closest('a[data-quiz]');
+    if (qz) { var qg = SG.pages[qz.dataset.quiz].g, qo = QB[qg] || {}; qo.pages = [qz.dataset.quiz]; qo.pool = 'all'; qo.n = 0; QB[qg] = qo; store.set('sg1-qb', QB); qFresh = true; }
   });
   main.addEventListener('change', function (e) {
     if (e.target.id === 'jumpsel') { if (e.target.value) go(current, e.target.value); return; }
@@ -591,6 +689,7 @@ figure.diagram figcaption{margin-top:6px;color:var(--muted);font-size:.9rem}
     var tag = document.activeElement ? document.activeElement.tagName : '';
     if (e.key === '/' && tag !== 'INPUT' && tag !== 'TEXTAREA') { e.preventDefault(); q.focus(); }
     if (e.key === 'Escape') { closePop(); results.hidden = true; closeMenu(); }
+    if (quizKey && current && SG.pages[current].k === 'quiz' && tag !== 'INPUT' && tag !== 'TEXTAREA' && tag !== 'SELECT' && !e.metaKey && !e.ctrlKey && !e.altKey) quizKey(e);
   });
 
   /* ---------- glossary ---------- */
@@ -646,6 +745,295 @@ figure.diagram figcaption{margin-top:6px;color:var(--muted);font-size:.9rem}
     $('#creset').addEventListener('click', deal);
     only.addEventListener('change', deal);
     deal();
+  }
+
+  /* ---------- question bank ---------- */
+  var QS = store.get('sg1-qs', {}), QF = new Set(store.get('sg1-qf', [])), QB = store.get('sg1-qb', {}), qTimer = null, quizKey = null, qFresh = false;
+  function bank(gid) { return (SG.bank && SG.bank[gid]) || []; }
+  function stopTimer() { if (qTimer) { clearInterval(qTimer); qTimer = null; } }
+  function shuffle(a) { for (var j = a.length - 1; j > 0; j--) { var r = Math.floor(Math.random() * (j + 1)), x = a[j]; a[j] = a[r]; a[r] = x; } return a; }
+  function clock(s) { s = Math.max(0, s); var h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60; return (h ? h + ':' + (m < 10 ? '0' : '') : '') + m + ':' + (x < 10 ? '0' : '') + x; }
+  function quizLink(pid) {
+    var gid = SG.pages[pid].g, n = bank(gid).filter(function (x) { return x[1] === pid; }).length;
+    return n ? '<a class="quizme pg" href="#' + gid + '-quiz" data-quiz="' + pid + '">Quiz me on this page<span>' + n + (n === 1 ? ' question' : ' questions') + '</span></a>' : '';
+  }
+  /* a question is [id, page, section, stem, [right, wrong, wrong, wrong], reason] */
+  function bindQuiz(gid) {
+    var box = $('#quiz'), all = bank(gid), g = guide(gid), ex = g.exam, byId = {}, groups = [], cur = null, pagesAll = [];
+    all.forEach(function (x) { byId[x[0]] = x; });
+    g.pages.forEach(function (pid) {
+      var p = SG.pages[pid];
+      if (p.r) return;
+      if (p.k === 'part' || !cur) { cur = { n: p.k === 'part' ? p.n : '', pages: [] }; groups.push(cur); }
+      if (all.some(function (x) { return x[1] === pid; })) cur.pages.push(pid);
+    });
+    groups = groups.filter(function (x) { return x.pages.length; });
+    groups.forEach(function (x) { pagesAll = pagesAll.concat(x.pages); });
+    var pref = QB[gid] || {}, sel = new Set((pref.pages || pagesAll).filter(function (p) { return pagesAll.indexOf(p) >= 0; }));
+    var pool = pref.pool || 'all', want = pref.n == null ? 25 : pref.n, mode = pref.mode === 'test' ? 'test' : 'study', timed = !!pref.timed;
+    var runs = store.get('sg1-qrun', {}), R = runs[gid] || null, hist = store.get('sg1-qh', []), ask = '';
+    if (R && !R.ids.every(function (id) { return byId[id]; })) R = null;
+    var perQ = ex ? Math.round(ex.minutes * 60 / ex.n) : 84;
+
+    function save() { if (R) runs[gid] = R; else delete runs[gid]; store.set('sg1-qrun', runs); }
+    function savePref() { QB[gid] = { pages: Array.from(sel), pool: pool, n: want, mode: mode, timed: timed }; store.set('sg1-qb', QB); }
+    function onPage(pid) { return all.filter(function (x) { return x[1] === pid; }); }
+    function fits(x, kind) { var s = QS[x[0]]; return kind === 'new' ? !s : kind === 'missed' ? !!s && s[2] === 0 : kind === 'flag' ? QF.has(x[0]) : true; }
+    function cand(kind) { return all.filter(function (x) { return sel.has(x[1]) && fits(x, kind); }); }
+    function seenN(x) { return QS[x[0]] ? QS[x[0]][0] : 0; }
+    function pick(list, n) { return shuffle(list.slice()).sort(function (a, b) { return seenN(a) - seenN(b); }).slice(0, n); }
+    function mark(id, ok) { var s = QS[id] || [0, 0, 0]; s[0]++; if (ok) s[1]++; s[2] = ok ? 1 : 0; QS[id] = s; store.set('sg1-qs', QS); }
+    function order(x) {
+      var idx = [0, 1, 2, 3], vals = x[4].map(function (c) {
+        var m = /^\$?(-?[\d,]*\.?\d+)%?(.*)$/.exec(c.replace(/<[^>]+>/g, '').trim());
+        return m ? [parseFloat(m[1].replace(/,/g, '')), m[2].trim().toLowerCase()] : null;
+      });
+      if (vals.every(function (v) { return v && !isNaN(v[0]) && v[1] === vals[0][1]; })) return idx.sort(function (a, b) { return vals[a][0] - vals[b][0]; });
+      return shuffle(idx);
+    }
+    function src(x) {
+      var p = SG.pages[x[1]], t = x[2] && (p.toc || []).filter(function (t) { return t[0] === x[2]; })[0];
+      return '<p class="qsrc"><a href="#' + x[1] + (t ? '/' + x[2] : '') + '">Read it in the guide: ' + esc(p.n) + (t ? ', ' + esc(t[1]) : '') + '</a></p>';
+    }
+    function dur(min) { var h = Math.floor(min / 60), m = min % 60; return (h ? h + (h === 1 ? ' hour' : ' hours') : '') + (h && m ? ' ' : '') + (m ? m + ' minutes' : ''); }
+    function when(t) { return new Date(t).toLocaleString([], { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', hour12: true }); }
+
+    function build() {
+      stopTimer(); quizKey = null; ask = ask === 'reset' ? ask : '';
+      document.body.classList.remove('quizrun');
+      var seen = all.filter(function (x) { return QS[x[0]]; }).length, nPool = cand(pool).length, n = Math.min(want || nPool, nPool);
+      var h = '<p class="lead">' + all.length + ' multiple-choice questions written for this guide. Pick the topics, choose how many, and start. Your answers and scores are saved on this device, so all of it works with no connection.</p>';
+      if (R && !R.done) h += '<div class="qresume"><p><b>You have a quiz in progress.</b> Question ' + (R.i + 1) + ' of ' + R.ids.length + '.</p>' +
+        '<button type="button" class="b primary" data-q="resume">Continue</button><button type="button" class="b" data-q="drop">Discard</button></div>';
+      else if (R && R.done) h += '<div class="qresume"><p><b>Your last quiz:</b> ' + R.score[0] + ' of ' + R.score[1] + ' correct.</p><button type="button" class="b" data-q="review">Open its review</button></div>';
+      h += '<h2>Topics</h2><div class="qquick"><button type="button" class="chip" data-q="all">Select all</button><button type="button" class="chip" data-q="none">Clear</button></div>';
+      groups.forEach(function (gr, gi) {
+        var solo = gr.pages.length === 1 && SG.pages[gr.pages[0]].n === gr.n, on = gr.pages.filter(function (p) { return sel.has(p); }).length;
+        h += '<div class="qgroup">';
+        if (gr.n && !solo) h += '<label class="gh"><input type="checkbox" data-grp="' + gi + '"' + (on === gr.pages.length ? ' checked' : '') + '><span class="tn">' + esc(gr.n) + '</span></label>';
+        gr.pages.forEach(function (pid) {
+          var qs = onPage(pid), s = qs.filter(function (x) { return QS[x[0]]; }).length, m = qs.filter(function (x) { return QS[x[0]] && QS[x[0]][2] === 0; }).length;
+          h += '<label' + (solo ? ' class="gh"' : '') + '><input type="checkbox" data-pg="' + pid + '"' + (sel.has(pid) ? ' checked' : '') + '><span class="tn">' + esc(SG.pages[pid].n) + '</span>' +
+            '<span class="tc">' + qs.length + (qs.length === 1 ? ' question' : ' questions') + (s ? ', ' + s + ' seen' : '') + (m ? ', ' + m + ' missed' : '') + '</span></label>';
+        });
+        h += '</div>';
+      });
+      h += '<h2>Which questions</h2><div class="qopts">' + [['all', 'All questions', 'The ones you have seen least come first'], ['new', 'Not seen yet', ''],
+        ['missed', 'Missed last time', 'Questions you got wrong the last time you saw them'], ['flag', 'Flagged', 'Questions you marked to come back to']].map(function (o) {
+        return '<label class="qopt' + (pool === o[0] ? ' on' : '') + '"><input type="radio" name="qpool" value="' + o[0] + '"' + (pool === o[0] ? ' checked' : '') + '><span><b>' + o[1] + '</b> (' + cand(o[0]).length + ')' +
+          (o[2] ? '<small>' + o[2] + '</small>' : '') + '</span></label>';
+      }).join('') + '</div>';
+      h += '<h2>How many</h2><div class="qquick">' + [10, 25, 50, 75, 0].map(function (v) {
+        return '<button type="button" class="chip' + (want === v ? ' on' : '') + '" data-n="' + v + '" aria-pressed="' + (want === v) + '">' + (v || 'All of them') + '</button>';
+      }).join('') + '</div>';
+      h += '<h2>How to take it</h2><div class="qopts">' +
+        '<label class="qopt' + (mode === 'study' ? ' on' : '') + '"><input type="radio" name="qmode" value="study"' + (mode === 'study' ? ' checked' : '') + '><span><b>Study</b><small>See the answer and the reason straight after each question</small></span></label>' +
+        '<label class="qopt' + (mode === 'test' ? ' on' : '') + '"><input type="radio" name="qmode" value="test"' + (mode === 'test' ? ' checked' : '') + '><span><b>Test</b><small>No answers until the end, and you can change an answer before you finish</small></span></label>' +
+        (mode === 'test' ? '<label class="qopt' + (timed ? ' on' : '') + '"><input type="checkbox" id="qtimed"' + (timed ? ' checked' : '') + '><span><b>Timed</b><small>' + perQ + ' seconds a question, the pace of the real exam</small></span></label>' : '') + '</div>';
+      h += '<div class="qgo stick"><button type="button" class="b primary big" data-q="start"' + (n ? '' : ' disabled') + '>Start quiz' + (n ? ' (' + n + (n === 1 ? ' question)' : ' questions)') : '') + '</button>' +
+        (n ? '' : '<span class="qnote">' + (sel.size ? 'No questions match. Change the choices above.' : 'Choose at least one topic.') + '</span>') + '</div>';
+      if (ex && ex.mix && all.length >= ex.n) h += '<h2>Full mock exam</h2><div class="qmock"><p>' + ex.n + ' questions in the proportions of the real exam (' + ex.mix.join(', ').replace(/, (\d+)$/, ' and $1') +
+        ' from its ' + ex.mix.length + ' sections), ' + dur(ex.minutes) + ' on the clock, answers at the end.</p><button type="button" class="b" data-q="mock">Start a mock exam</button></div>';
+      var mine = hist.filter(function (x) { return x.g === gid; });
+      if (mine.length) h += '<h2>Past quizzes</h2><ul class="qhist">' + mine.slice(0, 12).map(function (x) {
+        return '<li><span class="hd">' + when(x.t) + ', ' + (x.m === 'mock' ? 'mock exam' : x.m) + '</span><span class="hs">' + x.r + ' of ' + x.n + ' (' + Math.round(100 * x.r / x.n) + '%)</span></li>';
+      }).join('') + '</ul>';
+      if (seen || mine.length) h += '<p class="qnote">You have seen ' + seen + ' of the ' + all.length + ' questions. <button type="button" class="qlink" data-q="reset">' +
+        (ask === 'reset' ? 'Press again to erase your answers and scores for this guide' : 'Start over from zero') + '</button></p>';
+      box.innerHTML = h;
+    }
+
+    function start(list, o) {
+      R = { g: gid, ids: list.map(function (x) { return x[0]; }), ord: list.map(order), ans: list.map(function () { return null; }), i: 0,
+            mode: o.mode, limit: o.limit || 0, used: 0, label: o.label || '', done: false };
+      ask = ''; save(); run(true);
+    }
+    function startMock() {
+      var list = [], rest = [];
+      groups.forEach(function (gr, i) {
+        var qs = pick(all.filter(function (x) { return gr.pages.indexOf(x[1]) >= 0; }), 1e9), n = ex.mix[i] || 0;
+        list = list.concat(qs.slice(0, n)); rest = rest.concat(qs.slice(n));
+      });
+      list = list.concat(shuffle(rest).slice(0, Math.max(0, ex.n - list.length)));
+      start(shuffle(list), { mode: 'test', limit: ex.minutes * 60, label: 'mock' });
+    }
+    function tick() {
+      if (!R || R.done || current !== gid + '-quiz') { stopTimer(); return; }
+      R.used++;
+      var el = $('#qclock');
+      if (el) el.textContent = clock(R.limit - R.used);
+      if (R.used % 5 === 0) save();
+      if (R.limit && R.used >= R.limit) finish(true);
+    }
+
+    function run(top) {
+      document.body.classList.add('quizrun');
+      var k = R.i, x = byId[R.ids[k]], ord = R.ord[k], a = R.ans[k], n = R.ids.length, shown = R.mode === 'study' && a != null, flag = QF.has(x[0]);
+      var nAns = R.ans.filter(function (v) { return v != null; }).length;
+      var h = '<div class="qbar"><span class="qpos">Question ' + (k + 1) + ' of ' + n + '</span>' +
+        (R.limit ? '<span class="qclock">Time left <b id="qclock">' + clock(R.limit - R.used) + '</b></span>' : '') +
+        '<button type="button" class="qend" data-q="end">' + (R.mode === 'test' ? 'Finish and score' : 'End quiz') + '</button></div>' +
+        '<div class="qprog"><i style="width:' + Math.round(100 * nAns / n) + '%"></i></div>';
+      h += '<div class="qq"><p class="qstem">' + x[3] + '</p><div class="qchoices" role="group" aria-label="Answer choices">' + ord.map(function (ci, pos) {
+        var cls = 'qc' + (shown ? (ci === 0 ? ' right' : a === pos ? ' wrong' : ' dim') : a === pos ? ' picked' : '');
+        return '<button type="button" class="' + cls + '" data-c="' + pos + '"' + (shown ? ' disabled' : ' aria-pressed="' + (a === pos) + '"') + '><span class="ql">' +
+          (shown && ci === 0 ? '\u2713' : shown && a === pos ? '\u2717' : 'ABCD'.charAt(pos)) + '</span><span>' + x[4][ci] + '</span></button>';
+      }).join('') + '</div>';
+      if (shown) {
+        var ok = ord[a] === 0;
+        h += '<div class="qwhy ' + (ok ? 'ok' : 'no') + '"><p class="qv">' + (ok ? 'Correct.' : 'Not quite. The answer is ' + 'ABCD'.charAt(ord.indexOf(0)) + '.') + '</p><p>' + x[5] + '</p>' + src(x) + '</div>';
+      }
+      h += '</div>';
+      if (ask === 'end') {
+        var left = n - nAns;
+        h += '<div class="qwarn"><p>' + (left === 1 ? '1 question has' : left + ' questions have') + ' no answer yet and will count as wrong.</p>' +
+          '<button type="button" class="b primary" data-q="end2">Score it now</button> <button type="button" class="b" data-q="keep">Keep going</button></div>';
+      }
+      h += '<div class="qnav"><button type="button" class="b" data-q="prev"' + (k ? '' : ' disabled') + '>Previous</button>' +
+        '<button type="button" class="b' + (flag ? ' flagged' : '') + '" data-q="flag" aria-pressed="' + flag + '">' + (flag ? 'Flagged' : 'Flag') + '</button>' +
+        (k === n - 1 ? '<button type="button" class="b primary" data-q="end">' + (R.mode === 'test' ? 'Finish and score' : 'See results') + '</button>'
+                     : '<button type="button" class="b primary" data-q="next">Next</button>') + '</div>';
+      h += '<div class="qmap" role="group" aria-label="All questions in this quiz">' + R.ids.map(function (id, j) {
+        var v = R.ans[j], c = j === k ? 'cur' : '';
+        if (v != null) c += R.mode === 'study' ? (R.ord[j][v] === 0 ? ' ok' : ' no') : ' ans';
+        if (QF.has(id)) c += ' fl';
+        return '<button type="button" class="' + c.trim() + '" data-j="' + j + '" aria-label="Question ' + (j + 1) + '">' + (j + 1) + '</button>';
+      }).join('') + '</div>';
+      box.innerHTML = h;
+      if (top) window.scrollTo(0, 0);
+      if (!qTimer) qTimer = setInterval(tick, 1000);
+      quizKey = keys;
+    }
+    function move(d) { var j = R.i + d; if (j < 0 || j >= R.ids.length) return; R.i = j; ask = ''; save(); run(true); }
+    function choose(pos) {
+      var k = R.i;
+      if (R.mode === 'study') {
+        if (R.ans[k] != null) return;
+        R.ans[k] = pos; mark(R.ids[k], R.ord[k][pos] === 0);
+      } else R.ans[k] = R.ans[k] === pos ? null : pos;
+      ask = ''; save(); run(false);
+      var f = box.querySelector(R.mode === 'study' ? '.qnav .primary' : '.qc.picked'), w = box.querySelector('.qwhy');
+      if (f) f.focus({ preventScroll: true });
+      if (w) w.scrollIntoView({ block: 'nearest' });
+    }
+    function toggleFlag() { var id = R.ids[R.i]; if (QF.has(id)) QF.delete(id); else QF.add(id); store.set('sg1-qf', Array.from(QF)); run(false); }
+    function keys(e) {
+      if (!R || R.done) return;
+      var k = e.key.toLowerCase(), pos = k.length === 1 ? ('1234'.indexOf(k) >= 0 ? '1234'.indexOf(k) : 'abcd'.indexOf(k)) : -1;
+      if (pos >= 0) { e.preventDefault(); choose(pos); }
+      else if (k === 'arrowright') move(1);
+      else if (k === 'arrowleft') move(-1);
+      else if (k === 'f') toggleFlag();
+    }
+    function end() {
+      var nAns = R.ans.filter(function (v) { return v != null; }).length;
+      if (!nAns) { R = null; save(); build(); window.scrollTo(0, 0); return; }
+      if (R.mode === 'test' && nAns < R.ids.length && ask !== 'end') {
+        ask = 'end'; run(false);
+        var w = box.querySelector('.qwarn'); if (w) w.scrollIntoView({ block: 'nearest' });
+        return;
+      }
+      finish(false);
+    }
+    function finish(timeUp) {
+      stopTimer(); ask = '';
+      var right = 0, n = 0;
+      R.ids.forEach(function (id, j) {
+        var v = R.ans[j], ok = v != null && R.ord[j][v] === 0;
+        if (R.mode === 'study' && v == null) return;
+        n++; if (ok) right++;
+        if (R.mode === 'test') mark(id, ok);
+      });
+      R.done = true; R.score = [right, n]; R.timeUp = !!timeUp;
+      hist.unshift({ t: Date.now(), g: gid, r: right, n: n, m: R.label || R.mode, s: R.used });
+      hist = hist.slice(0, 60); store.set('sg1-qh', hist);
+      save(); results(true);
+    }
+    function rowsOf() {
+      var rows = [];
+      R.ids.forEach(function (id, j) {
+        var v = R.ans[j];
+        if (R.mode === 'study' && v == null) return;
+        rows.push([j, byId[id], v != null && R.ord[j][v] === 0, v]);
+      });
+      return rows;
+    }
+    function results(top) {
+      stopTimer(); quizKey = null;
+      document.body.classList.add('quizrun');
+      var right = R.score[0], n = R.score[1], rows = rowsOf(), by = {};
+      rows.forEach(function (r) { var t = by[r[1][1]] = by[r[1][1]] || [0, 0]; t[1]++; if (r[2]) t[0]++; });
+      var miss = rows.filter(function (r) { return !r[2]; }), both = miss.length && miss.length < rows.length;
+      var h = '<div class="qscore"><p class="qbig">' + right + ' of ' + n + '<span>' + Math.round(100 * right / n) + '%</span></p><p>' + (R.timeUp ? 'Time ran out. ' : '') +
+        (ex ? 'The real exam needs ' + ex.pass + '%. ' : '') + 'Time taken: ' + clock(R.used) + '.' +
+        (n < R.ids.length ? ' You answered ' + n + ' of the ' + R.ids.length + ' questions.' : '') + '</p></div>';
+      h += '<div class="qgo">' + (miss.length ? '<button type="button" class="b primary" data-q="retry">Retry the ' + (miss.length === 1 ? 'one' : miss.length) + ' you missed</button>' : '') +
+        '<button type="button" class="b' + (miss.length ? '' : ' primary') + '" data-q="new">Build another quiz</button></div>';
+      h += '<h2>By topic</h2><ul class="qtopics">' + pagesAll.filter(function (p) { return by[p]; }).map(function (p) {
+        return '<li><a href="#' + p + '">' + esc(SG.pages[p].n) + '</a><span class="tb"><i style="width:' + Math.round(100 * by[p][0] / by[p][1]) + '%"></i></span><span class="tv">' + by[p][0] + ' of ' + by[p][1] + '</span></li>';
+      }).join('') + '</ul>';
+      h += '<h2>Review</h2>' + (both ? '<div class="qquick"><button type="button" class="chip on" data-f="miss" aria-pressed="true">Missed (' + miss.length + ')</button>' +
+        '<button type="button" class="chip" data-f="all" aria-pressed="false">All (' + rows.length + ')</button></div>' : '') +
+        '<div class="qrev' + (both ? ' onlymiss' : '') + '">' + rows.map(function (r) {
+          var x = r[1], ord = R.ord[r[0]];
+          return '<div class="qitem ' + (r[2] ? 'hit' : 'miss') + '"><p class="qn">Question ' + (r[0] + 1) + (r[3] == null ? ', not answered' : '') + '</p><p class="qstem">' + x[3] + '</p><ul>' + ord.map(function (ci, pos) {
+            return '<li class="' + (ci === 0 ? 'r' : r[3] === pos ? 'w' : '') + '">' + x[4][ci] + (r[3] === pos && ci !== 0 ? ' (your answer)' : '') + '</li>';
+          }).join('') + '</ul><p>' + x[5] + '</p>' + src(x) + '</div>';
+        }).join('') + '</div>';
+      box.innerHTML = h;
+      if (top) window.scrollTo(0, 0);
+    }
+
+    box.addEventListener('click', function (e) {
+      var c = e.target.closest('button[data-c]'), j = e.target.closest('button[data-j]'), nb = e.target.closest('button[data-n]'), f = e.target.closest('button[data-f]'), b = e.target.closest('button[data-q]');
+      if (c) { if (!c.disabled) choose(+c.dataset.c); return; }
+      if (j) { R.i = +j.dataset.j; ask = ''; save(); run(true); return; }
+      if (nb) { want = +nb.dataset.n; savePref(); build(); return; }
+      if (f) {
+        box.querySelector('.qrev').classList.toggle('onlymiss', f.dataset.f === 'miss');
+        box.querySelectorAll('button[data-f]').forEach(function (el) { el.classList.toggle('on', el === f); el.setAttribute('aria-pressed', el === f); });
+        return;
+      }
+      if (!b) return;
+      var q = b.dataset.q;
+      if (q !== 'reset' && ask === 'reset') ask = '';
+      if (q === 'all') { sel = new Set(pagesAll); savePref(); build(); }
+      else if (q === 'none') { sel = new Set(); savePref(); build(); }
+      else if (q === 'start') { var list = pick(cand(pool), want || 1e9); if (list.length) start(shuffle(list), { mode: mode, limit: mode === 'test' && timed ? list.length * perQ : 0 }); }
+      else if (q === 'mock') startMock();
+      else if (q === 'resume') run(true);
+      else if (q === 'drop') { R = null; save(); build(); }
+      else if (q === 'review') results(true);
+      else if (q === 'prev') move(-1);
+      else if (q === 'next') move(1);
+      else if (q === 'flag') toggleFlag();
+      else if (q === 'end') end();
+      else if (q === 'end2') finish(false);
+      else if (q === 'keep') { ask = ''; run(false); }
+      else if (q === 'retry') { var again = rowsOf().filter(function (r) { return !r[2]; }).map(function (r) { return r[1]; }); start(shuffle(again), { mode: R.mode }); }
+      else if (q === 'new') { build(); window.scrollTo(0, 0); }
+      else if (q === 'reset') {
+        if (ask !== 'reset') { ask = 'reset'; build(); return; }
+        all.forEach(function (x) { delete QS[x[0]]; QF.delete(x[0]); });
+        store.set('sg1-qs', QS); store.set('sg1-qf', Array.from(QF));
+        hist = hist.filter(function (x) { return x.g !== gid; }); store.set('sg1-qh', hist);
+        R = null; save(); ask = ''; build();
+      }
+    });
+    box.addEventListener('change', function (e) {
+      var t = e.target, key;
+      if (t.dataset.pg) { if (t.checked) sel.add(t.dataset.pg); else sel.delete(t.dataset.pg); key = '[data-pg="' + t.dataset.pg + '"]'; }
+      else if (t.dataset.grp) { groups[+t.dataset.grp].pages.forEach(function (p) { if (t.checked) sel.add(p); else sel.delete(p); }); key = '[data-grp="' + t.dataset.grp + '"]'; }
+      else if (t.name === 'qpool') { pool = t.value; key = '[name="qpool"]:checked'; }
+      else if (t.name === 'qmode') { mode = t.value; key = '[name="qmode"]:checked'; }
+      else if (t.id === 'qtimed') { timed = t.checked; key = '#qtimed'; }
+      else return;
+      savePref(); build();
+      var el = box.querySelector(key); if (el) el.focus({ preventScroll: true });
+    });
+
+    if (R && !R.done && !qFresh) run(true); else build();
+    qFresh = false;
   }
 
   route();

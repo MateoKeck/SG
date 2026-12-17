@@ -1,0 +1,459 @@
+# Section 2, part two: options, funds and annuities. Original questions written for this guide.
+
+@ 2-3 | What an option is
+Q An investor buys 2 ABC Mar 40 calls at 3. The total premium paid is:
++ $600
+- $6
+- $300
+- $8,000
+! One contract covers 100 shares, so a premium of 3 costs $300 a contract. Two contracts cost $600.
+
+Q The buyer of a put has:
++ The right to sell the stock at the strike price
+- The obligation to sell the stock at the strike price
+- The right to buy the stock at the strike price
+- The obligation to buy the stock at the strike price
+! Buyers have rights and sellers have obligations. A put is the right to sell.
+
+Q The writer of a call has:
++ The obligation to sell the stock at the strike price if the call is exercised
+- The right to sell the stock at the strike price
+- The obligation to buy the stock at the strike price if the call is exercised
+- The right to buy the stock at the strike price
+! The call buyer has the right to buy, so the call writer must sell when assigned.
+
+Q Listed stock options are issued and guaranteed by:
++ The Options Clearing Corporation
+- The company whose stock underlies the option
+- The exchange where the option trades
+- The SEC
+! The OCC stands between every buyer and seller of a listed option, so neither depends on the other to perform.
+
+Q An option expires worthless. The premium the buyer paid:
++ Is kept by the writer
+- Is returned to the buyer
+- Is split between buyer and writer
+- Goes to the Options Clearing Corporation
+! The premium is the writer's to keep whatever happens. When the option expires unused, it is the writer's whole profit and the buyer's whole loss.
+
+@ 2-3 | The four basic positions
+Q An investor buys 1 XYZ Jun 50 put at 3. The maximum gain is:
++ $4,700
+- $300
+- $5,000
+- Unlimited
+! A put gains as the stock falls, and a stock can fall only to zero. Maximum gain = (strike - premium) x 100 = (50 - 3) x 100.
+
+Q An investor buys 1 ABC 40 put at 2. The breakeven price of the stock is:
++ 38
+- 36
+- 40
+- 42
+! For a put, breakeven = strike - premium. The stock must fall to 38 before the $2 premium is earned back.
+
+Q An investor writes 1 DEF 60 call at 4 without owning the stock. The maximum loss is:
++ Unlimited
+- $400
+- $5,600
+- $6,000
+! An uncovered call writer must deliver stock bought at whatever the market price has become, and a stock price has no ceiling.
+
+Q An investor writes 1 XYZ 70 call at 5. The breakeven price of the stock is:
++ 75
+- 65
+- 70
+- 80
+! For a call, breakeven = strike + premium, for the buyer and the writer alike. Above 75 the writer starts to lose.
+
+Q An investor writes 1 ABC 30 put at 2. The maximum gain is:
++ $200
+- $2,800
+- $3,000
+- Unlimited
+! A writer's best result is that the option expires worthless and the premium is kept: 2 x 100 = $200.
+
+Q An investor expects a stock to fall. Which position makes money if it does?
++ A long put
+- A long call
+- A short put
+- A long stock position
+! Long puts and short calls are bearish. Long calls and short puts are bullish.
+
+@ 2-3 | What the premium is made of
+Q ABC stock trades at 45. An ABC 50 put is priced at 7. The put's intrinsic value is:
++ 5
+- 0
+- 2
+- 7
+! A put is in the money when the stock is below the strike. Intrinsic value = 50 - 45 = 5. The other 2 points of the premium are time value.
+
+Q XYZ stock trades at 38. Which of these options is in the money?
++ XYZ 40 put
+- XYZ 40 call
+- XYZ 35 put
+- XYZ 45 call
+! A put is in the money when the market price is below the strike: selling at 40 beats selling at 38. A call is in the money when the market price is above the strike.
+
+Q A stock trades at 30 and its 35 call trades at 1. The premium consists of:
++ Time value only
+- Intrinsic value only
+- $5 of intrinsic value and a discount
+- Half intrinsic value and half time value
+! The call is out of the money, so it has no intrinsic value. Everything paid for it is time value.
+
+Q As an option gets closer to expiration, its time value:
++ Shrinks
+- Grows
+- Stays the same
+- Turns into intrinsic value
+! Time value is the price of the chance that the option becomes worth more. Less time left means less chance, and at expiration none is left.
+
+@ 2-3 | The life of an option
+Q Listed stock options expire on:
++ The third Friday of the expiration month
+- The first business day of the expiration month
+- The last business day of the expiration month
+- The third Wednesday of the expiration month
+! Standard stock options stop trading at 4:00 pm Eastern on the third Friday and expire at 11:59 pm that night.
+
+Q An American-style option may be exercised:
++ On any business day up to expiration
+- Only on the expiration date
+- Only in the last week before expiration
+- Only when it is in the money by a set amount
+! American style means any time. European style means only at expiration. Most stock options are American and most index options are European.
+
+Q A customer exercises a call on Tuesday. The resulting purchase of stock settles on:
++ Wednesday
+- Tuesday
+- Thursday
+- Friday
+! Stock bought or sold through an exercise settles in one business day, the same as an ordinary stock trade.
+
+Q Before a customer's first options trade, the firm must give the customer:
++ The options disclosure document
+- A prospectus for the underlying stock
+- An official statement
+- The firm's balance sheet
+! The options disclosure document (ODD) explains how options work and what the risks are. A principal must also approve the account.
+
+@ 2-3 | Covered, uncovered and hedged
+Q An investor who owns 100 shares of a stock writes a call against them. The main purpose is to:
++ Earn extra income from the premium
+- Protect fully against a fall in the stock
+- Profit from a sharp rise in the stock
+- Postpone taxes on the stock
+! A covered call brings in premium income. In exchange the investor gives up any gain above the strike price, and the protection on the downside is only the premium.
+
+Q An investor buys 100 shares at 40 and writes 1 call with a 45 strike at 2. The maximum gain is:
++ $700
+- $200
+- $500
+- Unlimited
+! The stock can be called away at 45, a $5 gain, and the $2 premium is kept. (5 + 2) x 100 = $700.
+
+Q An investor is short 100 shares of XYZ. To protect against a rise in the price, the investor should:
++ Buy a call
+- Buy a put
+- Write a call
+- Write a put
+! A short seller loses when the stock rises. A long call fixes the price at which the shares can be bought back.
+
+@ 2-4 | The fund family tree
+Q Under the Investment Company Act of 1940, a mutual fund is:
++ An open-end management company
+- A closed-end management company
+- A unit investment trust
+- A face-amount certificate company
+! Management companies are either open-end or closed-end. Mutual fund is the everyday name for the open-end kind.
+
+Q A unit investment trust:
++ Holds a fixed portfolio and has no investment adviser
+- Is actively managed by an investment adviser
+- Trades on an exchange at a premium or discount
+- Issues bonds and preferred stock
+! A UIT buys a portfolio once and holds it. Nobody manages it, so there is no management fee, and units are redeemed through the trust.
+
+Q Which of these may a closed-end fund issue that an open-end fund may not?
++ Preferred stock and bonds
+- Common stock
+- Shares at net asset value
+- Redeemable shares
+! An open-end fund issues only common shares. A closed-end fund may raise money with common stock, preferred stock and bonds.
+
+Q Which statement about an open-end investment company is true?
++ It issues new shares whenever investors buy and redeems them on request
+- It issues a fixed number of shares in a single offering
+- Its shares trade between investors on an exchange
+- Its share price is set by supply and demand
+! Open-end means the number of shares is open: the fund creates shares for buyers and redeems them from sellers, always at a price based on NAV.
+
+Q For a management company to call itself diversified, what share of its assets must meet the 5% and 10% limits?
++ 75%
+- 50%
+- 65%
+- 90%
+! The 75-5-10 test: within 75% of assets, no more than 5% may be in one issuer and the fund may own no more than 10% of an issuer's voting stock.
+
+@ 2-4 | How a mutual fund is organized
+Q Who holds a mutual fund's cash and securities for safekeeping?
++ The custodian
+- The investment adviser
+- The transfer agent
+- The underwriter
+! The adviser picks the investments, the custodian (usually a bank) holds them, the transfer agent keeps the shareholder records, and the underwriter sells the shares.
+
+Q A mutual fund's investment adviser is paid:
++ A management fee based on the fund's assets
+- A commission on each share sold
+- The front-end sales charge
+- The 12b-1 fee
+! The adviser earns a yearly percentage of the assets it manages. Sales charges and 12b-1 fees pay for distribution.
+
+@ 2-4 | Share classes and fees
+Q Which share class usually has a deferred sales charge that shrinks each year and later converts to Class A?
++ Class B
+- Class A
+- Class C
+- No-load shares
+! Class B shares have a back-end load (a contingent deferred sales charge) that falls to zero over several years, after which they convert to Class A.
+
+Q An investor plans to hold a fund for only two or three years. Which share class usually fits best?
++ Class C
+- Class A
+- Class B
+- It makes no difference
+! Class C has little or no sales charge going in or out after the first year, but a high yearly 12b-1 fee. That is cheap for a short stay and expensive for a long one.
+
+Q The maximum sales charge on mutual fund shares is:
++ 8.5% of the public offering price
+- 8.5% of the net asset value
+- 5% of the public offering price
+- 0.25% of the net asset value
+! FINRA caps the sales charge at 8.5% of the POP, which is the amount the investor actually pays.
+
+Q A fund may be described as no-load only if its 12b-1 fee is no more than:
++ 0.25%
+- 0.50%
+- 0.75%
+- 1.00%
+! A fund with no sales charge and a 12b-1 fee of 0.25% or less may still be called no-load.
+
+Q A fund's NAV is $19.00 and its sales charge is 5% of the public offering price. The public offering price is:
++ $20.00
+- $18.05
+- $19.05
+- $19.95
+! The NAV is the other 95% of the POP. POP = NAV / (100% - sales charge %) = $19.00 / 0.95 = $20.00. Check: 5% of $20 is $1, and $20 - $1 = $19.
+
+@ 2-4 | Ways to reduce a Class A sales charge
+Q Which of these may not combine purchases to reach a breakpoint?
++ An investment club
+- A husband and wife
+- A parent and a minor child
+- A trust
+! Breakpoints are open to individuals, family members investing together, trusts and businesses. Investment clubs are shut out.
+
+Q A letter of intent may be backdated to include purchases made in the previous:
++ 90 days
+- 30 days
+- 60 days
+- 120 days
+! The letter covers 13 months in all. It can reach back up to 90 days, which leaves that much less time going forward.
+
+Q An investor signs a letter of intent for $50,000 but has invested only $30,000 when it expires. The investor:
++ Pays the higher sales charge that applies to $30,000
+- Loses the shares already bought
+- Must invest the remaining $20,000 at once
+- Pays a 10% penalty to the fund
+! A letter of intent does not bind the investor. If the amount is not reached, the fund collects the difference in sales charge, usually by selling shares it held in escrow.
+
+Q An investor's fund shares have grown in value to just past a breakpoint. The feature that lets her next purchase earn the lower sales charge is:
++ Rights of accumulation
+- A letter of intent
+- The exchange privilege
+- Dollar cost averaging
+! Rights of accumulation count what the investor already holds toward the breakpoint. There is no time limit and nothing to sign.
+
+Q An investor moves money from a growth fund to a bond fund in the same fund family. The exchange:
++ Carries no new sales charge but is a taxable sale
+- Carries a new sales charge and is a taxable sale
+- Carries no new sales charge and is not taxable
+- Is not allowed until one year has passed
+! The exchange privilege waives a second sales charge inside a fund family. For tax purposes the investor still sold one fund and bought another.
+
+@ 2-4 | How a mutual fund is priced
+Q A fund has $63 million of assets, $3 million of liabilities and 5 million shares outstanding. Its NAV per share is:
++ $12.00
+- $0.60
+- $12.60
+- $13.20
+! NAV per share = (assets - liabilities) / shares = ($63 million - $3 million) / 5 million = $12.00.
+
+Q An order to redeem mutual fund shares reaches the fund at 4:30 pm Eastern on Tuesday. The shares are priced at:
++ The NAV calculated at Wednesday's close
+- The NAV calculated at Tuesday's close
+- Tuesday's opening NAV
+- The average of Tuesday's and Wednesday's NAV
+! Forward pricing: every order gets the next NAV calculated after it arrives. Tuesday's was set at the 4:00 pm close, so this order waits for Wednesday's.
+
+Q After an investor redeems mutual fund shares, the fund must pay within:
++ 7 calendar days
+- 1 business day
+- 3 business days
+- 30 calendar days
+! The Investment Company Act of 1940 gives a fund seven calendar days to pay for redeemed shares.
+
+Q Which of these would cause a mutual fund's NAV per share to fall?
++ The fund pays a dividend to its shareholders
+- Investors buy new shares of the fund
+- Investors redeem shares of the fund
+- The fund collects interest on its bonds
+! Paying a dividend moves money out of the fund, so each share is worth that much less. Purchases and redemptions happen at NAV and leave the value per share unchanged.
+
+@ 2-4 | Fund distributions
+Q The ex-dividend date for a mutual fund is normally:
++ The business day after the record date
+- The business day before the record date
+- The same day as the record date
+- Two business days before the payment date
+! Fund shares are bought from the fund and the trade settles the same day, so a buyer on the record date is still an owner of record. The first day without the dividend is the next business day.
+
+Q An investor has every dividend from a mutual fund reinvested in more shares. Those dividends are:
++ Taxable in the year they are paid
+- Not taxable until the shares are sold
+- Never taxable
+- Taxable only if the fund's price has risen
+! Reinvesting does not postpone tax. The dividend is taxed when paid, and it is added to the cost basis of the shares.
+
+Q A fund sells a stock it held for four years and distributes the gain. An investor who bought the fund three months ago receives the distribution. To the investor it is:
++ A long-term capital gain
+- A short-term capital gain
+- Ordinary income
+- A return of capital
+! A capital gains distribution takes its holding period from the fund, not from the investor. The fund held the stock for more than a year.
+
+@ 2-4 | Fund documents
+Q A mutual fund's statement of additional information (SAI):
++ Is free to any investor who asks for it
+- Must be delivered with every sale
+- Replaces the prospectus after the first year
+- Is given only to institutional investors
+! The SAI holds more detail than the prospectus. It does not have to be handed out, but it must be available on request.
+
+Q A customer buying mutual fund shares must receive the prospectus:
++ No later than the time of the sale
+- Within 7 calendar days after the sale
+- With the first account statement
+- Only if the customer asks for it
+! Mutual fund shares are always a new issue, so every sale needs a prospectus at or before the time the customer is asked to buy.
+
+@ 2-4 | How a fund is taxed: the conduit rule
+Q To be taxed as a conduit, so that only its shareholders pay tax on the income it passes through, a fund must distribute at least what share of its net investment income?
++ 90%
+- 75%
+- 80%
+- 100%
+! A fund that pays out at least 90% of its net investment income is taxed only on the part it keeps.
+
+@ 2-4 | Annuities
+Q The main risk for the owner of a fixed annuity is:
++ Inflation
+- A fall in the stock market
+- A change in the insurer's separate account
+- Fluctuating payments
+! A fixed annuity pays a guaranteed amount, and the insurer carries the investment risk. A payment that never changes buys less each year.
+
+Q To sell variable annuities, a representative needs:
++ A securities registration and a state insurance license
+- A securities registration only
+- A state insurance license only
+- Neither, because annuities are sold by the insurer
+! A variable annuity is both a security and an insurance product, so both licenses are needed. A fixed annuity needs only the insurance license.
+
+Q When a variable annuity is annuitized, the number of annuity units:
++ Is fixed, while the value of each unit changes
+- Changes, while the value of each unit is fixed
+- Grows each month as payments are made
+- Is set again every year by the insurer
+! Accumulation units are swapped for a fixed number of annuity units. The payment moves up and down with the value of a unit.
+
+Q A variable annuity has an assumed interest rate (AIR) of 4%. This month the separate account earned the equivalent of 6% a year. Next month's payment will be:
++ Higher than this month's
+- Lower than this month's
+- The same as this month's
+- Equal to the first payment ever made
+! Compare the separate account's return with the AIR. Above the AIR, the next payment rises. Equal to it, the payment stays the same. Below it, the payment falls.
+
+Q Which annuity payout option gives the largest periodic payment?
++ Life only
+- Life with a 10-year period certain
+- Life with a 20-year period certain
+- Joint and last survivor
+! Life only (straight life) stops at the annuitant's death with nothing for a beneficiary. The insurer takes the least risk, so it pays the most.
+
+Q An annuitant chooses a life annuity with a 10-year period certain and dies after 4 years of payments. The beneficiary:
++ Receives payments for the remaining 6 years
+- Receives payments for 10 more years
+- Receives nothing
+- Receives payments for life
+! Period certain guarantees a minimum number of years. If the annuitant dies sooner, the beneficiary gets the rest of that period.
+
+Q A 50-year-old takes a partial withdrawal from a non-qualified variable annuity that has grown in value. The withdrawal is treated as:
++ Earnings first, taxed as ordinary income with a 10% penalty
+- A return of the amount invested first, free of tax
+- A long-term capital gain
+- Part earnings and part cost, in proportion
+! Withdrawals from a non-qualified annuity come out last in, first out: earnings before cost. Earnings are ordinary income, and before age 59 1/2 there is a 10% penalty as well.
+
+Q For which customer is a deferred variable annuity least suitable?
++ One who will need the money in two years for a down payment on a house
+- One who has already put the maximum into a 401(k) and an IRA
+- A 45-year-old saving for retirement at 65
+- One who wants tax-deferred growth and can leave the money alone
+! Annuities are long-term retirement products. Surrender charges and tax penalties make them a poor place for money that is needed soon.
+
+Q An indexed annuity credits interest based on:
++ The performance of a market index, with a cap and a guaranteed minimum
+- A rate fixed for the life of the contract
+- The performance of separate account subaccounts the owner picks
+- The insurer's dividend to its stockholders
+! An indexed annuity sits between fixed and variable: it shares in part of an index's gain up to a cap and has a floor under it.
+
+@ 2-4 | Types of funds by objective
+Q Which fund best suits an investor who wants safety of principal and ready access to cash?
++ A money market fund
+- A growth fund
+- A high-yield bond fund
+- A sector fund
+! A money market fund holds short-term debt and aims to keep a steady $1 a share. It has the lowest risk and the lowest return.
+
+Q A fund that automatically moves from stocks toward bonds as a chosen year gets closer is a:
++ Target-date fund
+- Balanced fund
+- Sector fund
+- Index fund
+! A target-date fund grows more conservative as its year approaches, which suits someone retiring around that year. A balanced fund keeps a steady mix.
+
+Q An investor wants returns that match the S&P 500 at the lowest possible cost. The best choice is:
++ An index fund
+- An aggressive growth fund
+- A sector fund
+- A balanced fund
+! An index fund holds the stocks in the index instead of paying managers to pick, so its expenses are low and its return tracks the index.
+
+@ 2-4 | ETFs and ETNs
+Q Unlike a mutual fund, an exchange-traded fund:
++ Trades through the day at market prices and can be sold short
+- Is priced once a day at net asset value
+- Is bought from and redeemed by the fund itself
+- Can be bought only with a front-end sales charge
+! ETF shares trade on an exchange like stock: prices change all day, and the shares can be bought on margin or sold short. The investor pays a commission, not a sales charge.
+
+@ 2-4 | Municipal fund securities
+Q A 529 prepaid tuition plan differs from a 529 savings plan because the prepaid plan:
++ Locks in tuition at today's prices and carries no market risk
+- Invests in mutual funds chosen by the owner
+- Lets the student take control at age 18
+- Has income limits for the people who contribute
+! A prepaid plan buys future tuition now. A savings plan invests the money, so its value rises and falls with the market.

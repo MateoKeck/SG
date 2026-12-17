@@ -3,7 +3,18 @@
     "id": "t1",
     "name": "T1",
     "title": "T1 study guide",
-    "about": "75 questions, 70 to pass"
+    "about": "75 questions, 70 to pass",
+    "exam": {
+      "n": 75,
+      "minutes": 105,
+      "pass": 70,
+      "mix": [
+        12,
+        33,
+        23,
+        7
+      ]
+    }
   },
   {
     "id": "t2",
