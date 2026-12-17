@@ -566,6 +566,12 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Balanced fund
 - Sector fund
 - Target-date fund
+- Growth fund
+- Income fund
+- Growth and income fund
+- International fund
+- Global fund
+- Municipal bond fund
 
 ## Fund taxes and documents
 - Conduit theory

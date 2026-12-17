@@ -197,7 +197,7 @@ Every key term in plain English, with its other names and the page that covers i
 | ETF | Exchange-traded fund | A fund, usually tracking an index, that trades all day | [2.4 Funds and annuities](#t1-2-4) |
 | ETN | Exchange-traded note | A bank's unsecured note that tracks an index | [2.4 Funds and annuities](#t1-2-4) |
 | European style |  | An option that can be exercised only at expiration. Most index options | [2.3 Options](#t1-2-3) |
-| Ex-dividend date | Ex-date | The first day a stock trades without its dividend | [3.1 Trading and settlement](#t1-3-1) |
+| Ex-dividend date | Ex-date | The first day a buyer does not get the dividend. For a stock it is the record date. For a mutual fund it is the business day after the record date | [3.1 Trading and settlement](#t1-3-1) |
 | Exchange offer |  | A voluntary offer to swap existing securities for different ones | [3.1 Trading and settlement](#t1-3-1) |
 | Exchange privilege |  | Moving between funds in one family with no new sales charge. Still a taxable sale | [2.4 Funds and annuities](#t1-2-4) |
 | Exclusion ratio |  | The share of each annuity payment that is return of basis and so is not taxed | [2.4 Funds and annuities](#t1-2-4) |
@@ -255,10 +255,13 @@ Every key term in plain English, with its other names and the page that covers i
 | General obligation bond | GO bond | A municipal bond backed by taxes | [2.2 Debt](#t1-2-2) |
 | General partner | GP, sponsor, syndicator | The partner who runs a limited partnership, with unlimited personal liability | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | Gift limit |  | No more than $300 per person per year to anyone connected with the business of that person's employer | [4 Regulatory framework](#t1-part-4) |
+| Global fund |  | A mutual fund holding securities from the US and abroad | [2.4 Funds and annuities](#t1-2-4) |
 | GNMA | Ginnie Mae | A government agency whose mortgage-backed securities carry the full faith and credit of the US government | [2.2 Debt](#t1-2-2) |
 | GNP | gross national product | Everything produced by US residents, wherever located | [1.3 Economic factors](#t1-1-3) |
 | Good delivery |  | Certificates in a form the transfer agent will accept: right amount, properly signed | [3.1 Trading and settlement](#t1-3-1) |
 | Greenshoe | Overallotment option | The underwriters' right to sell 15% more shares | [1.4 Offerings](#t1-1-4) |
+| Growth and income fund |  | A mutual fund holding established companies that pay dividends and still grow. Stocks only | [2.4 Funds and annuities](#t1-2-4) |
+| Growth fund |  | A mutual fund holding stocks of fast-growing companies, for capital appreciation over many years | [2.4 Funds and annuities](#t1-2-4) |
 | Growth industry |  | An industry growing faster than the economy, which keeps its earnings instead of paying dividends | [1.3 Economic factors](#t1-1-3) |
 | GSE | Government-sponsored enterprise | A company the government helped set up and oversees but does not own, such as FNMA and FHLMC | [2.2 Debt](#t1-2-2) |
 | GTC order | Good-til-cancelled order, open order | An order that stays open until it is filled or cancelled | [3.1 Trading and settlement](#t1-3-1) |
@@ -273,6 +276,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Immediate annuity |  | An annuity bought with one lump sum that starts paying right away | [2.4 Funds and annuities](#t1-2-4) |
 | In the money |  | A call when the stock is above the strike, or a put when the stock is below it | [2.3 Options](#t1-2-3) |
 | Income bond | Adjustment bond | A bond that pays interest only if the company earns enough | [2.2 Debt](#t1-2-2) |
+| Income fund |  | A mutual fund holding bonds and high-dividend stocks, for regular cash now | [2.4 Funds and annuities](#t1-2-4) |
 | Income statement |  | Statement of revenue, expenses and profit over a period | [1.3 Economic factors](#t1-1-3) |
 | Indenture |  | The bond contract between issuer and bondholders | [2.2 Debt](#t1-2-2) |
 | Index fund |  | A fund that holds the stocks in an index to match the market at low cost | [2.4 Funds and annuities](#t1-2-4) |
@@ -288,6 +292,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Institutional investor |  | A bank, fund or insurer, or anyone with $50 million in assets | [1.1 Regulators and participants](#t1-1-1) |
 | Integration, money laundering |  | Stage three: the money returns to the economy looking clean | [3.3 Compliance](#t1-3-3) |
 | Interest rate risk |  | The risk that rising rates push down the price of bonds and preferred stock | [2.6 Investment risks](#t1-2-6) |
+| International fund |  | A mutual fund holding only securities from outside the US | [2.4 Funds and annuities](#t1-2-4) |
 | Intrinsic value |  | The amount an option is in the money | [2.3 Options](#t1-2-3) |
 | Introducing broker | Correspondent firm, introducing firm | A firm that owns the customer relationship and takes orders but does not hold customer assets | [1.1 Regulators and participants](#t1-1-1) |
 | Inverse ETF |  | A fund that rises when its index falls | [2.4 Funds and annuities](#t1-2-4) |
@@ -372,6 +377,7 @@ Every key term in plain English, with its other names and the page that covers i
 | MSRB |  | The rule writer for municipal securities | [1.1 Regulators and participants](#t1-1-1) |
 | Municipal advisor |  | Advises a city or state on issuing its bonds, as a fiduciary to the municipality | [1.1 Regulators and participants](#t1-1-1) |
 | Municipal bond | Muni | A state or local bond whose interest is free of federal tax | [2.2 Debt](#t1-2-2) |
+| Municipal bond fund |  | A mutual fund holding municipal bonds, for income free of federal tax | [2.4 Funds and annuities](#t1-2-4) |
 | Municipal fund security |  | A state-run investment program, such as a 529 plan, ABLE account or LGIP, sold under MSRB rules | [2.4 Funds and annuities](#t1-2-4) |
 | Municipal note | Muni note | Short-term municipal borrowing repaid when expected money arrives, usually within 12 months | [2.2 Debt](#t1-2-2) |
 | Mutual fund | Open-end fund | A fund that issues and redeems its own shares at NAV | [2.4 Funds and annuities](#t1-2-4) |
