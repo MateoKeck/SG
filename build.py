@@ -160,6 +160,7 @@ HOW = """<section class="card how"><h2 id="h-how-this-site-works">How this site 
 <li><strong>Yellow boxes hold the tricks and traps.</strong> Read them before a page and again after it.</li>
 <li><strong>Every topic page opens with its key words.</strong> Related words sit together, with their other names beside them.</li>
 <li><strong>The Key words sheet holds every definition and formula for the guide.</strong> It is the first item under Review.</li>
+<li><strong>Topic pages open one section at a time.</strong> Pick a section from the list or from the side menu, and use Next section to move on. The Whole page button shows everything at once.</li>
 <li><strong>Search covers every guide.</strong> Press / to jump to it.</li>
 <li><strong>Flashcards drill the glossary.</strong> They are under Review in the side menu.</li>
 </ul></section>"""
@@ -283,7 +284,7 @@ def render_page(meta, body, page_groups):
             hid += "-2"
         ids.add(hid)
         if text == "Check yourself":
-            recall_block = (f'<details class="recall"><summary>Check yourself (optional)</summary>'
+            recall_block = (f'<details class="recall" id="h-check-yourself"><summary>Check yourself</summary>'
                             f'{hide_answers(rest)}</details>')
             continue
         cls = ""
@@ -300,16 +301,18 @@ def render_page(meta, body, page_groups):
                 f'<section><h2 id="{hid}">{title}</h2>{rest}</section>'
         if text == "Tricks and traps":
             tricks_block = block
-            toc.insert(0, [hid, text])
+            toc.insert(0, [hid, text, "r"])
         else:
             blocks.append(block)
-            toc.append([hid, text])
+            toc.append([hid, text, "r"] if cls else [hid, text])
+    if recall_block:
+        toc.append(["h-check-yourself", "Check yourself", "r"])
 
     terms_block = ""
     if page_groups:
         terms_block = ('<section class="card terms"><h2 id="h-key-words">Key words</h2>'
                        + "".join(render_group(g, False) for g in page_groups) + "</section><!--terms-->")
-        toc.insert(1 if tricks_block else 0, ["h-key-words", "Key words"])
+        toc.insert(1 if tricks_block else 0, ["h-key-words", "Key words", "r"])
 
     how = ""
     if meta["kind"] == "start":
