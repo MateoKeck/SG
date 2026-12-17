@@ -106,7 +106,7 @@ How to work through a page:
 
 Take [Practice exam](#t3-exam) at the start of week 6, and read [Cheat sheets](#t3-cheats) every day that week.
 
-This guide teaches each topic and tests it. Extra question volume still helps most on options and municipal bonds, so if your Kaplan course includes its online question bank, use it for those two topics.
+This guide teaches each topic and tests it. Extra question volume still helps most on options and municipal bonds, so if your prep course includes an online question bank, use it for those two topics.
 
 ## On exam day
 

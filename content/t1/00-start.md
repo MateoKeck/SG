@@ -83,34 +83,6 @@ The guide has 15 topic pages grouped under FINRA's four exam sections, plus two 
 
 The full mock exam is in [Practice exam](#t1-exam): 75 questions weighted like the real test, with an answer and a reason under each.
 
-## Kaplan units mapped to this guide
-
-Each of Kaplan's 19 units has a home in this guide. After you finish a Kaplan unit, read the pages in its row and answer their Check yourself questions.
-
-| Kaplan unit | pages in this guide | What to look for |
-| --- | --- | --- |
-| 1. Equity Securities | [2.1 Equity](#t1-2-1) | Common stock and shareholder rights |
-| 2. Other Types of Equities and Corporate Actions | [2.1 Equity](#t1-2-1) and [3.1 Trading and settlement](#t1-3-1) | Preferred stock, rights, warrants and ADRs in 2.1. Splits, dividends and tender offers in 3.1. |
-| 3. Debt Securities | [2.2 Debt](#t1-2-2) | The whole page |
-| 4. Investment Companies | [2.4 Funds and annuities](#t1-2-4) | The page follows the unit in order: types of investment company, who runs a fund, share classes, reducing the sales charge, NAV and forward pricing, distributions, fund documents and tax, annuities |
-| 5. Options | [2.3 Options](#t1-2-3) | The whole page |
-| 6. Other Investment Types | [2.5 DPPs, REITs, alternatives](#t1-2-5) and [2.4 Funds and annuities](#t1-2-4) | Partnerships, REITs and hedge funds in 2.5. ETFs, ETNs and municipal fund securities such as 529 plans at the end of 2.4. |
-| 7. Issuing Securities | [1.4 Offerings](#t1-1-4) | The whole page |
-| 8. Trading Securities | [1.2 Market structure](#t1-1-2) and [3.1 Trading and settlement](#t1-3-1) | Markets and their participants in 1.2. Orders and settlement in 3.1. |
-| 9. Basic Accounts | [3.2 Customer accounts](#t1-3-2) | Account types and registrations |
-| 10. Retirement Accounts | [3.2 Customer accounts](#t1-3-2) | Retirement and education accounts |
-| 11. Account Features | [3.2 Customer accounts](#t1-3-2) | Margin, discretionary authority and powers of attorney |
-| 12. Economics and Analysis | [1.3 Economic factors](#t1-1-3) | The business cycle, the Federal Reserve and financial statements |
-| 13. Investment Returns and Investment Taxation | [3.1 Trading and settlement](#t1-3-1) and [2.2 Debt](#t1-2-2) | Returns, yield and cost basis in 3.1. Bond yields and how bond interest is taxed in 2.2. |
-| 14. Making Recommendations | [3.3 Compliance](#t1-3-3) and [2.6 Investment risks](#t1-2-6) | Suitability and Regulation Best Interest in 3.3. The risk types in 2.6. |
-| 15. Registration and Continuing Education | [4 Regulatory framework](#t1-part-4) | Registration, Forms U4 and U5, continuing education |
-| 16. Government Regulators and Regulations | [1.1 Regulators and participants](#t1-1-1) | The SEC, the Federal Reserve, SIPC and the securities Acts |
-| 17. Self-Regulating Organizations | [1.1 Regulators and participants](#t1-1-1) and [4 Regulatory framework](#t1-part-4) | Who the self-regulatory organizations are in 1.1. Their rules for firms and reps in 4. |
-| 18. Communications | [3.3 Compliance](#t1-3-3) | Communications with the public and telemarketing |
-| 19. Business Ethics | [3.4 Prohibited activities](#t1-3-4), [3.3 Compliance](#t1-3-3) and [4 Regulatory framework](#t1-part-4) | Insider trading and manipulation in 3.4. Money laundering and privacy in 3.3. Gifts and outside activities in 4. |
-
-The mapping goes by unit title. Kaplan groups topics by product, while this guide follows FINRA's four exam sections, so one Kaplan unit can point to two pages.
-
 ## Rules that changed recently
 
 Seven rules have changed since 2023, and older study materials may still show the old versions. Learn the current rule and recognize the old one as a wrong answer.
