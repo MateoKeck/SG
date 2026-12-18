@@ -89,37 +89,50 @@ Six ideas sit behind almost every question. Learn these first and the details ha
 
 | Tab | Covers | Questions on the test |
 | --- | --- | --- |
-| [Test strategy](#t5-strategy) | How the adaptive test works, pacing, guessing, review and edit, the error log | All 64 |
-| [1 Quantitative Reasoning](#t5-part-1) | What the section asks and the four ways to attack a problem | 21 |
+| [Study plan](#t5-plan) | Twelve weeks, week by week, with eight-week and four-week versions | |
+| [Test strategy](#t5-strategy) | How the adaptive test works, pacing, guessing, review and edit | All 64 |
+| [How to review](#t5-review) | The error log, the redo schedule, fixing slips and timing | |
+| [1 Quantitative Reasoning](#t5-part-1) | What the section asks and the order to study it | 21 |
 | [1.1 Arithmetic](#t5-1-1) | Fractions, percents, ratios, exponents and roots | |
 | [1.2 Algebra](#t5-1-2) | Equations, quadratics, inequalities, absolute value, functions and sequences | |
 | [1.3 Number properties](#t5-1-3) | Odd and even, primes, factors, multiples, divisibility and remainders | |
 | [1.4 Word problems](#t5-1-4) | Rates, work, mixtures, interest, profit and overlapping groups | |
 | [1.5 Statistics, counting and probability](#t5-1-5) | Mean, median, spread, arrangements, selections and chance | |
+| [1.6 Mental math](#t5-1-6) | Number facts to memorize, fast arithmetic, estimating | |
+| [1.7 Problem-solving methods](#t5-1-7) | Testing the answers, picking numbers, test cases, patterns | |
+| [1.8 Harder arithmetic and algebra](#t5-1-8) | Digits, percent twists, changing ratios, disguised quadratics, sign traps | |
+| [1.9 Harder number properties](#t5-1-9) | Prime factorization, GCF and LCM, trailing zeros, remainder arithmetic | |
+| [1.10 Harder word problems](#t5-1-10) | Relative speed, currents, several workers, replacement mixtures, three groups | |
+| [1.11 Harder statistics and counting](#t5-1-11) | Changing means, largest possible values, restricted arrangements, combined probability | |
+| [1.12 Hard problems, worked](#t5-1-12) | Eighteen hard questions solved step by step | |
 | [2 Verbal Reasoning](#t5-part-2) | What the section asks and how to split the time | 23 |
 | [2.1 Critical reasoning](#t5-2-1) | Taking an argument apart, the question types, the classic flaws | |
 | [2.2 Reading comprehension](#t5-2-2) | Reading for structure, the six question types, wrong-answer patterns | |
+| [2.3 Logic toolkit](#t5-2-3) | If-then statements, quantity words, cause and effect, percents, samples, plans | |
+| [2.4 Critical reasoning, worked](#t5-2-4) | Ten arguments with every answer choice explained | |
+| [2.5 Reading, worked](#t5-2-5) | Two full passages with maps and every answer choice explained | |
 | [3 Data Insights](#t5-part-3) | The five question types and how to split the time | 20 |
 | [3.1 Data sufficiency](#t5-3-1) | The five fixed choices, the decision tree, testing numbers | |
 | [3.2 Tables and graphs](#t5-3-2) | Sorting tables, reading charts, percent against amount | |
 | [3.3 Two-part analysis](#t5-3-3) | One problem, two linked answers | |
 | [3.4 Multi-source reasoning](#t5-3-4) | Several tabs of information, several questions | |
+| [3.5 Data sufficiency by topic](#t5-3-5) | What a statement is worth in each subject | |
+| [3.6 Data sufficiency, harder](#t5-3-6) | Twelve hard questions and the eight traps behind them | |
+| [3.7 Worked sets](#t5-3-7) | Each question type in the real answer format | |
 | [Key words](#t5-keywords) | Every term and formula on one sheet | |
 | [Cheat sheets](#t5-cheats) | Formulas, number facts, the question-type tables | |
-| [Question bank](#t5-quiz) | Original practice questions with a quiz builder | |
+| [Question bank](#t5-quiz) | Original practice questions at three levels, with a quiz builder and a full mock exam | |
 
 ## Study plan
 
-Most people study for two to three months, about 100 to 150 hours. This plan assumes ten weeks at 10 to 12 hours a week.
+Most people study for two to three months, about 100 to 150 hours. The [Study plan](#t5-plan) page lays out twelve weeks in detail, with shorter versions. In outline:
 
-| Weeks | Focus | What to use |
+| Phase | Weeks | What you do |
 | --- | --- | --- |
-| 1 | Take a full official practice exam cold, timed, to get a starting score and find the weakest section | GMAC's free starter kit, practice exam 1 |
-| 2 to 3 | The weakest section: read its pages here, then do untimed questions | This guide, then official questions |
-| 4 to 6 | The other two sections, the same way. Start the error log. | This guide, the question bank, official questions |
-| 7 to 8 | Timed sets of 10 to 20 mixed questions, three or four times a week. Re-do every question in the error log. | Official questions, [Test strategy](#t5-strategy) |
-| 9 | Second official practice exam. Spend twice as long reviewing it as taking it. | Practice exam 2 |
-| 10 | Light review of formulas and the error log. One more practice exam at least four days before test day. | [Cheat sheets](#t5-cheats), [Key words](#t5-keywords) |
+| Diagnose | 1 | Take a full official practice exam cold to get a starting score and find the weakest section |
+| Learn | 2 to 6 | Read the core pages of all three sections and do untimed questions at the easier and medium levels |
+| Sharpen | 7 to 10 | Work through the harder pages, start timed sections, and keep an error log |
+| Rehearse | 11 to 12 | Full-length sittings, review of the error log, rest before test day |
 
 ## What to use this guide for, and what not
 

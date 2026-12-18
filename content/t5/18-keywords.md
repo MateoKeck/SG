@@ -215,3 +215,114 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Two-part analysis
 - Multi-source reasoning
 - Tab map
+
+## Mental math and methods @t5-1-6
+> No calculator in the Quantitative section. Know the number facts cold, and choose a method before you calculate.
+- Mental math
+- Backsolving
+- Picking numbers
+- Test cases
+- Counterexample
+= x% of y: the same as y% of x
+= Square a number ending in 5: tens digit × (tens digit + 1), then write 25
+= Compare two fractions: cross-multiply, and the larger product marks the larger fraction
+= Times 5, 25, 125: divide by 2, 4, 8 and multiply by 10, 100, 1,000
+~ Fractions and percents
+
+## Digits, proportion and harder algebra @t5-1-8
+> Write a two-digit number as 10a + b. Factor out the smaller power. Check every answer after squaring both sides.
+- Place value
+- Terminating decimal
+- Repeating decimal
+- Direct proportion
+- Inverse proportion
+- Conjugate
+- Discriminant
+- Composite function
+- Recursive sequence
+= Two-digit number: 10a + b, and its reverse differs from it by 9(a - b)
+= Undo a fall of p percent: a rise of p ÷ (100 - p)
+= Sum and product of the solutions of x^2 + bx + c = 0: -b and c
+= Discriminant: b^2 - 4ac
+= Square of a sum: (a + b)^2 = a^2 + 2ab + b^2
+= Range as an absolute value: |x - midpoint| < half the width
+= Sum of 1 to n: n(n + 1) ÷ 2
+= Slope of a line: change in y ÷ change in x
+~ Quadratics; Inequalities and absolute value; Functions and sequences
+
+## Harder number properties @t5-1-9
+> Everything comes from the prime factorization. Remainders can be added and multiplied.
+- Perfect square
+- Trailing zeros
+- Coprime
+- Evenly spaced set
+= Odd factors: ignore the 2s, then add 1 to each remaining power and multiply
+= Trailing zeros of n!: n ÷ 5 + n ÷ 25 + n ÷ 125, dropping remainders
+= Decimal part of a quotient: remainder ÷ divisor
+= Product of k consecutive integers: always divisible by k!
+= Evenly spaced set: mean = median = (first + last) ÷ 2
+~ Factors, multiples and remainders; Kinds of number
+
+## Harder word problems @t5-1-10
+> Work with the speed of the gap. Track the ingredient that does not change. Fill in a table when groups overlap.
+- Relative speed
+- Balance method
+- Break-even point
+- Two-way table
+- Marked price
+= Toward each other: time = distance apart ÷ sum of the speeds
+= Catching up: time = head start ÷ difference of the speeds
+= Same distance at speeds a and b: average speed = 2ab ÷ (a + b)
+= Boat speed and current: half the sum and half the difference of the downstream and upstream speeds
+= Replacement: strength × (1 - fraction removed) for each round
+= Compound minus simple interest over 2 years: principal × rate squared
+= Break-even units: fixed costs ÷ (price - variable cost)
+= Three groups: A + B + C - (exactly two) - 2 × (all three) + none
+~ Rates and work; Mixtures, interest and profit
+
+## Harder counting and probability @t5-1-11
+> Not together = total - together. At least one = 1 - none. Split awkward conditions into cases that do not overlap.
+- Circular arrangement
+- Complement
+- Without replacement
+= Together: glue the pair, arrange, then × 2
+= Identical items: n! ÷ the factorial of each repeat
+= Round a table: (n - 1)!
+= Either event: P(A) + P(B) - P(both)
+= Exactly k of n: C(n, k) × p^k × (1 - p)^(n - k)
+= Largest possible value: make every other value as small as allowed
+~ Statistics; Counting and probability
+
+## Logic @t5-2-3
+> "If A then B" gives "if not B then not A" and nothing else. Some means at least one. Together is not because of.
+- Conditional statement
+- Contrapositive
+- Necessary condition
+- Sufficient condition
+- Third factor
+- Reverse causation
+- Representative sample
+- Boldface question
+- Evaluate question
+= Two "most" groups of the same whole: they must overlap
+= Percent to number: valid only if the base did not change
+~ Arguments
+
+## Harder data sufficiency @t5-3-6
+> Simplify the question, judge each statement alone, and name the trap.
+- Constraint
+- Carry-over
+- Drop-down list
+= A ratio alone: gives fractions and percents, never an amount
+= One equation in positive integers: can have one solution, so list the cases
+= Certain no: sufficient
+~ Data sufficiency
+
+## Studying @t5-plan
+> Diagnose, learn, sharpen, rehearse. Review for as long as you practice.
+- Official practice exam
+- Diagnostic
+- Mock exam
+- Redo schedule
+= Close an error log entry: after two clean redos a week apart
+~ How the test works

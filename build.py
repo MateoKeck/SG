@@ -371,6 +371,9 @@ def parse_bank(gid, pages):
         ~ fixed                             keep the answer choices in the order written
         D the question                      a data sufficiency question: follow with two ":" statements and
                                             "+ A" to "+ E"; the five standard choices are added in order
+        % 1                                 how hard the question is: 1 easier, 2 medium, 3 harder. A bank that
+                                            uses this line gets a level filter in the quiz, and a question
+                                            with no "%" line counts as medium
     """
     folder = CONTENT / gid / "bank"
     out, stems = [], {}
@@ -423,6 +426,7 @@ def parse_bank(gid, pages):
                             wrong_at += 1
                             shown.append(wrong_at)
                     row.append(shown)
+                row.append(cur["level"])
                 out.append(row)
             cur = None
 
@@ -466,7 +470,7 @@ def parse_bank(gid, pages):
                 held = pre
                 close()
                 cur = {"line": n, "q": rest, "right": [], "wrong": [], "why": "", "pre": held, "post": [], "seq": [],
-                       "fixed": False, "ds": tag == "D"}
+                       "fixed": False, "ds": tag == "D", "level": 0}
             elif cur is not None and tag == "+":
                 cur["right"].append(rest)
                 cur["seq"].append(("+", rest))
@@ -477,8 +481,17 @@ def parse_bank(gid, pages):
                 cur["why"] = rest
             elif cur is not None and tag == "~" and rest == "fixed":
                 cur["fixed"] = True
+            elif cur is not None and tag == "%" and rest in ("1", "2", "3"):
+                cur["level"] = int(rest)
             else:
                 print(f"WARNING: bank {path.name}:{n} line not understood: {line[:60]}")
+    levels = any(r[-1] for r in out)
+    for r in out:
+        level = r.pop()
+        if levels:                      # [.., why, display order or 0, level]
+            if len(r) == 6:
+                r.append(0)
+            r.append(level or 2)
     return out
 
 

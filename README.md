@@ -102,6 +102,8 @@ A question can carry more than one line of text. These extra line types are opti
 ~ fixed         keeps the answers in the order written, instead of shuffling them
 D The question  a "do the statements give enough information" question: follow it with two ":" lines for the
                 statements and one line from "+ A" to "+ E". The five standard answers are added in order.
+% 2             how hard the question is: 1 easier, 2 medium, 3 harder. When a bank uses this line, the quiz
+                shows a Level filter and reports results by level. A question without the line counts as medium.
 ```
 
 Scores, missed questions and a quiz in progress are stored in the browser on the device, so the question bank

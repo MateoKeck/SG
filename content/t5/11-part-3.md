@@ -19,6 +19,14 @@ Data Insights is 20 questions in 45 minutes on reading data and deciding what it
 | [3.3 Two-part analysis](#t5-3-3) | Two-part analysis | A short problem and a table with two columns | Pick one answer in each column |
 | [3.4 Multi-source reasoning](#t5-3-4) | Multi-source reasoning | Two or three tabs of text, tables or charts | Answer several questions from the same tabs |
 
+Three more pages go deeper.
+
+| Tab | What it adds |
+| --- | --- |
+| [3.5 Data sufficiency by topic](#t5-3-5) | What a statement is worth in number properties, inequalities, algebra, percents, statistics and word problems, with worked examples |
+| [3.6 Data sufficiency, harder](#t5-3-6) | Twelve hard questions worked statement by statement, and the eight traps they are built on |
+| [3.7 Worked sets](#t5-3-7) | One full example of each type in the real answer format, with the calculator and timing for each |
+
 ## What the five types share
 
 - **Many questions have more than one part, and every part must be right.** A table question with three yes or no statements earns credit only if all three are correct. There is no partial credit.

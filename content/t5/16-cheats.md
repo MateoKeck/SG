@@ -6,7 +6,7 @@ kind: cheats
 level: 0
 ---
 
-These are the fast-review tables: the format, the pacing checkpoints, the number facts worth knowing by heart, every formula, and the question-type tables for Verbal and Data Insights.
+These are the fast-review tables: the format, the pacing checkpoints, the number facts worth knowing by heart, every formula, the question-type tables for Verbal and Data Insights, and at the end the shortcuts and rules from the harder pages, the logic rules, the data sufficiency traps and the review routine.
 
 ## The test on one screen
 
@@ -202,3 +202,127 @@ These are the fast-review tables: the format, the pacing checkpoints, the number
 | The value of x when 2x was asked | Quantitative |
 | Percent when dollars were asked, or the reverse | Quantitative and Data Insights |
 | C in data sufficiency when one statement was enough | Data Insights |
+
+## Mental math shortcuts
+
+| Task | Shortcut |
+| --- | --- |
+| Times 5, 25, 125 | Divide by 2, 4, 8, then times 10, 100, 1,000 |
+| Times 9, 99 | Times 10 or 100, then take the number away |
+| Times 11 | Write the two digits with their sum between them, carrying if needed |
+| Two numbers the same distance from a middle | Middle squared minus the distance squared |
+| Square a number ending in 5 | Tens digit × the next number, then write 25 |
+| x% of y | The same as y% of x |
+| Compare two fractions | Cross-multiply. The larger product marks the larger fraction. |
+| Estimate a root | Place it between two squares, then go a share of the way |
+| Check a product | Units digit, divisibility by 3 or 9, rough size |
+
+## Harder algebra
+
+| Tool | Rule |
+| --- | --- |
+| Two-digit number | 10a + b. It differs from its reverse by 9(a - b). |
+| Terminating decimal | Lowest terms, denominator built only from 2s and 5s |
+| Undo a fall of p% | Rise of p ÷ (100 - p) |
+| Up x% then down x% | A net loss of x squared ÷ 100 percent |
+| Add powers | Factor out the smaller: 2^10 + 2^11 = 3 × 2^10 |
+| Compare powers | Match the exponents or match the bases |
+| Solutions of x^2 + bx + c = 0 | They add to -b and multiply to c |
+| Number of solutions | b^2 - 4ac positive: two. Zero: one. Negative: none. |
+| x^2 < k^2 and x^2 > k^2 | Between -k and k. Outside -k and k. |
+| A range as an absolute value | \|x - midpoint\| < half the width |
+| Sum of an evenly spaced list | Number of terms × (first + last) ÷ 2 |
+| Line through two points | Slope = change in y ÷ change in x, and y = mx + b |
+
+## Harder number properties
+
+| Tool | Rule |
+| --- | --- |
+| Odd number of factors | The number is a perfect square |
+| Exactly three factors | The number is the square of a prime |
+| GCF × LCM | The product of the two numbers |
+| Divisible by a and by b | Divisible by their LCM, not always by their product |
+| n squared divisible by a prime | n divisible by that prime |
+| Product of k consecutive integers | Divisible by k! |
+| Trailing zeros of n! | n ÷ 5 + n ÷ 25 + n ÷ 125, dropping remainders |
+| Remainders | Add or multiply them, then reduce by the divisor again |
+| Decimal part of a quotient | Remainder ÷ divisor |
+| Two remainder conditions | List one, test the other, then step by the LCM |
+| Sum of an odd count of consecutive integers | The count × the middle one |
+
+## Harder word problems
+
+| Situation | Formula |
+| --- | --- |
+| Moving toward each other | Distance apart ÷ sum of the speeds |
+| Catching up | Head start ÷ difference of the speeds |
+| Trains passing | Sum of the lengths ÷ sum or difference of the speeds |
+| Same distance at speeds a and b | Average speed 2ab ÷ (a + b) |
+| Downstream and upstream | Boat + current, boat - current |
+| Pipe and drain | Subtract the drain's rate |
+| Same workers, different numbers | Workers × days stays constant |
+| Mixing to a target strength | Amounts are in the ratio of the distances, swapped |
+| Replace part of a mixture with water | Multiply the strength by (1 - fraction removed) each round |
+| Compounding n times a year | Rate ÷ n each period, n periods a year |
+| Compound minus simple over 2 years | Principal × rate squared |
+| Break-even | Fixed costs ÷ (price - variable cost) |
+| Smallest overlap of two groups | Group A + group B - total, or 0 if that is negative |
+| Three groups | A + B + C - (exactly two) - 2 × (all three) + none |
+
+## Harder statistics, counting and probability
+
+| Situation | Rule |
+| --- | --- |
+| A value is added or removed | Compare the sums: mean × count before and after |
+| Largest possible value | Make the others as small as allowed |
+| Add a constant to every value | Mean moves, standard deviation does not |
+| Multiply every value by k | Mean and standard deviation are both multiplied, the deviation by the size of k |
+| Two items together | Glue them: arrange one fewer item, then × 2 |
+| Two items not together | Total minus together |
+| Identical items | n! ÷ the factorial of each repeat |
+| Round a table | (n - 1)! |
+| At least one | Total minus none, or 1 minus the chance of none |
+| Either event | P(A) + P(B) - P(both) |
+| Exactly k successes in n tries | C(n, k) × p^k × (1 - p)^(n - k) |
+
+## Logic rules
+
+| Given | Follows | Does not follow |
+| --- | --- | --- |
+| If A then B | If not B then not A | If B then A. If not A then not B. |
+| A only if B | If A then B | If B then A |
+| All A are B | Some B are A | All B are A |
+| Most A are B, most A are C | Some A are both | Most A are both |
+| Some A are B | Some B are A | Some A are not B |
+| A and B rise together | They are correlated | A causes B |
+
+| Causal claim: other explanations | Percent claim: check |
+| --- | --- |
+| Reverse cause | Percent of what? |
+| A third factor behind both | Did the base change? |
+| Something else changed at the same time | Is the conclusion about a number or a rate? |
+| The groups differed to begin with | Is an average hiding a few large values? |
+| Chance, from a small sample | Is a share being read as a level? |
+
+## Data sufficiency traps
+
+| Trap | Defense |
+| --- | --- |
+| The C trap | Check whether one statement alone settles a combination or a whole-number case |
+| The same fact twice | Simplify both statements before combining |
+| The empty combination | Look for two cases that fit both statements |
+| The certain no | A definite no is sufficient |
+| The hidden constraint | Reread the question for positive, integer, different, prime |
+| The carry-over | Judge statement (2) with statement (1) covered |
+| The cancelled statement | Substitute one statement into the other and see what is left |
+| The unsimplified question | Rewrite the question first |
+
+## Review routine
+
+| When | Do |
+| --- | --- |
+| After every set | Log each miss, each guess and each question over three minutes |
+| For each entry | Kind of miss, what happened, one-line fix |
+| 2 to 3 days later | Redo cold |
+| A week later | Redo cold again, then close the entry if both were clean |
+| Once a week | Count open entries by kind and topic, and plan the next week from the count |

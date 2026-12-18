@@ -18,6 +18,14 @@ Verbal Reasoning is 23 questions in 45 minutes on two skills: judging short argu
 
 The two types are mixed through the section, roughly half and half.
 
+Three more pages go deeper.
+
+| Tab | What it adds |
+| --- | --- |
+| [2.3 Logic toolkit](#t5-2-3) | The patterns inside the arguments: if-then statements, quantity words, cause and effect, percents against amounts, samples and plans |
+| [2.4 Critical reasoning, worked](#t5-2-4) | One argument of each question type, with all five choices explained |
+| [2.5 Reading, worked](#t5-2-5) | Two full passages with a map and five questions each, every choice explained |
+
 ## What the two types share
 
 - **The text is the only evidence.** The right answer can be proved from the words on the screen. Your own knowledge of the topic can only mislead you.

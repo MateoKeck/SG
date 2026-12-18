@@ -122,7 +122,7 @@ The fastest gains come from your own mistakes. After every practice set, write o
 | The fix | One sentence you could follow next time |
 | Redo date | A week later, cover the answer and solve it again |
 
-Most missed questions fall into two or three repeating causes. Once the log shows them, practice those and stop spreading time evenly.
+Most missed questions fall into two or three repeating causes. Once the log shows them, practice those and stop spreading time evenly. The page [How to review](#t5-review) gives the full routine: the columns of the log, how to go over each kind of question, and when to redo old mistakes.
 
 ## Test day
 

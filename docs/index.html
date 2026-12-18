@@ -335,6 +335,7 @@ body.quizrun article>h1,body.quizrun article>.pager,body.quizrun article>.discla
 .qwhy.no{border-left-color:var(--trap)}
 .qwhy p,.qitem p{margin:.4em 0}
 .qwhy .qv{font-weight:600;color:var(--a1)}
+.qwhy .qlv{margin-left:10px;font-weight:400;font-size:.85rem;color:var(--muted)}
 .qwhy.no .qv{color:var(--trap)}
 .qsrc{font-size:.9rem}
 .qwarn{max-width:760px;margin:16px 0 0;padding:6px 16px 14px;border:1px solid var(--trap);border-radius:10px;background:var(--trap-soft)}
@@ -789,12 +790,16 @@ body.quizrun article>h1,body.quizrun article>.pager,body.quizrun article>.discla
     var runs = store.get('sg1-qrun', {}), R = runs[gid] || null, hist = store.get('sg1-qh', []), ask = '';
     if (R && !R.ids.every(function (id) { return byId[id]; })) R = null;
     var perQ = ex ? Math.round(ex.minutes * 60 / ex.n) : 84;
+    var hasLv = all.some(function (x) { return x[7]; }), LV = ['', 'Easier', 'Medium', 'Harder'];
+    var lv = new Set((pref.lv || [1, 2, 3]).filter(function (v) { return v >= 1 && v <= 3; }));
+    if (!lv.size) lv = new Set([1, 2, 3]);
+    function lvOf(x) { return x[7] || 2; }
 
     function save() { if (R) runs[gid] = R; else delete runs[gid]; store.set('sg1-qrun', runs); }
-    function savePref() { QB[gid] = { pages: Array.from(sel), pool: pool, n: want, mode: mode, timed: timed }; store.set('sg1-qb', QB); }
+    function savePref() { QB[gid] = { pages: Array.from(sel), pool: pool, n: want, mode: mode, timed: timed, lv: Array.from(lv) }; store.set('sg1-qb', QB); }
     function onPage(pid) { return all.filter(function (x) { return x[1] === pid; }); }
     function fits(x, kind) { var s = QS[x[0]]; return kind === 'new' ? !s : kind === 'missed' ? !!s && s[2] === 0 : kind === 'flag' ? QF.has(x[0]) : true; }
-    function cand(kind) { return all.filter(function (x) { return sel.has(x[1]) && fits(x, kind); }); }
+    function cand(kind) { return all.filter(function (x) { return sel.has(x[1]) && fits(x, kind) && (!hasLv || lv.has(lvOf(x))); }); }
     function seenN(x) { return QS[x[0]] ? QS[x[0]][0] : 0; }
     function pick(list, n) { return shuffle(list.slice()).sort(function (a, b) { return seenN(a) - seenN(b); }).slice(0, n); }
     function mark(id, ok) { var s = QS[id] || [0, 0, 0]; s[0]++; if (ok) s[1]++; s[2] = ok ? 1 : 0; QS[id] = s; store.set('sg1-qs', QS); }
@@ -839,6 +844,10 @@ body.quizrun article>h1,body.quizrun article>.pager,body.quizrun article>.discla
         ['missed', 'Missed last time', 'Questions you got wrong the last time you saw them'], ['flag', 'Flagged', 'Questions you marked to come back to']].map(function (o) {
         return '<label class="qopt' + (pool === o[0] ? ' on' : '') + '"><input type="radio" name="qpool" value="' + o[0] + '"' + (pool === o[0] ? ' checked' : '') + '><span><b>' + o[1] + '</b> (' + cand(o[0]).length + ')' +
           (o[2] ? '<small>' + o[2] + '</small>' : '') + '</span></label>';
+      }).join('') + '</div>';
+      if (hasLv) h += '<h2>Level</h2><div class="qquick">' + [1, 2, 3].map(function (v) {
+        var c = all.filter(function (x) { return sel.has(x[1]) && lvOf(x) === v; }).length;
+        return '<button type="button" class="chip' + (lv.has(v) ? ' on' : '') + '" data-lv="' + v + '" aria-pressed="' + lv.has(v) + '">' + LV[v] + ' (' + c + ')</button>';
       }).join('') + '</div>';
       h += '<h2>How many</h2><div class="qquick">' + [10, 25, 50, 75, 0].map(function (v) {
         return '<button type="button" class="chip' + (want === v ? ' on' : '') + '" data-n="' + v + '" aria-pressed="' + (want === v) + '">' + (v || 'All of them') + '</button>';
@@ -898,7 +907,7 @@ body.quizrun article>h1,body.quizrun article>.pager,body.quizrun article>.discla
       }).join('') + '</div>';
       if (shown) {
         var ok = ord[a] === 0;
-        h += '<div class="qwhy ' + (ok ? 'ok' : 'no') + '"><p class="qv">' + (ok ? 'Correct.' : 'Not quite. The answer is ' + 'ABCDE'.charAt(ord.indexOf(0)) + '.') + '</p><p>' + x[5] + '</p>' + src(x) + '</div>';
+        h += '<div class="qwhy ' + (ok ? 'ok' : 'no') + '"><p class="qv">' + (ok ? 'Correct.' : 'Not quite. The answer is ' + 'ABCDE'.charAt(ord.indexOf(0)) + '.') + (hasLv ? '<span class="qlv">' + LV[lvOf(x)] + ' question</span>' : '') + '</p><p>' + x[5] + '</p>' + src(x) + '</div>';
       }
       h += '</div>';
       if (ask === 'end') {
@@ -990,11 +999,18 @@ body.quizrun article>h1,body.quizrun article>.pager,body.quizrun article>.discla
       h += '<h2>By topic</h2><ul class="qtopics">' + pagesAll.filter(function (p) { return by[p]; }).map(function (p) {
         return '<li><a href="#' + p + '">' + esc(SG.pages[p].n) + '</a><span class="tb"><i style="width:' + Math.round(100 * by[p][0] / by[p][1]) + '%"></i></span><span class="tv">' + by[p][0] + ' of ' + by[p][1] + '</span></li>';
       }).join('') + '</ul>';
+      if (hasLv) {
+        var bl = {};
+        rows.forEach(function (r) { var t = bl[lvOf(r[1])] = bl[lvOf(r[1])] || [0, 0]; t[1]++; if (r[2]) t[0]++; });
+        h += '<h2>By level</h2><ul class="qtopics">' + [1, 2, 3].filter(function (v) { return bl[v]; }).map(function (v) {
+          return '<li><span>' + LV[v] + '</span><span class="tb"><i style="width:' + Math.round(100 * bl[v][0] / bl[v][1]) + '%"></i></span><span class="tv">' + bl[v][0] + ' of ' + bl[v][1] + '</span></li>';
+        }).join('') + '</ul>';
+      }
       h += '<h2>Review</h2>' + (both ? '<div class="qquick"><button type="button" class="chip on" data-f="miss" aria-pressed="true">Missed (' + miss.length + ')</button>' +
         '<button type="button" class="chip" data-f="all" aria-pressed="false">All (' + rows.length + ')</button></div>' : '') +
         '<div class="qrev' + (both ? ' onlymiss' : '') + '">' + rows.map(function (r) {
           var x = r[1], ord = R.ord[r[0]];
-          return '<div class="qitem ' + (r[2] ? 'hit' : 'miss') + '"><p class="qn">Question ' + (r[0] + 1) + (r[3] == null ? ', not answered' : '') + '</p>' + stemOf(x) + '<ul>' + ord.map(function (ci, pos) {
+          return '<div class="qitem ' + (r[2] ? 'hit' : 'miss') + '"><p class="qn">Question ' + (r[0] + 1) + (hasLv ? ', ' + LV[lvOf(x)].toLowerCase() : '') + (r[3] == null ? ', not answered' : '') + '</p>' + stemOf(x) + '<ul>' + ord.map(function (ci, pos) {
             return '<li class="' + (ci === 0 ? 'r' : r[3] === pos ? 'w' : '') + '">' + x[4][ci] + (r[3] === pos && ci !== 0 ? ' (your answer)' : '') + '</li>';
           }).join('') + '</ul><p>' + x[5] + '</p>' + src(x) + '</div>';
         }).join('') + '</div>';
@@ -1003,10 +1019,11 @@ body.quizrun article>h1,body.quizrun article>.pager,body.quizrun article>.discla
     }
 
     box.addEventListener('click', function (e) {
-      var c = e.target.closest('button[data-c]'), j = e.target.closest('button[data-j]'), nb = e.target.closest('button[data-n]'), f = e.target.closest('button[data-f]'), b = e.target.closest('button[data-q]');
+      var c = e.target.closest('button[data-c]'), j = e.target.closest('button[data-j]'), nb = e.target.closest('button[data-n]'), f = e.target.closest('button[data-f]'), b = e.target.closest('button[data-q]'), lb = e.target.closest('button[data-lv]');
       if (c) { if (!c.disabled) choose(+c.dataset.c); return; }
       if (j) { R.i = +j.dataset.j; ask = ''; save(); run(true); return; }
       if (nb) { want = +nb.dataset.n; savePref(); build(); return; }
+      if (lb) { var v = +lb.dataset.lv; if (lv.has(v)) { if (lv.size > 1) lv.delete(v); } else lv.add(v); savePref(); build(); return; }
       if (f) {
         box.querySelector('.qrev').classList.toggle('onlymiss', f.dataset.f === 'miss');
         box.querySelectorAll('button[data-f]').forEach(function (el) { el.classList.toggle('on', el === f); el.setAttribute('aria-pressed', el === f); });

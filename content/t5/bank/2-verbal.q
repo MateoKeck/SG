@@ -3,6 +3,7 @@
 @ 2-1 | Weaken and strengthen
 : A coffee chain found that stores that added mobile ordering last year had 12% higher sales than stores that did not. Managers concluded that mobile ordering raises sales, and they plan to add it to every store.
 Q Which of the following, if true, most weakens the managers' conclusion?
+% 2
 + The stores chosen to get mobile ordering first were in the chain's fastest-growing neighborhoods.
 - Mobile orders take less staff time to process than in-store orders.
 - Customers who order by app tend to buy more items per visit.
@@ -12,6 +13,7 @@ Q Which of the following, if true, most weakens the managers' conclusion?
 
 : A city replaced the street lights in its downtown with brighter lights. In the following year, reported thefts downtown fell by 20%. City officials concluded that the brighter lights reduced theft.
 Q Which of the following, if true, most strengthens the officials' conclusion?
+% 2
 + Reported thefts in the city's other neighborhoods, where the lights were not changed, did not fall during the same year.
 - The new lights cost less to run than the lights they replaced.
 - Many downtown shop owners said they liked the new lights.
@@ -21,6 +23,7 @@ Q Which of the following, if true, most strengthens the officials' conclusion?
 
 : A survey found that employees who use the company gym take fewer sick days than employees who do not. The human resources manager concluded that using the gym makes employees healthier, and proposed requiring all employees to use it.
 Q Which of the following, if true, most seriously weakens the manager's conclusion?
+% 2
 + Employees who are already in good health are much more likely than others to choose to use the gym.
 - The gym is open before and after normal working hours.
 - Some employees who use the gym also exercise outdoors.
@@ -30,6 +33,7 @@ Q Which of the following, if true, most seriously weakens the manager's conclusi
 
 : Farmers in a region who switched to a new variety of wheat harvested 15% more grain per acre last year than farmers who kept the old variety. An agricultural agency concluded that the new variety produces higher yields.
 Q Which of the following, if true, most strengthens the agency's conclusion?
+% 2
 + The farmers who switched and the farmers who did not had similar yields per acre in the years before the switch.
 - The new variety costs more per bag of seed than the old variety.
 - Rainfall in the region last year was close to the long-term average.
@@ -39,6 +43,7 @@ Q Which of the following, if true, most strengthens the agency's conclusion?
 
 : A magazine surveyed its readers and found that 80% of those who responded exercise at least three times a week. The magazine's editor concluded that most adults in the country exercise at least three times a week.
 Q Which of the following, if true, most weakens the editor's conclusion?
+% 2
 + The magazine is about running, and its readers are far more active than the general population.
 - The survey was sent to every reader of the magazine.
 - Some of the readers who responded exercise every day.
@@ -48,6 +53,7 @@ Q Which of the following, if true, most weakens the editor's conclusion?
 
 : To reduce traffic jams, a city plans to add a lane to its main highway. City engineers argue that with more room on the highway, the same number of cars will move faster.
 Q Which of the following, if true, casts the most doubt on the engineers' argument?
+% 3
 + When highways in similar cities were widened, the extra room attracted enough new drivers to fill it within two years.
 - The highway was last widened twenty years ago.
 - Adding a lane will take eighteen months of construction.
@@ -57,6 +63,7 @@ Q Which of the following, if true, casts the most doubt on the engineers' argume
 
 : Students at a school who ate the free breakfast offered this year scored higher on tests than students who did not. The principal concluded that eating breakfast at school improves test scores.
 Q Which of the following, if true, most supports the principal's conclusion?
+% 1
 + Last year, before the breakfast was offered, the two groups of students had nearly identical test scores.
 - The breakfast includes fruit, cereal and milk.
 - Students who ate the breakfast arrived at school earlier than other students.
@@ -67,6 +74,7 @@ Q Which of the following, if true, most supports the principal's conclusion?
 @ 2-1 | Assumption
 : City officials argue that replacing the downtown bus line with light rail will reduce traffic congestion, because light rail can carry twice as many passengers per hour as the bus line.
 Q The argument depends on which of the following assumptions?
+% 2
 + Enough people who now drive downtown would switch to riding light rail.
 - Light rail costs less to operate per passenger than buses do.
 - The light-rail line would follow the same route as the current bus line.
@@ -76,6 +84,7 @@ Q The argument depends on which of the following assumptions?
 
 : A restaurant loses money on weekday lunches because few customers come. The owner plans to cut lunch prices by 20%, reasoning that the lower prices will bring in enough additional customers to make weekday lunches profitable.
 Q The owner's plan depends on which of the following assumptions?
+% 2
 + At the lower prices, the restaurant will still take in more for each lunch than the lunch costs to serve.
 - Competing restaurants nearby will also cut their lunch prices.
 - Customers care more about price at lunch than at dinner.
@@ -85,6 +94,7 @@ Q The owner's plan depends on which of the following assumptions?
 
 : Since a town introduced a tax on plastic bags, the number of plastic bags found in the town's river has dropped by half. The town council concluded that the tax has reduced the number of plastic bags that residents throw away.
 Q The council's conclusion depends on assuming which of the following?
+% 3
 + The drop was not caused by a change in how often the river is cleaned.
 - Most residents support the tax.
 - The tax raises more money than it costs to collect.
@@ -95,6 +105,7 @@ Q The council's conclusion depends on assuming which of the following?
 @ 2-1 | Inference
 : All of the consultants at a firm who work on the Eastfield project have security clearance. No consultant who joined the firm this year has security clearance. Dana is a consultant at the firm who works on the Eastfield project.
 Q If the statements above are true, which of the following must also be true?
+% 2
 + Dana did not join the firm this year.
 - Dana is the most senior consultant on the Eastfield project.
 - Every consultant with security clearance works on the Eastfield project.
@@ -104,6 +115,7 @@ Q If the statements above are true, which of the following must also be true?
 
 : In a company, every employee in the sales department received a bonus last year. Some employees who received a bonus last year have since left the company. No employee in the legal department received a bonus last year.
 Q Which of the following can be properly concluded from the statements above?
+% 2
 + No one was in both the sales department and the legal department last year.
 - Some employees who were in the sales department last year have since left the company.
 - Everyone who received a bonus last year was in the sales department.
@@ -113,6 +125,7 @@ Q Which of the following can be properly concluded from the statements above?
 
 : A shop sells only two products, mugs and plates. Last month it sold more mugs than plates, but it took in more money from plates than from mugs.
 Q Which of the following must be true on the basis of the statements above?
+% 3
 + The average price of a plate sold last month was higher than the average price of a mug sold.
 - The shop makes a larger profit on each plate than on each mug.
 - The shop sold fewer mugs last month than in the month before.
@@ -123,6 +136,7 @@ Q Which of the following must be true on the basis of the statements above?
 @ 2-1 | Explain a discrepancy
 : A supermarket lowered the price of its store-brand coffee by 15%. Over the next three months it sold fewer bags of the store-brand coffee than it had in the three months before the price cut.
 Q Which of the following, if true, most helps to explain the result?
+% 1
 + During those three months, the leading national brand of coffee was sold in the same supermarket at half its usual price.
 - The store-brand coffee is roasted by the same company that makes a national brand.
 - Customers who buy store-brand coffee usually also buy store-brand milk.
@@ -132,6 +146,7 @@ Q Which of the following, if true, most helps to explain the result?
 
 : A hospital hired additional nurses so that each nurse would care for fewer patients. A year later, patients at the hospital reported waiting longer, on average, for a nurse to respond to a call.
 Q Which of the following, if true, best explains the longer waits?
+% 2
 + During the year the hospital opened a new wing, and the number of patients rose faster than the number of nurses.
 - The new nurses were paid the same as the existing nurses.
 - Patients rated the hospital's food more highly than a year earlier.
@@ -142,6 +157,7 @@ Q Which of the following, if true, best explains the longer waits?
 @ 2-1 | The classic gaps
 : Last year 30% of the applicants to a training program were accepted. This year 40% were accepted. The program's director concluded that the program accepted more people this year than last year.
 Q The director's reasoning is most vulnerable to the criticism that it
+% 2
 + overlooks the possibility that far fewer people applied this year
 - assumes that this year's applicants were better qualified than last year's
 - treats a change in the acceptance rate as evidence about the quality of the program
@@ -151,6 +167,7 @@ Q The director's reasoning is most vulnerable to the criticism that it
 
 : A four-day working week raised output at a software company. Therefore a four-day week would raise output at a steel plant too.
 Q The argument is flawed because it
+% 2
 + assumes without justification that what holds for one kind of workplace holds for a very different kind
 - relies on the opinions of the software company's employees
 - confuses a cause with its effect
@@ -161,6 +178,7 @@ Q The argument is flawed because it
 @ 2-1 | Question types
 : A delivery company plans to replace its gasoline vans with electric vans. Electric vans cost more to buy, but the company expects to save money overall because electricity costs less per mile than gasoline.
 Q Which of the following would be most useful to know in evaluating whether the plan will save money?
+% 2
 + How many miles each van is expected to be driven before it is replaced
 - Whether electric vans are quieter than gasoline vans
 - Whether the company's competitors plan to buy electric vans
@@ -170,6 +188,7 @@ Q Which of the following would be most useful to know in evaluating whether the 
 
 : **Sales of printed newspapers have fallen every year for a decade.** Some analysts conclude that people are reading less news. But this conclusion is mistaken. **Visits to news websites have more than tripled over the same period**, so people are probably reading as much news as before, only in a different form.
 Q In the argument above, the two portions in bold play which of the following roles?
+% 3
 + The first is a fact used to support a conclusion that the argument rejects; the second is evidence for the argument's own conclusion.
 - The first is the argument's main conclusion; the second is evidence for that conclusion.
 - The first is evidence for the argument's main conclusion; the second is that conclusion.
@@ -179,6 +198,7 @@ Q In the argument above, the two portions in bold play which of the following ro
 
 : A factory's machines break down more often the longer they run without maintenance. The factory now services each machine once a year. Each breakdown costs far more in lost production than a service visit costs. Therefore, to reduce its total costs, the factory should ______.
 Q Which of the following most logically completes the argument?
+% 2
 + service its machines more often than once a year
 - replace all of its machines with newer models
 - move its machines to a larger building
@@ -194,6 +214,7 @@ Q Which of the following most logically completes the argument?
 @ 2-2 | The six question types
 ^ wage
 Q The primary purpose of the passage is to
+% 1
 + describe how a long-held assumption was challenged and why the question is still open
 - argue that increases in the minimum wage never reduce employment
 - show that the study of the two states was badly designed
@@ -204,6 +225,7 @@ Q The primary purpose of the passage is to
 @ 2-2 | Detail and inference questions
 ^ wage
 Q According to the passage, critics of the study pointed out that it
+% 1
 + measured employment for only one year
 - compared restaurants in different industries
 - ignored workers who earned more than the minimum wage
@@ -213,6 +235,7 @@ Q According to the passage, critics of the study pointed out that it
 
 ^ wage
 Q The critics' point, if valid, suggests that the study
+% 2
 + may have missed job losses that appear only over a longer period
 - proved that minimum-wage increases never reduce employment
 - compared restaurants that were too different from each other
@@ -223,6 +246,7 @@ Q The critics' point, if valid, suggests that the study
 @ 2-2 | Structure and purpose questions
 ^ wage
 Q The author mentions "opening fewer new locations" in order to
+% 2
 + give an example of a slow adjustment that a one-year study could miss
 - show that fast-food chains were growing at the time of the study
 - argue that employers rarely dismiss staff
@@ -240,6 +264,7 @@ Q The author mentions "opening fewer new locations" in order to
 @ 2-2 | The six question types
 ^ stock
 Q Which of the following best states the main idea of the passage?
+% 1
 + Just-in-time manufacturing has real advantages, but its risks have led manufacturers to modify it instead of abandoning it.
 - Just-in-time manufacturing should be abandoned because supply chains are now too long.
 - Holding large inventories of every part is the only way to protect production.
@@ -250,6 +275,7 @@ Q Which of the following best states the main idea of the passage?
 @ 2-2 | Detail and inference questions
 ^ stock
 Q According to the passage, one benefit of keeping few parts on hand is that
+% 1
 + defects in a batch of parts are discovered sooner
 - suppliers deliver parts more quickly
 - production lines are less likely to halt
@@ -259,6 +285,7 @@ Q According to the passage, one benefit of keeping few parts on hand is that
 
 ^ stock
 Q The passage suggests that the risk of a halted production line became harder to accept because
+% 2
 + supply chains grew longer, so a single delay could last far longer than before
 - suppliers began to deliver defective parts more often
 - storage space became cheaper
@@ -268,6 +295,7 @@ Q The passage suggests that the risk of a halted production line became harder t
 
 ^ stock
 Q Which of the following actions is most consistent with the adjusted approach described in the last paragraph?
+% 3
 + A carmaker keeps a three-month reserve of a specialized chip made by a single overseas supplier, while ordering standard bolts weekly as needed.
 - A carmaker builds warehouses large enough to hold a year's supply of every part.
 - A carmaker removes all reserves in order to cut its inventory to zero.
@@ -285,6 +313,7 @@ Q Which of the following actions is most consistent with the adjusted approach d
 @ 2-2 | The six question types
 ^ bees
 Q The primary purpose of the passage is to
+% 2
 + describe a dispute about how bees find food and the evidence that resolved it
 - argue that odor plays no part in how bees find flowers
 - explain how radar transponders are fitted to insects
@@ -295,6 +324,7 @@ Q The primary purpose of the passage is to
 @ 2-2 | Detail and inference questions
 ^ bees
 Q According to the passage, von Frisch proposed that the duration of the waggle dance indicates
+% 1
 + how far away the flowers are
 - the direction of the flowers relative to the sun
 - how rich the patch of flowers is
@@ -304,6 +334,7 @@ Q According to the passage, von Frisch proposed that the duration of the waggle 
 
 ^ bees
 Q The passage implies that, before the radar studies, the two explanations were hard to tell apart because
+% 3
 + in normal conditions a bee following the dance and a bee following the odor would end up in the same place
 - researchers had no way to watch the dance inside the hive
 - bees perform the dance only when no odor is present
@@ -314,6 +345,7 @@ Q The passage implies that, before the radar studies, the two explanations were 
 @ 2-2 | Structure and purpose questions
 ^ bees
 Q The bees that were carried to a different release point are important to the passage's argument because they
+% 2
 + followed the dance's instructions in a situation where odor could not have led them
 - prove that bees cannot detect odors
 - show that bees become lost when they are moved
