@@ -89,14 +89,14 @@ Each topic page has the same layout: tricks and traps first, then the content wi
 | 3.2 Working capital and liquidity, still being written | The cash conversion cycle, liquidity ratios, short-term funding |  |
 | 3.3 Capital investments, still being written | Net present value, internal rate of return, return on invested capital, real options |  |
 | 3.4 Capital structure and business models, still being written | Cost of capital, leverage, Modigliani and Miller, how firms make money |  |
-| 4 Financial Statement Analysis, still being written | Reading and analyzing company accounts | 11% to 14% |
-| 4.1 Framework and the income statement, still being written | The statements, revenue and expense recognition, earnings per share |  |
-| 4.2 The balance sheet, still being written | Assets, liabilities and equity, how items are measured, common-size analysis |  |
-| 4.3 The cash flow statement, still being written | Operating, investing and financing flows, direct and indirect methods, free cash flow |  |
-| 4.4 Inventories, still being written | FIFO, LIFO, weighted average, write-downs |  |
-| 4.5 Long-term assets, still being written | Capitalizing or expensing, depreciation, impairment, revaluation |  |
-| 4.6 Liabilities, equity and taxes, still being written | Bonds on the books, leases, pensions, deferred taxes |  |
-| 4.7 Ratios, reporting quality and modeling, still being written | The ratio families, DuPont analysis, warning signs, building a forecast |  |
+| [4 Financial Statement Analysis](#t6-part-4) | Reading and analyzing company accounts | 11% to 14% |
+| [4.1 Framework and the income statement](#t6-4-1) | The statements, revenue and expense recognition, earnings per share |  |
+| [4.2 The balance sheet](#t6-4-2) | Assets, liabilities and equity, how items are measured, common-size analysis |  |
+| [4.3 The cash flow statement](#t6-4-3) | Operating, investing and financing flows, direct and indirect methods, free cash flow |  |
+| [4.4 Inventories](#t6-4-4) | FIFO, LIFO, weighted average, write-downs |  |
+| [4.5 Long-term assets](#t6-4-5) | Capitalizing or expensing, depreciation, impairment, revaluation |  |
+| [4.6 Liabilities, equity and taxes](#t6-4-6) | Bonds on the books, leases, pensions, deferred taxes |  |
+| [4.7 Ratios, reporting quality and modeling](#t6-4-7) | The ratio families, DuPont analysis, warning signs, building a forecast |  |
 | 5 Equities, still being written | Shares, markets and how to value a company | 11% to 14% |
 | 5.1 Shares, classes and voting, still being written | Common and preferred shares, share classes, how shareholders vote |  |
 | 5.2 Markets, trading and returns, still being written | Primary and secondary markets, orders, liquidity, dividends, buybacks and splits |  |

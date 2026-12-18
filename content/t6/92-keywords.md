@@ -166,3 +166,149 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Overfitting
 - Natural language processing
 ~ Regression
+
+## Income statement @t6-4-1
+> Revenue when control passes. Policy changes look back, estimate changes look forward. Diluted is never above basic.
+- Income statement
+- Performance obligation
+- Unearned revenue
+- Discontinued operations
+- Other comprehensive income
+- Unqualified opinion
+- Common-size statement
+= Gross margin: (revenue - cost of goods sold) ÷ revenue
+= Operating margin: operating profit ÷ revenue
+= Net profit margin: net income ÷ revenue
+= Comprehensive income: net income + other comprehensive income
+
+## Earnings per share @t6-4-1
+> Weighted average shares on the bottom. Add back what a convertible would have been paid. Leave out anything antidilutive.
+- Basic earnings per share
+- Diluted earnings per share
+- Treasury stock method
+- Antidilutive
+= Basic: (net income - preferred dividends) ÷ weighted average shares
+= Convertible preferred: add back its dividends, add its shares
+= Convertible debt: add back interest × (1 - tax rate), add its shares
+= Options, net new shares: options × (average price - exercise price) ÷ average price
+~ Income statement
+
+## Balance sheet @t6-4-2
+> Assets = liabilities + equity. Mixed measurement bases mean book value is not market value.
+- Balance sheet
+- Working capital
+- Goodwill
+- Treasury shares
+- Retained earnings
+- Non-controlling interest
+- Amortized cost
+- Fair value
+- Current ratio
+- Quick ratio
+= Goodwill: price paid - fair value of identifiable net assets
+= Current ratio: current assets ÷ current liabilities
+= Quick ratio: (cash + marketable securities + receivables) ÷ current liabilities
+= Debt-to-equity: total debt ÷ total equity
+= Ending retained earnings: beginning + net income - dividends
+
+## Cash flow statement @t6-4-3
+> Operating asset up, subtract. Operating liability up, add. Gains out, non-cash charges back in.
+- Cash flow from operations
+- Indirect method
+- Direct method
+- Capital expenditure
+- Free cash flow to the firm
+- Free cash flow to equity
+= Indirect: net income + non-cash charges - gains + losses - increase in operating assets + increase in operating liabilities
+= Cash from customers: revenue - increase in receivables + increase in unearned revenue
+= Cash to suppliers: cost of goods sold + increase in inventory - increase in payables
+= Cash from an asset sale: carrying amount + gain
+= FCFF: operating cash flow + interest × (1 - tax rate) - capital expenditure
+= FCFE: operating cash flow - capital expenditure + net borrowing
+~ Balance sheet; Income statement
+
+## Inventories @t6-4-4
+> Rising prices: FIFO shows more income and inventory, LIFO shows less income and pays less tax.
+- First in, first out
+- Last in, first out
+- Weighted average cost
+- LIFO reserve
+- LIFO liquidation
+- Net realizable value
+- Inventory turnover
+- Days of inventory on hand
+= FIFO inventory: LIFO inventory + LIFO reserve
+= FIFO cost of goods sold: LIFO cost of goods sold - increase in the LIFO reserve
+= Net realizable value: selling price - costs to complete and sell
+= Inventory turnover: cost of goods sold ÷ average inventory
+
+## Long-term assets @t6-4-5
+> Capitalize: income up now, down later. IFRS impairment is one step and reversible. US GAAP is two steps and not.
+- Capitalizing
+- Straight-line depreciation
+- Double-declining balance
+- Carrying amount
+- Salvage value
+- Impairment
+- Recoverable amount
+- Value in use
+- Revaluation model
+- Revaluation surplus
+= Straight-line: (cost - salvage value) ÷ useful life
+= Double-declining: 2 ÷ useful life × opening carrying amount
+= IFRS impairment loss: carrying amount - recoverable amount
+= US GAAP impairment loss: carrying amount - fair value, if carrying amount is above undiscounted cash flows
+= Average age: accumulated depreciation ÷ annual depreciation
+= Remaining life: net fixed assets ÷ annual depreciation
+
+## Leases, pensions and share pay @t6-4-6
+> Nearly every lease is on the lessee's balance sheet. In a defined benefit plan the employer carries the risk.
+- Right-of-use asset
+- Lease liability
+- Finance lease
+- Defined contribution plan
+- Defined benefit plan
+- Funded status
+- Vesting period
+= Lease liability: present value of the lease payments
+= Finance lease expense: interest on the liability + depreciation of the asset
+= Funded status: plan assets - pension obligation
+
+## Income taxes @t6-4-6
+> Tax paid later on income reported now is a liability. Tax paid now on income reported later is an asset.
+- Taxable income
+- Income tax payable
+- Income tax expense
+- Temporary difference
+- Permanent difference
+- Deferred tax liability
+- Deferred tax asset
+- Valuation allowance
+- Effective tax rate
+= Income tax expense: tax payable + increase in deferred tax liabilities - increase in deferred tax assets
+= Deferred tax balance: (carrying amount - tax base) × tax rate
+= Effective tax rate: income tax expense ÷ pre-tax income
+~ Long-term assets
+
+## Ratios @t6-4-7
+> Compare with the past and with peers. DuPont shows which lever moves return on equity.
+- Days of sales outstanding
+- Cash conversion cycle
+- Interest coverage
+- Financial leverage ratio
+- Return on equity
+- Return on assets
+- DuPont analysis
+- Sustainable growth rate
+= Cash conversion cycle: days of inventory + days of sales outstanding - days of payables
+= Return on equity: net profit margin × asset turnover × financial leverage
+= Five-part DuPont: tax burden × interest burden × EBIT margin × asset turnover × leverage
+= Interest coverage: EBIT ÷ interest payments
+= Sustainable growth: return on equity × retention rate
+~ Balance sheet; Inventories
+
+## Quality of reporting @t6-4-7
+> Faithful reports can still show earnings that will not last. Watch cash against income.
+- Reporting quality
+- Earnings quality
+~ Ratios; Cash flow statement
