@@ -512,3 +512,166 @@ Every word and formula in this guide on one sheet. Words that belong together si
 = Pass-through rate: weighted average coupon - fees
 = Debt service coverage ratio: net operating income ÷ debt service
 ~ Securitization; Convexity
+
+## Kinds of shares @t6-5-1
+> Common shareholders are paid last and vote. Preferred shareholders are paid a fixed dividend first and usually do not vote.
+- Common share
+- Preferred share
+- Residual claim
+- Cumulative preferred share
+- Participating preferred share
+- Venture capital
+- Leveraged buyout
+- Depositary receipt
+- Book value of equity
+= Return on equity: net income ÷ average book equity
+= Market capitalization: share price × shares outstanding
+
+## Voting and control @t6-5-1
+> Voting power and economic ownership are separate numbers in a dual-class company.
+- Dual-class shares
+- Statutory voting
+- Cumulative voting
+- Proxy advisor
+- Pre-emptive right
+= Cumulative votes: shares × seats being filled
+= Voting power: votes held ÷ all votes
+
+## Issuing and trading shares @t6-5-2
+> The company gets money only in the primary market.
+- Initial public offering
+- Follow-on offering
+- Rights offering
+- Order-driven market
+- Quote-driven market
+- Call market
+- Dark pool
+- Free float
+- Average daily volume
+= Float-adjusted market capitalization: price × free-float shares
+
+## Margin and orders @t6-5-2
+> Leverage multiplies gains and losses. A stop-sell goes below the market, a stop-buy above.
+- Short position
+- Initial margin
+- Maintenance margin
+- Margin call
+- Market order
+- Limit order
+- Stop order
+= Leverage ratio: 1 ÷ initial margin
+= Margin call price, long: purchase price × (1 - initial margin) ÷ (1 - maintenance margin)
+= Total return: (ending price - beginning price + dividends) ÷ beginning price
+
+## Dividends and buybacks @t6-5-2
+> Splits and stock dividends create no value. Buy before the ex-dividend date to get the dividend.
+- Ex-dividend date
+- Record date
+- Special dividend
+- Stock dividend
+- Stock split
+- Share repurchase
+- Dutch auction
+- Earnings yield
+= Earnings per share after a buyback: (earnings - after-tax cost of funds) ÷ (shares - shares bought)
+= Earnings yield: earnings per share ÷ price
+
+## Dividend discount models @t6-5-3
+> Value = next year's dividend ÷ (required return - growth). Grow the dividend first.
+- Intrinsic value
+- Dividend discount model
+- Retention rate
+- Terminal value
+= Gordon growth: next dividend ÷ (required return - growth)
+= Next dividend: dividend just paid × (1 + growth)
+= Growth: retention rate × return on equity
+= One-period value: (next dividend + sale price) ÷ (1 + required return)
+= Preferred share: dividend ÷ required return
+~ Time value of money
+
+## Cash flow and residual income models @t6-5-3
+> Firm cash flows at the weighted average cost of capital. Equity cash flows at the required return on equity.
+- Residual income
+= Equity value from firm value: firm value - debt
+= Residual income: net income - required return × opening book value
+= Residual income value: book value + present value of future residual income
+~ Dividend discount models; Cash flow statement
+
+## Multiples @t6-5-4
+> Match the top and bottom: equity with earnings, enterprise value with EBITDA.
+- Price-to-earnings ratio
+- Trailing P/E
+- Forward P/E
+- Justified P/E
+- Price-to-book ratio
+- Price-to-sales ratio
+- Method of comparables
+- Enterprise value
+- Asset-based valuation
+= Justified forward P/E: payout ratio ÷ (required return - growth)
+= Enterprise value: equity + debt + preferred - cash
+= Equity from an enterprise multiple: multiple × EBITDA - debt + cash
+~ Dividend discount models
+
+## Forecasting @t6-5-4
+> Top-down from the economy, bottom-up from the units. Fixed costs make profit swing more than sales.
+- Top-down forecast
+- Bottom-up forecast
+= Revenue from share: industry sales × market share
+~ Ratios
+
+## Industry analysis @t6-5-5
+> Strong forces mean low profit.
+- Cyclical company
+- Defensive company
+- Herfindahl-Hirschman Index
+- Five forces
+- Barriers to entry
+- PESTLE analysis
+- Industry life cycle
+= Herfindahl-Hirschman Index: sum of squared market shares
+
+## Company analysis @t6-5-5
+> Fixed operating costs give operating leverage. Fixed interest gives financial leverage.
+- Cost leadership
+- Differentiation strategy
+- Pricing power
+- Contribution margin
+- Degree of operating leverage
+- Degree of financial leverage
+- Degree of total leverage
+- Investment thesis
+- Sell-side analyst
+- Buy-side analyst
+= Degree of operating leverage: contribution margin ÷ operating income
+= Degree of financial leverage: operating income ÷ (operating income - interest)
+= Degree of total leverage: operating leverage × financial leverage
+~ Forecasting
+
+## Required return @t6-5-6
+> Risk-free rate + beta × premium. Only systematic risk is paid for.
+- Capital asset pricing model
+- Equity risk premium
+- Systematic risk
+- Unsystematic risk
+- Jensen's alpha
+- Build-up method
+- Country risk premium
+= Required return: risk-free rate + beta × (market return - risk-free rate)
+= Alpha: actual return - required return
+= Forward-looking premium: dividend yield + growth - risk-free rate
+= Bond yield plus premium: yield on the company's debt + 3 to 5 points
+~ Dividend discount models
+
+## Beta and factor models @t6-5-6
+> Beta is the slope of the share's returns against the market's.
+- Market model
+- Adjusted beta
+- Multifactor model
+- Arbitrage pricing theory
+- Three-factor model
+= Beta: covariance with the market ÷ variance of the market
+= Beta: correlation × share's standard deviation ÷ market's standard deviation
+= Adjusted beta: ⅔ × raw beta + ⅓
+= Systematic variance: beta squared × market variance
+~ Required return; Regression

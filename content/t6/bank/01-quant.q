@@ -645,7 +645,7 @@ Q An analyst uses software to score the tone of management's remarks in earnings
 - robo-advice
 ! Natural language processing analyzes text and speech. Tone scoring of transcripts is one of its main uses in investing.
 
-@ calc | The time value keys
+@ 1-2 | Fixed-income cash flows
 
 Q A five-year bond pays an 8% coupon in two equal payments a year and yields 6%. For a face value of 100, the entries for N, I/Y and PMT on the calculator are:
 % 1
@@ -654,7 +654,7 @@ Q A five-year bond pays an 8% coupon in two equal payments a year and yields 6%.
 - 10, 6 and 4
 ! With half-yearly payments there are 10 periods, the yield for each period is 3%, and each coupon is 4.
 
-@ calc | The cash flow worksheet
+@ 1-2 | The basic moves
 
 Q A project costs $500 today and returns $200, $300 and $150 at the end of the next three years. At a discount rate of 8%, its net present value is closest to:
 % 2

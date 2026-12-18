@@ -97,13 +97,13 @@ Each topic page has the same layout: tricks and traps first, then the content wi
 | [4.5 Long-term assets](#t6-4-5) | Capitalizing or expensing, depreciation, impairment, revaluation |  |
 | [4.6 Liabilities, equity and taxes](#t6-4-6) | Bonds on the books, leases, pensions, deferred taxes |  |
 | [4.7 Ratios, reporting quality and modeling](#t6-4-7) | The ratio families, DuPont analysis, warning signs, building a forecast |  |
-| 5 Equities, still being written | Shares, markets and how to value a company | 11% to 14% |
-| 5.1 Shares, classes and voting, still being written | Common and preferred shares, share classes, how shareholders vote |  |
-| 5.2 Markets, trading and returns, still being written | Primary and secondary markets, orders, liquidity, dividends, buybacks and splits |  |
-| 5.3 Discounted cash flow valuation, still being written | Dividend discount models, free cash flow, residual income |  |
-| 5.4 Multiples and forecasting, still being written | Price and enterprise value multiples, peer groups, forecast models |  |
-| 5.5 Industry and company analysis, still being written | Industry structure, the five forces, company strategy, research reports |  |
-| 5.6 Required return models, still being written | The capital asset pricing model, the market model, factor models |  |
+| [5 Equities](#t6-part-5) | Shares, markets and how to value a company | 11% to 14% |
+| [5.1 Shares, classes and voting](#t6-5-1) | Common and preferred shares, share classes, how shareholders vote |  |
+| [5.2 Markets, trading and returns](#t6-5-2) | Primary and secondary markets, orders, liquidity, dividends, buybacks and splits |  |
+| [5.3 Discounted cash flow valuation](#t6-5-3) | Dividend discount models, free cash flow, residual income |  |
+| [5.4 Multiples and forecasting](#t6-5-4) | Price and enterprise value multiples, peer groups, forecast models |  |
+| [5.5 Industry and company analysis](#t6-5-5) | Industry structure, the five forces, company strategy, research reports |  |
+| [5.6 Required return models](#t6-5-6) | The capital asset pricing model, the market model, factor models |  |
 | [6 Fixed Income](#t6-part-6) | Bonds: features, prices, yields, risk and credit | 11% to 14% |
 | [6.1 Bond features and cash flows](#t6-6-1) | Coupons, maturity, covenants, amortizing and floating-rate structures, embedded options |  |
 | [6.2 Bond markets](#t6-6-2) | Issuance, trading, corporate and government markets, repos |  |
