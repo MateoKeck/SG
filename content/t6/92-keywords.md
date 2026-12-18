@@ -312,3 +312,203 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Reporting quality
 - Earnings quality
 ~ Ratios; Cash flow statement
+
+## Bond basics @t6-6-1
+> A bond is a contract. The indenture says what the issuer must do, and the structure says when the money comes back.
+- Indenture
+- Affirmative covenant
+- Negative covenant
+- Credit enhancement
+- Eurobond
+- Foreign bond
+- Bullet bond
+- Fully amortizing
+- Balloon payment
+- Sinking fund
+- Floating-rate note
+- Market reference rate
+- Payment-in-kind
+- Capital-indexed bond
+= Floater coupon: (reference rate + quoted margin) × days ÷ 360 × par
+= Level loan payment: N, I/Y, PV, then CPT PMT
+
+## Embedded options @t6-6-1
+> Callable helps the issuer and pays more. Putable and convertible help the investor and pay less.
+- Callable bond
+- Putable bond
+- Convertible bond
+- Conversion ratio
+- Conversion price
+- Conversion value
+- Make-whole call
+- Contingent convertible
+= Conversion price: par ÷ conversion ratio
+= Conversion value: share price × conversion ratio
+= Conversion premium: bond price - conversion value
+
+## Bond markets and funding @t6-6-2
+> New bonds sell in the primary market and trade afterwards through dealers. Short-term funding must be rolled over.
+- Underwritten offering
+- Best-efforts offering
+- Shelf registration
+- Fallen angel
+- Distressed debt
+- Commercial paper
+- Rollover risk
+- Revolving credit facility
+- General obligation bond
+- Revenue bond
+- Single-price auction
+- On-the-run
+
+## Repos @t6-6-2
+> A repo is a loan secured by a bond. The seller of the bond borrows the cash.
+- Repurchase agreement
+- Repo rate
+- Haircut
+- Reverse repo
+= Repurchase price: purchase price × (1 + repo rate × days ÷ 360)
+= Haircut: (collateral value - purchase price) ÷ collateral value
+
+## Bond prices @t6-6-3
+> Price is the present value of the payments. Yield up, price down.
+- Full price
+- Flat price
+- Accrued interest
+- Pull to par
+- Matrix pricing
+= Price: each payment ÷ (1 + yield) raised to its period, added up
+= Accrued interest: coupon × days since the last coupon ÷ days in the period
+= Full price: flat price + accrued interest
+~ Time value of money
+
+## Yield measures @t6-6-3
+> Compare yields only on the same periodicity. Yield to worst is the lowest.
+- Current yield
+- Yield to call
+- Yield to worst
+- Periodicity
+- Semiannual bond basis
+- Street convention
+= Current yield: annual coupon ÷ flat price
+= Effective annual yield: (1 + quoted yield ÷ m) raised to m, - 1
+~ Bond prices
+
+## Spreads @t6-6-4
+> Yield = benchmark + spread. G over government, I over swaps, Z over the spot curve.
+- G-spread
+- I-spread
+- Z-spread
+- Option-adjusted spread
+= G-spread: bond yield - government bond yield
+= I-spread: bond yield - swap rate
+= Option-adjusted spread, callable bond: Z-spread - option value
+
+## Floaters and money markets @t6-6-4
+> A floater is at par when quoted margin = required margin. A discount rate understates the return.
+- Quoted margin
+- Required margin
+- Add-on rate
+- Bank discount yield
+- Bond equivalent yield
+= Price from a discount rate: face value × (1 - rate × days ÷ year)
+= Amount at maturity from an add-on rate: amount invested × (1 + rate × days ÷ year)
+= Bond equivalent yield: interest ÷ price × 365 ÷ days
+
+## Term structure @t6-6-5
+> Three views of the same rates. On a rising curve: forward above spot above par.
+- Spot curve
+- Par rate
+- Par curve
+- Forward curve
+- Discount factor
+- Bootstrapping spot rates
+- Inverted yield curve
+= Forward from spots: (1 + long spot) to the long years = (1 + short spot) to the short years × (1 + forward) to the years between
+= Par rate: (1 - last discount factor) ÷ sum of the discount factors
+= Discount factor: 1 ÷ (1 + spot rate) raised to the years
+~ Bond prices
+
+## Duration @t6-6-6
+> Duration is the percent price change for a 1 point change in yield. Longer maturity, lower coupon and lower yield raise it.
+- Macaulay duration
+- Modified duration
+- Effective duration
+- Money duration
+- Price value of a basis point
+- Key rate duration
+- Portfolio duration
+- Duration gap
+- Reinvestment risk
+- Empirical duration
+= Modified duration: Macaulay duration ÷ (1 + yield per period)
+= Approximate modified duration: (price if yield falls - price if yield rises) ÷ (2 × yield change × price)
+= Percent price change: -modified duration × yield change
+= Money duration: modified duration × full price of the position
+= Price value of a basis point: money duration × 0.0001
+= Duration gap: Macaulay duration - investment horizon
+
+## Convexity @t6-6-6
+> The correction to duration. Always helps a plain bond. Negative for a callable bond at low yields.
+- Convexity
+- Effective convexity
+- Negative convexity
+= Approximate convexity: (price if yield falls + price if yield rises - 2 × price) ÷ (yield change squared × price)
+= Percent price change: -duration × yield change + ½ × convexity × yield change squared
+~ Duration
+
+## Credit risk @t6-6-7
+> How likely, and how much. Senior and secured recover more.
+- Probability of default
+- Loss given default
+- Recovery rate
+- Loss severity
+- Expected loss
+- Investment grade
+- High yield
+- Issuer rating
+- Issue rating
+- Notching
+- Credit migration risk
+- Pari passu
+- Structural subordination
+= Expected loss: probability of default × loss given default
+= Loss severity: 1 - recovery rate
+= Price change from a spread change: -duration × spread change + ½ × convexity × spread change squared
+= Leverage: debt ÷ EBITDA
+= Coverage: EBIT ÷ interest expense
+~ Spreads; Ratios
+
+## Securitization @t6-6-8
+> Loans go into a separate entity, and bonds come out in ranked classes. Losses rise from the bottom.
+- Securitization
+- Special purpose entity
+- Servicer
+- Tranche
+- Credit tranching
+- Time tranching
+- Overcollateralization
+- Excess spread
+- Covered bond
+- Collateralized loan obligation
+
+## Mortgage securities @t6-6-8
+> Rates fall: contraction. Rates rise: extension. Both hurt the investor.
+- Loan-to-value ratio
+- Prepayment risk
+- Contraction risk
+- Extension risk
+- Mortgage pass-through security
+- Weighted average coupon
+- Pass-through rate
+- Collateralized mortgage obligation
+- Sequential-pay tranche
+- Planned amortization class
+- Support tranche
+- Balloon risk
+- Defeasance
+- Debt service coverage ratio
+= Loan-to-value: loan ÷ property value
+= Pass-through rate: weighted average coupon - fees
+= Debt service coverage ratio: net operating income ÷ debt service
+~ Securitization; Convexity

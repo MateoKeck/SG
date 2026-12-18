@@ -104,15 +104,15 @@ Each topic page has the same layout: tricks and traps first, then the content wi
 | 5.4 Multiples and forecasting, still being written | Price and enterprise value multiples, peer groups, forecast models |  |
 | 5.5 Industry and company analysis, still being written | Industry structure, the five forces, company strategy, research reports |  |
 | 5.6 Required return models, still being written | The capital asset pricing model, the market model, factor models |  |
-| 6 Fixed Income, still being written | Bonds: features, prices, yields, risk and credit | 11% to 14% |
-| 6.1 Bond features and cash flows, still being written | Coupons, maturity, covenants, amortizing and floating-rate structures, embedded options |  |
-| 6.2 Bond markets, still being written | Issuance, trading, corporate and government markets, repos |  |
-| 6.3 Prices and yields, still being written | Pricing with a yield and with spot rates, accrued interest, yield measures |  |
-| 6.4 Spreads, floaters and money markets, still being written | Yield spreads, floating-rate notes, discount and add-on rates |  |
-| 6.5 The term structure, still being written | Spot, par and forward curves and how to move between them |  |
-| 6.6 Duration and convexity, still being written | Interest rate risk, duration measures, convexity, holding period return |  |
-| 6.7 Credit risk and analysis, still being written | Default, loss given default, ratings, government and corporate credit |  |
-| 6.8 Securitization, still being written | Asset-backed and mortgage-backed securities, tranches, prepayment risk |  |
+| [6 Fixed Income](#t6-part-6) | Bonds: features, prices, yields, risk and credit | 11% to 14% |
+| [6.1 Bond features and cash flows](#t6-6-1) | Coupons, maturity, covenants, amortizing and floating-rate structures, embedded options |  |
+| [6.2 Bond markets](#t6-6-2) | Issuance, trading, corporate and government markets, repos |  |
+| [6.3 Prices and yields](#t6-6-3) | Pricing with a yield and with spot rates, accrued interest, yield measures |  |
+| [6.4 Spreads, floaters and money markets](#t6-6-4) | Yield spreads, floating-rate notes, discount and add-on rates |  |
+| [6.5 The term structure](#t6-6-5) | Spot, par and forward curves and how to move between them |  |
+| [6.6 Duration and convexity](#t6-6-6) | Interest rate risk, duration measures, convexity, holding period return |  |
+| [6.7 Credit risk and analysis](#t6-6-7) | Default, loss given default, ratings, government and corporate credit |  |
+| [6.8 Securitization](#t6-6-8) | Asset-backed and mortgage-backed securities, tranches, prepayment risk |  |
 | 7 Derivatives, still being written | Forwards, futures, swaps and options | 6% to 9% |
 | 7.1 Derivative instruments and markets, still being written | The four contract types, exchanges and dealers, uses and risks |  |
 | 7.2 Forwards and futures, still being written | Arbitrage, cost of carry, price against value, margin |  |
