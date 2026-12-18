@@ -1,7 +1,7 @@
-# T1 to T4 study guide
+# T1 to T5 study guide
 
-A static study site: four guides (T1, T2, T3, T4), each with topic pages, key terms,
-highlighted tricks and traps, comparison tables, a glossary, flashcards, search and, for T1,
+A static study site: five guides (T1 to T5), each with topic pages, key terms,
+highlighted tricks and traps, comparison tables, a glossary, flashcards, search and, for T1 and T5,
 a question bank that builds quizzes from the topics you pick.
 There is no server and no framework. The whole site is two files in `docs/`.
 
@@ -21,8 +21,8 @@ Then open http://localhost:8000.
 
 | Path | What it is |
 | --- | --- |
-| `content/t1` to `content/t4` | One Markdown file per page. This is what you edit. |
-| `content/t1/bank/*.q` | The question bank: plain-text multiple-choice questions |
+| `content/t1` to `content/t5` | One Markdown file per page. This is what you edit. |
+| `content/t1/bank/*.q`, `content/t5/bank/*.q` | The question banks: plain-text multiple-choice questions |
 | `content/guides.json` | The guide names shown in the top bar, and the exam shape used for mock exams |
 | `src/index.html` | The app: layout, styles and script |
 | `build.py` | Turns `content/` into the site |
@@ -74,7 +74,7 @@ prints how many terms are waiting to be grouped.
 ## The question bank
 
 A guide gets a Question bank page when its folder has a `bank/` folder with `.q` files in it. Each question is
-six lines, with a blank line between questions:
+a few lines, with a blank line between questions. It has one right answer and three or four wrong ones:
 
 ```
 @ 2-4 | Share classes and fees
@@ -91,6 +91,18 @@ question below it until the next `@` line, and it is where the "Read it in the g
 shuffles the answers each time, so do not write "all of the above". Answers that are all numbers are shown in
 order instead. The build warns about a question with the wrong number of answers, a repeated question, or a
 page or section that does not exist.
+
+A question can carry more than one line of text. These extra line types are optional:
+
+```
+: A line of Markdown shown with the question: a passage, a table or a chart.
+: Written before the Q line it appears above the question, written after it appears below.
+= name          starts a named block of ":" lines that several questions share
+^ name          puts that named block above the next question
+~ fixed         keeps the answers in the order written, instead of shuffling them
+D The question  a "do the statements give enough information" question: follow it with two ":" lines for the
+                statements and one line from "+ A" to "+ E". The five standard answers are added in order.
+```
 
 Scores, missed questions and a quiz in progress are stored in the browser on the device, so the question bank
 works offline. Clearing the browser's site data erases them.
@@ -113,7 +125,7 @@ repository private if you only want it on your own computer.
 
 ## Good to know
 
-- These are unofficial study notes. They are not affiliated with FINRA, NASAA or any course
+- These are unofficial study notes. They are not affiliated with FINRA, NASAA, GMAC or any course
   provider, and they may contain errors.
 - Progress ticks and learned flashcards are saved in the browser you use. They do
   not sync between devices.

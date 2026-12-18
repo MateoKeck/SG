@@ -33,5 +33,20 @@
     "name": "T4",
     "title": "T4 study guide",
     "about": "50 questions, 70 to pass"
+  },
+  {
+    "id": "t5",
+    "name": "T5",
+    "title": "T5 study guide",
+    "about": "64 questions, scored 205 to 805",
+    "exam": {
+      "n": 64,
+      "minutes": 135,
+      "mix": [
+        21,
+        23,
+        20
+      ]
+    }
   }
 ]

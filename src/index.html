@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>T1 to T4 study guide</title>
+<title>T1 to T5 study guide</title>
 <meta name="claude:search" content="A four-part study guide site with guides named T1, T2, T3 and T4. Each guide has topic pages with key terms, highlighted tricks and traps, comparison tables and links between related pages. Tap a dotted word to see its definition, search across every guide, and drill terms with flashcards. Looks like a reference handbook with a side menu.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,6 +19,7 @@
   --a2:#1B6BB0; --a2s:#E5F0F9; --b2:#EDF4FA;
   --a3:#7A3E9D; --a3s:#F1E9F6; --b3:#F5EFF9;
   --a4:#A5531B; --a4s:#F8EDE4; --b4:#FAF3EC;
+  --a5:#5C6B10; --a5s:#F0F3DC; --b5:#F6F8EA;
   --shadow:0 14px 36px rgba(16,40,30,.20);
   --display:"IBM Plex Serif",Georgia,"Times New Roman",serif;
   --body:"IBM Plex Sans","Segoe UI",system-ui,-apple-system,sans-serif;
@@ -32,6 +33,7 @@
   --a2:#75B7F1; --a2s:#14273A; --b2:#17202A;
   --a3:#C9A0E8; --a3s:#291C35; --b3:#201A27;
   --a4:#EBA873; --a4s:#33241A; --b4:#251D17;
+  --a5:#C6D56E; --a5s:#2B2F15; --b5:#202314;
   --shadow:0 14px 36px rgba(0,0,0,.5);
 }}
 :root[data-theme="dark"]{
@@ -43,6 +45,7 @@
   --a2:#75B7F1; --a2s:#14273A; --b2:#17202A;
   --a3:#C9A0E8; --a3s:#291C35; --b3:#201A27;
   --a4:#EBA873; --a4s:#33241A; --b4:#251D17;
+  --a5:#C6D56E; --a5s:#2B2F15; --b5:#202314;
   --shadow:0 14px 36px rgba(0,0,0,.5);
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -53,6 +56,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font:400 16.5px/1.6 var(-
 body[data-g="t2"]{--accent:var(--a2);--accent-soft:var(--a2s);--bar:var(--b2)}
 body[data-g="t3"]{--accent:var(--a3);--accent-soft:var(--a3s);--bar:var(--b3)}
 body[data-g="t4"]{--accent:var(--a4);--accent-soft:var(--a4s);--bar:var(--b4)}
+body[data-g="t5"]{--accent:var(--a5);--accent-soft:var(--a5s);--bar:var(--b5)}
 a{color:var(--accent)}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
 [hidden]{display:none!important}
@@ -69,6 +73,7 @@ a{color:var(--accent)}
 .guides a[data-g="t2"].on{border-bottom-color:var(--a2)}
 .guides a[data-g="t3"].on{border-bottom-color:var(--a3)}
 .guides a[data-g="t4"].on{border-bottom-color:var(--a4)}
+.guides a[data-g="t5"].on{border-bottom-color:var(--a5)}
 .guides a.on{color:var(--ink)}
 .search{position:relative;margin-left:auto;flex:0 1 340px}
 .search input{width:100%;height:36px;padding:0 12px;border:1px solid var(--rule);border-radius:8px;background:var(--paper);
@@ -80,7 +85,7 @@ a{color:var(--accent)}
 .results a:hover,.results a:focus{background:var(--accent-soft)}
 .results .where{display:flex;gap:8px;align-items:baseline;font-size:.84rem;color:var(--muted)}
 .results .gtag{font-weight:600}
-.results .gtag[data-g="t1"]{color:var(--a1)} .results .gtag[data-g="t2"]{color:var(--a2)} .results .gtag[data-g="t3"]{color:var(--a3)} .results .gtag[data-g="t4"]{color:var(--a4)}
+.results .gtag[data-g="t1"]{color:var(--a1)} .results .gtag[data-g="t2"]{color:var(--a2)} .results .gtag[data-g="t3"]{color:var(--a3)} .results .gtag[data-g="t4"]{color:var(--a4)} .results .gtag[data-g="t5"]{color:var(--a5)}
 .results .sec{font-weight:600}
 .results p{margin:2px 0 0;font-size:.88rem;color:var(--muted)}
 .results mark{background:var(--hi);color:inherit;border-radius:2px}
@@ -304,6 +309,16 @@ body.quizrun article>h1,body.quizrun article>.pager,body.quizrun article>.discla
 .qprog i{display:block;height:100%;background:var(--accent)}
 .qq,.qrev{max-width:760px}
 .qstem{margin:0 0 18px;font:500 1.22rem/1.45 var(--display)}
+.qstem.qlong{font:400 1rem/1.6 var(--body)}
+.qlong .qask{margin:0 0 12px;font:500 1.18rem/1.45 var(--display)}
+.qlong .qpre{margin:0 0 16px;padding:4px 16px;border:1px solid var(--rule);border-radius:10px;background:var(--surface)}
+.qlong .qpre p,.qlong .qpost p{margin:.6em 0}
+.qlong .qpost{margin:0 0 4px}
+.qlong .qpre,.qlong .qpost{overflow-x:auto}
+.qlong th,.qlong td{padding:6px 9px}
+.qlong figure{margin:8px 0}
+.qlong table{margin:.5em 0;font-size:.92rem}
+.qitem .qlong .qask{font-size:1.05rem}
 .qchoices{display:grid;gap:9px}
 .qc{display:flex;align-items:baseline;gap:12px;width:100%;min-height:50px;padding:11px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--surface);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
 .qc:hover:not(:disabled){border-color:var(--accent)}
@@ -480,7 +495,7 @@ body.quizrun article>h1,body.quizrun article>.pager,body.quizrun article>.discla
       h += '<nav class="pager pg" aria-label="Previous and next page">' +
         (prev ? '<a href="#' + prev + '"><span>Previous page</span>' + esc(SG.pages[prev].n) + '</a>' : '') +
         (next ? '<a class="nx" href="#' + next + '"><span>Next page</span>' + esc(SG.pages[next].n) + '</a>' : '') + '</nav>' +
-        '<p class="disclaimer">Unofficial study notes. Not affiliated with FINRA, NASAA or any course provider. May contain errors.</p></article>';
+        '<p class="disclaimer">Unofficial study notes. Not affiliated with FINRA, NASAA, GMAC or any course provider. May contain errors.</p></article>';
       main.innerHTML = h;
       main.dataset.mode = by ? 's' : 'p';
       document.title = p.t + ' | ' + g.title;
@@ -783,8 +798,10 @@ body.quizrun article>h1,body.quizrun article>.pager,body.quizrun article>.discla
     function seenN(x) { return QS[x[0]] ? QS[x[0]][0] : 0; }
     function pick(list, n) { return shuffle(list.slice()).sort(function (a, b) { return seenN(a) - seenN(b); }).slice(0, n); }
     function mark(id, ok) { var s = QS[id] || [0, 0, 0]; s[0]++; if (ok) s[1]++; s[2] = ok ? 1 : 0; QS[id] = s; store.set('sg1-qs', QS); }
+    function stemOf(x) { return x[3].indexOf('class="qask"') >= 0 ? '<div class="qstem qlong">' + x[3] + '</div>' : '<p class="qstem">' + x[3] + '</p>'; }
     function order(x) {
-      var idx = [0, 1, 2, 3], vals = x[4].map(function (c) {
+      if (x[6]) return x[6].slice();
+      var idx = x[4].map(function (c, i) { return i; }), vals = x[4].map(function (c) {
         var m = /^\$?(-?[\d,]*\.?\d+)%?(.*)$/.exec(c.replace(/<[^>]+>/g, '').trim());
         return m ? [parseFloat(m[1].replace(/,/g, '')), m[2].trim().toLowerCase()] : null;
       });
@@ -874,14 +891,14 @@ body.quizrun article>h1,body.quizrun article>.pager,body.quizrun article>.discla
         (R.limit ? '<span class="qclock">Time left <b id="qclock">' + clock(R.limit - R.used) + '</b></span>' : '') +
         '<button type="button" class="qend" data-q="end">' + (R.mode === 'test' ? 'Finish and score' : 'End quiz') + '</button></div>' +
         '<div class="qprog"><i style="width:' + Math.round(100 * nAns / n) + '%"></i></div>';
-      h += '<div class="qq"><p class="qstem">' + x[3] + '</p><div class="qchoices" role="group" aria-label="Answer choices">' + ord.map(function (ci, pos) {
+      h += '<div class="qq">' + stemOf(x) + '<div class="qchoices" role="group" aria-label="Answer choices">' + ord.map(function (ci, pos) {
         var cls = 'qc' + (shown ? (ci === 0 ? ' right' : a === pos ? ' wrong' : ' dim') : a === pos ? ' picked' : '');
         return '<button type="button" class="' + cls + '" data-c="' + pos + '"' + (shown ? ' disabled' : ' aria-pressed="' + (a === pos) + '"') + '><span class="ql">' +
-          (shown && ci === 0 ? '\u2713' : shown && a === pos ? '\u2717' : 'ABCD'.charAt(pos)) + '</span><span>' + x[4][ci] + '</span></button>';
+          (shown && ci === 0 ? '\u2713' : shown && a === pos ? '\u2717' : 'ABCDE'.charAt(pos)) + '</span><span>' + x[4][ci] + '</span></button>';
       }).join('') + '</div>';
       if (shown) {
         var ok = ord[a] === 0;
-        h += '<div class="qwhy ' + (ok ? 'ok' : 'no') + '"><p class="qv">' + (ok ? 'Correct.' : 'Not quite. The answer is ' + 'ABCD'.charAt(ord.indexOf(0)) + '.') + '</p><p>' + x[5] + '</p>' + src(x) + '</div>';
+        h += '<div class="qwhy ' + (ok ? 'ok' : 'no') + '"><p class="qv">' + (ok ? 'Correct.' : 'Not quite. The answer is ' + 'ABCDE'.charAt(ord.indexOf(0)) + '.') + '</p><p>' + x[5] + '</p>' + src(x) + '</div>';
       }
       h += '</div>';
       if (ask === 'end') {
@@ -919,7 +936,8 @@ body.quizrun article>h1,body.quizrun article>.pager,body.quizrun article>.discla
     function toggleFlag() { var id = R.ids[R.i]; if (QF.has(id)) QF.delete(id); else QF.add(id); store.set('sg1-qf', Array.from(QF)); run(false); }
     function keys(e) {
       if (!R || R.done) return;
-      var k = e.key.toLowerCase(), pos = k.length === 1 ? ('1234'.indexOf(k) >= 0 ? '1234'.indexOf(k) : 'abcd'.indexOf(k)) : -1;
+      var k = e.key.toLowerCase(), pos = k.length === 1 ? ('12345'.indexOf(k) >= 0 ? '12345'.indexOf(k) : 'abcde'.indexOf(k)) : -1;
+      if (pos >= R.ord[R.i].length) pos = -1;
       if (pos >= 0) { e.preventDefault(); choose(pos); }
       else if (k === 'arrowright') move(1);
       else if (k === 'arrowleft') move(-1);
@@ -965,7 +983,7 @@ body.quizrun article>h1,body.quizrun article>.pager,body.quizrun article>.discla
       rows.forEach(function (r) { var t = by[r[1][1]] = by[r[1][1]] || [0, 0]; t[1]++; if (r[2]) t[0]++; });
       var miss = rows.filter(function (r) { return !r[2]; }), both = miss.length && miss.length < rows.length;
       var h = '<div class="qscore"><p class="qbig">' + right + ' of ' + n + '<span>' + Math.round(100 * right / n) + '%</span></p><p>' + (R.timeUp ? 'Time ran out. ' : '') +
-        (ex ? 'The real exam needs ' + ex.pass + '%. ' : '') + 'Time taken: ' + clock(R.used) + '.' +
+        (ex && ex.pass ? 'The real exam needs ' + ex.pass + '%. ' : '') + 'Time taken: ' + clock(R.used) + '.' +
         (n < R.ids.length ? ' You answered ' + n + ' of the ' + R.ids.length + ' questions.' : '') + '</p></div>';
       h += '<div class="qgo">' + (miss.length ? '<button type="button" class="b primary" data-q="retry">Retry the ' + (miss.length === 1 ? 'one' : miss.length) + ' you missed</button>' : '') +
         '<button type="button" class="b' + (miss.length ? '' : ' primary') + '" data-q="new">Build another quiz</button></div>';
@@ -976,7 +994,7 @@ body.quizrun article>h1,body.quizrun article>.pager,body.quizrun article>.discla
         '<button type="button" class="chip" data-f="all" aria-pressed="false">All (' + rows.length + ')</button></div>' : '') +
         '<div class="qrev' + (both ? ' onlymiss' : '') + '">' + rows.map(function (r) {
           var x = r[1], ord = R.ord[r[0]];
-          return '<div class="qitem ' + (r[2] ? 'hit' : 'miss') + '"><p class="qn">Question ' + (r[0] + 1) + (r[3] == null ? ', not answered' : '') + '</p><p class="qstem">' + x[3] + '</p><ul>' + ord.map(function (ci, pos) {
+          return '<div class="qitem ' + (r[2] ? 'hit' : 'miss') + '"><p class="qn">Question ' + (r[0] + 1) + (r[3] == null ? ', not answered' : '') + '</p>' + stemOf(x) + '<ul>' + ord.map(function (ci, pos) {
             return '<li class="' + (ci === 0 ? 'r' : r[3] === pos ? 'w' : '') + '">' + x[4][ci] + (r[3] === pos && ci !== 0 ? ' (your answer)' : '') + '</li>';
           }).join('') + '</ul><p>' + x[5] + '</p>' + src(x) + '</div>';
         }).join('') + '</div>';

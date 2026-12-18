@@ -23,10 +23,11 @@ OUT = ROOT / "docs"
 md = MarkdownIt("commonmark").enable("table")
 
 # Which glossaries a guide's pages may borrow definitions from, in priority order.
-BORROW = {"t1": ["t1"], "t2": ["t2", "t1"], "t3": ["t3", "t1", "t2"], "t4": ["t4", "t1", "t3"]}
+BORROW = {"t1": ["t1"], "t2": ["t2", "t1"], "t3": ["t3", "t1", "t2"], "t4": ["t4", "t1", "t3"], "t5": ["t5"]}
 # Single words whose meaning changes with context: never auto-linked.
 AMBIGUOUS = {"spread", "premium", "discount", "principal", "margin", "security", "securities",
-             "interest", "capital", "parity", "issuer", "customer", "maturity"}
+             "interest", "capital", "parity", "issuer", "customer", "maturity",
+             "factor", "multiple", "function", "combination"}
 SKIP_TAGS = {"a", "h1", "h2", "h3", "summary", "th", "dt", "button", "code", "details", "strong", "svg"}
 
 
@@ -201,7 +202,7 @@ def parse_keywords(gid, body, terms, pages_order, nav):
     for g in groups:
         if not g["page"]:
             pg = [t["page"] for t in g["terms"]]
-            g["page"] = max(set(pg), key=pg.count) if pg else ""
+            g["page"] = max(dict.fromkeys(pg), key=pg.count) if pg else ""   # ties: the first page listed, so builds repeat
         g["id"] = "kw-" + slug(g["title"])
         for x in g["see"]:
             if x not in titles:
@@ -343,39 +344,86 @@ def render_glossary(intro, terms, pages):
             + f'<dl class="gl">{"".join(items)}</dl>')
 
 
+DS_CHOICES = [
+    "Statement (1) alone is sufficient, but statement (2) alone is not.",
+    "Statement (2) alone is sufficient, but statement (1) alone is not.",
+    "Both statements together are sufficient, but neither alone is.",
+    "Each statement alone is sufficient.",
+    "Even together, the statements are not sufficient.",
+]
+
+
 def parse_bank(gid, pages):
-    """content/<gid>/bank/*.q -> [[id, page, section, stem, [right, wrong x3], reason], ...]
+    """content/<gid>/bank/*.q -> [[id, page, section, stem, [right, wrong...], reason, (display order)], ...]
 
     File format, one blank line between questions:
         @ 2-4 | Share classes and fees      page id and (optional) section title, for the lines below
         Q the question
         + the right answer
-        - a wrong answer                    (three of these)
+        - a wrong answer                    (three or four of these)
         ! why the right answer is right
+
+    Extras:
+        : a line of markdown                context shown with the question: above it when written before the
+                                            Q line, below it when written after (passages, tables, statements)
+        = name                              starts a named block of ":" lines that several questions can share
+        ^ name                              puts that named block above the next question
+        ~ fixed                             keep the answer choices in the order written
+        D the question                      a data sufficiency question: follow with two ":" statements and
+                                            "+ A" to "+ E"; the five standard choices are added in order
     """
     folder = CONTENT / gid / "bank"
     out, stems = [], {}
     if not folder.is_dir():
         return out
     inline = lambda s: md.renderInline(s.strip())
+    block = lambda lines: md.render("\n".join(lines)).strip()
     for path in sorted(folder.glob("*.q")):
-        pid, sec, cur = None, "", None
+        pid, sec, cur, pre, named, naming = None, "", None, [], {}, None
 
         def close():
-            nonlocal cur
+            nonlocal cur, pre, naming
+            pre, naming = [], None
             if cur is None:
                 return
             at = f"{path.name}:{cur['line']}"
-            if len(cur["right"]) != 1 or len(cur["wrong"]) != 3 or not cur["why"] or not pid:
-                print(f"WARNING: bank {at} needs a page, one + line, three - lines and a ! line")
-            elif len(set(cur["right"] + cur["wrong"])) != 4:
+            if cur["ds"]:
+                letter = cur["right"][0].strip().upper() if len(cur["right"]) == 1 else ""
+                if letter not in list("ABCDE") or cur["wrong"] or len(cur["post"]) != 2:
+                    print(f"WARNING: bank {at} a D question needs two ':' statements and one line from '+ A' to '+ E'")
+                    cur = None
+                    return
+                r = "ABCDE".index(letter)
+                cur["seq"] = [("+" if i == r else "-", c) for i, c in enumerate(DS_CHOICES)]
+                cur["right"], cur["wrong"], cur["fixed"] = [DS_CHOICES[r]], [c for i, c in enumerate(DS_CHOICES) if i != r], True
+            n = len(cur["wrong"])
+            key = "\n".join([cur["q"]] + cur["pre"] + cur["post"])
+            if len(cur["right"]) != 1 or n not in (3, 4) or not cur["why"] or not pid:
+                print(f"WARNING: bank {at} needs a page, one + line, three or four - lines and a ! line")
+            elif len(set(cur["right"] + cur["wrong"])) != n + 1:
                 print(f"WARNING: bank {at} repeats an answer choice")
-            elif cur["q"] in stems:
-                print(f"WARNING: bank {at} repeats the question at {stems[cur['q']]}")
+            elif key in stems:
+                print(f"WARNING: bank {at} repeats the question at {stems[key]}")
             else:
-                stems[cur["q"]] = at
-                qid = hashlib.md5(f"{gid}|{cur['q']}".encode("utf8")).hexdigest()[:8]
-                out.append([qid, pid, sec, inline(cur["q"]), [inline(c) for c in cur["right"] + cur["wrong"]], inline(cur["why"])])
+                stems[key] = at
+                extra = cur["pre"] or cur["post"]
+                qid = hashlib.md5(f"{gid}|{key if extra else cur['q']}".encode("utf8")).hexdigest()[:8]
+                stem = inline(cur["q"])
+                post = [x for line in cur["post"] for x in (line, "")] if cur["ds"] else cur["post"]   # one statement a line
+                if extra:
+                    stem = ((f'<div class="qpre">{block(cur["pre"])}</div>' if cur["pre"] else "") + f'<p class="qask">{stem}</p>'
+                            + (f'<div class="qpost">{block(post)}</div>' if post else ""))
+                row = [qid, pid, sec, stem, [inline(c) for c in cur["right"] + cur["wrong"]], inline(cur["why"])]
+                if cur["fixed"]:
+                    wrong_at, shown = 0, []
+                    for sign, _ in cur["seq"]:
+                        if sign == "+":
+                            shown.append(0)
+                        else:
+                            wrong_at += 1
+                            shown.append(wrong_at)
+                    row.append(shown)
+                out.append(row)
             cur = None
 
         for n, line in enumerate(path.read_text(encoding="utf8").splitlines() + [""], 1):
@@ -397,15 +445,38 @@ def parse_bank(gid, pages):
                         sec = hit[0]
                     else:
                         print(f"WARNING: bank {path.name}:{n} section not found on {name}: {title}")
-            elif tag == "Q":
+            elif tag == "=":
                 close()
-                cur = {"line": n, "q": rest, "right": [], "wrong": [], "why": ""}
+                naming = rest
+                named[naming] = []
+            elif tag == "^":
+                if rest in named:
+                    pre = pre + named[rest]
+                else:
+                    print(f"WARNING: bank {path.name}:{n} uses a block that is not defined above it: {rest}")
+            elif tag == ":":
+                text = line[1:][1:] if line[1:2] == " " else line[1:]
+                if cur is not None:
+                    cur["post"].append(text)
+                elif naming is not None:
+                    named[naming].append(text)
+                else:
+                    pre.append(text)
+            elif tag in ("Q", "D"):
+                held = pre
+                close()
+                cur = {"line": n, "q": rest, "right": [], "wrong": [], "why": "", "pre": held, "post": [], "seq": [],
+                       "fixed": False, "ds": tag == "D"}
             elif cur is not None and tag == "+":
                 cur["right"].append(rest)
+                cur["seq"].append(("+", rest))
             elif cur is not None and tag == "-":
                 cur["wrong"].append(rest)
+                cur["seq"].append(("-", rest))
             elif cur is not None and tag == "!":
                 cur["why"] = rest
+            elif cur is not None and tag == "~" and rest == "fixed":
+                cur["fixed"] = True
             else:
                 print(f"WARNING: bank {path.name}:{n} line not understood: {line[:60]}")
     return out
