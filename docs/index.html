@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>T1 to T5 study guide</title>
+<title>T1 to T6 study guide</title>
 <meta name="claude:search" content="A four-part study guide site with guides named T1, T2, T3 and T4. Each guide has topic pages with key terms, highlighted tricks and traps, comparison tables and links between related pages. Tap a dotted word to see its definition, search across every guide, and drill terms with flashcards. Looks like a reference handbook with a side menu.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,6 +20,7 @@
   --a3:#7A3E9D; --a3s:#F1E9F6; --b3:#F5EFF9;
   --a4:#A5531B; --a4s:#F8EDE4; --b4:#FAF3EC;
   --a5:#5C6B10; --a5s:#F0F3DC; --b5:#F6F8EA;
+  --a6:#0B6E78; --a6s:#E1F1F3; --b6:#EBF5F6;
   --shadow:0 14px 36px rgba(16,40,30,.20);
   --display:"IBM Plex Serif",Georgia,"Times New Roman",serif;
   --body:"IBM Plex Sans","Segoe UI",system-ui,-apple-system,sans-serif;
@@ -34,6 +35,7 @@
   --a3:#C9A0E8; --a3s:#291C35; --b3:#201A27;
   --a4:#EBA873; --a4s:#33241A; --b4:#251D17;
   --a5:#C6D56E; --a5s:#2B2F15; --b5:#202314;
+  --a6:#6ECFDB; --a6s:#12292D; --b6:#152124;
   --shadow:0 14px 36px rgba(0,0,0,.5);
 }}
 :root[data-theme="dark"]{
@@ -46,6 +48,7 @@
   --a3:#C9A0E8; --a3s:#291C35; --b3:#201A27;
   --a4:#EBA873; --a4s:#33241A; --b4:#251D17;
   --a5:#C6D56E; --a5s:#2B2F15; --b5:#202314;
+  --a6:#6ECFDB; --a6s:#12292D; --b6:#152124;
   --shadow:0 14px 36px rgba(0,0,0,.5);
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -57,6 +60,7 @@ body[data-g="t2"]{--accent:var(--a2);--accent-soft:var(--a2s);--bar:var(--b2)}
 body[data-g="t3"]{--accent:var(--a3);--accent-soft:var(--a3s);--bar:var(--b3)}
 body[data-g="t4"]{--accent:var(--a4);--accent-soft:var(--a4s);--bar:var(--b4)}
 body[data-g="t5"]{--accent:var(--a5);--accent-soft:var(--a5s);--bar:var(--b5)}
+body[data-g="t6"]{--accent:var(--a6);--accent-soft:var(--a6s);--bar:var(--b6)}
 a{color:var(--accent)}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
 [hidden]{display:none!important}
@@ -74,6 +78,7 @@ a{color:var(--accent)}
 .guides a[data-g="t3"].on{border-bottom-color:var(--a3)}
 .guides a[data-g="t4"].on{border-bottom-color:var(--a4)}
 .guides a[data-g="t5"].on{border-bottom-color:var(--a5)}
+.guides a[data-g="t6"].on{border-bottom-color:var(--a6)}
 .guides a.on{color:var(--ink)}
 .search{position:relative;margin-left:auto;flex:0 1 340px}
 .search input{width:100%;height:36px;padding:0 12px;border:1px solid var(--rule);border-radius:8px;background:var(--paper);
@@ -85,7 +90,7 @@ a{color:var(--accent)}
 .results a:hover,.results a:focus{background:var(--accent-soft)}
 .results .where{display:flex;gap:8px;align-items:baseline;font-size:.84rem;color:var(--muted)}
 .results .gtag{font-weight:600}
-.results .gtag[data-g="t1"]{color:var(--a1)} .results .gtag[data-g="t2"]{color:var(--a2)} .results .gtag[data-g="t3"]{color:var(--a3)} .results .gtag[data-g="t4"]{color:var(--a4)} .results .gtag[data-g="t5"]{color:var(--a5)}
+.results .gtag[data-g="t1"]{color:var(--a1)} .results .gtag[data-g="t2"]{color:var(--a2)} .results .gtag[data-g="t3"]{color:var(--a3)} .results .gtag[data-g="t4"]{color:var(--a4)} .results .gtag[data-g="t5"]{color:var(--a5)} .results .gtag[data-g="t6"]{color:var(--a6)}
 .results .sec{font-weight:600}
 .results p{margin:2px 0 0;font-size:.88rem;color:var(--muted)}
 .results mark{background:var(--hi);color:inherit;border-radius:2px}
@@ -378,7 +383,7 @@ body.quizrun article>h1,body.quizrun article>.pager,body.quizrun article>.discla
     transform:translateX(-102%);transition:transform .18s ease}
   body.navopen .side{transform:none;box-shadow:var(--shadow)}
   .top{gap:8px;padding:0 12px}
-  .guides a{padding:0 10px}
+  .guides a{padding:0 8px}
   .search{flex:1 1 90px}
   main{padding:24px 18px 80px}
   h1{font-size:1.7rem}
@@ -496,7 +501,7 @@ body.quizrun article>h1,body.quizrun article>.pager,body.quizrun article>.discla
       h += '<nav class="pager pg" aria-label="Previous and next page">' +
         (prev ? '<a href="#' + prev + '"><span>Previous page</span>' + esc(SG.pages[prev].n) + '</a>' : '') +
         (next ? '<a class="nx" href="#' + next + '"><span>Next page</span>' + esc(SG.pages[next].n) + '</a>' : '') + '</nav>' +
-        '<p class="disclaimer">Unofficial study notes. Not affiliated with FINRA, NASAA, GMAC or any course provider. May contain errors.</p></article>';
+        '<p class="disclaimer">Unofficial study notes. Not affiliated with or endorsed by FINRA, NASAA, GMAC, CFA Institute or any course provider. May contain errors.</p></article>';
       main.innerHTML = h;
       main.dataset.mode = by ? 's' : 'p';
       document.title = p.t + ' | ' + g.title;

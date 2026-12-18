@@ -48,5 +48,27 @@
         20
       ]
     }
+  },
+  {
+    "id": "t6",
+    "name": "T6",
+    "title": "T6 study guide",
+    "about": "180 questions in two sessions",
+    "exam": {
+      "n": 180,
+      "minutes": 270,
+      "mix": [
+        22,
+        13,
+        13,
+        22,
+        22,
+        22,
+        13,
+        13,
+        18,
+        22
+      ]
+    }
   }
 ]

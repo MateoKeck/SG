@@ -23,7 +23,7 @@ OUT = ROOT / "docs"
 md = MarkdownIt("commonmark").enable("table")
 
 # Which glossaries a guide's pages may borrow definitions from, in priority order.
-BORROW = {"t1": ["t1"], "t2": ["t2", "t1"], "t3": ["t3", "t1", "t2"], "t4": ["t4", "t1", "t3"], "t5": ["t5"]}
+BORROW = {"t1": ["t1"], "t2": ["t2", "t1"], "t3": ["t3", "t1", "t2"], "t4": ["t4", "t1", "t3"], "t5": ["t5"], "t6": ["t6"]}
 # Single words whose meaning changes with context: never auto-linked.
 AMBIGUOUS = {"spread", "premium", "discount", "principal", "margin", "security", "securities",
              "interest", "capital", "parity", "issuer", "customer", "maturity",
@@ -360,7 +360,7 @@ def parse_bank(gid, pages):
         @ 2-4 | Share classes and fees      page id and (optional) section title, for the lines below
         Q the question
         + the right answer
-        - a wrong answer                    (three or four of these)
+        - a wrong answer                    (two to four of these)
         ! why the right answer is right
 
     Extras:
@@ -401,8 +401,8 @@ def parse_bank(gid, pages):
                 cur["right"], cur["wrong"], cur["fixed"] = [DS_CHOICES[r]], [c for i, c in enumerate(DS_CHOICES) if i != r], True
             n = len(cur["wrong"])
             key = "\n".join([cur["q"]] + cur["pre"] + cur["post"])
-            if len(cur["right"]) != 1 or n not in (3, 4) or not cur["why"] or not pid:
-                print(f"WARNING: bank {at} needs a page, one + line, three or four - lines and a ! line")
+            if len(cur["right"]) != 1 or n not in (2, 3, 4) or not cur["why"] or not pid:
+                print(f"WARNING: bank {at} needs a page, one + line, two to four - lines and a ! line")
             elif len(set(cur["right"] + cur["wrong"])) != n + 1:
                 print(f"WARNING: bank {at} repeats an answer choice")
             elif key in stems:

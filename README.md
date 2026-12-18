@@ -1,7 +1,7 @@
-# T1 to T5 study guide
+# T1 to T6 study guide
 
-A static study site: five guides (T1 to T5), each with topic pages, key terms,
-highlighted tricks and traps, comparison tables, a glossary, flashcards, search and, for T1 and T5,
+A static study site: six guides (T1 to T6), each with topic pages, key terms,
+highlighted tricks and traps, comparison tables, a glossary, flashcards, search and, for T1, T5 and T6,
 a question bank that builds quizzes from the topics you pick.
 There is no server and no framework. The whole site is two files in `docs/`.
 
@@ -21,8 +21,8 @@ Then open http://localhost:8000.
 
 | Path | What it is |
 | --- | --- |
-| `content/t1` to `content/t5` | One Markdown file per page. This is what you edit. |
-| `content/t1/bank/*.q`, `content/t5/bank/*.q` | The question banks: plain-text multiple-choice questions |
+| `content/t1` to `content/t6` | One Markdown file per page. This is what you edit. |
+| `content/t1/bank/*.q`, `content/t5/bank/*.q`, `content/t6/bank/*.q` | The question banks: plain-text multiple-choice questions |
 | `content/guides.json` | The guide names shown in the top bar, and the exam shape used for mock exams |
 | `src/index.html` | The app: layout, styles and script |
 | `build.py` | Turns `content/` into the site |
@@ -74,7 +74,7 @@ prints how many terms are waiting to be grouped.
 ## The question bank
 
 A guide gets a Question bank page when its folder has a `bank/` folder with `.q` files in it. Each question is
-a few lines, with a blank line between questions. It has one right answer and three or four wrong ones:
+a few lines, with a blank line between questions. It has one right answer and two to four wrong ones:
 
 ```
 @ 2-4 | Share classes and fees
@@ -127,8 +127,10 @@ repository private if you only want it on your own computer.
 
 ## Good to know
 
-- These are unofficial study notes. They are not affiliated with FINRA, NASAA, GMAC or any course
-  provider, and they may contain errors.
+- These are unofficial study notes. They are not affiliated with or endorsed by FINRA, NASAA, GMAC,
+  CFA Institute or any course provider, and they may contain errors. CFA Institute does not endorse,
+  promote or warrant the accuracy or quality of these notes. CFA® and Chartered Financial Analyst® are
+  registered trademarks owned by CFA Institute.
 - Progress ticks and learned flashcards are saved in the browser you use. They do
   not sync between devices.
 - Fonts load from Google Fonts. Offline, the site falls back to system fonts.
