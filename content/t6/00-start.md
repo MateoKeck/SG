@@ -78,12 +78,12 @@ Each topic page has the same layout: tricks and traps first, then the content wi
 | [1.4 Estimation and hypothesis testing](#t6-1-4) | Sampling, the central limit theorem, confidence intervals, tests and their errors |  |
 | [1.5 Portfolio math and simulation](#t6-1-5) | Portfolio return and variance, the efficient frontier, the capital allocation line, Monte Carlo |  |
 | [1.6 Regression and data science](#t6-1-6) | Simple linear regression, goodness of fit, big data and machine learning |  |
-| 2 Economics, still being written | Firms, the business cycle, policy, trade and currencies | 6% to 9% |
-| 2.1 Firms and market structures, still being written | Costs, break-even and shutdown, perfect competition to monopoly |  |
-| 2.2 Business cycles, still being written | Phases, indicators, credit cycles |  |
-| 2.3 Fiscal and monetary policy, still being written | Government budgets, central banks, how the two interact |  |
-| 2.4 Geopolitics and trade, still being written | Geopolitical risk, trade restrictions, trading blocs |  |
-| 2.5 Currencies, still being written | Exchange rate regimes, quotes, cross rates and forward rates |  |
+| [2 Economics](#t6-part-2) | Firms, the business cycle, policy, trade and currencies | 6% to 9% |
+| [2.1 Firms and market structures](#t6-2-1) | Costs, break-even and shutdown, perfect competition to monopoly |  |
+| [2.2 Business cycles](#t6-2-2) | Phases, indicators, credit cycles |  |
+| [2.3 Fiscal and monetary policy](#t6-2-3) | Government budgets, central banks, how the two interact |  |
+| [2.4 Geopolitics and trade](#t6-2-4) | Geopolitical risk, trade restrictions, trading blocs |  |
+| [2.5 Currencies](#t6-2-5) | Exchange rate regimes, quotes, cross rates and forward rates |  |
 | [3 Corporate Finance](#t6-part-3) | How companies are organized, governed and financed | 6% to 9% |
 | [3.1 Organization and governance](#t6-3-1) | Business forms, stakeholders, conflicts of interest, governance |  |
 | [3.2 Working capital and liquidity](#t6-3-2) | The cash conversion cycle, liquidity ratios, short-term funding |  |
@@ -113,15 +113,15 @@ Each topic page has the same layout: tricks and traps first, then the content wi
 | [6.6 Duration and convexity](#t6-6-6) | Interest rate risk, duration measures, convexity, holding period return |  |
 | [6.7 Credit risk and analysis](#t6-6-7) | Default, loss given default, ratings, government and corporate credit |  |
 | [6.8 Securitization](#t6-6-8) | Asset-backed and mortgage-backed securities, tranches, prepayment risk |  |
-| 7 Derivatives, still being written | Forwards, futures, swaps and options | 6% to 9% |
-| 7.1 Derivative instruments and markets, still being written | The four contract types, exchanges and dealers, uses and risks |  |
-| 7.2 Forwards and futures, still being written | Arbitrage, cost of carry, price against value, margin |  |
-| 7.3 Swaps, still being written | A swap as a series of forwards, swap pricing and value |  |
-| 7.4 Options, still being written | Payoffs, what drives an option's value, put-call parity, the binomial model |  |
-| 8 Alternative Investments, still being written | Private markets, real assets, hedge funds and digital assets | 6% to 9% |
-| 8.1 Structures, fees and performance, still being written | Fund structures, fee terms, return measures and their biases |  |
-| 8.2 Private capital and real assets, still being written | Private equity and debt, real estate, infrastructure, natural resources |  |
-| 8.3 Hedge funds and digital assets, still being written | Strategies, risks, blockchains and tokens |  |
+| [7 Derivatives](#t6-part-7) | Forwards, futures, swaps and options | 6% to 9% |
+| [7.1 Derivative instruments and markets](#t6-7-1) | The four contract types, exchanges and dealers, uses and risks |  |
+| [7.2 Forwards and futures](#t6-7-2) | Arbitrage, cost of carry, price against value, margin |  |
+| [7.3 Swaps](#t6-7-3) | A swap as a series of forwards, swap pricing and value |  |
+| [7.4 Options](#t6-7-4) | Payoffs, what drives an option's value, put-call parity, the binomial model |  |
+| [8 Alternative Investments](#t6-part-8) | Private markets, real assets, hedge funds and digital assets | 6% to 9% |
+| [8.1 Structures, fees and performance](#t6-8-1) | Fund structures, fee terms, return measures and their biases |  |
+| [8.2 Private capital and real assets](#t6-8-2) | Private equity and debt, real estate, infrastructure, natural resources |  |
+| [8.3 Hedge funds and digital assets](#t6-8-3) | Strategies, risks, blockchains and tokens |  |
 | [9 Portfolio Construction](#t6-part-9) | Risk, return and building a portfolio for a client | 8% to 12% |
 | [9.1 Risk and return of portfolios](#t6-9-1) | Diversification, the efficient frontier, the optimal portfolio |  |
 | [9.2 Systematic risk and performance](#t6-9-2) | Beta, the security market line, performance measures |  |

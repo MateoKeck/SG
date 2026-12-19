@@ -948,3 +948,305 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Razor and blade model
 - Network effect
 - Asset-light model
+
+## Costs and the firm @t6-2-1
+> Produce where marginal revenue equals marginal cost. Stay open while price covers variable cost.
+- Marginal revenue
+- Marginal cost
+- Economic profit
+- Normal profit
+- Break-even point
+- Shutdown point
+- Economies of scale
+= Profit rule: marginal revenue = marginal cost
+= Short run: produce if price is at or above average variable cost
+= Long run: stay if price is at or above average total cost
+
+## Market structures @t6-2-1
+> From many firms and no pricing power to one firm and a lot.
+- Perfect competition
+- Monopolistic competition
+- Oligopoly
+- Monopoly
+- Natural monopoly
+- Price discrimination
+- Kinked demand curve
+- Nash equilibrium
+- Cartel
+- Concentration ratio
+= Marginal revenue: price × (1 - 1 ÷ price elasticity of demand)
+= Profit-maximizing price: marginal cost ÷ (1 - 1 ÷ price elasticity of demand)
+= Herfindahl-Hirschman Index: sum of squared market shares
+~ Costs and the firm; Industry analysis
+
+## Business cycle @t6-2-2
+> Recovery, expansion, slowdown, contraction. Leading indicators turn first.
+- Business cycle
+- Credit cycle
+- Leading indicator
+- Coincident indicator
+- Lagging indicator
+- Diffusion index
+
+## Unemployment and inflation @t6-2-2
+> Unemployment lags. Disinflation is slower price rises, deflation is falling prices.
+- Structural unemployment
+- Cyclical unemployment
+- Participation rate
+- Disinflation
+- Deflation
+- Stagflation
+- Core inflation
+= Unemployment rate: unemployed ÷ labor force
+= Price index: cost of the basket now ÷ cost in the base year × 100
+~ Business cycle
+
+## Fiscal policy @t6-2-3
+> Taxes and spending, run by the government.
+- Fiscal policy
+- Fiscal multiplier
+- Automatic stabilizer
+- Crowding out
+- Ricardian equivalence
+- Structural deficit
+= Fiscal multiplier: 1 ÷ (1 - marginal propensity to consume × (1 - tax rate))
+
+## Monetary policy @t6-2-3
+> Interest rates and money, run by the central bank. Above the neutral rate is tight.
+- Monetary policy
+- Open market operations
+- Policy rate
+- Reserve requirement
+- Money multiplier
+- Neutral rate
+- Quantitative easing
+- Liquidity trap
+- Fisher effect
+- Inflation targeting
+= Money multiplier: 1 ÷ reserve requirement
+= Neutral rate: trend real growth + inflation target
+= Fisher effect: nominal rate = real rate + expected inflation
+= Quantity theory: money × velocity = price level × real output
+~ Fiscal policy
+
+## Geopolitics @t6-2-4
+> Cooperative or not, open or closed: four types of country.
+- Geopolitical risk
+- Autarky
+- Hegemony
+- Bilateralism
+- Multilateralism
+- Event risk
+- Exogenous risk
+- Thematic risk
+
+## Trade @t6-2-4
+> Trade follows comparative advantage. Every restriction raises the home price.
+- Comparative advantage
+- Absolute advantage
+- Tariff
+- Import quota
+- Voluntary export restraint
+- Free trade area
+- Customs union
+- Common market
+- Economic union
+- Monetary union
+- Trade creation
+- Trade diversion
+- International Monetary Fund
+- World Trade Organization
+= Blocs in order: free trade area, customs union, common market, economic union, monetary union
+~ Geopolitics
+
+## Exchange rates @t6-2-5
+> In A/B, B is the base currency being priced. The higher-rate currency trades at a forward discount.
+- Base currency
+- Price currency
+- Real exchange rate
+- Cross rate
+- Forward points
+- J-curve
+= Change in the base currency: new rate ÷ old rate - 1
+= Cross rate: multiply so the shared currency cancels
+= Forward rate: spot × (1 + price-currency rate) ÷ (1 + base-currency rate)
+= Real rate change: nominal change + base-country inflation - price-country inflation
+~ Time value of money
+
+## Exchange rate regimes @t6-2-5
+> A fixed rate, free capital and an independent monetary policy: pick two.
+- Currency board
+- Crawling peg
+- Managed float
+- Current account
+- Financial account
+~ Exchange rates; Monetary policy
+
+## Derivative contracts @t6-7-1
+> Forwards, futures and swaps bind both sides. Options give the buyer a choice.
+- Derivative
+- Forward commitment
+- Contingent claim
+- Over-the-counter
+- Central counterparty
+- Forward contract
+- Futures contract
+- Interest rate swap
+- Call option
+- Put option
+- European option
+- American option
+- Credit default swap
+- Notional amount
+= Long forward payoff: price at expiry - forward price
+= Short forward payoff: forward price - price at expiry
+
+## Hedging with derivatives @t6-7-1
+> The same contract hedges or speculates, depending on what else is held.
+- Basis risk
+- Cash flow hedge
+- Fair value hedge
+~ Derivative contracts; Risk management
+
+## Forward pricing @t6-7-2
+> Forward price = spot grown at the risk-free rate, less income, plus costs.
+- Replication
+- Cost of carry
+- Convenience yield
+- Forward price
+- Forward rate agreement
+= Forward price: (spot - present value of income + present value of costs) × (1 + rate) raised to the time
+= Value of a long forward: spot now - forward price ÷ (1 + rate) raised to the time left
+= Value at expiry, long: spot at expiry - forward price
+~ Time value of money; Term structure
+
+## Futures @t6-7-2
+> Settled every day. A margin call restores the initial margin.
+- Mark to market
+- Variation margin
+- Open interest
+= Variation margin: initial margin - current balance
+= Interest rate futures price: 100 - rate
+~ Forward pricing; Margin and orders
+
+## Swaps @t6-7-3
+> The fixed-rate payer gains when rates rise. The swap rate is a par rate.
+- Swap rate
+- Fixed-rate payer
+- Currency swap
+= Net payment to the fixed-rate payer: (floating rate - fixed rate) × notional × fraction of a year
+= Swap rate: (1 - last discount factor) ÷ sum of the discount factors
+~ Term structure; Forward pricing
+
+## Option basics @t6-7-4
+> Payoff is what the option delivers. Profit is payoff less the premium.
+- Exercise price
+- Option premium
+- Exercise value
+- Option time value
+- Moneyness
+- Protective put
+- Covered call
+= Call payoff: larger of 0 and (share price - exercise price)
+= Put payoff: larger of 0 and (exercise price - share price)
+= Break-even, call buyer: exercise price + premium
+= Break-even, put buyer: exercise price - premium
+= Time value: premium - exercise value
+
+## Option pricing @t6-7-4
+> Share + put = call + present value of the exercise price.
+- Put-call parity
+- Fiduciary call
+- Binomial model
+- Risk-neutral probability
+= Put-call parity: share + put = call + exercise price ÷ (1 + rate) raised to the time
+= Risk-neutral probability: (1 + rate - d) ÷ (u - d)
+= Option value: [probability × up payoff + (1 - probability) × down payoff] ÷ (1 + rate)
+= Hedge ratio: (up payoff - down payoff) ÷ (up price - down price)
+~ Option basics; Forward pricing
+
+## Fund structures @t6-8-1
+> The general partner runs the fund. Limited partners supply the money.
+- General partner
+- Limited partner
+- Committed capital
+- Capital call
+- Dry powder
+- Fund of funds
+- Lock-up period
+- Redemption gate
+
+## Fund fees @t6-8-1
+> Hard hurdle: fee on the excess. Soft hurdle: fee on everything. High-water mark: no fee until losses are made back.
+- Management fee
+- Performance fee
+- Hard hurdle
+- Soft hurdle
+- Catch-up clause
+- High-water mark
+- Clawback
+- Deal-by-deal waterfall
+- Whole-of-fund waterfall
+= Management fee: rate × fee base
+= Performance fee, no hurdle: rate × (gain - management fee, if the terms say net)
+= Performance fee, hard hurdle: rate × (gain - hurdle amount)
+= Investor return: (ending value - fees - starting value) ÷ starting value
+~ Fund structures
+
+## Fund performance @t6-8-1
+> Reported returns are flattered by survivorship, backfill and smoothing.
+- Multiple of invested capital
+- Vintage year
+- Backfill bias
+- Appraisal smoothing
+= Multiple of invested capital: (returned + still held) ÷ invested
+~ Fund fees; Performance measures
+
+## Private capital @t6-8-2
+> Venture capital backs young firms. Buyouts take control of mature ones with debt.
+- Growth equity
+- Trade sale
+- Recapitalization
+- Direct lending
+- Mezzanine debt
+~ Kinds of shares
+
+## Real assets @t6-8-2
+> Property value = net operating income ÷ cap rate. Contango means a negative roll yield.
+- Real estate investment trust
+- Capitalization rate
+- Net operating income
+- Greenfield investment
+- Brownfield investment
+- Public-private partnership
+- Roll yield
+- Contango
+- Backwardation
+- Timberland
+= Property value: net operating income ÷ capitalization rate
+= Commodity futures return: spot return + roll yield + collateral yield
+
+## Hedge funds @t6-8-3
+> Free to borrow, sell short and use derivatives. Leverage and redemptions are the dangers.
+- Hedge fund
+- Long/short equity
+- Merger arbitrage
+- Convertible arbitrage
+- Global macro
+- Managed futures
+- Prime broker
+~ Fund fees
+
+## Digital assets @t6-8-3
+> No cash flows, very high volatility, unsettled regulation.
+- Distributed ledger
+- Blockchain
+- Proof of work
+- Proof of stake
+- Smart contract
+- Cryptocurrency
+- Stablecoin
+- Central bank digital currency
+- Non-fungible token
+- Tokenization
+- Decentralized finance
