@@ -86,7 +86,7 @@ The weights changed for 2027. Ethics fell from 15% to 20% down to 10% to 15%, an
 
 - **Three choices, one best answer.** Many questions say "most likely", "least likely" or "closest to". Read that phrase first.
 - **"Closest to" means your number may not match exactly.** Rounding along the way moves the last digit. Pick the nearest choice.
-- **Number choices run from smallest to largest.** The wrong ones are usually what you get from a specific mistake, such as forgetting to annualize.
+- **Wrong number choices are not random.** They are usually what you get from a specific mistake, such as forgetting to annualize or to halve a coupon.
 - **No "all of the above" and no "none of the above".**
 - **Each question stands alone.** There are no sets of questions on one case at this level.
 - **Many questions need no calculation.** They test whether you know what a measure means and when it applies.
