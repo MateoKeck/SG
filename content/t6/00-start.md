@@ -25,6 +25,44 @@ T6 is the first of three exams in the charter program run by CFA Institute: 180 
 | Also required | One Practical Skills Module, completed online, before your result is released |
 | Study time | CFA Institute reports that successful candidates average over 300 hours |
 
+<figure class="diagram" data-fig="t6-sessions" style="max-width:600px">
+<svg class="dg r" viewBox="0 0 560 282" role="img" aria-label="The ten topics in two sessions with their exam weights. Session 1: Ethics 10 to 15 percent, Quantitative Methods 11 to 14, Economics 6 to 9, Financial Statement Analysis 11 to 14, Corporate Finance 6 to 9. Session 2: Equities 11 to 14, Fixed Income 11 to 14, Derivatives 6 to 9, Alternative Investments 6 to 9, Portfolio Construction 8 to 12.">
+<text x="10" y="20" text-anchor="start" class="b">Session 1: 90 questions, 2 h 15 min</text>
+<text x="10" y="46" text-anchor="start" class="sm">Ethics</text>
+<rect class="fill-acc" x="232" y="34" width="175" height="16" rx="3" stroke-width="1.5"/>
+<text x="415" y="46" text-anchor="start" class="sm mut">10% to 15%</text>
+<text x="10" y="68" text-anchor="start" class="sm">Quantitative Methods</text>
+<rect class="fill-acc" x="232" y="56" width="175" height="16" rx="3" stroke-width="1.5"/>
+<text x="415" y="68" text-anchor="start" class="sm mut">11% to 14%</text>
+<text x="10" y="90" text-anchor="start" class="sm">Economics</text>
+<rect class="fill-mut" x="232" y="78" width="105" height="16" rx="3" stroke-width="1.5"/>
+<text x="345" y="90" text-anchor="start" class="sm mut">6% to 9%</text>
+<text x="10" y="112" text-anchor="start" class="sm">Financial Statement Analysis</text>
+<rect class="fill-acc" x="232" y="100" width="175" height="16" rx="3" stroke-width="1.5"/>
+<text x="415" y="112" text-anchor="start" class="sm mut">11% to 14%</text>
+<text x="10" y="134" text-anchor="start" class="sm">Corporate Finance</text>
+<rect class="fill-mut" x="232" y="122" width="105" height="16" rx="3" stroke-width="1.5"/>
+<text x="345" y="134" text-anchor="start" class="sm mut">6% to 9%</text>
+<text x="10" y="160" text-anchor="start" class="b">Session 2: 90 questions, 2 h 15 min</text>
+<text x="10" y="186" text-anchor="start" class="sm">Equities</text>
+<rect class="fill-acc" x="232" y="174" width="175" height="16" rx="3" stroke-width="1.5"/>
+<text x="415" y="186" text-anchor="start" class="sm mut">11% to 14%</text>
+<text x="10" y="208" text-anchor="start" class="sm">Fixed Income</text>
+<rect class="fill-acc" x="232" y="196" width="175" height="16" rx="3" stroke-width="1.5"/>
+<text x="415" y="208" text-anchor="start" class="sm mut">11% to 14%</text>
+<text x="10" y="230" text-anchor="start" class="sm">Derivatives</text>
+<rect class="fill-mut" x="232" y="218" width="105" height="16" rx="3" stroke-width="1.5"/>
+<text x="345" y="230" text-anchor="start" class="sm mut">6% to 9%</text>
+<text x="10" y="252" text-anchor="start" class="sm">Alternative Investments</text>
+<rect class="fill-mut" x="232" y="240" width="105" height="16" rx="3" stroke-width="1.5"/>
+<text x="345" y="252" text-anchor="start" class="sm mut">6% to 9%</text>
+<text x="10" y="274" text-anchor="start" class="sm">Portfolio Construction</text>
+<rect class="fill-mut" x="232" y="262" width="140" height="16" rx="3" stroke-width="1.5"/>
+<text x="380" y="274" text-anchor="start" class="sm mut">8% to 12%</text>
+</svg>
+<figcaption>Five topics carry 11% or more each. Together they are well over half of the exam.</figcaption>
+</figure>
+
 ## What is tested, and how much
 
 | Session | Part in this guide | Topic | Share of the exam |
@@ -69,7 +107,7 @@ Each topic page has the same layout: tricks and traps first, then the content wi
 
 | Tab | Covers | Share of the exam |
 | --- | --- | --- |
-| Study plan, still being written | Which topics first, a week-by-week plan, exam-day pacing |  |
+| [Study plan](#t6-plan) | Which topics first, a week-by-week plan, exam-day pacing |  |
 | [Calculator](#t6-calc) | Setting up and using the BA II Plus for time value, cash flows and statistics |  |
 | [1 Quantitative Methods](#t6-part-1) | The tools every other topic uses | 11% to 14% |
 | [1.1 Returns and benchmarks](#t6-1-1) | Kinds of return, money-weighted and time-weighted return, how indexes are built |  |
@@ -134,7 +172,7 @@ Each topic page has the same layout: tricks and traps first, then the content wi
 | [10.4 Standards V, VI and VII](#t6-10-4) | Analysis and recommendations, conflicts of interest, responsibilities as a member or candidate |  |
 | [10.5 Applying the Standards](#t6-10-5) | Worked cases and how the questions are built |  |
 | [Key words](#t6-keywords) | Every term and formula on one sheet |  |
-| Formula sheet, still being written | All the formulas, by topic |  |
+| [Formula sheet](#t6-cheats) | All the formulas, by topic |  |
 | [Question bank](#t6-quiz) | Original practice questions with three choices, a quiz builder and a full mock exam |  |
 
 ## What this guide can and cannot do
@@ -148,12 +186,14 @@ Use this guide to learn and review, and the official questions and mocks to test
 
 ## Sources
 
-Exam facts were checked against these pages on December 18, 2026.
+Exam facts were checked against these pages on December 18 and 19, 2026.
 
 - [CFA Institute: Level I exam](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-i-exam) for the format, the session contents, the 2027 topic weights, the calculator rule and the Practical Skills Module.
 - [CFA Institute: 2027 Level I topic outline](https://www.cfainstitute.org/sites/default/files/2027levelitopicoutline_online.pdf) for the list of learning modules this guide follows.
 - [CFA Institute: Level I results, August 2026](https://www.cfainstitute.org/about/press-room/2026/cfa-institute-reports-results-cfa-program-level-i-testing-august-2026) and [pass rate summary](https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/cfa-exam-results-pass-rate-infographic.pdf) for pass rates.
 - [CFA Institute: updates to the 2027 curriculum](https://www.cfainstitute.org/about/press-room/2026/cfa-institute-announces-updates-to-cfa-program-curriculum) for what changed.
+- [CFA Institute: Code of Ethics and Standards of Professional Conduct](https://www.cfainstitute.org/en/ethics-standards/ethics/code-of-ethics-standards-of-conduct-guidance) for the list of Standards and the revisions that took effect on 1 January 2024. The Standards of Practice Handbook is free to read there.
+- [CFA Institute: Learning Ecosystem](https://www.cfainstitute.org/programs/cfa-program/learning-ecosystem) for what registration includes: the curriculum, practice questions and two official mock exams.
 
 CFA Institute does not endorse, promote or warrant the accuracy or quality of these notes. CFA® and Chartered Financial Analyst® are registered trademarks owned by CFA Institute. Nothing here is taken from the official curriculum or from any exam: the explanations, examples and questions are original.
 

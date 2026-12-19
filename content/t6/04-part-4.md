@@ -54,6 +54,33 @@ Each page marks these differences where they arise. Learn them as a list as well
 | Depreciation appears three times | An expense on the income statement, added back in operating cash flow, and accumulated against assets on the balance sheet |
 | The balance sheet always balances | Assets = liabilities + equity |
 
+<figure class="diagram" data-fig="t6-statements" style="max-width:600px">
+<svg class="dg r" viewBox="0 0 560 214" role="img" aria-label="Three financial statements and the links between them. Net income from the income statement is the first line of the cash flow statement. Net income less dividends is added to retained earnings on the balance sheet. The net cash flow from the cash flow statement changes the cash balance on the balance sheet.">
+<rect class="box" x="16" y="78" width="160" height="56" rx="8" stroke-width="1.5"/>
+<text x="96.0" y="101.5" text-anchor="middle" class="b">Income statement</text>
+<text x="96.0" y="119.5" text-anchor="middle" class="sm mut">ends with net income</text>
+<rect class="box" x="364" y="14" width="180" height="56" rx="8" stroke-width="1.5"/>
+<text x="454.0" y="37.5" text-anchor="middle" class="b">Cash flow statement</text>
+<text x="454.0" y="55.5" text-anchor="middle" class="sm mut">ends with net cash flow</text>
+<rect class="box-acc" x="364" y="140" width="180" height="56" rx="8" stroke-width="1.5"/>
+<text x="454.0" y="163.5" text-anchor="middle" class="b">Balance sheet</text>
+<text x="454.0" y="181.5" text-anchor="middle" class="sm mut">cash, retained earnings</text>
+<line class="ln-acc" x1="180" y1="94" x2="349.4" y2="48.8" stroke-width="2.5"/>
+<polygon class="fill-acc" points="360,46 350.9,54.7 347.8,43.0"/>
+<text x="16" y="44" text-anchor="start" class="sm b acc">Net income is the first line</text>
+<text x="16" y="60" text-anchor="start" class="sm acc">of the cash flow statement</text>
+<line class="ln-acc" x1="180" y1="118" x2="349.4" y2="163.2" stroke-width="2.5"/>
+<polygon class="fill-acc" points="360,166 347.8,169.0 350.9,157.3"/>
+<text x="262" y="172" text-anchor="middle" class="sm b acc">Net income - dividends</text>
+<text x="262" y="188" text-anchor="middle" class="sm acc">adds to retained earnings</text>
+<line class="ln-ink" x1="454" y1="74" x2="454.0" y2="125.0" stroke-width="2.5"/>
+<polygon class="fill-ink" points="454,136 447.9,125.0 460.1,125.0"/>
+<text x="462" y="102" text-anchor="start" class="sm b">Changes</text>
+<text x="462" y="118" text-anchor="start" class="sm b">the cash</text>
+</svg>
+<figcaption>A change on one statement always shows up on the others. Many questions ask you to trace it.</figcaption>
+</figure>
+
 ## How to study it
 
 - **Follow the cash.** For any accounting choice, ask what it does to income now, to income later, to assets, and to cash flow. The exam asks exactly this.
