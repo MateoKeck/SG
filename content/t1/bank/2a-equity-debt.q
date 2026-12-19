@@ -173,6 +173,27 @@ Q A 6% bond is trading at 104. Current market rates for similar bonds must be:
 - Unrelated to the bond's price
 ! Buyers pay a premium only for a coupon that beats what new bonds offer. So rates have fallen below 6%.
 
+Q An investor buys a 6% corporate bond at 104 and holds it to maturity. On the maturity date the investor receives:
++ $1,030
+- $1,040
+- $1,060
+- $1,000
+! Par of $1,000 plus the last six-month interest payment of $30. The $1,040 paid for the bond plays no part, and only half a year of interest is due on the final date.
+
+Q An investor pays 90 for a bond with a 7% coupon. Each semiannual interest payment is:
++ $35.00
+- $31.50
+- $63.00
+- $70.00
+! The coupon is a percent of par, not of the price paid: 7% of $1,000 is $70 a year, or $35 every six months. $31.50 wrongly takes 7% of the $900 paid.
+
+Q A bond bought at a discount is held to maturity. Compared with the same bond bought at par, the final payment the investor receives from the issuer is:
++ The same: par plus the last interest payment
+- Smaller, because less was invested
+- Larger, because the discount is added to par
+- Par only, because discount bonds pay no final coupon
+! The issuer repays par and pays interest on par, whatever the investor paid in the market. The discount shows up in the investor's return, not in the amount the issuer pays.
+
 @ 2-2 | The four yields
 Q For a callable bond bought at a premium, which yield is the lowest?
 + Yield to call
@@ -382,6 +403,20 @@ Q A New York resident buys a bond issued by Puerto Rico. The interest is:
 - Exempt from New York state tax only
 - Taxable at the federal, state and local levels
 ! Bonds of US territories (Puerto Rico, Guam, the US Virgin Islands) are triple tax-free for residents of every state.
+
+Q Which of these municipal securities pays interest that is taxable at the federal level?
++ A Build America Bond
+- A tax anticipation note
+- A bond anticipation note
+- A general obligation bond
+! Build America Bonds, sold in 2009 and 2010, pay federally taxable interest. Municipal notes are short-term, but their interest is tax-free at the federal level like that of other municipal securities.
+
+Q Interest on a revenue anticipation note issued by a city is generally:
++ Exempt from federal income tax
+- Taxable at the federal level, because the note is short-term
+- Taxable at the federal level, because it is repaid from revenue
+- Exempt from federal income tax only if the holder is a bank
+! A RAN is a municipal security, and its interest is federally tax-free. The length of the borrowing and the source of repayment do not change that.
 
 @ 2-2 | How bond interest is taxed and paid
 Q Interest on a corporate bond is:

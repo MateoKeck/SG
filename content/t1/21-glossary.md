@@ -28,6 +28,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Agency capacity | Broker | The firm arranges a trade for a commission | [3.1 Trading and settlement](#t1-3-1) |
 | Agency security |  | Debt issued by a federal agency or a government-sponsored enterprise | [2.2 Debt](#t1-2-2) |
 | All-or-none underwriting |  | A best efforts deal that is cancelled unless every share is sold | [1.4 Offerings](#t1-1-4) |
+| Alternative minimum tax | AMT | A separate federal tax calculation that adds back certain tax breaks, including the interest on some private-purpose municipal bonds | [2.2 Debt](#t1-2-2) |
 | American style |  | An option that can be exercised any day up to expiration. Most stock options | [2.3 Options](#t1-2-3) |
 | AML program | Anti-money laundering program | Every firm's written program: policies, a named compliance officer, training and independent testing | [3.3 Compliance](#t1-3-3) |
 | Annuitization | Annuity phase | Switching an annuity to its payout period, counted in a fixed number of annuity units | [2.4 Funds and annuities](#t1-2-4) |
@@ -73,6 +74,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Broker call loan rate | Call money rate, call loan rate, broker loan rate | The rate banks charge broker-dealers on loans that fund customer margin | [1.3 Economic factors](#t1-1-3) |
 | Broker-dealer |  | A firm that trades as agent or as principal | [1.1 Regulators and participants](#t1-1-1) |
 | BrokerCheck |  | FINRA's free public view of part of the CRD record of firms and reps | [4 Regulatory framework](#t1-part-4) |
+| Build America Bond | BAB | A municipal bond sold in 2009 and 2010 whose interest is taxable at the federal level | [2.2 Debt](#t1-2-2) |
 | Bullish |  | Expecting prices to rise | [3.1 Trading and settlement](#t1-3-1) |
 | Business continuity plan | BCP | A firm's written plan for a major disruption, reviewed yearly and disclosed to customers | [3.3 Compliance](#t1-3-3) |
 | Business cycle |  | The economy's repeating pattern: expansion, peak, contraction, trough | [1.3 Economic factors](#t1-1-3) |

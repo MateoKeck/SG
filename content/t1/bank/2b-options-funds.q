@@ -311,6 +311,20 @@ Q Which of these would cause a mutual fund's NAV per share to fall?
 - The fund collects interest on its bonds
 ! Paying a dividend moves money out of the fund, so each share is worth that much less. Purchases and redemptions happen at NAV and leave the value per share unchanged.
 
+Q Which statement correctly contrasts buying a mutual fund with buying a stock on an exchange?
++ The fund order is filled at the next NAV calculated after it is received, while the stock's price changes throughout the day
+- Both are filled at prices that change throughout the day
+- The fund order is filled at the NAV calculated before the order was placed
+- The fund's NAV is updated each time an order arrives, as a stock's price is
+! That is forward pricing. A mutual fund has one price a day and no secondary market: the fund itself issues and redeems the shares.
+
+Q An investor places an order for mutual fund shares at 11:00 am. At that moment the price the investor will pay is:
++ Not yet known
+- The NAV from the previous day's close
+- The fund's current market quote
+- The offering price printed in the prospectus
+! Under forward pricing the order gets the NAV calculated at that day's close, which nobody knows at 11:00 am.
+
 @ 2-4 | Fund distributions
 Q The ex-dividend date for a mutual fund is normally:
 + The business day after the record date
