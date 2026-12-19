@@ -675,3 +675,80 @@ Every word and formula in this guide on one sheet. Words that belong together si
 = Adjusted beta: ⅔ × raw beta + ⅓
 = Systematic variance: beta squared × market variance
 ~ Required return; Regression
+
+## Ethics and the Code @t6-10-1
+> Legal is not always ethical. Follow the stricter rule. The Code and Standards bind people, not firms.
+- Code of Ethics
+- Standards of Professional Conduct
+- Stricter-rule principle
+- Situational influence
+- Ethical decision-making framework
+- Professional Conduct Program
+- Disciplinary Review Committee
+- Professional Conduct Statement
+= Order of loyalties: the market, then clients, then the employer, then yourself
+= Decision framework: identify, consider, decide and act, reflect
+
+## Professionalism @t6-10-2
+> Know the rules, stay independent, tell the truth, stay fit for the job, stay competent.
+- Dissociation
+- Issuer-paid research
+- Restricted list
+- Plagiarism
+- Misrepresentation
+= Which rules govern: the strictest of home law, the law where you do business, and the Code and Standards
+= Gifts: from clients, disclose to the employer. From issuers and brokers, refuse unless a token.
+
+## Integrity of capital markets @t6-10-2
+> Do not act on inside information or cause others to. Manipulation needs intent to mislead.
+- Material nonpublic information
+- Mosaic theory
+- Information barrier
+- Watch list
+- Market manipulation
+= Inside information test: material and nonpublic, both
+= Mosaic: public + non-material nonpublic = allowed
+
+## Duties to clients @t6-10-3
+> Clients first. Fair is not the same as equal. Advice must fit the client.
+- Soft commissions
+- Directed brokerage
+- Best execution
+- Fair dealing
+- Pro rata allocation
+- Suitability
+- Investment policy statement
+- Composite
+- Client confidentiality
+= Confidentiality exceptions: illegal activity, required by law, client's permission
+= Unsuitable request: small effect, explain and may proceed. Large effect, revisit the policy statement.
+
+## Duties to employers @t6-10-3
+> Plan to leave if you like. Do not compete, solicit or take anything before you go.
+- Non-compete agreement
+- Whistleblowing
+- Additional compensation
+= Outside pay: written consent from the employer first
+= Supervisors: duties can be delegated, responsibility cannot
+
+## Analysis and recommendations @t6-10-4
+> Do the work, explain it honestly, keep the evidence.
+- Reasonable basis
+- Record retention
+= Records: at least seven years if no regulator sets a period
+= Communication: fact apart from opinion, plus risks, limits, service and cost
+
+## Conflicts of interest @t6-10-4
+> Avoid it or disclose it. Clients trade before you do.
+- Conflict of interest
+- Beneficial ownership
+- Front-running
+- Blackout period
+- Referral fee
+= Trading order: clients, then the employer, then yourself
+
+## Member and candidate conduct @t6-10-4
+> Exam content is confidential. The designation describes a person and is never a noun.
+- Charterholder
+= Candidate: only while registered for an exam or awaiting a result
+= Correct use: "a CFA charterholder", never "a CFA"
