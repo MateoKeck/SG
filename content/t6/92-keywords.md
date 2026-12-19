@@ -752,3 +752,199 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Charterholder
 = Candidate: only while registered for an exam or awaiting a result
 = Correct use: "a CFA charterholder", never "a CFA"
+
+## Risk aversion and diversification @t6-9-1
+> Return is a weighted average. Risk is less than the weighted average unless correlation is +1.
+- Utility function
+- Diversification
+= Utility: expected return - ½ × A × variance
+= Two-asset variance: (w1 × sd1)² + (w2 × sd2)² + 2 × w1 × w2 × correlation × sd1 × sd2
+= Covariance: correlation × sd1 × sd2
+= Equal-weight variance, many assets: average variance ÷ n + (n - 1) ÷ n × average covariance
+~ Portfolio math
+
+## Frontiers and the capital allocation line @t6-9-1
+> A risk-free asset turns the curved frontier into a straight line. Everyone holds the same risky portfolio.
+- Minimum-variance frontier
+- Optimal risky portfolio
+= Return on a mix: risk-free rate + weight in risky × (risky return - risk-free rate)
+= Risk of a mix: weight in risky × risky standard deviation
+= Slope of the line: (risky return - risk-free rate) ÷ risky standard deviation
+~ Risk aversion and diversification
+
+## The two market lines @t6-9-2
+> Capital market line: total risk, efficient portfolios only. Security market line: beta, everything.
+- Market portfolio
+- Security market line
+- Return-generating model
+= Security market line: risk-free rate + beta × (market return - risk-free rate)
+= Portfolio beta: sum of weight × beta
+~ Required return; Beta and factor models
+
+## Performance measures @t6-9-2
+> Sharpe and M-squared use total risk. Treynor and alpha use beta.
+- Treynor ratio
+- M-squared
+= Sharpe ratio: (portfolio return - risk-free rate) ÷ standard deviation
+= Treynor ratio: (portfolio return - risk-free rate) ÷ beta
+= M-squared: (portfolio return - risk-free rate) × market sd ÷ portfolio sd + risk-free rate
+= Jensen's alpha: portfolio return - [risk-free rate + beta × (market return - risk-free rate)]
+~ The two market lines
+
+## Investors and the policy statement @t6-9-3
+> Objectives: risk and return. Constraints: liquidity, time horizon, taxes, legal, unique circumstances.
+- Risk tolerance
+- Endowment fund
+- Passive management
+- Active management
+- Separately managed account
+- Closed-end fund
+= Risk tolerance: the lower of ability and willingness
+= Required nominal return: (1 + spending rate) × (1 + inflation) - 1
+
+## Asset allocation @t6-9-3
+> Strategic is the long-term mix. Tactical is a short-term departure. Rebalancing sells winners and buys losers.
+- Strategic asset allocation
+- Tactical asset allocation
+- Core-satellite
+- Risk budgeting
+= Rebalancing trade: current value of the class - target weight × total value
+~ Investors and the policy statement
+
+## Responsible investing @t6-9-3
+> Screens choose what to hold. Engagement changes what the company does.
+- Negative screening
+- Active ownership
+- Impact investing
+
+## Cognitive errors @t6-9-4
+> Faulty reasoning. Correct them with information and process.
+- Cognitive error
+- Conservatism bias
+- Confirmation bias
+- Representativeness bias
+- Illusion of control
+- Hindsight bias
+- Anchoring
+- Mental accounting
+- Framing bias
+- Availability bias
+
+## Emotional biases @t6-9-4
+> Feelings. Recognize them and adapt the plan.
+- Emotional bias
+- Loss aversion
+- Overconfidence
+- Self-control bias
+- Status quo bias
+- Endowment bias
+- Regret aversion
+~ Cognitive errors
+
+## Risk management @t6-9-4
+> Choose the risks, measure them, keep them in line. Value at risk is a minimum loss, not a maximum.
+- Risk governance
+- Operational risk
+- Model risk
+- Settlement risk
+- Tail risk
+- Longevity risk
+- Value at risk
+- Conditional value at risk
+- Stress testing
+- Scenario analysis
+- Risk transfer
+- Risk shifting
+- Self-insurance
+= Value at risk: at least this loss, with this probability, over this period
+~ Asset allocation; Duration
+
+## Business forms and ownership @t6-3-1
+> Limited liability and double taxation go with the corporation. Lenders are paid first, owners last.
+- Sole proprietorship
+- General partnership
+- Limited partnership
+- Limited liability
+- Double taxation
+- Direct listing
+- Special purpose acquisition company
+= After both taxes: profit × (1 - corporate tax rate) × (1 - dividend tax rate)
+
+## Governance @t6-3-1
+> Managers are the owners' agents. Independent directors and committees keep them in check.
+- Shareholder theory
+- Stakeholder theory
+- Principal-agent conflict
+- Agency cost
+- Independent director
+- Audit committee
+- Staggered board
+- Two-tier board
+- Proxy contest
+- Tender offer
+~ Business forms and ownership; Voting and control
+
+## Working capital @t6-3-2
+> Shorter cash conversion cycle, less cash tied up. Payables are subtracted.
+- Operating cycle
+- Net working capital
+- Trade credit
+- Factoring
+= Cash conversion cycle: days of inventory + days of sales outstanding - days of payables
+= Days of sales outstanding: average receivables ÷ revenue × 365
+= Cost of skipping a discount: (1 + discount ÷ (1 - discount)) raised to (365 ÷ extra days), - 1
+~ Ratios
+
+## Liquidity @t6-3-2
+> Drag slows cash in. Pull speeds cash out. Secondary sources are a warning sign.
+- Cash ratio
+- Drag on liquidity
+- Pull on liquidity
+- Primary source of liquidity
+- Secondary source of liquidity
+= Current ratio: current assets ÷ current liabilities
+= Quick ratio: (cash + short-term investments + receivables) ÷ current liabilities
+= Cash ratio: (cash + short-term investments) ÷ current liabilities
+~ Working capital
+
+## Capital investments @t6-3-3
+> Positive net present value: accept. If the two measures disagree, follow net present value.
+- Capital allocation
+- Net present value
+- Internal rate of return
+- Hurdle rate
+- Sunk cost
+- Opportunity cost
+- Cannibalization
+- Mutually exclusive projects
+- Return on invested capital
+- Real option
+= Net present value: sum of each cash flow ÷ (1 + required return) raised to its year
+= Return on invested capital: operating profit × (1 - tax rate) ÷ average invested capital
+= Value with options: net present value - cost of options + value of options
+~ Time value of money
+
+## Cost of capital and capital structure @t6-3-4
+> Debt is cheaper and deductible, but more of it raises risk for everyone.
+- Weighted average cost of capital
+- Capital structure
+- Interest tax shield
+- Costs of financial distress
+- Static trade-off theory
+- Pecking order theory
+- Optimal capital structure
+- Business risk
+- Financial risk
+= Weighted average cost of capital: weight of debt × cost of debt × (1 - tax rate) + weight of equity × cost of equity
+= Cost of equity with leverage, no taxes: unlevered cost + (unlevered cost - cost of debt) × debt ÷ equity
+= Firm value with debt and taxes: value with no debt + tax rate × debt
+~ Capital investments; Required return
+
+## Business models @t6-3-4
+> How the company creates value and gets paid.
+- Business model
+- Value proposition
+- Freemium
+- Razor and blade model
+- Network effect
+- Asset-light model

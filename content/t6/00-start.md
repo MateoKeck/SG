@@ -84,11 +84,11 @@ Each topic page has the same layout: tricks and traps first, then the content wi
 | 2.3 Fiscal and monetary policy, still being written | Government budgets, central banks, how the two interact |  |
 | 2.4 Geopolitics and trade, still being written | Geopolitical risk, trade restrictions, trading blocs |  |
 | 2.5 Currencies, still being written | Exchange rate regimes, quotes, cross rates and forward rates |  |
-| 3 Corporate Finance, still being written | How companies are organized, governed and financed | 6% to 9% |
-| 3.1 Organization and governance, still being written | Business forms, stakeholders, conflicts of interest, governance |  |
-| 3.2 Working capital and liquidity, still being written | The cash conversion cycle, liquidity ratios, short-term funding |  |
-| 3.3 Capital investments, still being written | Net present value, internal rate of return, return on invested capital, real options |  |
-| 3.4 Capital structure and business models, still being written | Cost of capital, leverage, Modigliani and Miller, how firms make money |  |
+| [3 Corporate Finance](#t6-part-3) | How companies are organized, governed and financed | 6% to 9% |
+| [3.1 Organization and governance](#t6-3-1) | Business forms, stakeholders, conflicts of interest, governance |  |
+| [3.2 Working capital and liquidity](#t6-3-2) | The cash conversion cycle, liquidity ratios, short-term funding |  |
+| [3.3 Capital investments](#t6-3-3) | Net present value, internal rate of return, return on invested capital, real options |  |
+| [3.4 Capital structure and business models](#t6-3-4) | Cost of capital, leverage, Modigliani and Miller, how firms make money |  |
 | [4 Financial Statement Analysis](#t6-part-4) | Reading and analyzing company accounts | 11% to 14% |
 | [4.1 Framework and the income statement](#t6-4-1) | The statements, revenue and expense recognition, earnings per share |  |
 | [4.2 The balance sheet](#t6-4-2) | Assets, liabilities and equity, how items are measured, common-size analysis |  |
@@ -122,11 +122,11 @@ Each topic page has the same layout: tricks and traps first, then the content wi
 | 8.1 Structures, fees and performance, still being written | Fund structures, fee terms, return measures and their biases |  |
 | 8.2 Private capital and real assets, still being written | Private equity and debt, real estate, infrastructure, natural resources |  |
 | 8.3 Hedge funds and digital assets, still being written | Strategies, risks, blockchains and tokens |  |
-| 9 Portfolio Construction, still being written | Risk, return and building a portfolio for a client | 8% to 12% |
-| 9.1 Risk and return of portfolios, still being written | Diversification, the efficient frontier, the optimal portfolio |  |
-| 9.2 Systematic risk and performance, still being written | Beta, the security market line, performance measures |  |
-| 9.3 The portfolio process, still being written | Investor types, the investment policy statement, asset allocation |  |
-| 9.4 Behavioral biases and risk management, still being written | Cognitive and emotional biases, risk governance, measuring and modifying risk |  |
+| [9 Portfolio Construction](#t6-part-9) | Risk, return and building a portfolio for a client | 8% to 12% |
+| [9.1 Risk and return of portfolios](#t6-9-1) | Diversification, the efficient frontier, the optimal portfolio |  |
+| [9.2 Systematic risk and performance](#t6-9-2) | Beta, the security market line, performance measures |  |
+| [9.3 The portfolio process](#t6-9-3) | Investor types, the investment policy statement, asset allocation |  |
+| [9.4 Behavioral biases and risk management](#t6-9-4) | Cognitive and emotional biases, risk governance, measuring and modifying risk |  |
 | [10 Ethical and Professional Standards](#t6-part-10) | The Code and the seven Standards | 10% to 15% |
 | [10.1 Ethics and the Code](#t6-10-1) | Why ethics matters, a decision framework, the Code and how it is enforced |  |
 | [10.2 Standards I and II](#t6-10-2) | Professionalism and the integrity of capital markets |  |
