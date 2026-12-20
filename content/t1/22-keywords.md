@@ -486,10 +486,16 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Options disclosure document
 
 ## Options used with stock
+> With stock in the position, work from the stock's price, not from the strike.
 - Covered call
 - Uncovered call
 - Protective put
 - Cash-secured put
+= Protective put breakeven: Stock cost + premium
+= Protective put maximum loss: Stock cost - strike + premium
+= Long call against short stock, breakeven: Short sale price - premium
+= Covered call breakeven: Stock cost - premium
+= Covered call maximum gain: Strike - stock cost + premium
 
 ## Types of investment company
 > Three types under the Investment Company Act of 1940: face-amount certificate company, UIT, management company.

@@ -180,6 +180,69 @@ Q An investor is short 100 shares of XYZ. To protect against a rise in the price
 - Write a put
 ! A short seller loses when the stock rises. A long call fixes the price at which the shares can be bought back.
 
+Q An investor owns 500 shares of NOP bought at $40 a share and buys 5 NOP 40 puts @ 2.50. The breakeven on the combined position is:
++ $42.50
+- $37.50
+- $40.00
+- $52.50
+! With stock and a put together, start from the stock's cost and add the premium: 40 + 2.50 = 42.50. Strike minus premium is the breakeven for a put held alone. The number of contracts changes the dollars, not the breakeven per share.
+
+Q An investor buys 100 shares of WXY at $80 and 1 WXY 75 put @ 4. The most the investor can lose is:
++ $900
+- $400
+- $500
+- $8,400
+! The put lets the investor sell at 75 whatever happens, a $5 loss on the stock, and the $4 premium is gone as well. (5 + 4) x 100 = $900.
+
+Q An investor owns shares bought at $60 and holds protective puts with a 55 strike. The stock falls to $20 just before expiration. The investor's best course is to:
++ Exercise the puts and sell the shares at $55
+- Let the puts expire and sell the shares at $20
+- Exercise the puts and buy more shares at $55
+- Wait, because the puts guarantee a sale at $60
+! A put is the right to sell at the strike. With the market at 20, selling at 55 is the reason the put was bought. A put never gives the right to buy, and the strike here is 55, not the purchase price.
+
+Q An investor sells short 100 shares of BCD at $90 and buys 1 BCD 90 call @ 3 for protection. The breakeven on the combined position is:
++ $87
+- $93
+- $90
+- $84
+! A short seller profits as the stock falls. The $3 premium is a cost, so the stock must fall $3 below the short sale price before the position is even: 90 - 3 = 87.
+
+Q A customer owns stock and buys puts on it as a hedge. The stock then rises well above the breakeven and stays there. The puts will most likely:
++ Expire worthless, with the premium as the cost of the protection
+- Be exercised so the customer can sell at the strike
+- Be assigned, forcing the customer to buy more shares
+- Rise in value along with the stock
+! Out-of-the-money puts are left to expire. The customer keeps the gain on the stock, less the premium paid for insurance that was not needed. Only sellers are assigned.
+
+Q A customer has held 800 shares of DEF for years and wants the position to bring in extra cash without selling the shares today. The strategy that fits is to:
++ Write 8 DEF calls against the shares
+- Buy 8 DEF calls
+- Buy 8 DEF puts
+- Write 80 DEF calls against the shares
+! Income means writing, because only the seller receives a premium. The 800 shares cover 8 calls. Buying calls or puts costs a premium, and 80 calls would leave 72 of them uncovered.
+
+Q Which two option positions both bring a premium into the customer's account when they are opened?
++ Writing a call and writing a put
+- Buying a call and buying a put
+- Buying a call and writing a put
+- Writing a call and buying a put
+! Sellers receive the premium and buyers pay it, for calls and puts alike.
+
+Q A customer owns 1,200 shares of GHI. The largest number of GHI calls the customer can write and still be fully covered is:
++ 12
+- 1
+- 120
+- 1,200
+! One contract covers 100 shares. 1,200 / 100 = 12.
+
+Q A customer who wrote covered calls is assigned. The customer must:
++ Sell the shares at the strike price
+- Buy more shares at the strike price
+- Pay the premium back to the buyer
+- Sell the shares at the current market price
+! A call writer must sell at the strike when the buyer exercises. Covered means the customer already owns the shares to deliver. The premium is kept either way.
+
 @ 2-4 | The fund family tree
 Q Under the Investment Company Act of 1940, a mutual fund is:
 + An open-end management company
