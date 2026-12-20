@@ -36,6 +36,27 @@ Q An option expires worthless. The premium the buyer paid:
 - Goes to the Options Clearing Corporation
 ! The premium is the writer's to keep whatever happens. When the option expires unused, it is the writer's whole profit and the buyer's whole loss.
 
+Q A position reads: S 5 MNO Jun 40 put @ 1.50. The investor has:
++ Received $750 and may have to buy 500 shares at $40
+- Paid $750 and may sell 500 shares at $40
+- Received $150 and may have to buy 100 shares at $40
+- Received $750 and may have to sell 500 shares at $40
+! S means short: the investor sold five puts and received $1.50 x 100 x 5 = $750. A put seller must buy the stock at the strike price if the puts are exercised.
+
+Q In the quote L 2 QRS Sep 70 call @ 4, the total premium the investor paid is:
++ $800
+- $400
+- $8
+- $14,000
+! $4 a share x 100 shares x 2 contracts = $800. $400 forgets the second contract, and $14,000 is the cost of exercising both calls at the strike price.
+
+Q A position written as "L 1 TUV Nov 25 call at 2" differs from "S 1 TUV Nov 25 call at 2" in that the first investor:
++ Paid the premium and holds the right to buy
+- Received the premium and holds the right to buy
+- Paid the premium and must sell if exercised
+- Received the premium and must sell if exercised
+! L is long: the buyer, who pays the premium and gains a right. S is short: the seller, who receives the premium and takes on an obligation.
+
 @ 2-3 | The four basic positions
 Q An investor buys 1 XYZ Jun 50 put at 3. The maximum gain is:
 + $4,700
