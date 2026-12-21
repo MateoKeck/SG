@@ -486,6 +486,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Recession |  | GDP falls for two straight quarters (6 months) | [1.3 Economic factors](#t1-1-3) |
 | Record date |  | The date the company checks who owns its shares | [3.1 Trading and settlement](#t1-3-1) |
 | Red herring | Preliminary prospectus | The prospectus used before the price and date are final | [1.4 Offerings](#t1-1-4) |
+| Redemption fee |  | A fee some funds charge when shares are redeemed. It is paid back into the fund and is not a sales charge, so a no-load fund may charge one | [2.4 Funds and annuities](#t1-2-4) |
 | Redemption, fund |  | Selling mutual fund shares back to the fund at the NAV. The fund must pay within 7 calendar days | [2.4 Funds and annuities](#t1-2-4) |
 | Registered representative | RR, registered rep | A person registered through a member firm to solicit, recommend and take orders | [4 Regulatory framework](#t1-part-4) |
 | Registrar |  | Checks that an issuer never has more shares outstanding than it has authorized. Independent of the issuer | [1.1 Regulators and participants](#t1-1-1) |

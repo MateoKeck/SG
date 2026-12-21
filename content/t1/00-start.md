@@ -65,6 +65,18 @@ Some questions list four statements and ask which are true. The answer choices a
 
 Worked example: A stock trades at 38 and a 40 call on it trades at 1.25. Statement I says the call is in the money. Statement II says it is out of the money. Statement III says time value is 1.25. Statement IV says time value is zero. The choices are I and III, I and IV, II and III, II and IV. I and II are opposites, and so are III and IV, so the answer takes one from each pair. The stock is below the strike, so the call is out of the money: II is true and both choices with I are out. An out-of-the-money option has no intrinsic value, so the whole premium is time value: III is true. The answer is II and III.
 
+## Questions that say NOT or EXCEPT
+
+Some questions ask for the one choice that is false or does not belong. In these questions a true statement is a wrong answer.
+
+1. Notice the word NOT or EXCEPT before reading the choices.
+2. Treat each choice as its own true-or-false statement and mark it.
+3. Three choices will be true, or will belong. The answer is the odd one out.
+
+Rule of thumb: in a NOT or EXCEPT question, the first true statement you spot is a wrong answer. Keep going until you find the odd one out.
+
+Worked example: All of these are investment companies under the 1940 Act EXCEPT a unit investment trust, a closed-end fund, a private equity fund and a face-amount certificate company. Mark each one. The unit investment trust is one. The closed-end fund is one. The face-amount certificate company is one. The private equity fund is not, so it is the answer.
+
 ## Chapter map
 
 The guide has 15 topic pages grouped under FINRA's four exam sections, plus two reference pages. Other prep courses split the same outline into more or fewer modules; the content is the same.

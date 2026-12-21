@@ -126,6 +126,20 @@ Q Which of these is a primary market transaction?
 - Two pension funds trade a block of stock through an ECN
 ! Only the first puts new shares into the market and sends the proceeds to the issuer. The other three are trades in shares that already exist.
 
+Q An investor buys shares of an open-end mutual fund. The purchase takes place in the:
++ Primary market
+- First market
+- Third market
+- Fourth market
+! Mutual fund shares are newly issued by the fund each time someone buys, and are later redeemed by the fund. They never trade between investors, so they have no secondary market.
+
+Q Which of these trades in the secondary market?
++ Shares of a closed-end fund
+- Shares of an open-end mutual fund
+- Shares sold in an initial public offering
+- Units redeemed with a unit investment trust
+! Closed-end fund shares trade between investors on an exchange. Mutual fund shares and UIT units are bought from and redeemed by the issuer, and an IPO is a primary market sale.
+
 @ 1-2 | The four secondary markets
 Q An over-the-counter market maker trades an NYSE-listed stock away from the exchange. This trade takes place in the:
 + Third market
@@ -140,6 +154,13 @@ Q Shares of a small company that is not listed on any exchange trade through mar
 - Third market
 - Fourth market
 ! Unlisted securities trading over the counter make up the second market.
+
+Q Which of these would NOT be a secondary market transaction?
++ A customer buys shares of a mutual fund
+- A customer buys shares of a closed-end fund on an exchange
+- Two institutions trade a block of stock directly with each other
+- A market maker sells exchange-listed stock over the counter
+! A mutual fund issues new shares to each buyer, which is primary market activity. The other three are the first market, the fourth market and the third market.
 
 @ 1-2 | Auction market versus dealer market
 Q On the NYSE, who is responsible for keeping a fair and orderly market in an assigned stock?

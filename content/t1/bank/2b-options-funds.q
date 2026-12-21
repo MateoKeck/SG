@@ -518,6 +518,20 @@ Q For a management company to call itself diversified, what share of its assets 
 - 90%
 ! The 75-5-10 test: within 75% of assets, no more than 5% may be in one issuer and the fund may own no more than 10% of an issuer's voting stock.
 
+Q Which of these is outside the three types of investment company set out in the Investment Company Act of 1940?
++ A hedge fund
+- A closed-end management company
+- A unit investment trust
+- A face-amount certificate company
+! The three types are the face-amount certificate company, the unit investment trust and the management company, open-end or closed-end. A hedge fund is a private fund that is exempt from the Act.
+
+Q All of these are investment companies under the Investment Company Act of 1940 EXCEPT:
++ A private equity fund
+- The separate account of a variable annuity
+- An ETF organized as an open-end company
+- A mutual fund
+! Private equity funds and hedge funds are private funds, exempt from the Act. A variable annuity's separate account is registered as an investment company, and ETFs and mutual funds are management companies or unit investment trusts.
+
 @ 2-4 | How a mutual fund is organized
 Q Who holds a mutual fund's cash and securities for safekeeping?
 + The custodian
@@ -568,6 +582,41 @@ Q A fund's NAV is $19.00 and its sales charge is 5% of the public offering price
 - $19.05
 - $19.95
 ! The NAV is the other 95% of the POP. POP = NAV / (100% - sales charge %) = $19.00 / 0.95 = $20.00. Check: 5% of $20 is $1, and $20 - $1 = $19.
+
+Q A fund that calls itself no-load may charge each of these EXCEPT:
++ A front-end sales charge
+- A management fee
+- A redemption fee
+- A 12b-1 fee of 0.25%
+! No-load means no sales charge at purchase or at redemption. A management fee, a redemption fee paid back into the fund, and a 12b-1 fee of up to 0.25% are all allowed.
+
+Q An investor puts $10,000 into a no-load fund and $10,000 into a fund with a 5% front-end sales charge. Both portfolios then gain 10%. The no-load position is worth more because:
++ All $10,000 was invested, against $9,500 in the load fund
+- A no-load fund has no expenses
+- The load fund must use a lower NAV
+- A no-load fund pays larger dividends
+! The sales charge comes out before the money is invested. $10,000 grows to $11,000, while $9,500 grows to $10,450. Both funds still have operating expenses.
+
+Q Which two of these are expenses of a mutual fund, paid out of the fund's assets?
+: I. The investment adviser's management fee
+:
+: II. The front-end sales charge on Class A shares
+:
+: III. The transfer agent's fee
+:
+: IV. The contingent deferred sales charge on Class B shares
++ I and III
+- I and II
+- II and IV
+- III and IV
+! The fund pays its adviser and its transfer agent every year, so those are fund expenses. Sales charges, front-end or deferred, are paid by the investor and are not on the fund's expense list.
+
+Q A redemption fee differs from a contingent deferred sales charge because a redemption fee:
++ Is paid into the fund and is not a sales charge
+- Is paid to the selling broker-dealer
+- May be charged only on Class B shares
+- Is included in the public offering price
+! A redemption fee goes back to the fund, to cover the cost of redemptions and discourage short-term trading. A contingent deferred sales charge is a back-end sales load.
 
 @ 2-4 | Ways to reduce a Class A sales charge
 Q Which of these may not combine purchases to reach a breakpoint?
@@ -647,6 +696,13 @@ Q An investor places an order for mutual fund shares at 11:00 am. At that moment
 - The fund's current market quote
 - The offering price printed in the prospectus
 ! Under forward pricing the order gets the NAV calculated at that day's close, which nobody knows at 11:00 am.
+
+Q An investor places an order to buy mutual fund shares at 11:00 am Eastern on a business day. The order is filled at:
++ The NAV calculated after the market closes that day, plus any sales charge
+- The NAV calculated at the previous day's close, plus any sales charge
+- The NAV at 11:00 am, plus any sales charge
+- The average of the day's NAVs, plus any sales charge
+! Forward pricing: every order gets the next NAV to be calculated. A fund has only one NAV a day, worked out after the 4:00 pm Eastern close.
 
 @ 2-4 | Fund distributions
 Q The ex-dividend date for a mutual fund is normally:
@@ -756,6 +812,27 @@ Q An indexed annuity credits interest based on:
 - The performance of separate account subaccounts the owner picks
 - The insurer's dividend to its stockholders
 ! An indexed annuity sits between fixed and variable: it shares in part of an index's gain up to a cap and has a floor under it.
+
+Q While money stays inside a non-qualified variable annuity, its earnings are:
++ Tax-deferred
+- Tax-free
+- Taxed each year as ordinary income
+- Taxed each year as capital gains
+! Nothing is taxed while the money grows inside the contract. The tax is postponed, not cancelled: earnings are taxed as ordinary income when they come out.
+
+Q Earnings paid out of a non-qualified variable annuity are taxed as:
++ Ordinary income
+- Long-term capital gains
+- Short-term capital gains
+- Tax-free income
+! Annuity earnings are always ordinary income, never capital gains. A 10% penalty is added if the owner is under 59 1/2.
+
+Q For which customer is a variable annuity most suitable?
++ A 68-year-old who wants more income in retirement
+- A couple saving for a house they plan to buy in three years
+- Parents saving for college bills that start in four years
+- A 45-year-old who needs income now
+! A variable annuity is a retirement product. The other three goals need the money soon or before 59 1/2, when surrender charges and a 10% tax penalty apply.
 
 @ 2-4 | Types of funds by objective
 Q Which fund best suits an investor who wants safety of principal and ready access to cash?

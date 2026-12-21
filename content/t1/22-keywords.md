@@ -566,6 +566,7 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Class C shares
 - CDSC
 - No-load fund
+- Redemption fee
 - Front-end load
 - Back-end load
 - Level load
