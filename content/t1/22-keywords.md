@@ -476,6 +476,7 @@ Every word and formula in this guide on one sheet. Words that belong together si
 = Time value: Premium - intrinsic value
 
 ## The life of an option
+> A trade moves the premium. An exercise moves stock or cash. Each settles the next business day.
 - Exercise, of an option
 - Assignment, option
 - Expiration, option

@@ -158,6 +158,34 @@ Q Before a customer's first options trade, the firm must give the customer:
 - The firm's balance sheet
 ! The options disclosure document (ODD) explains how options work and what the risks are. A principal must also approve the account.
 
+Q An investor buys 3 XYZ calls at a premium of 4 on a Monday. The investor must pay:
++ $1,200 on Tuesday
+- $1,200 on Wednesday
+- $400 on Tuesday
+- Nothing until the calls are exercised
+! An option trade settles the next business day, and the buyer pays the whole premium then: 4 x 100 x 3 = $1,200.
+
+Q In an option trade, the premium is paid by:
++ The buyer to the writer, on the next business day
+- The writer to the buyer, on the next business day
+- The buyer to the writer, at expiration
+- The buyer to the writer, only if the option is exercised
+! The buyer pays for the contract when it is bought, and the trade settles the next business day. Exercise is a separate, later event.
+
+Q Which event causes the premium to change hands?
++ The purchase or sale of the option
+- The exercise of the option
+- The assignment of the writer
+- The expiration of the option
+! The premium is the price of the contract, so it moves when the contract is traded. Exercise and assignment move stock or cash, not the premium.
+
+Q The holder of an equity put exercises. The holder will:
++ Deliver the shares and receive the strike price
+- Pay the strike price and receive the shares
+- Receive cash equal to the in-the-money amount
+- Pay the premium to the writer
+! A put is the right to sell, so the holder delivers shares and is paid the strike. Paying the strike for shares describes a call. Cash for the in-the-money amount describes an index option.
+
 @ 2-3 | Covered, uncovered and hedged
 Q An investor who owns 100 shares of a stock writes a call against them. The main purpose is to:
 + Earn extra income from the premium
