@@ -471,9 +471,11 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - In the money
 - At the money
 - Out of the money
+- Parity, option
 = Call intrinsic value: Stock price - strike, if positive
 = Put intrinsic value: Strike - stock price, if positive
 = Time value: Premium - intrinsic value
+= At parity: Premium = intrinsic value, so time value is 0
 
 ## The life of an option
 > A trade moves the premium. An exercise moves stock or cash. Each settles the next business day.

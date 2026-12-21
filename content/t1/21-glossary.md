@@ -430,6 +430,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Painting the tape | Matched orders | Trading back and forth with no real change of ownership, to fake activity | [3.4 Prohibited activities](#t1-3-4) |
 | Par | Face value, principal | The $1,000 a bond repays at maturity | [2.2 Debt](#t1-2-2) |
 | Par value, stock |  | An accounting number on a stock certificate. It means nothing for common stock and sets the dividend for preferred | [2.1 Equity](#t1-2-1) |
+| Parity, option |  | An option is at parity when its premium equals its intrinsic value, so no time value is left. Normal for an in-the-money option right at expiration | [2.3 Options](#t1-2-3) |
 | Participating preferred |  | Preferred stock that may receive extra dividends above its stated rate in good years | [2.1 Equity](#t1-2-1) |
 | Partnership agreement |  | The contract setting out each partner's rights and duties | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | Passive loss |  | A loss from a DPP. It can offset passive income only, never wages or investment income | [2.5 DPPs, REITs, alternatives](#t1-2-5) |

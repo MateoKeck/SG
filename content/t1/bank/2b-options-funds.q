@@ -57,6 +57,20 @@ Q A position written as "L 1 TUV Nov 25 call at 2" differs from "S 1 TUV Nov 25 
 - Received the premium and must sell if exercised
 ! L is long: the buyer, who pays the premium and gains a right. S is short: the seller, who receives the premium and takes on an obligation.
 
+Q Which two statements about option positions are true?
+: I. The buyer of a call may have to buy the stock.
+:
+: II. The writer of a put may have to buy the stock.
+:
+: III. The writer of a call pays the premium.
+:
+: IV. The buyer of a put pays the premium.
++ II and IV
+- I and III
+- I and IV
+- II and III
+! Writers take on obligations and receive the premium. Buyers hold rights and pay the premium. A call buyer may buy the stock but never has to, and a call writer receives the premium.
+
 @ 2-3 | The four basic positions
 Q An investor buys 1 XYZ Jun 50 put at 3. The maximum gain is:
 + $4,700
@@ -129,6 +143,48 @@ Q As an option gets closer to expiration, its time value:
 - Turns into intrinsic value
 ! Time value is the price of the chance that the option becomes worth more. Less time left means less chance, and at expiration none is left.
 
+Q A stock trades at $82. The Dec 75 put on that stock trades at 2. Which two statements are true?
+: I. The put is out of the money.
+:
+: II. The put has intrinsic value of $7.
+:
+: III. The put has no time value.
+:
+: IV. The whole premium is time value.
++ I and IV
+- I and III
+- II and III
+- II and IV
+! A put is in the money only when the stock is below the strike. At 82 the stock is above the 75 strike, so intrinsic value is zero and the entire premium of 2 is time value.
+
+Q A stock trades at 38. A 40 call on it trades at 1.25. The call's intrinsic value and time value are:
++ Intrinsic value 0, time value 1.25
+- Intrinsic value 2, time value 1.25
+- Intrinsic value 1.25, time value 0
+- Intrinsic value -2, time value 3.25
+! A call is in the money only when the stock is above the strike. At 38 the call is out of the money, so intrinsic value is zero, never negative, and the whole premium is time value.
+
+Q A stock trades at 21. A 25 put on it trades at 5.50. The time value of the put is:
++ 1.50
+- 4.00
+- 5.50
+- 9.50
+! Intrinsic value is 25 - 21 = 4. Time value is the rest of the premium: 5.50 - 4 = 1.50.
+
+Q An in-the-money call is trading at parity. This means its:
++ Premium equals its intrinsic value
+- Premium equals its time value
+- Strike price equals the stock price
+- Buyer is at the breakeven point
+! At parity the premium is all intrinsic value and time value is zero. A strike equal to the stock price is at the money, and breakeven is about the investor's result, not the make-up of the premium.
+
+Q A stock trades at 44 and the 50 put on it trades at 6. The put is:
++ At parity
+- Out of the money
+- At the money
+- Trading with 6 points of time value
+! Intrinsic value is 50 - 44 = 6, the same as the premium, so no time value is left. That is parity.
+
 @ 2-3 | The life of an option
 Q Listed stock options expire on:
 + The third Friday of the expiration month
@@ -199,6 +255,27 @@ Q The total exercise price of 4 calls with a 25 strike is:
 - $1,000
 - $100
 ! Strike x 100 shares x number of contracts: 25 x 100 x 4 = $10,000.
+
+Q An investor writes 2 puts at a premium of 3, and the puts expire unexercised. Which two statements are true?
+: I. The writer has a loss of $600.
+:
+: II. The buyer has a loss of $600.
+:
+: III. The writer has a gain of $600.
+:
+: IV. The buyer has neither a gain nor a loss.
++ II and III
+- I and II
+- I and IV
+- III and IV
+! The premium of $3 x 100 x 2 = $600 moved from the buyer to the writer when the puts were traded, and nothing moves back. The buyer is out $600 and the writer is ahead by $600.
+
+Q A call expires unexercised. The writer of the call:
++ Keeps the premium, which is the writer's maximum gain
+- Must return the premium to the buyer
+- Must still deliver the stock
+- Loses the premium received
+! When an option expires unexercised the writer's obligation ends and the premium stays with the writer. The buyer's loss is that same premium.
 
 @ 2-3 | Covered, uncovered and hedged
 Q An investor who owns 100 shares of a stock writes a call against them. The main purpose is to:

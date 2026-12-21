@@ -54,6 +54,17 @@ A study loop that works:
 4. After each section, review the [Cheat sheets](#t1-cheats) page.
 5. Finish with the full practice exam under timed conditions.
 
+## Questions with statements I to IV
+
+Some questions list four statements and ask which are true. The answer choices are pairs, such as I and III. Work on the statements first and the choices second.
+
+1. Cover the answer choices. Judge each statement on its own and mark it true or false.
+2. Find one statement you are sure about. If it is false, cross out every choice that contains it. If it is true, cross out every choice that leaves it out.
+3. Look for opposites. Two statements that contradict each other cannot both be true, so a choice that pairs them is out.
+4. Pick the choice that is left.
+
+Worked example: A stock trades at 38 and a 40 call on it trades at 1.25. Statement I says the call is in the money. Statement II says it is out of the money. Statement III says time value is 1.25. Statement IV says time value is zero. The choices are I and III, I and IV, II and III, II and IV. I and II are opposites, and so are III and IV, so the answer takes one from each pair. The stock is below the strike, so the call is out of the money: II is true and both choices with I are out. An out-of-the-money option has no intrinsic value, so the whole premium is time value: III is true. The answer is II and III.
+
 ## Chapter map
 
 The guide has 15 topic pages grouped under FINRA's four exam sections, plus two reference pages. Other prep courses split the same outline into more or fewer modules; the content is the same.
