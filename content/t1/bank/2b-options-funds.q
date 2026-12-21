@@ -71,6 +71,27 @@ Q Which two statements about option positions are true?
 - II and III
 ! Writers take on obligations and receive the premium. Buyers hold rights and pay the premium. A call buyer may buy the stock but never has to, and a call writer receives the premium.
 
+Q A call gives its buyer:
++ The right to buy the stock at the strike price
+- The right to sell the stock at the strike price
+- The obligation to buy the stock at the strike price
+- The obligation to sell the stock at the market price
+! Call means buy, and a buyer always holds a right, never an obligation. The right to sell at the strike is a put.
+
+Q If a put is exercised, the writer of the put must:
++ Buy the stock at the strike price
+- Sell the stock at the strike price
+- Buy the stock at the market price
+- Return the premium
+! The put buyer has the right to sell at the strike, so the writer on the other side must buy at the strike. The writer keeps the premium.
+
+Q Which of these is issued by someone other than the company whose stock is involved?
++ A listed put option
+- A warrant
+- Preferred stock
+- A debenture
+! Listed options are issued by the OCC, and the company receives nothing from them. Corporations issue their own stock, preferred stock, bonds such as debentures, rights and warrants.
+
 @ 2-3 | The four basic positions
 Q An investor buys 1 XYZ Jun 50 put at 3. The maximum gain is:
 + $4,700
@@ -113,6 +134,20 @@ Q An investor expects a stock to fall. Which position makes money if it does?
 - A short put
 - A long stock position
 ! Long puts and short calls are bearish. Long calls and short puts are bullish.
+
+Q An investor is long 1 DEF Mar 70 put at 4. The breakeven is:
++ 66
+- 74
+- 70
+- 4
+! A put breaks even at strike minus premium: 70 - 4 = 66. A put buyer needs the stock to fall, so the breakeven is below the strike.
+
+Q An investor writes 1 GHI Sep 25 call at 1.50. The breakeven is:
++ 26.50
+- 23.50
+- 25.00
+- 1.50
+! A call breaks even at strike plus premium, 25 + 1.50 = 26.50, and the writer's breakeven is the same as the buyer's.
 
 @ 2-3 | What the premium is made of
 Q ABC stock trades at 45. An ABC 50 put is priced at 7. The put's intrinsic value is:
@@ -277,6 +312,27 @@ Q A call expires unexercised. The writer of the call:
 - Loses the premium received
 ! When an option expires unexercised the writer's obligation ends and the premium stays with the writer. The buyer's loss is that same premium.
 
+Q Which of these is a function of the Options Clearing Corporation?
++ Guaranteeing that listed option contracts will be performed
+- Approving customers' options accounts
+- Setting the premium of each option
+- Acting as a market maker in options
+! The OCC issues and guarantees listed options. Accounts are approved by a principal at the customer's firm, premiums are set in the market, and market makers provide liquidity.
+
+Q A customer's options account must be approved by:
++ A principal of the customer's firm
+- The Options Clearing Corporation
+- The exchange where the options trade
+- The SEC
+! Approval is the firm's job, carried out by a principal. The OCC issues and guarantees the contracts and has no part in approving accounts.
+
+Q The premium of a listed option is set by:
++ Buyers and sellers in the market
+- The Options Clearing Corporation
+- The company that issued the underlying stock
+- FINRA
+! Strike prices and expiration dates are standardized, but the premium is the price of the contract and is set by trading.
+
 @ 2-3 | Covered, uncovered and hedged
 Q An investor who owns 100 shares of a stock writes a call against them. The main purpose is to:
 + Earn extra income from the premium
@@ -361,6 +417,27 @@ Q A customer who wrote covered calls is assigned. The customer must:
 - Pay the premium back to the buyer
 - Sell the shares at the current market price
 ! A call writer must sell at the strike when the buyer exercises. Covered means the customer already owns the shares to deliver. The premium is kept either way.
+
+Q A customer has written 1 call on RST stock. Which position makes the call covered?
++ Long 100 shares of RST
+- Short 100 shares of RST
+- Long 1 RST put
+- Short 1 RST put
+! A call writer may have to deliver the stock, so owning the shares covers the call. Short stock loses on a rise just as the short call does, and puts supply no shares to deliver.
+
+Q An investor is short 1 call and short 100 shares of the same stock. If the stock rises sharply, the investor:
++ Loses on both positions
+- Loses on the call and gains on the stock
+- Gains on both positions
+- Is fully hedged and neither gains nor loses
+! A short call loses as the stock rises, and so does a short stock position. Short stock does not cover a short call.
+
+Q A short put is covered when the writer:
++ Has set aside cash equal to the total exercise price
+- Owns the underlying stock
+- Has written a call on the same stock
+- Has sold the underlying stock short and spent the proceeds
+! A put writer may have to pay for the stock, so cash equal to strike x 100 x contracts covers the put. This is a cash-secured put.
 
 @ 2-3 | Equity and nonequity options
 Q Which of these is an equity option?
