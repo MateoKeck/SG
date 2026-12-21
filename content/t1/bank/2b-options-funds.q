@@ -243,6 +243,126 @@ Q A customer who wrote covered calls is assigned. The customer must:
 - Sell the shares at the current market price
 ! A call writer must sell at the strike when the buyer exercises. Covered means the customer already owns the shares to deliver. The premium is kept either way.
 
+@ 2-3 | Equity and nonequity options
+Q Which of these is an equity option?
++ A call on the common stock of one company
+- A call on the S&P 500 index
+- A put on the euro
+- A put on the yield of the 10-year Treasury note
+! Equity means the stock of one company, or the shares of an ETF. Index, foreign currency and interest rate options are nonequity options.
+
+Q When the holder of an index call exercises, the holder receives:
++ Cash equal to the in-the-money amount times $100
+- 100 shares of each stock in the index
+- Shares of an ETF that tracks the index
+- The premium back from the writer
+! An index cannot be delivered, so index options settle in cash. The writer pays the gap between the index level and the strike, times $100.
+
+Q An investor holds 1 index put with a strike of 4,200. At expiration the index settles at 4,170. Leaving the premium aside, the investor receives:
++ $3,000 in cash
+- $30 in cash
+- 100 shares of an index fund
+- $417,000 in cash
+! The put is in the money by 30 points (4,200 - 4,170). Each point is worth $100, so 30 x $100 = $3,000.
+
+Q For an index option, the underlying value is:
++ The level of the index
+- The total price of 100 shares of each stock in the index
+- The premium paid for the option
+- The strike price of the option
+! The index level is the underlying value. The stocks inside the index only feed that number. They are not bought, sold or delivered through the option.
+
+Q A manager runs a diversified stock portfolio and fears a decline in the whole market over the next few months. The most suitable hedge is to:
++ Buy puts on a broad-based index
+- Buy calls on a broad-based index
+- Write puts on a broad-based index
+- Buy puts on one stock in the portfolio
+! Puts gain when the market falls, and a broad-based index put covers the whole portfolio in one position. Calls and written puts are bullish, and a put on one stock protects only that stock.
+
+Q An option on an ETF that tracks the S&P 500 differs from an option on the S&P 500 index itself because the ETF option:
++ Is an equity option and delivers ETF shares when exercised
+- Pays cash when exercised
+- Is not guaranteed by the OCC
+- Can be exercised only at expiration
+! ETF shares are securities that can be delivered, so options on them are treated as equity options and are American style. An option on the index itself pays cash.
+
+Q An option on an index made up only of semiconductor stocks is an option on a:
++ Narrow-based index
+- Broad-based index
+- Single equity
+- Treasury yield
+! A narrow-based index covers one sector or industry. A broad-based index covers the whole market.
+
+Q Most index options are European style. This means they can be exercised:
++ Only at expiration
+- On any business day up to expiration
+- Only by the writer
+- Only in the week after expiration
+! European style means exercise only at expiration. The option can still be bought or sold on any trading day before then. Most stock options are American style.
+
+Q An investor expects interest rates to rise. Using interest rate (yield-based) options, the investor would:
++ Buy calls
+- Buy puts
+- Write calls
+- Write calls and buy puts
+! A yield-based option follows the rate itself. If rates rise the calls gain value, so an investor who expects higher rates buys calls.
+
+Q A foreign currency option listed in the United States pays off, when exercised, in:
++ US dollars
+- The foreign currency
+- Shares of a currency fund
+- Either currency, at the holder's choice
+! Listed currency options are settled in cash, in US dollars. No foreign currency is delivered.
+
+Q An index put is quoted at a premium of 12. The cost of one contract is:
++ $1,200
+- $12
+- $120
+- $12,000
+! Index option premiums are quoted in points, and each point is worth $100. 12 x $100 = $1,200.
+
+Q An investor buys 1 index call with a 3,000 strike for a premium of 25. At expiration the investor breaks even with the index at:
++ 3,025
+- 2,975
+- 3,000
+- 3,250
+! A call breaks even at strike plus premium, in index points just as in dollars for a stock: 3,000 + 25 = 3,025.
+
+Q With an index at 2,060, a 2,000 call trades at a premium of 75. The time value of the call is:
++ 15 points
+- 60 points
+- 75 points
+- 135 points
+! Intrinsic value is the in-the-money amount, 2,060 - 2,000 = 60 points. Time value is the rest of the premium: 75 - 60 = 15.
+
+Q Buying puts on a broad-based index against a diversified stock portfolio is mainly a hedge against:
++ Systematic risk
+- The business risk of one company
+- Call risk
+- Credit risk
+! Systematic risk, also called market risk, is the risk that the whole market falls. Diversification cannot remove it, but index puts gain when the market drops.
+
+Q An investor buys 2 index calls with a 4,000 strike at a premium of 20. At expiration the index settles at 3,990. The result is:
++ A loss of $4,000
+- A loss of $2,000
+- A loss of $1,000
+- A gain of $1,000
+! With the index below the strike the calls expire worthless, and the whole premium is lost: 20 x $100 x 2 contracts = $4,000.
+
+Q An investor believes bank stocks as a group will fall but has no view on the rest of the market. The most direct option position is to:
++ Buy puts on a narrow-based index of bank stocks
+- Buy puts on a broad-based index
+- Buy calls on a narrow-based index of bank stocks
+- Write puts on a narrow-based index of bank stocks
+! Puts gain when the underlying falls, and a narrow-based index covers one sector. A broad-based index follows the whole market, and calls or written puts are bullish.
+
+Q The maximum loss for the writer of an uncovered index call is:
++ Unlimited
+- The premium received
+- The strike x $100
+- Zero, because index options settle in cash
+! The index can rise without limit, and the writer must pay the in-the-money amount in cash. Cash settlement changes how the loss is paid, not its size.
+
 @ 2-4 | The fund family tree
 Q Under the Investment Company Act of 1940, a mutual fund is:
 + An open-end management company

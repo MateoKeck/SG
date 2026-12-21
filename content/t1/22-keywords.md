@@ -482,7 +482,6 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - American style
 - European style
 - LEAPS
-- Index option
 - Options disclosure document
 
 ## Options used with stock
@@ -496,6 +495,23 @@ Every word and formula in this guide on one sheet. Words that belong together si
 = Long call against short stock, breakeven: Short sale price - premium
 = Covered call breakeven: Stock cost - premium
 = Covered call maximum gain: Strike - stock cost + premium
+
+## Equity and nonequity options
+> Equity options deliver shares. Nonequity options pay cash.
+- Equity option
+- Nonequity option
+- Index option
+- Cash-settled option
+- Underlying value
+- Broad-based index
+- Narrow-based index
+- Portfolio insurance
+- Capped index option
+- Currency option
+- Yield-based option
+= Index option premium in dollars: Premium in points x $100
+= Index call, cash paid at exercise: (Index level - strike) x $100
+= Index put, cash paid at exercise: (Strike - index level) x $100
 
 ## Types of investment company
 > Three types under the Investment Company Act of 1940: face-amount certificate company, UIT, management company.

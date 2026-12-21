@@ -71,6 +71,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Breakeven, option |  | The stock price at which an option position neither gains nor loses: strike plus premium for a call, strike minus premium for a put | [2.3 Options](#t1-2-3) |
 | Breakpoint |  | A dollar level at which a Class A sales charge steps down. Not available to investment clubs | [2.4 Funds and annuities](#t1-2-4) |
 | Breakpoint sale |  | The violation of selling just under the amount that would earn the customer a lower sales charge | [2.4 Funds and annuities](#t1-2-4) |
+| Broad-based index |  | An index that covers the whole market, such as the S&P 500 | [2.3 Options](#t1-2-3) |
 | Broker call loan rate | Call money rate, call loan rate, broker loan rate | The rate banks charge broker-dealers on loans that fund customer margin | [1.3 Economic factors](#t1-1-3) |
 | Broker-dealer |  | A firm that trades as agent or as principal | [1.1 Regulators and participants](#t1-1-1) |
 | BrokerCheck |  | FINRA's free public view of part of the CRD record of firms and reps | [4 Regulatory framework](#t1-part-4) |
@@ -92,8 +93,10 @@ Every key term in plain English, with its other names and the page that covers i
 | Capital loss |  | Selling for less than the cost basis. Offsets gains, then up to $3,000 of ordinary income a year | [3.1 Trading and settlement](#t1-3-1) |
 | Capital market |  | The market for long-term funds: stocks, and bonds with more than one year to maturity | [1.2 Market structure](#t1-1-2) |
 | Capital risk |  | The risk of losing the money invested, as when an option expires worthless | [2.6 Investment risks](#t1-2-6) |
+| Capped index option |  | An index option that is exercised automatically once the index closes at or beyond a set cap price, which limits the holder's gain. Rarely seen | [2.3 Options](#t1-2-3) |
 | Cash account |  | An account in which every purchase is paid for in full | [3.2 Customer accounts](#t1-3-2) |
 | Cash-secured put |  | Writing a put with the cash set aside to buy the stock | [2.3 Options](#t1-2-3) |
+| Cash-settled option |  | An option that pays the in-the-money amount in cash when exercised, with nothing delivered. Index options are the main example | [2.3 Options](#t1-2-3) |
 | CBOE | Cboe | An options exchange that is also the SRO for listed options trading | [1.1 Regulators and participants](#t1-1-1) |
 | CDSC | Contingent deferred sales charge, back-end load | A sales charge paid when shares are sold, shrinking the longer they are held | [2.4 Funds and annuities](#t1-2-4) |
 | CE inactive status |  | What happens when the Regulatory Element is missed: no securities business and no pay for it | [4 Regulatory framework](#t1-part-4) |
@@ -144,6 +147,7 @@ Every key term in plain English, with its other names and the page that covers i
 | CTR | Currency transaction report | A report of cash transactions over $10,000 | [3.3 Compliance](#t1-3-3) |
 | Cumulative preferred |  | Preferred stock whose missed dividends must be made up | [2.1 Equity](#t1-2-1) |
 | Cumulative voting |  | Votes equal shares times open seats and may all go to one candidate. Helps small shareholders | [2.1 Equity](#t1-2-1) |
+| Currency option | Foreign currency option | An option on the exchange rate of a foreign currency against the US dollar, settled in US dollars | [2.3 Options](#t1-2-3) |
 | Currency risk | Exchange-rate risk | The risk that a foreign currency weakens against the dollar | [2.6 Investment risks](#t1-2-6) |
 | Current assets |  | Cash and things that become cash within a year, such as receivables and inventory | [1.3 Economic factors](#t1-1-3) |
 | Current liabilities |  | Debts due within a year | [1.3 Economic factors](#t1-1-3) |
@@ -192,6 +196,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Effective date |  | The day a registration takes effect and sales may begin | [1.4 Offerings](#t1-1-4) |
 | EPS | Earnings per share | Net income minus preferred dividends, divided by the common shares outstanding | [1.3 Economic factors](#t1-1-3) |
 | Equipment trust certificate | ETC | A corporate bond secured by equipment such as aircraft or a railroad's rolling stock | [2.2 Debt](#t1-2-2) |
+| Equity option | Stock option | An option on the stock of one company or on the shares of an ETF. If exercised, shares are delivered | [2.3 Options](#t1-2-3) |
 | Equity REIT |  | A REIT that owns properties and earns rent | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | Equity, margin |  | The customer's share: market value minus the debit balance | [3.2 Customer accounts](#t1-3-2) |
 | ERISA | Employee Retirement Income Security Act | The federal law protecting participants in private-sector retirement plans. It does not cover government plans | [3.2 Customer accounts](#t1-3-2) |
@@ -383,6 +388,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Municipal fund security |  | A state-run investment program, such as a 529 plan, ABLE account or LGIP, sold under MSRB rules | [2.4 Funds and annuities](#t1-2-4) |
 | Municipal note | Muni note | Short-term municipal borrowing repaid when expected money arrives, usually within 12 months | [2.2 Debt](#t1-2-2) |
 | Mutual fund | Open-end fund | A fund that issues and redeems its own shares at NAV | [2.4 Funds and annuities](#t1-2-4) |
+| Narrow-based index |  | An index that covers one sector or industry | [2.3 Options](#t1-2-3) |
 | NASAA | North American Securities Administrators Association | The association of state securities regulators | [1.1 Regulators and participants](#t1-1-1) |
 | Nasdaq Composite |  | An index of every stock listed on Nasdaq. Heavy in technology | [3.1 Trading and settlement](#t1-3-1) |
 | NAV | Net asset value | An investment company's value per share: (assets - liabilities) / shares outstanding | [2.4 Funds and annuities](#t1-2-4) |
@@ -399,6 +405,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Non-qualified plan |  | An employer plan outside ERISA: after-tax contributions, and the employer may choose who is covered | [3.2 Customer accounts](#t1-3-2) |
 | Non-registered person |  | Clerical staff. May invite prospects to events and offer literature. May not solicit, recommend or take orders | [4 Regulatory framework](#t1-part-4) |
 | Non-traded REIT | Non-listed REIT | A registered REIT that is not listed on an exchange. Hard to sell and hard to value | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
+| Nonequity option |  | An option on something other than a stock, such as an index, a foreign currency or an interest rate. Settled in cash | [2.3 Options](#t1-2-3) |
 | Nonpublic information |  | Not yet released to the market as a whole | [3.4 Prohibited activities](#t1-3-4) |
 | Nonpublic personal information | NPI | Private customer data such as a Social Security number or account balance | [3.3 Compliance](#t1-3-3) |
 | Nonrated bond | NR, unrated bond | A bond no agency has rated, which says nothing about its quality | [2.2 Debt](#t1-2-2) |
@@ -435,6 +442,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Placement, money laundering |  | Stage one: dirty cash enters the financial system | [3.3 Compliance](#t1-3-3) |
 | Political risk | Sovereign risk | The risk that a foreign government is unstable or seizes assets | [2.6 Investment risks](#t1-2-6) |
 | POP | Public offering price | A fund's NAV plus its sales charge | [2.4 Funds and annuities](#t1-2-4) |
+| Portfolio insurance |  | Buying index puts to protect a diversified stock portfolio against a fall in the whole market | [2.3 Options](#t1-2-3) |
 | Preferred stock |  | Stock with a fixed dividend and priority over common | [2.1 Equity](#t1-2-1) |
 | Premium, bond |  | A bond price above par | [2.2 Debt](#t1-2-2) |
 | Premium, option |  | The price of an option | [2.3 Options](#t1-2-3) |
@@ -625,6 +633,7 @@ Every key term in plain English, with its other names and the page that covers i
 | UIT | Unit investment trust | An unmanaged investment company with a fixed portfolio. Units are redeemed with the trust and do not trade in the secondary market | [2.4 Funds and annuities](#t1-2-4) |
 | Unauthorized trading |  | Placing a trade the customer did not approve, without discretionary authority | [3.4 Prohibited activities](#t1-3-4) |
 | Uncovered call | Naked call | Writing a call without owning the stock. The loss is unlimited | [2.3 Options](#t1-2-3) |
+| Underlying value |  | For an index option, the level of the index. Times $100, it is the dollar value one contract stands for | [2.3 Options](#t1-2-3) |
 | Underwriter | Investment banker | A firm that distributes a new issue | [1.4 Offerings](#t1-1-4) |
 | Underwriting spread |  | The underwriters' pay: the public offering price minus the price paid to the issuer | [1.4 Offerings](#t1-1-4) |
 | Unrealized gain | paper gain | A profit on something still owned. Not taxable yet | [3.1 Trading and settlement](#t1-3-1) |
@@ -645,5 +654,6 @@ Every key term in plain English, with its other names and the page that covers i
 | Yield curve |  | A graph of yields from short maturities to long | [1.3 Economic factors](#t1-1-3) |
 | Yield to call | YTC | A bond's yearly return if the issuer calls it at the first call date | [2.2 Debt](#t1-2-2) |
 | Yield to worst |  | The lower of yield to maturity and yield to call. The yield a customer is quoted | [2.2 Debt](#t1-2-2) |
+| Yield-based option | Interest rate option | An option on the yield of a Treasury security. Calls gain when interest rates rise | [2.3 Options](#t1-2-3) |
 | YTM | Yield to maturity, basis | A bond's total return if held to maturity | [2.2 Debt](#t1-2-2) |
 | Zero-coupon bond |  | A bond sold at a discount that pays no interest until maturity | [2.2 Debt](#t1-2-2) |
