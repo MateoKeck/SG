@@ -45,6 +45,13 @@ Q Cumulative voting is an advantage for:
 - Bondholders
 ! Piling every vote on one candidate gives small holders a better chance of electing a director.
 
+Q In a proxy contest, which of these must register with the SEC as a participant?
++ A person who sends shareholders unrequested advice on how to vote
+- A shareholder who receives the proxy materials
+- A broker-dealer that only forwards the materials to its customers
+- An adviser who answers a client's own question about the vote
+! Everyone taking part in the solicitation registers, and so does anyone who volunteers advice on the vote. Being asked for a vote, passing materials along, or giving advice that was asked for does not require it.
+
 @ 2-1 | Three values of a share
 Q The market value of a share of common stock is set by:
 + Supply and demand in the market
@@ -243,6 +250,20 @@ Q A 5% bond is bought at 94. Its yield to maturity is:
 - Lower than 5%
 - Higher than 5% but lower than its current yield
 ! At a discount the yields rise in order: nominal, then current yield, then yield to maturity. The buyer collects the coupon and also gains the discount by maturity.
+
+Q A bond trades at a premium. Ranked from highest to lowest, its yields are:
++ Nominal yield, current yield, yield to maturity, yield to call
+- Yield to call, yield to maturity, current yield, nominal yield
+- Current yield, nominal yield, yield to call, yield to maturity
+- Yield to maturity, yield to call, nominal yield, current yield
+! On a premium bond the nominal yield is the highest and yield to call the lowest. The same list read backwards is the discount order, so check which direction is asked for.
+
+Q A bond trades at a discount. Its lowest yield is the:
++ Nominal yield
+- Current yield
+- Yield to maturity
+- Yield to call
+! At a discount the yields rise in order: nominal, current, yield to maturity, yield to call. The nominal yield is the coupon rate and never changes.
 
 @ 2-2 | Bond features
 Q An issuer is most likely to call its bonds after interest rates have:
@@ -445,6 +466,13 @@ Q Interest on a revenue anticipation note issued by a city is generally:
 - Taxable at the federal level, because it is repaid from revenue
 - Exempt from federal income tax only if the holder is a bank
 ! A RAN is a municipal security, and its interest is federally tax-free. The length of the borrowing and the source of repayment do not change that.
+
+Q Which is true of a municipal revenue bond but not of a general obligation bond?
++ It can be issued without voter approval
+- It is backed by the issuer's taxing power
+- It counts against the issuer's statutory debt limit
+- It is backed by the issuer's full faith and credit
+! A revenue bond is repaid from the project's income, so it needs no vote and is outside the debt limit. Taxing power, full faith and credit, voter approval and debt limits all belong to general obligation bonds.
 
 @ 2-2 | How bond interest is taxed and paid
 Q Interest on a corporate bond is:

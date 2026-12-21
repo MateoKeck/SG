@@ -170,6 +170,34 @@ Q An investor is short 2 ABC Mar 45 puts at 2.50. The investor has:
 - Paid $500 and may have to buy 200 shares at 45
 ! Short means the investor wrote the puts, so the premium of 2.50 x 100 x 2 = $500 was received. A put writer has an obligation to buy at the strike. Paying the premium and choosing whether to sell describe the buyer.
 
+Q An investor is short 3 XYZ Apr 30 puts at 1.50. The maximum loss is:
++ $8,550
+- $2,850
+- $450
+- Unlimited
+! A put writer's worst case is the stock falling to zero: (30 - 1.50) x 100 x 3 contracts = $8,550. $2,850 forgets the number of contracts, and $450 is the premium, which is the maximum gain.
+
+Q A stock rises sharply and keeps rising. Which option position loses the most?
++ An uncovered short call
+- A long put
+- A short put
+- A long call
+! The writer of an uncovered call must deliver stock at the strike however high it goes, so the loss is unlimited. A long put loses only its premium, and a short put and a long call both gain when the stock rises.
+
+Q A stock falls sharply. Which option position loses the most?
++ A short put
+- A long call
+- A long put
+- A short call
+! The put writer must buy at the strike a stock now worth far less. A long call loses only its premium, and a long put and a short call both gain when the stock falls.
+
+Q The owner of a put exercises. Which describes what happens next?
++ The writer is assigned and must buy the shares from the owner at the strike price
+- The writer is assigned and must sell shares to the owner at the strike price
+- The writer may choose whether to buy the shares
+- The owner must buy the shares from the writer at the strike price
+! A put is the right to sell, so on exercise the owner sells and the assigned writer must buy, at the strike. Writers have obligations, never a choice.
+
 @ 2-3 | What the premium is made of
 Q ABC stock trades at 45. An ABC 50 put is priced at 7. The put's intrinsic value is:
 + 5
@@ -502,6 +530,27 @@ Q A short put is covered when the writer:
 - Has sold the underlying stock short and spent the proceeds
 ! A put writer may have to pay for the stock, so cash equal to strike x 100 x contracts covers the put. This is a cash-secured put.
 
+Q A customer is willing to buy a stock if it drops to 40 and wants to be paid while waiting. The customer should:
++ Write puts with a 40 strike
+- Buy puts with a 40 strike
+- Buy calls with a 40 strike
+- Write calls with a 40 strike
+! A put writer collects the premium and may be made to buy the stock at the strike. Buying options costs a premium, and a call writer may have to sell stock, not buy it.
+
+Q Which two pairings are hedges?
+: I. Long stock with a long put
+:
+: II. Long stock with a long call
+:
+: III. Short stock with a long call
+:
+: IV. Short stock with a long put
++ I and III
+- I and IV
+- II and III
+- II and IV
+! A hedge pays off when the stock moves against the investor. Long stock is hurt by a fall, so it is hedged with a put. Short stock is hurt by a rise, so it is hedged with a call.
+
 @ 2-3 | Equity and nonequity options
 Q Which of these is an equity option?
 + A call on the common stock of one company
@@ -678,6 +727,20 @@ Q Which of these is issued by a company regulated under the Investment Company A
 - A convertible bond of a manufacturing company
 - A municipal revenue bond
 ! The Act covers investment companies: face-amount certificate companies, unit investment trusts and management companies. Government, municipal and ordinary corporate securities are not issued by investment companies.
+
+Q A fund's shares closed today at $18 while its net asset value was $20 a share. The fund is:
++ A closed-end fund
+- An open-end fund
+- A unit investment trust
+- A money market fund
+! Only closed-end fund shares trade between investors at a market price, which can sit above or below NAV. The others are priced from NAV and redeemed by their issuer.
+
+Q Which of these is bought from another investor, not from its issuer?
++ Shares of a closed-end fund after its initial offering
+- Shares of a mutual fund
+- Units of a unit investment trust
+- A face-amount certificate
+! Closed-end fund shares trade in the secondary market after their one offering. The other three are issued and redeemed by the issuer and have no secondary market.
 
 @ 2-4 | How a mutual fund is organized
 Q Who holds a mutual fund's cash and securities for safekeeping?
@@ -909,6 +972,13 @@ Q An investor asks a mutual fund for its statement of additional information. Th
 - 10 business days
 ! The SAI is not handed out with every sale, but a fund must send it within 3 business days of a request. Seven calendar days is the limit for paying a redemption.
 
+Q The cover page of a mutual fund's summary prospectus must show:
++ The fund's name, share classes and ticker symbols, and where to get the full prospectus
+- The name of the investment adviser and its fee
+- The portfolio manager's biography
+- The fund's full financial statements
+! The cover identifies the fund and its share classes and tells the reader where to find the full prospectus. The adviser's name is not required on the cover, and full financial statements belong in the SAI and shareholder reports.
+
 @ 2-4 | How a fund is taxed: the conduit rule
 Q To be taxed as a conduit, so that only its shareholders pay tax on the income it passes through, a fund must distribute at least what share of its net investment income?
 + 90%
@@ -1015,6 +1085,20 @@ Q At age 45 the owner of a non-qualified variable annuity withdraws $20,000. The
 - $20,000 of ordinary income with a 10% penalty on all of it
 - $12,000 of capital gain and $8,000 untaxed
 ! Earnings are $42,000 - $30,000 = $12,000 and come out first, as ordinary income with a 10% penalty because the owner is under 59 1/2. The remaining $8,000 is return of basis, which was already taxed.
+
+Q A fixed annuity is not registered as a security because:
++ The insurance company bears the investment risk, so it is an insurance product
+- It is issued by a bank
+- It invests only in Treasury securities
+- It is sold only to institutions
+! When the insurer guarantees the return and carries the risk, the contract is insurance, not a security. A variable annuity puts the risk on the investor, which makes it a security.
+
+Q A mutual fund invests only in US Treasury securities. Shares of the fund are:
++ Securities that must be registered and sold with a prospectus
+- Exempt from registration, because Treasuries are exempt
+- Backed directly by the US government
+- Not securities, because the portfolio is risk-free
+! Treasuries themselves are exempt, but the fund is an investment company and its shares are securities. The government backs the bonds in the portfolio, not the fund's shares.
 
 @ 2-4 | Types of funds by objective
 Q Which fund best suits an investor who wants safety of principal and ready access to cash?
