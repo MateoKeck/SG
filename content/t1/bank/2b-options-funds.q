@@ -186,6 +186,20 @@ Q The holder of an equity put exercises. The holder will:
 - Pay the premium to the writer
 ! A put is the right to sell, so the holder delivers shares and is paid the strike. Paying the strike for shares describes a call. Cash for the in-the-money amount describes an index option.
 
+Q The writer of 2 DEF 35 puts is assigned. The writer must:
++ Pay $7,000 and receive 200 shares
+- Pay $3,500 and receive 200 shares
+- Deliver 200 shares and receive $7,000
+- Pay $7,000 less the premium and receive 200 shares
+! A put writer who is assigned buys the stock at the strike. The total exercise price is 35 x 100 x 2 = $7,000. The premium was settled when the puts were sold and is not part of this payment.
+
+Q The total exercise price of 4 calls with a 25 strike is:
++ $10,000
+- $2,500
+- $1,000
+- $100
+! Strike x 100 shares x number of contracts: 25 x 100 x 4 = $10,000.
+
 @ 2-3 | Covered, uncovered and hedged
 Q An investor who owns 100 shares of a stock writes a call against them. The main purpose is to:
 + Earn extra income from the premium

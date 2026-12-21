@@ -27,6 +27,7 @@ Every key term in plain English, with its other names and the page that covers i
 | After-tax yield | Tax-free equivalent yield | What a taxable bond pays after tax: taxable yield x (100% - tax bracket) | [2.2 Debt](#t1-2-2) |
 | Agency capacity | Broker | The firm arranges a trade for a commission | [3.1 Trading and settlement](#t1-3-1) |
 | Agency security |  | Debt issued by a federal agency or a government-sponsored enterprise | [2.2 Debt](#t1-2-2) |
+| Aggregate exercise price | Total exercise price | The strike price times 100 shares times the number of contracts: the amount paid for the stock when an equity option is exercised. The premium is not part of it | [2.3 Options](#t1-2-3) |
 | All-or-none underwriting |  | A best efforts deal that is cancelled unless every share is sold | [1.4 Offerings](#t1-1-4) |
 | Alternative minimum tax | AMT | A separate federal tax calculation that adds back certain tax breaks, including the interest on some private-purpose municipal bonds | [2.2 Debt](#t1-2-2) |
 | American style |  | An option that can be exercised any day up to expiration. Most stock options | [2.3 Options](#t1-2-3) |

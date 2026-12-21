@@ -479,11 +479,13 @@ Every word and formula in this guide on one sheet. Words that belong together si
 > A trade moves the premium. An exercise moves stock or cash. Each settles the next business day.
 - Exercise, of an option
 - Assignment, option
+- Aggregate exercise price
 - Expiration, option
 - American style
 - European style
 - LEAPS
 - Options disclosure document
+= Total exercise price: Strike x 100 shares x number of contracts
 
 ## Options used with stock
 > With stock in the position, work from the stock's price, not from the strike.
