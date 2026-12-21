@@ -177,6 +177,20 @@ Q In a tender offer:
 - The company offers new shares to its existing holders below the market price
 ! A tender offer is an invitation to sell. Each holder chooses whether to accept, and the offer must stay open for at least 20 business days.
 
+Q A shareholder paid $30 a share and accepts a tender offer of $42 a share. For tax purposes the shareholder has:
++ A capital gain of $12 a share
+- A capital loss of $12 a share
+- Dividend income of $12 a share
+- No taxable event
+! Tendering shares is a sale. The price received is above the cost basis, so the difference is a capital gain.
+
+Q A shareholder's cost basis is higher than the price paid in a tender offer. Tendering the shares produces:
++ A capital loss
+- A capital gain
+- Ordinary income
+- No tax effect, because the offer was voluntary
+! A sale below cost basis is a capital loss. A gain needs the price received to be above the basis.
+
 @ 3-1 | Good delivery and dividend tax
 Q Qualified dividends are taxed at:
 + Long-term capital gains rates

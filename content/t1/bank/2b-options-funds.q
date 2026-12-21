@@ -149,6 +149,27 @@ Q An investor writes 1 GHI Sep 25 call at 1.50. The breakeven is:
 - 1.50
 ! A call breaks even at strike plus premium, 25 + 1.50 = 26.50, and the writer's breakeven is the same as the buyer's.
 
+Q The most the buyer of a put can gain, per share, is:
++ The strike price minus the premium
+- The premium
+- The strike price plus the premium
+- Unlimited
+! The best case for a put buyer is the stock falling to zero. The buyer then sells worthless stock at the strike, less the premium paid. The premium is the buyer's maximum loss, not the maximum gain.
+
+Q For the writer of an option, the premium received is:
++ The maximum gain
+- The maximum loss
+- Returned to the buyer if the option expires
+- Paid only if the option is exercised
+! The writer is paid the premium when the option is sold and can never make more than that. The premium is the buyer's maximum loss.
+
+Q An investor is short 2 ABC Mar 45 puts at 2.50. The investor has:
++ Received $500 and may have to buy 200 shares at 45
+- Paid $500 and may sell 200 shares at 45
+- Received $500 and may sell 200 shares at 45
+- Paid $500 and may have to buy 200 shares at 45
+! Short means the investor wrote the puts, so the premium of 2.50 x 100 x 2 = $500 was received. A put writer has an obligation to buy at the strike. Paying the premium and choosing whether to sell describe the buyer.
+
 @ 2-3 | What the premium is made of
 Q ABC stock trades at 45. An ABC 50 put is priced at 7. The put's intrinsic value is:
 + 5
@@ -332,6 +353,20 @@ Q The premium of a listed option is set by:
 - The company that issued the underlying stock
 - FINRA
 ! Strike prices and expiration dates are standardized, but the premium is the price of the contract and is set by trading.
+
+Q At expiration a stock trades at 58. A 55 put on that stock will:
++ Expire unexercised, because it is out of the money
+- Be exercised, because it has 3 points of intrinsic value
+- Be exercised, because it is at the money
+- Be assigned to its buyer
+! A put is in the money only when the stock is below the strike. At 58 the stock is above 55, so the put has no intrinsic value and nobody would sell at 55 what the market buys at 58.
+
+Q A Nov 35 call is written at 2.50 and expires unexercised. The writer:
++ Keeps the $250 received
+- Loses the $250 received
+- Keeps $3,500
+- Must still deliver 100 shares at 35
+! The writer was paid 2.50 x 100 = $250 when the call was sold and keeps it. The 35 is the strike price, not money that changed hands, and the obligation ends when the call expires.
 
 @ 2-3 | Covered, uncovered and hedged
 Q An investor who owns 100 shares of a stock writes a call against them. The main purpose is to:
@@ -609,6 +644,13 @@ Q All of these are investment companies under the Investment Company Act of 1940
 - A mutual fund
 ! Private equity funds and hedge funds are private funds, exempt from the Act. A variable annuity's separate account is registered as an investment company, and ETFs and mutual funds are management companies or unit investment trusts.
 
+Q Which of these is issued by a company regulated under the Investment Company Act of 1940?
++ A unit of a unit investment trust
+- A Treasury note
+- A convertible bond of a manufacturing company
+- A municipal revenue bond
+! The Act covers investment companies: face-amount certificate companies, unit investment trusts and management companies. Government, municipal and ordinary corporate securities are not issued by investment companies.
+
 @ 2-4 | How a mutual fund is organized
 Q Who holds a mutual fund's cash and securities for safekeeping?
 + The custodian
@@ -694,6 +736,13 @@ Q A redemption fee differs from a contingent deferred sales charge because a red
 - May be charged only on Class B shares
 - Is included in the public offering price
 ! A redemption fee goes back to the fund, to cover the cost of redemptions and discourage short-term trading. A contingent deferred sales charge is a back-end sales load.
+
+Q A fund's public offering price is always equal to its net asset value. The fund is:
++ A no-load fund
+- A front-end load fund
+- A closed-end fund
+- A hedge fund
+! Public offering price = NAV plus the sales charge, so the two are equal only when there is no sales charge. A closed-end fund trades at a market price, and a hedge fund is not offered to the public.
 
 @ 2-4 | Ways to reduce a Class A sales charge
 Q Which of these may not combine purchases to reach a breakpoint?
@@ -781,6 +830,13 @@ Q An investor places an order to buy mutual fund shares at 11:00 am Eastern on a
 - The average of the day's NAVs, plus any sales charge
 ! Forward pricing: every order gets the next NAV to be calculated. A fund has only one NAV a day, worked out after the 4:00 pm Eastern close.
 
+Q Each of these changes a mutual fund's NAV per share EXCEPT:
++ New investors buying a large number of shares
+- The fund paying a dividend
+- A fall in the value of the portfolio
+- The fund paying a capital gains distribution
+! Purchases and redemptions change the fund's assets and its share count together, so NAV per share stays put. A change in the portfolio's value or a payout to shareholders does move it.
+
 @ 2-4 | Fund distributions
 Q The ex-dividend date for a mutual fund is normally:
 + The business day after the record date
@@ -818,6 +874,13 @@ Q A customer buying mutual fund shares must receive the prospectus:
 - Only if the customer asks for it
 ! Mutual fund shares are always a new issue, so every sale needs a prospectus at or before the time the customer is asked to buy.
 
+Q An investor asks a mutual fund for its statement of additional information. The fund must send it within:
++ 3 business days
+- 1 business day
+- 7 calendar days
+- 10 business days
+! The SAI is not handed out with every sale, but a fund must send it within 3 business days of a request. Seven calendar days is the limit for paying a redemption.
+
 @ 2-4 | How a fund is taxed: the conduit rule
 Q To be taxed as a conduit, so that only its shareholders pay tax on the income it passes through, a fund must distribute at least what share of its net investment income?
 + 90%
@@ -825,6 +888,13 @@ Q To be taxed as a conduit, so that only its shareholders pay tax on the income 
 - 80%
 - 100%
 ! A fund that pays out at least 90% of its net investment income is taxed only on the part it keeps.
+
+Q A municipal bond fund pays an income dividend and a capital gains distribution. For federal income tax:
++ The income dividend is tax-free and the capital gains distribution is taxable
+- Both are tax-free
+- Both are taxable
+- The income dividend is taxable and the capital gains distribution is tax-free
+! Municipal interest keeps its federal tax exemption when the fund passes it through as a dividend. Capital gains are always taxable.
 
 @ 2-4 | Annuities
 Q The main risk for the owner of a fixed annuity is:
@@ -910,6 +980,13 @@ Q For which customer is a variable annuity most suitable?
 - Parents saving for college bills that start in four years
 - A 45-year-old who needs income now
 ! A variable annuity is a retirement product. The other three goals need the money soon or before 59 1/2, when surrender charges and a 10% tax penalty apply.
+
+Q At age 45 the owner of a non-qualified variable annuity withdraws $20,000. The owner paid in $30,000 and the contract is worth $42,000. The withdrawal is taxed as:
++ $12,000 of ordinary income with a 10% penalty on that part, and $8,000 untaxed
+- $20,000 of ordinary income
+- $20,000 of ordinary income with a 10% penalty on all of it
+- $12,000 of capital gain and $8,000 untaxed
+! Earnings are $42,000 - $30,000 = $12,000 and come out first, as ordinary income with a 10% penalty because the owner is under 59 1/2. The remaining $8,000 is return of basis, which was already taxed.
 
 @ 2-4 | Types of funds by objective
 Q Which fund best suits an investor who wants safety of principal and ready access to cash?

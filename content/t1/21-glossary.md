@@ -20,6 +20,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Account statement |  | A summary of an account's holdings and activity, sent at least quarterly and monthly when there is activity | [3.3 Compliance](#t1-3-3) |
 | Accredited investor |  | A wealthy or licensed investor allowed to buy private placements | [1.1 Regulators and participants](#t1-1-1) |
 | Accretion |  | The yearly growth of a discount bond's value toward par | [2.2 Debt](#t1-2-2) |
+| Accrued interest |  | Interest a bond has earned since its last payment date. When the bond is sold, the buyer pays it to the seller at settlement | [2.2 Debt](#t1-2-2) |
 | Accumulation phase |  | The pay-in period of an annuity, counted in accumulation units | [2.4 Funds and annuities](#t1-2-4) |
 | Accumulation unit |  | The unit an annuity owner buys while paying in | [2.4 Funds and annuities](#t1-2-4) |
 | Adjustable-rate preferred |  | Preferred stock whose dividend resets with a benchmark rate, keeping its price steadier | [2.1 Equity](#t1-2-1) |

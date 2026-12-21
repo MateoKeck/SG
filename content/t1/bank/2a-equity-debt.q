@@ -158,6 +158,13 @@ Q A bond issue in which part of the principal comes due each year over a run of 
 - Zero-coupon issue
 ! Serial bonds mature a slice at a time. A term issue matures all on one date, and a balloon is a serial issue with most of the principal at the end.
 
+Q A bond issue repays a small part of its principal each year for several years and most of it at the final maturity. This is a:
++ Balloon issue
+- Term issue
+- Serial issue with level maturities
+- Series issue
+! A balloon is a serial issue with an outsized final maturity. A term issue comes due all at once, and series is an options word, not a bond word.
+
 @ 2-2 | Price and interest rates move in opposite directions
 Q Two bonds have the same rating and the same maturity. One has a 3% coupon and the other a 7% coupon. If interest rates rise:
 + The 3% bond's price will fall by a larger percentage
@@ -229,6 +236,13 @@ Q A bond's yield rises from 4.25% to 4.75%. The yield has risen by:
 - 5 basis points
 - 500 basis points
 ! One basis point is 1/100 of 1%, so 100 basis points make 1%. Half a percent is 50 basis points.
+
+Q A 5% bond is bought at 94. Its yield to maturity is:
++ Higher than its current yield, which is higher than 5%
+- Equal to its current yield
+- Lower than 5%
+- Higher than 5% but lower than its current yield
+! At a discount the yields rise in order: nominal, then current yield, then yield to maturity. The buyer collects the coupon and also gains the discount by maturity.
 
 @ 2-2 | Bond features
 Q An issuer is most likely to call its bonds after interest rates have:
@@ -426,6 +440,27 @@ Q Interest on a corporate bond is:
 - Exempt from all income tax
 ! Corporate interest is fully taxable. Treasury interest is taxed federally only, and municipal interest is generally exempt from federal tax.
 
+Q Accrued interest on a municipal bond is calculated using:
++ 30-day months and a 360-day year
+- Actual days in each month and a 365-day year
+- 30-day months and a 365-day year
+- Actual days in each month and a 360-day year
+! Corporate and municipal bonds both use 30-day months and a 360-day year. Treasury notes and bonds use actual days.
+
+Q Which bond uses the actual number of days in each month to work out accrued interest?
++ A Treasury note
+- A corporate debenture
+- A municipal general obligation bond
+- A corporate mortgage bond
+! Treasuries count actual days. Corporate and municipal bonds count 30 days in every month and 360 in the year.
+
+Q When a bond is sold between interest payment dates, accrued interest is paid by:
++ The buyer to the seller
+- The seller to the buyer
+- The issuer to the buyer
+- The issuer to the seller
+! The buyer will receive the whole next interest payment, so the buyer pays the seller for the days the seller held the bond.
+
 @ 2-2 | Money market instruments
 Q Which money market instrument is used to finance imports and exports?
 + A bankers' acceptance
@@ -447,3 +482,10 @@ Q In a repurchase agreement, a dealer:
 - Borrows from the Federal Reserve at the discount rate
 - Lends stock to a short seller
 ! A repo is a short-term loan dressed as a sale. The gap between the two prices is the interest.
+
+Q Which of these is NOT a money market instrument?
++ Preferred stock with a dividend due next month
+- Commercial paper
+- A Treasury note with six months left to maturity
+- A repurchase agreement
+! A money market instrument is short-term debt. Preferred stock is equity, however soon its next dividend is due. A Treasury note in its final year counts, because the test is the time left.
