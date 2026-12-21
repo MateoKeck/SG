@@ -368,6 +368,34 @@ Q A Nov 35 call is written at 2.50 and expires unexercised. The writer:
 - Must still deliver 100 shares at 35
 ! The writer was paid 2.50 x 100 = $250 when the call was sold and keeps it. The 35 is the strike price, not money that changed hands, and the obligation ends when the call expires.
 
+Q When a listed option is exercised, the Options Clearing Corporation chooses the broker-dealer that receives the exercise notice:
++ At random
+- In the order the firms' short positions were opened
+- By picking the firm with the largest short position
+- By any method the firm asks for
+! The OCC has one method: random selection. Other methods are open only to the broker-dealer, when it chooses which of its own customers is assigned.
+
+Q A broker-dealer has received an exercise notice and must choose which of its customers is assigned. The firm may NOT choose:
++ The customer with the smallest account
+- At random
+- By first in, first out
+- By another method that is fair and reasonable
+! A firm may assign at random, by first in first out, or by any other fair and reasonable method. Singling out small accounts is not fair.
+
+Q Which two statements about the assignment of exercise notices are true?
+: I. The OCC assigns notices to broker-dealers at random.
+:
+: II. The OCC may assign notices by first in, first out.
+:
+: III. A broker-dealer may assign its customers by first in, first out.
+:
+: IV. A broker-dealer must always assign its customers at random.
++ I and III
+- I and IV
+- II and III
+- II and IV
+! The OCC uses random selection only. A broker-dealer has a choice: random selection, first in first out, or any other fair and reasonable method.
+
 @ 2-3 | Covered, uncovered and hedged
 Q An investor who owns 100 shares of a stock writes a call against them. The main purpose is to:
 + Earn extra income from the premium

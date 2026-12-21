@@ -360,6 +360,20 @@ Q A Treasury note is quoted at 99.16. Its price for each $1,000 of face value is
 - $999.16
 ! Treasury notes and bonds are quoted in 32nds. 99.16 means 99 and 16/32, or 99.5% of $1,000.
 
+Q A broker-dealer buys Treasury bonds, places them in a trust, and sells zero-coupon securities backed by the bonds' payments. These securities are:
++ Treasury receipts, which are not direct obligations of the US government
+- STRIPS, which are direct obligations of the US government
+- Treasury bills
+- Agency securities
+! A firm and a trust mean Treasury receipts. They are backed by the Treasuries in the trust, not by the government itself. STRIPS are separated by the Treasury.
+
+Q Which zero-coupon security is a direct obligation of the US government?
++ STRIPS
+- Treasury receipts
+- A zero-coupon corporate bond
+- A zero-coupon municipal bond
+! STRIPS are the Treasury's own zero-coupon securities. Treasury receipts are issued by brokerage firms and backed only by the Treasuries held in trust.
+
 @ 2-2 | Agency and mortgage-backed securities
 Q Which of these issues securities backed by the full faith and credit of the US government?
 + Ginnie Mae (GNMA)
