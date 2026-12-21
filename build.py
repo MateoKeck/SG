@@ -571,6 +571,12 @@ def main():
     data = json.dumps({"guides": out_guides, "pages": pages, "terms": terms, "bank": bank}, ensure_ascii=False, separators=(",", ":"))
     (OUT / "content.js").write_text("window.SG=" + data + ";\n", encoding="utf8")
     shutil.copyfile(ROOT / "src" / "index.html", OUT / "index.html")
+    # offline support for the hosted copy: service worker (stamped with a version), manifest and icons
+    import hashlib
+    ver = hashlib.sha1((OUT / "content.js").read_bytes() + (OUT / "index.html").read_bytes()).hexdigest()[:10]
+    (OUT / "sw.js").write_text((ROOT / "src" / "sw.js").read_text(encoding="utf8").replace("__VERSION__", ver), encoding="utf8")
+    for extra in ("manifest.webmanifest", "icon-180.png", "icon-512.png"):
+        shutil.copyfile(ROOT / "src" / extra, OUT / extra)
     linked = sum(p["h"].count('class="t"') for p in pages.values())
     print(f"Built {len(pages)} pages, {len(terms)} terms, {linked} linked terms -> docs/ "
           f"({(OUT / 'content.js').stat().st_size // 1024} KB content.js)")

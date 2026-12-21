@@ -3,7 +3,8 @@
 A static study site: six guides (T1 to T6), each with topic pages, key terms,
 highlighted tricks and traps, comparison tables, a glossary, flashcards, search and, for T1, T5 and T6,
 a question bank that builds quizzes from the topics you pick.
-There is no server and no framework. The whole site is two files in `docs/`.
+There is no server and no framework. The whole site is two files in `docs/`, plus four small files
+that let a hosted copy work without a connection.
 
 ## Open it
 
@@ -27,6 +28,7 @@ Then open http://localhost:8000.
 | `src/index.html` | The app: layout, styles and script |
 | `build.py` | Turns `content/` into the site |
 | `docs/index.html`, `docs/content.js` | The built site |
+| `docs/sw.js`, `docs/manifest.webmanifest`, `docs/icon-*.png` | Offline support and the home screen icon for a hosted copy. Built from `src/` |
 
 ## Edit a page, then rebuild
 
@@ -124,6 +126,22 @@ To get a link that works on your phone, turn on GitHub Pages: Settings, Pages,
 Deploy from a branch, branch `main`, folder `/docs`. On GitHub's free plan Pages
 only works for public repositories, so anyone with the link could read it. Keep the
 repository private if you only want it on your own computer.
+
+## Use it on a phone or tablet, with or without a connection
+
+Once GitHub Pages is on, the site is at `https://<you>.github.io/<repo>/`. The hosted copy saves itself on the
+device the first time it is opened, and after that it opens without a connection.
+
+On an iPhone or iPad:
+
+1. Open the address in Safari.
+2. Tap Share, then Add to Home Screen.
+3. Open it once from the new icon while online, and wait for a page to show.
+
+The line at the foot of each page ends with "Saved on this device for offline use" once the copy is stored.
+With a connection the newest build is always loaded. Scores and quiz history are kept per device.
+
+Opening `docs/index.html` from a folder does not use any of this: it already works offline.
 
 ## Good to know
 

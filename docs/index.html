@@ -3,6 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Study guide">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" href="icon-180.png">
 <title>T1 to T6 study guide</title>
 <meta name="claude:search" content="A four-part study guide site with guides named T1, T2, T3 and T4. Each guide has topic pages with key terms, highlighted tricks and traps, comparison tables and links between related pages. Tap a dotted word to see its definition, search across every guide, and drill terms with flashcards. Looks like a reference handbook with a side menu.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -389,6 +394,7 @@ body.quizrun article>h1,body.quizrun article>.pager,body.quizrun article>.discla
   h1{font-size:1.7rem}
   h2{font-size:1.25rem}
 }
+html[data-offline] .disclaimer::after{content:" Saved on this device for offline use."}
 </style>
 </head>
 <body data-g="t1">
@@ -1077,6 +1083,21 @@ body.quizrun article>h1,body.quizrun article>.pager,body.quizrun article>.discla
   }
 
   route();
+})();
+</script>
+<script>
+/* Offline support, for the copy hosted on GitHub Pages only. Opening docs/index.html from a folder needs none of this. */
+(function () {
+  var h = location.hostname;
+  if (!(/\.github\.io$/.test(h) || h === 'localhost' || h === '127.0.0.1')) return;
+  var l = document.createElement('link'); l.rel = 'manifest'; l.href = 'manifest.webmanifest'; document.head.appendChild(l);
+  if (!('serviceWorker' in navigator)) return;
+  navigator.serviceWorker.register('sw.js').catch(function () {});
+  function mark() {
+    if (!window.caches) return;
+    caches.match('content.js').then(function (hit) { if (hit) document.documentElement.setAttribute('data-offline', '1'); }).catch(function () {});
+  }
+  navigator.serviceWorker.ready.then(function () { mark(); setTimeout(mark, 4000); setTimeout(mark, 15000); }).catch(function () {});
 })();
 </script>
 </body>
