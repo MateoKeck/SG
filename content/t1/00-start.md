@@ -10,12 +10,12 @@ T1 is 75 scored questions in 1 hour 45 minutes, and a score of 70 passes. This g
 
 ## Exam at a glance
 
-T1 tests breadth, not depth: 85 questions on screen, 75 of them scored, across four weighted sections.
+T1 tests breadth, not depth: 80 questions on screen, 75 of them scored, across four weighted sections.
 
 | Item | What to know |
 | --- | --- |
-| Questions | 75 scored multiple-choice questions, plus 10 unscored pretest questions mixed in and not identified |
-| Time | 1 hour 45 minutes, about 74 seconds per question |
+| Questions | 75 scored multiple-choice questions, plus 5 unscored pretest questions mixed in and not identified. Before October 27, 2025 there were 10. |
+| Time | 1 hour 45 minutes, about 79 seconds per question |
 | Passing score | 70 |
 | Fee | $100 |
 | Who can sit | Anyone 18 or older. No firm sponsorship is needed. |

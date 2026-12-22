@@ -17,7 +17,7 @@ This is a full-length practice exam: 125 questions in the same proportions as th
 3. Mark each question right or wrong, then fill in the score sheet at the end.
 4. For every miss, reread the page named on the score sheet before trying again.
 
-The real exam adds 10 unscored questions that look the same as the rest, so you will see 135.
+The real exam adds 5 unscored questions that look the same as the rest, so you will see 130.
 
 ## Function 1: Seeks business (questions 1 to 9)
 

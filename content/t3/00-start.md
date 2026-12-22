@@ -14,8 +14,8 @@ T3 qualifies a person to sell almost every kind of security, and it is the longe
 
 | Item | What to know |
 | --- | --- |
-| Questions | 125 scored multiple-choice questions, plus 10 unscored pretest questions mixed in |
-| Time | 3 hours 45 minutes, about 100 seconds per question |
+| Questions | 125 scored multiple-choice questions, plus 5 unscored pretest questions mixed in. Before October 27, 2025 there were 10. |
+| Time | 3 hours 45 minutes, about 104 seconds per question |
 | Passing score | 72 |
 | Fee | $395 |
 | Requirements | The SIE is a corequisite. A FINRA member firm must sponsor the candidate. |
@@ -79,6 +79,7 @@ The guide has 16 topic pages, grouped under FINRA's four job functions, plus a p
 | Settlement shortened to one business day | May 28, 2024 | Regular way is T+1. Regulation T payment is due at T+3. The ex-dividend date is the record date. |
 | Gift limit raised from $100 to $300 | March 30, 2026 | Use $300 a person a year |
 | Pattern day trader rule ended | June 4, 2026, phased in through October 20, 2027 | No $25,000 minimum. Intraday margin standards apply instead. |
+| Fewer unscored questions | October 27, 2025 | 5 unscored questions instead of 10, so 130 on screen. The time allowed did not change. |
 | Shorter waits to retake a failed exam | January 19, 2027 | 15 days after a first or second fail, 60 days after a third |
 | One rule for outside activities | October 25, 2027 | FINRA Rule 3290 replaces the separate rules on outside business activities and private securities transactions |
 
