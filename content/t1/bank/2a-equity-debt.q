@@ -265,6 +265,20 @@ Q A bond trades at a discount. Its lowest yield is the:
 - Yield to call
 ! At a discount the yields rise in order: nominal, current, yield to maturity, yield to call. The nominal yield is the coupon rate and never changes.
 
+Q Interest rates fall after a 5% bond is issued. Which of these stays the same?
++ The bond's coupon rate
+- The bond's price
+- The bond's current yield
+- The bond's yield to maturity
+! The coupon is fixed at issue as a percentage of par. When rates fall the price rises, and the current yield and yield to maturity fall.
+
+Q A bond's price falls in the secondary market. Its current yield:
++ Rises
+- Falls
+- Stays the same
+- Becomes equal to the coupon rate
+! Current yield is annual interest divided by price. The interest is fixed, so a lower price means a higher current yield.
+
 @ 2-2 | Bond features
 Q An issuer is most likely to call its bonds after interest rates have:
 + Fallen, so it can borrow again at a lower rate

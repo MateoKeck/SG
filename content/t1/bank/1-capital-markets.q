@@ -80,6 +80,13 @@ Q The Investment Company Act of 1940 regulates:
 - Trustees of corporate bond issues
 ! The 1940 Company Act defines and regulates the three types of investment company: face-amount certificate companies, UITs and management companies.
 
+Q A company's shares have traded on an exchange for years. Trading in those shares is governed mainly by the:
++ Securities Exchange Act of 1934
+- Securities Act of 1933
+- Trust Indenture Act of 1939
+- Investment Company Act of 1940
+! The 1934 Act covers the secondary market: trading after issuance. The 1933 Act covers new issues, registration and the prospectus.
+
 @ 1-1 | Market participants
 Q A firm fills a customer's buy order by selling the shares out of its own inventory. In this trade the firm is acting as:
 + A dealer, and it earns a markup
@@ -102,6 +109,13 @@ Q To be a qualified institutional buyer under Rule 144A, an institution must own
 - $5 million
 - $50 million
 ! A QIB is an institution with at least $100 million invested in securities. An individual can never be a QIB.
+
+Q An individual buys stock for a personal brokerage account. Nothing is known about the individual's income or net worth. The individual is best described as:
++ A retail investor
+- An accredited investor
+- An institutional investor
+- A qualified institutional buyer
+! An individual investing for a personal account is a retail investor. Accredited is a wealth or qualification test, and nothing here shows it is met. Institutional investors and QIBs are organizations.
 
 @ 1-2 | Capital market versus money market
 Q Which of these trades in the money market?
@@ -351,6 +365,13 @@ Q A rep tells a customer, "The registration is effective, so the SEC has approve
 - A violation only if the customer loses money
 ! Effective registration means only that the required disclosure is on file. Saying the SEC approved or passed on the merits of an issue is prohibited.
 
+Q During the cooling-off period, which of these may be sent to a customer?
++ A preliminary prospectus
+- A research report recommending the issue
+- Sales literature about the issue
+- A confirmation of the customer's purchase
+! Only the preliminary prospectus may go out, and a tombstone ad may be published. Research, sales literature and sales themselves must wait for the effective date.
+
 @ 1-4 | Offering documents
 Q A preliminary prospectus does not contain:
 + The final offering price
@@ -359,6 +380,13 @@ Q A preliminary prospectus does not contain:
 - The intended use of the proceeds
 ! The red herring is sent during the cooling-off period, before the price and the effective date are set.
 
+Q Which of these belongs in a prospectus but not in a tombstone ad?
++ A discussion of the risks of the investment
+- The name of the issuer
+- The names of the underwriters
+- A statement that the ad is not an offer to sell
+! A tombstone is a bare-facts announcement: who is issuing, what, at what price, through whom, and that it is not an offer. Risk disclosure is the prospectus's job.
+
 @ 1-4 | Deal terms worth knowing
 Q A greenshoe clause in an underwriting agreement lets the underwriters:
 + Sell up to 15% more shares than first planned
@@ -366,6 +394,21 @@ Q A greenshoe clause in an underwriting agreement lets the underwriters:
 - Delay the offering for up to three years
 - Sell shares before the registration is effective
 ! The greenshoe is an overallotment option, used when demand for the issue is strong.
+
+@ 1-4 | Exempt securities
+Q Which of these must be registered under the Securities Act of 1933 before it is sold to the public?
++ Common stock of a bank holding company
+- Commercial paper maturing in 90 days
+- A municipal bond
+- A Treasury note
+! A bank's own securities are exempt, but a bank holding company is an ordinary corporation and its stock is not. Short-term commercial paper, municipal securities and Treasuries are all exempt.
+
+Q Corporate commercial paper is exempt from registration when it matures in no more than:
++ 270 days
+- 90 days
+- 1 year
+- 397 days
+! Commercial paper and bankers' acceptances maturing in 270 days or less are exempt securities.
 
 @ 1-4 | Exempt transactions
 Q Under Regulation D Rule 506(b), a private placement may be sold to at most how many non-accredited investors?

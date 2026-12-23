@@ -92,6 +92,13 @@ Q Which of these is issued by someone other than the company whose stock is invo
 - A debenture
 ! Listed options are issued by the OCC, and the company receives nothing from them. Corporations issue their own stock, preferred stock, bonds such as debentures, rights and warrants.
 
+Q Who may exercise an option?
++ Only the buyer
+- Only the writer
+- Either the buyer or the writer
+- The Options Clearing Corporation
+! The buyer paid for the right to exercise. The writer has no choice in the matter and must perform if assigned.
+
 @ 2-3 | The four basic positions
 Q An investor buys 1 XYZ Jun 50 put at 3. The maximum gain is:
 + $4,700
@@ -197,6 +204,13 @@ Q The owner of a put exercises. Which describes what happens next?
 - The writer may choose whether to buy the shares
 - The owner must buy the shares from the writer at the strike price
 ! A put is the right to sell, so on exercise the owner sells and the assigned writer must buy, at the strike. Writers have obligations, never a choice.
+
+Q The most the buyer of any option can lose is:
++ The premium paid
+- The strike price
+- The strike price plus the premium
+- An unlimited amount
+! A buyer can always let the option expire, so the loss stops at the premium. This is true for calls and puts alike.
 
 @ 2-3 | What the premium is made of
 Q ABC stock trades at 45. An ABC 50 put is priced at 7. The put's intrinsic value is:
@@ -928,6 +942,41 @@ Q Each of these changes a mutual fund's NAV per share EXCEPT:
 - The fund paying a capital gains distribution
 ! Purchases and redemptions change the fund's assets and its share count together, so NAV per share stays put. A change in the portfolio's value or a payout to shareholders does move it.
 
+Q A mutual fund sells a block of stock from its portfolio at a large loss. The effect on NAV per share is:
++ None, because the stock is replaced by cash of the same value
+- A fall equal to the loss
+- A fall equal to the sale proceeds
+- A rise, because the fund now holds more cash
+! NAV uses market value and is updated every day, so the loss was already in the NAV before the sale. Selling only swaps the stock for cash.
+
+Q Which of these lowers a mutual fund's NAV per share?
++ The fund pays its custodian and management fees
+- The fund buys bonds for its portfolio
+- Investors redeem a large number of shares
+- The fund sells stock from its portfolio at a gain
+! Paying expenses sends cash out with no change in the share count. Portfolio trades swap cash for securities of equal value, and redemptions take assets and shares out together.
+
+Q Which two of these raise a mutual fund's NAV per share?
+: I. The fund receives interest on bonds it holds.
+:
+: II. New investors buy shares of the fund.
+:
+: III. The stocks in the portfolio rise in value.
+:
+: IV. The fund sells a stock for more than it paid.
++ I and III
+- I and II
+- II and IV
+- III and IV
+! Income received and a rise in market value add to net assets with no new shares. New purchases add assets and shares together, and a sale at a gain only turns the stock into cash: the gain was already in the NAV.
+
+Q A mutual fund must calculate its net asset value at least:
++ Once every business day
+- Once every calendar day
+- Twice every business day
+- Once a week
+! The rule is at least once each business day, after the markets close. Weekends and holidays are not business days.
+
 @ 2-4 | Fund distributions
 Q The ex-dividend date for a mutual fund is normally:
 + The business day after the record date
@@ -1099,6 +1148,20 @@ Q A mutual fund invests only in US Treasury securities. Shares of the fund are:
 - Backed directly by the US government
 - Not securities, because the portfolio is risk-free
 ! Treasuries themselves are exempt, but the fund is an investment company and its shares are securities. The government backs the bonds in the portfolio, not the fund's shares.
+
+Q A variable annuity's separate account holds only shares of several outside mutual funds and manages no portfolio of its own. It is registered as:
++ A unit investment trust
+- An open-end management company
+- A closed-end management company
+- A face-amount certificate company
+! A separate account that simply holds outside funds has nothing to manage, so it registers as a unit investment trust. One whose portfolio is managed by the insurance company itself registers as an open-end management company.
+
+Q An insurance company's own advisers choose the securities held in its variable annuity separate account. The separate account is registered as:
++ An open-end management company
+- A unit investment trust
+- A closed-end management company
+- An exempt insurance product
+! Direct, active management by the insurer makes the separate account an open-end management company. It is never closed-end, and it is not exempt: a variable annuity is a security.
 
 @ 2-4 | Types of funds by objective
 Q Which fund best suits an investor who wants safety of principal and ready access to cash?
