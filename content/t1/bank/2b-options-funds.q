@@ -99,6 +99,20 @@ Q Who may exercise an option?
 - The Options Clearing Corporation
 ! The buyer paid for the right to exercise. The writer has no choice in the matter and must perform if assigned.
 
+Q Which of these correctly describes the sell side of an option contract?
++ The writer, who receives the premium and takes on an obligation
+- The holder, who receives the premium and takes on an obligation
+- The writer, who pays the premium and has a right
+- The owner, who pays the premium and takes on an obligation
+! Seller, writer and short all name the side that receives the premium and has the obligation. Buyer, holder, owner and long name the side that pays the premium and has the right.
+
+Q An investor is long 1 ABC Jul 40 put. Which term does NOT describe this investor?
++ Writer
+- Holder
+- Owner
+- Buyer
+! Long means the investor bought the option, so the investor is the buyer, the holder and the owner. The writer is the other side: the seller, who is short.
+
 @ 2-3 | The four basic positions
 Q An investor buys 1 XYZ Jun 50 put at 3. The maximum gain is:
 + $4,700
@@ -849,6 +863,20 @@ Q A fund's public offering price is always equal to its net asset value. The fun
 - A hedge fund
 ! Public offering price = NAV plus the sales charge, so the two are equal only when there is no sales charge. A closed-end fund trades at a market price, and a hedge fund is not offered to the public.
 
+Q A fund reports an expense ratio of 0.90%. Which of these costs is counted in that figure?
++ The fees for administering the fund
+- The front-end sales charge on its Class A shares
+- The contingent deferred sales charge on its Class B shares
+- The redemption fee on shares sold within 30 days of purchase
+! The expense ratio covers what the fund pays to run itself: management, administration, 12b-1 and similar costs. Sales charges and redemption fees are paid by the investor, so they are never in it.
+
+Q A contingent deferred sales charge (CDSC) is:
++ A back-end sales load paid by the investor, and not part of the expense ratio
+- An operating expense of the fund, counted in the expense ratio
+- Another name for the 12b-1 fee
+- A fee the fund pays to its custodian bank
+! Sales load, sales charge, deferred sales charge and CDSC all name a charge the investor pays to buy or sell shares. None of them is a fund expense.
+
 @ 2-4 | Ways to reduce a Class A sales charge
 Q Which of these may not combine purchases to reach a breakpoint?
 + An investment club
@@ -977,6 +1005,27 @@ Q A mutual fund must calculate its net asset value at least:
 - Once a week
 ! The rule is at least once each business day, after the markets close. Weekends and holidays are not business days.
 
+Q A mutual fund receives a cash dividend on a stock it holds. All else equal, the fund's NAV per share:
++ Rises, because cash comes in and no new shares are issued
+- Falls, because a dividend always lowers NAV
+- Does not change, because the fund has not paid the money out yet
+- Does not change, because the stock is still in the portfolio
+! Income the fund receives adds to its net assets. NAV per share falls only when the fund pays a distribution out to its own shareholders.
+
+Q Which two of these change a mutual fund's NAV per share?
+: I. The fund receives a dividend on a stock it holds.
+:
+: II. The fund sells a stock for less than it paid.
+:
+: III. The fund pays its transfer agent's fee.
+:
+: IV. An investor redeems shares.
++ I and III
+- I and II
+- II and IV
+- III and IV
+! Income received raises net assets and an expense paid lowers them, with no change in the share count. A portfolio sale only swaps a stock for cash of the same value, and a redemption takes assets and shares out together.
+
 @ 2-4 | Fund distributions
 Q The ex-dividend date for a mutual fund is normally:
 + The business day after the record date
@@ -1027,6 +1076,13 @@ Q The cover page of a mutual fund's summary prospectus must show:
 - The portfolio manager's biography
 - The fund's full financial statements
 ! The cover identifies the fund and its share classes and tells the reader where to find the full prospectus. The adviser's name is not required on the cover, and full financial statements belong in the SAI and shareholder reports.
+
+Q A mutual fund's summary prospectus must show each of these on its cover page or at its beginning EXCEPT:
++ The name of the fund's investment adviser
+- The website where the full prospectus is available
+- The ticker symbol of each share class
+- The name of the fund
+! The cover identifies the fund, its share classes and their ticker symbols, and says where to find the full prospectus: a website, a phone number and an email address. The adviser is named inside the document, not on the cover.
 
 @ 2-4 | How a fund is taxed: the conduit rule
 Q To be taxed as a conduit, so that only its shareholders pay tax on the income it passes through, a fund must distribute at least what share of its net investment income?

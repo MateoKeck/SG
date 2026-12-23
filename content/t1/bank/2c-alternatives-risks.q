@@ -29,6 +29,41 @@ Q Losses passed through to an investor from a limited partnership may be used to
 - Any kind of income
 ! DPP losses are passive losses. The tax code lets them shelter only passive income, such as income from other partnerships or rental property.
 
+Q A limited partner in a real estate program is entitled to each of these EXCEPT:
++ A part in the day-to-day management of the properties
+- A share of the cash distributed from rents
+- A share of the program's tax deductions
+- The right to inspect the partnership's books
+! A limited partner is a passive investor: the cash and the deductions flow through, and the partner may inspect the books, vote on major matters and sue the general partner. Managing is the general partner's job, and a limited partner who does it loses limited liability.
+
+Q Which program offers neither depreciation nor depletion deductions?
++ A raw land program
+- An equipment leasing program
+- An oil and gas drilling program
+- A program that owns apartment buildings
+! Land does not wear out and is not used up, so raw land has nothing to depreciate or deplete. Buildings and equipment depreciate, and oil and gas are depleted.
+
+Q A depletion deduction is available to a program that:
++ Sells oil, gas, minerals or timber taken from its property
+- Owns and rents out office buildings
+- Leases trucks to businesses
+- Holds undeveloped land for appreciation
+! Depletion is for a natural resource that is used up as it is sold. Buildings and equipment are depreciated instead, and raw land gets neither deduction.
+
+Q In an oil and gas program, intangible drilling costs are:
++ Drilling costs that leave nothing to resell, such as wages and fuel
+- The cost of pumps, pipes and storage tanks
+- The price paid for wells that already produce
+- The yearly deduction for oil that has been sold
+! Intangible drilling costs have no salvage value. Equipment such as pumps and tanks is a tangible cost, deducted over time as depreciation, and the deduction for oil sold is depletion.
+
+Q Compared with a limited partnership sold as a private placement, one sold to the public with a prospectus usually has:
++ More investors, each putting in a smaller amount
+- Fewer investors, each putting in a larger amount
+- Fewer investors, each putting in a smaller amount
+- More investors, each putting in a larger amount
+! A public program is registered and sold widely in small units. A private placement goes to a small group, mostly accredited investors, who each commit a large sum.
+
 @ 2-5 | REITs
 Q Unlike a limited partnership, a real estate investment trust (REIT):
 + Does not pass losses through to its investors

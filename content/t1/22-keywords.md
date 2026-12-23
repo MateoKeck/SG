@@ -202,6 +202,7 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - IPO
 - Follow-on offering
 - Secondary offering
+- Selling shareholder
 - Combined offering
 - Rights offering
 - Shelf offering
@@ -588,6 +589,7 @@ Every word and formula in this guide on one sheet. Words that belong together si
 ## Fund expenses
 - 12b-1 fee
 - Management fee
+- Administration fee
 - Expense ratio
 = Expense ratio: Total annual operating expenses / average net assets
 
@@ -672,6 +674,9 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Flow-through
 - Passive loss
 - Wildcatting
+- Intangible drilling costs
+- Depreciation deduction
+- Depletion
 - Tenants in common program
 
 ## Partnership documents

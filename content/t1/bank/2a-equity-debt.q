@@ -172,6 +172,13 @@ Q A bond issue repays a small part of its principal each year for several years 
 - Series issue
 ! A balloon is a serial issue with an outsized final maturity. A term issue comes due all at once, and series is an options word, not a bond word.
 
+Q Which statement about the maturities of debt securities is true?
++ A debt security may be issued with a maturity of any length
+- No debt security may mature more than 30 years after it is issued
+- Every debt security must run for at least 5 years
+- Corporate debt must mature within 30 years, and only government debt may run longer
+! Maturities of 5 to 30 years are common for bonds, but they are not limits. Commercial paper can mature in days, and some bonds run far longer than 30 years.
+
 @ 2-2 | Price and interest rates move in opposite directions
 Q Two bonds have the same rating and the same maturity. One has a 3% coupon and the other a 7% coupon. If interest rates rise:
 + The 3% bond's price will fall by a larger percentage

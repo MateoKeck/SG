@@ -87,6 +87,20 @@ Q Which form do regulators use to report a disciplinary action against a registe
 - Form CRS
 ! U4 registers, U5 ends a registration, and U6 is how regulators record discipline.
 
+Q A registered representative resigns from one broker-dealer and joins another. What happens to the representative's registration?
++ It cannot be transferred: the old firm files a Form U5 and the new firm files a new Form U4
+- It transfers automatically once the new firm notifies FINRA
+- It transfers when the old firm files a Form U5, with no other filing
+- It transfers without any filing if the representative has been registered for more than 10 years
+! A registration never moves directly from firm to firm. The firm being left files a U5 within 30 days, and the new firm files a complete new U4. Length of service makes no difference.
+
+Q A principal with 30 years in the industry moves to a new broker-dealer. The new firm must:
++ File a new Form U4 for the principal, as for any other hire
+- File nothing, because a principal's registration carries over
+- File a Form U5 on the principal's behalf
+- Ask the old firm to transfer the registration through the CRD
+! No exam passed and no length of service lets a registration be transferred. The old firm files the U5 and the new firm files a new U4.
+
 @ part-4 | Statutory disqualification
 Q A person was convicted of a felony 12 years ago and has had no problems since. For registration purposes the person is:
 + Not statutorily disqualified: 10 years have passed

@@ -12,6 +12,7 @@ Section 4 is 7 questions on registering with FINRA, continuing education and the
 ## Tricks and traps
 
 - **U4 in, U5 out.** Form U4 registers a rep and must be updated within 30 days of a change. The firm files Form U5 within 30 days after a rep leaves. Registration lapses after two years out.
+- **Trap: a registration is never transferred from one firm to another.** The old firm files a U5 and the new firm files a new U4. Years of experience or a principal's exam change nothing.
 - **Statutory disqualification: any felony, or a securities-related misdemeanor, in the past 10 years.**
 - **Continuing education comes in two parts, both yearly:** the Regulatory Element from FINRA and the Firm Element from the employer.
 - **Outside work: tell the firm in writing before you start.**
@@ -50,7 +51,7 @@ Passing the SIE does not register anyone. Registration needs a sponsoring firm a
 
 | Form | Filed by | Purpose |
 | --- | --- | --- |
-| **U4** | The hiring firm | To register a person or transfer a registration |
+| **U4** | The hiring firm | To register a person. A rep who changes firms needs a new U4 from the new firm. |
 | **U5** | The firm the person leaves | To end a registration. Filed within 30 days, with a copy to the person. States the reason for leaving. |
 | **U6** | Regulators | To report disciplinary actions |
 
@@ -79,6 +80,35 @@ Passing the SIE does not register anyone. Registration needs a sponsoring firm a
 </figure>
 
 A false statement or an omission on a U4 can lead to a bar from the industry.
+
+### Changing firms
+
+A registration belongs to one person at one firm. It cannot be handed from the old firm to the new one in any circumstances, so a move always takes two filings.
+
+<figure class="diagram" data-fig="changing-firms" style="max-width:600px">
+<svg class="dg r" viewBox="0 0 560 142" role="img" aria-label="Changing firms. There is no direct transfer of a registration between firms. Step 1: the old firm files Form U5 within 30 days after the rep leaves. Step 2: the new firm files a new Form U4.">
+<rect class="box-trap" x="130" y="10" width="300" height="34" rx="8" stroke-width="1.5"/>
+<text x="280.0" y="31.5" text-anchor="middle" class="trap b">No direct transfer between firms</text>
+<rect class="box" x="10" y="60" width="250" height="72" rx="8" stroke-width="1.5"/>
+<text x="135.0" y="82.5" text-anchor="middle" class="b">Step 1: the old firm</text>
+<text x="135.0" y="100.5" text-anchor="middle">files Form U5</text>
+<text x="135.0" y="118.5" text-anchor="middle" class="sm mut">within 30 days after the rep leaves</text>
+<line class="ln-mut" x1="264" y1="96" x2="286.0" y2="96.0" stroke-width="2"/>
+<polygon class="fill-mut" points="296,96 286.0,101.5 286.0,90.5"/>
+<rect class="box-acc" x="300" y="60" width="250" height="72" rx="8" stroke-width="1.5"/>
+<text x="425.0" y="82.5" text-anchor="middle" class="b">Step 2: the new firm</text>
+<text x="425.0" y="100.5" text-anchor="middle">files a new Form U4</text>
+<text x="425.0" y="118.5" text-anchor="middle" class="sm mut">every question answered again</text>
+</svg>
+<figcaption>A move between firms is always two filings. No length of service and no exam replaces either one.</figcaption>
+</figure>
+
+| Step | Who files | What and when |
+| --- | --- | --- |
+| 1. The old registration ends | The firm the rep leaves | Form U5, within 30 days after the rep leaves |
+| 2. A new registration begins | The firm the rep joins | A new Form U4, with every question answered again |
+
+Wrong answers offer a shortcut: a rep registered for 25 years, a rep who has passed a principal's exam, or a U5 with no U4. None of these exists. The exams the rep passed stay valid, because a registration lapses only after two years away, but both filings are still required. The U4's full title ends with the words Registration or Transfer. That is only the name of the form: the new firm still has to file it.
 
 ## Statutory disqualification
 
@@ -169,7 +199,7 @@ Red flags a supervisor must follow up include repeated complaints against one re
 
 | These two | The difference |
 | --- | --- |
-| U4 and U5 | The U4 opens a registration. The U5 closes it. |
+| U4 and U5 | The U4 opens a registration. The U5 closes it. Changing firms needs both: a U5 from the old firm and a new U4 from the new one. |
 | Outside business activity and private securities transaction | An outside business activity is any outside work. A private securities transaction is specifically a securities deal away from the firm. |
 | Regulatory Element and Firm Element | FINRA's standard content versus the firm's own training. |
 | Gift and entertainment | A gift is given. Entertainment is hosted, with the rep present. |
@@ -197,6 +227,9 @@ Red flags a supervisor must follow up include repeated complaints against one re
 - A rep leaves a firm. Which form is filed, by whom, and how fast?
 
   Form U5, by the firm, within 30 days.
+- A rep with 20 years in the business moves to another broker-dealer. Can the registration be transferred?
+
+  No, never. The old firm files a Form U5 within 30 days, and the new firm files a new Form U4.
 - May a clerical employee who has passed only the SIE take a customer's order?
 
   No. Taking orders requires registration, and the SIE alone does not register anyone.

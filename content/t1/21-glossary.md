@@ -24,6 +24,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Accumulation phase |  | The pay-in period of an annuity, counted in accumulation units | [2.4 Funds and annuities](#t1-2-4) |
 | Accumulation unit |  | The unit an annuity owner buys while paying in | [2.4 Funds and annuities](#t1-2-4) |
 | Adjustable-rate preferred |  | Preferred stock whose dividend resets with a benchmark rate, keeping its price steadier | [2.1 Equity](#t1-2-1) |
+| Administration fee |  | What a fund pays for its accounting, legal and office work. A fund expense, so it is part of the expense ratio | [2.4 Funds and annuities](#t1-2-4) |
 | ADR | American depositary receipt, ADS | A US-traded receipt for shares of a foreign company | [2.1 Equity](#t1-2-1) |
 | After-tax yield | Tax-free equivalent yield | What a taxable bond pays after tax: taxable yield x (100% - tax bracket) | [2.2 Debt](#t1-2-2) |
 | Agency capacity | Broker | The firm arranges a trade for a commission | [3.1 Trading and settlement](#t1-3-1) |
@@ -100,7 +101,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Cash-secured put |  | Writing a put with the cash set aside to buy the stock | [2.3 Options](#t1-2-3) |
 | Cash-settled option |  | An option that pays the in-the-money amount in cash when exercised, with nothing delivered. Index options are the main example | [2.3 Options](#t1-2-3) |
 | CBOE | Cboe | An options exchange that is also the SRO for listed options trading | [1.1 Regulators and participants](#t1-1-1) |
-| CDSC | Contingent deferred sales charge, back-end load | A sales charge paid when shares are sold, shrinking the longer they are held | [2.4 Funds and annuities](#t1-2-4) |
+| CDSC | Contingent deferred sales charge, deferred sales charge, back-end load | A sales charge paid when shares are sold, shrinking the longer they are held. Paid by the investor, so it is not in the expense ratio | [2.4 Funds and annuities](#t1-2-4) |
 | CE inactive status |  | What happens when the Regulatory Element is missed: no securities business and no pay for it | [4 Regulatory framework](#t1-part-4) |
 | Certificate of limited partnership |  | The public filing with the state that creates a limited partnership | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | Churning | Excessive trading | Overtrading a customer's account to earn commissions | [3.4 Prohibited activities](#t1-3-4) |
@@ -171,6 +172,8 @@ Every key term in plain English, with its other names and the page that covers i
 | Defined benefit plan | Pension plan | A plan that promises a set retirement benefit. The employer bears the investment risk | [3.2 Customer accounts](#t1-3-2) |
 | Defined contribution plan |  | A plan that fixes what goes in, not what comes out. The employee bears the investment risk | [3.2 Customer accounts](#t1-3-2) |
 | Deflation |  | A general fall in prices | [1.3 Economic factors](#t1-1-3) |
+| Depletion |  | A tax deduction for a natural resource that is used up as it is sold: oil, gas, minerals or timber | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
+| Depreciation deduction |  | Writing off the cost of a building or equipment a little each year. Land cannot be depreciated | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | Depression |  | GDP falls for six straight quarters (18 months) | [1.3 Economic factors](#t1-1-3) |
 | Designated market maker | DMM, specialist | The NYSE member that keeps a fair and orderly market in a stock | [1.2 Market structure](#t1-1-2) |
 | Direct transfer | Trustee-to-trustee transfer | Retirement money sent from one custodian straight to another. No limit and no withholding | [3.2 Customer accounts](#t1-3-2) |
@@ -243,7 +246,7 @@ Every key term in plain English, with its other names and the page that covers i
 | FOMC | Federal Open Market Committee | The Federal Reserve committee that buys and sells Treasury securities to steer interest rates | [1.3 Economic factors](#t1-1-3) |
 | Form 144 |  | The SEC filing made when an insider's sale under Rule 144 exceeds 5,000 shares or $50,000 in 3 months | [2.1 Equity](#t1-2-1) |
 | Form CRS | Relationship summary, customer relationship summary | A short summary of a firm's services, fees and conflicts, given to retail customers | [3.3 Compliance](#t1-3-3) |
-| Form U4 |  | The application to register a person | [4 Regulatory framework](#t1-part-4) |
+| Form U4 |  | The application to register a person. A rep who changes firms needs a new one from the new firm | [4 Regulatory framework](#t1-part-4) |
 | Form U5 |  | The notice that ends a registration | [4 Regulatory framework](#t1-part-4) |
 | Form U6 |  | The form regulators file to report a disciplinary action | [4 Regulatory framework](#t1-part-4) |
 | Forward pricing |  | Fund orders are filled at the next calculated NAV | [2.4 Funds and annuities](#t1-2-4) |
@@ -299,6 +302,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Insider trading |  | Trading on material nonpublic information | [3.4 Prohibited activities](#t1-3-4) |
 | Institutional communication |  | A message sent only to institutional investors. No advance approval, and it must not be passed to retail investors | [3.3 Compliance](#t1-3-3) |
 | Institutional investor |  | A bank, fund or insurer, or anyone with $50 million in assets | [1.1 Regulators and participants](#t1-1-1) |
+| Intangible drilling costs | IDCs | Oil and gas drilling costs that leave nothing to resell, such as wages and fuel | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | Integration, money laundering |  | Stage three: the money returns to the economy looking clean | [3.3 Compliance](#t1-3-3) |
 | Interest rate risk |  | The risk that rising rates push down the price of bonds and preferred stock | [2.6 Investment risks](#t1-2-6) |
 | International fund |  | A mutual fund holding only securities from outside the US | [2.4 Funds and annuities](#t1-2-4) |
@@ -344,7 +348,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Limited power of attorney | Limited trading authorization | Authority to buy and sell in someone else's account, with no right to withdraw | [3.2 Customer accounts](#t1-3-2) |
 | Liquidity | Marketability | How easily something sells at a fair price | [2.6 Investment risks](#t1-2-6) |
 | Liquidity risk | Marketability risk | The risk that an investment cannot be sold quickly at a fair price | [2.6 Investment risks](#t1-2-6) |
-| Load | Sales charge | The fee paid to buy or sell fund shares | [2.4 Funds and annuities](#t1-2-4) |
+| Load | Sales charge, sales load | The fee an investor pays to buy or sell fund shares. Never part of the expense ratio | [2.4 Funds and annuities](#t1-2-4) |
 | Lock-up |  | Insiders agree not to sell for a period after the IPO, commonly 180 days | [1.4 Offerings](#t1-1-4) |
 | Lock-up period |  | The time during which a hedge fund investor may not withdraw money | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | Long |  | Owning a security | [3.1 Trading and settlement](#t1-3-1) |
@@ -548,6 +552,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Selling away |  | A securities deal outside the firm without the firm's written notice and, if paid, written approval | [3.4 Prohibited activities](#t1-3-4) |
 | Selling dividends |  | Urging a customer to buy a fund just before its dividend. The price drops by the dividend and the customer owes tax | [3.4 Prohibited activities](#t1-3-4) |
 | Selling group |  | Firms that help sell a new issue but take no financial risk | [1.4 Offerings](#t1-1-4) |
+| Selling shareholder |  | An existing owner who sells their own shares in a secondary offering. The seller gets the money and is not the issuer | [1.4 Offerings](#t1-1-4) |
 | SEP IRA |  | A retirement plan for small businesses and the self-employed, funded by the employer only | [3.2 Customer accounts](#t1-3-2) |
 | Separate account |  | The account holding a variable annuity's investments, kept apart from the insurer's general account | [2.4 Funds and annuities](#t1-2-4) |
 | Serial bonds | Serial issue, serial maturity | An issue that matures in slices, a part each year | [2.2 Debt](#t1-2-2) |
@@ -618,7 +623,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Tippee |  | The person who receives the tip and trades. Also liable | [3.4 Prohibited activities](#t1-3-4) |
 | Tipper |  | The person who passes the information on. Liable even without trading | [3.4 Prohibited activities](#t1-3-4) |
 | TIPS |  | A Treasury security adjusted for inflation | [2.2 Debt](#t1-2-2) |
-| Tombstone |  | A bare-facts ad for a new issue | [1.4 Offerings](#t1-1-4) |
+| Tombstone |  | A bare-facts ad for a new issue: issuer, security, price or price range, underwriters. It never describes risks | [1.4 Offerings](#t1-1-4) |
 | Top-off exam | Qualification exam | The exam taken after the SIE, with a sponsoring firm, that leads to registration. The Series 7 is one | [4 Regulatory framework](#t1-part-4) |
 | Total return |  | (Income + change in price) / starting value | [3.1 Trading and settlement](#t1-3-1) |
 | Trade date |  | The day an order executes. Called T | [3.1 Trading and settlement](#t1-3-1) |
@@ -638,7 +643,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Unauthorized trading |  | Placing a trade the customer did not approve, without discretionary authority | [3.4 Prohibited activities](#t1-3-4) |
 | Uncovered call | Naked call | Writing a call without owning the stock. The loss is unlimited | [2.3 Options](#t1-2-3) |
 | Underlying value |  | For an index option, the level of the index. Times $100, it is the dollar value one contract stands for | [2.3 Options](#t1-2-3) |
-| Underwriter | Investment banker | A firm that distributes a new issue | [1.4 Offerings](#t1-1-4) |
+| Underwriter | Investment banker | The broker-dealer hired to run an offering and distribute the securities, for an issuer or for a large selling shareholder | [1.4 Offerings](#t1-1-4) |
 | Underwriting spread |  | The underwriters' pay: the public offering price minus the price paid to the issuer | [1.4 Offerings](#t1-1-4) |
 | Unrealized gain | paper gain | A profit on something still owned. Not taxable yet | [3.1 Trading and settlement](#t1-3-1) |
 | Unsolicited order |  | A trade that was the customer's own idea, marked unsolicited on the ticket | [3.1 Trading and settlement](#t1-3-1) |

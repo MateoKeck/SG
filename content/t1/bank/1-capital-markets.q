@@ -327,6 +327,20 @@ Q In an underwriting, the firms in the selling group:
 - Sign the underwriting agreement with the issuer
 ! Selling group members only sell. The syndicate members are the ones who commit capital and carry the risk in a firm commitment.
 
+Q The founder of an exchange-listed company hires a broker-dealer to organize the sale of a large block of her own shares to the public. In this sale the broker-dealer is acting as:
++ An investment banker
+- The issuer
+- A transfer agent
+- A municipal advisor
+! A broker-dealer hired to run an offering is an investment banker, also called an underwriter. This is a secondary offering: the seller is a shareholder, and the issuer is still the company.
+
+Q A retired founder sells 2 million of his own shares to the public through an underwriter. Who is the issuer of those shares?
++ The company whose stock it is
+- The founder
+- The underwriter
+- The exchange where the stock is listed
+! The issuer is always the company that created the securities. The founder is a selling shareholder and receives the money, and the underwriter is the investment banker.
+
 @ 1-4 | Underwriting commitments
 Q In a firm commitment underwriting, the underwriter acts as:
 + A principal that buys the issue and bears the risk of unsold shares
@@ -386,6 +400,13 @@ Q Which of these belongs in a prospectus but not in a tombstone ad?
 - The names of the underwriters
 - A statement that the ad is not an offer to sell
 ! A tombstone is a bare-facts announcement: who is issuing, what, at what price, through whom, and that it is not an offer. Risk disclosure is the prospectus's job.
+
+Q A tombstone ad for a new stock issue would be expected to show:
++ The price or expected price range of the shares
+- The main risks of investing in the issuer
+- The issuer's financial statements
+- The underwriters' recommendation to buy
+! A tombstone lists bare facts: the issuer, the security, the price or price range, the underwriters, where to get a prospectus, and a line saying it is not an offer. Risks and financial statements are in the prospectus.
 
 @ 1-4 | Deal terms worth knowing
 Q A greenshoe clause in an underwriting agreement lets the underwriters:
