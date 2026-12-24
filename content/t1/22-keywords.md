@@ -1057,5 +1057,7 @@ Every word and formula in this guide on one sheet. Words that belong together si
 ## Complaints and disputes
 - Customer complaint
 - Reportable event
+- Department of Enforcement
+- National Adjudicatory Council
 - Arbitration
 - Mediation

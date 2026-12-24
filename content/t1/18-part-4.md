@@ -14,6 +14,8 @@ Section 4 is 7 questions on registering with FINRA, continuing education and the
 - **U4 in, U5 out.** Form U4 registers a rep and must be updated within 30 days of a change. The firm files Form U5 within 30 days after a rep leaves. Registration lapses after two years out.
 - **Trap: a registration is never transferred from one firm to another.** The old firm files a U5 and the new firm files a new U4. Years of experience or a principal's exam change nothing.
 - **Statutory disqualification: any felony, or a securities-related misdemeanor, in the past 10 years.**
+- **Trap: charged is not convicted.** A charge or an arrest does not disqualify anyone. A conviction does.
+- **The Department of Enforcement investigates and brings the case. The National Adjudicatory Council (NAC) only hears appeals.**
 - **Continuing education comes in two parts, both yearly:** the Regulatory Element from FINRA and the Firm Element from the employer.
 - **Outside work: tell the firm in writing before you start.**
 - **Gifts: no more than $300 a year to a person at another firm.**
@@ -119,8 +121,18 @@ A person is disqualified from the industry if any of these apply.
 - Barred, expelled or suspended by a regulator.
 - Subject to a court order banning securities activity.
 - Made false statements in a registration application.
+- Found to be the cause of someone else's suspension, expulsion or bar.
 
 A misdemeanor unrelated to money or securities does not disqualify. Bankruptcies, liens and judgments must be reported on the U4, but they do not disqualify.
+
+| Disqualifies | Does not disqualify |
+| --- | --- |
+| A conviction in the last 10 years for any felony, or for a misdemeanor involving securities or money | Being charged or arrested, with no conviction |
+| A bar, expulsion or suspension by the SEC or an SRO | A conviction more than 10 years old |
+| Being found to be the cause of another person's or firm's suspension or expulsion | A misdemeanor that has nothing to do with money or securities |
+| A false statement on an application for registration or membership | A bankruptcy, a lien or an unpaid judgment |
+
+The word to watch is convicted. A question that says charged, arrested or accused describes something that does not disqualify.
 
 ## Continuing education
 
@@ -158,36 +170,52 @@ From October 25, 2027, a single new rule on outside activities replaces the two 
 | --- | --- |
 | **Written complaints** | Sent to a supervisor at once. Kept for 4 years. Reported to FINRA in quarterly totals. |
 | **Reportable events** | The firm reports within 30 days when it or an employee has violated securities laws, been charged with or convicted of a felony or a money-related misdemeanor, or been disciplined by a regulator |
-| **Disciplinary action** | Handled under the Code of Procedure. FINRA may censure, fine, suspend, expel or bar. A decision can be appealed to FINRA's appeals council, then the SEC, then federal court. |
+| **Disciplinary action** | Handled under the Code of Procedure. FINRA may censure, fine, suspend, expel or bar. A decision can be appealed to FINRA's National Adjudicatory Council (NAC), then the SEC, then federal court. |
 | **Arbitration** | Run under the Code of Arbitration Procedure. Binding and final, with no appeal. Mandatory for disputes between industry members, and for customer disputes when the customer agreed to it or asks for it. |
 | **Mediation** | Voluntary and non-binding |
 
 <figure class="diagram" data-fig="appeal-ladder" style="max-width:600px">
-<svg class="dg r" viewBox="0 0 560 126" role="img" aria-label="Where a FINRA disciplinary decision can be appealed, in order: FINRA&#x27;s appeals council, then the SEC, then federal court. An arbitration award cannot be appealed.">
-<rect class="box-acc" x="16" y="14" width="114" height="50" rx="8" stroke-width="1.5"/>
-<text x="73.0" y="34.5" text-anchor="middle" class="b">FINRA</text>
-<text x="73.0" y="52.5" text-anchor="middle" class="sm">decision</text>
-<line class="ln-mut" x1="132" y1="39" x2="145.0" y2="39.0" stroke-width="2"/>
-<polygon class="fill-mut" points="152,39 145.0,42.9 145.0,35.1"/>
-<rect class="box" x="154" y="14" width="114" height="50" rx="8" stroke-width="1.5"/>
-<text x="211.0" y="34.5" text-anchor="middle" class="b">FINRA</text>
-<text x="211.0" y="52.5" text-anchor="middle" class="sm">appeals council</text>
-<line class="ln-mut" x1="270" y1="39" x2="283.0" y2="39.0" stroke-width="2"/>
-<polygon class="fill-mut" points="290,39 283.0,42.9 283.0,35.1"/>
-<rect class="box" x="292" y="14" width="114" height="50" rx="8" stroke-width="1.5"/>
-<text x="349.0" y="43.5" text-anchor="middle" class="b">SEC</text>
-<line class="ln-mut" x1="408" y1="39" x2="421.0" y2="39.0" stroke-width="2"/>
-<polygon class="fill-mut" points="428,39 421.0,42.9 421.0,35.1"/>
-<rect class="box" x="430" y="14" width="114" height="50" rx="8" stroke-width="1.5"/>
-<text x="487.0" y="34.5" text-anchor="middle" class="b">Federal</text>
-<text x="487.0" y="52.5" text-anchor="middle" class="sm">court</text>
-<text x="280" y="90" text-anchor="middle" class="sm">A disciplinary decision can be appealed up this chain</text>
-<text x="280" y="114" text-anchor="middle" class="trap">An arbitration award is final: no appeal</text>
+<svg class="dg r" viewBox="0 0 560 204" role="img" aria-label="How a FINRA disciplinary case moves. The Department of Enforcement investigates and brings the case, and a hearing panel decides it and sets the penalty. Appeals go, in order, to the National Adjudicatory Council, then the SEC, then a federal court. An arbitration award is final and cannot be appealed.">
+<text x="10" y="22" text-anchor="start" class="b">The case</text>
+<rect class="box-acc" x="10" y="30" width="265" height="54" rx="8" stroke-width="1.5"/>
+<text x="142.5" y="52.5" text-anchor="middle" class="b">Department of Enforcement</text>
+<text x="142.5" y="70.5" text-anchor="middle" class="sm mut">investigates and brings the case</text>
+<line class="ln-mut" x1="279" y1="57" x2="291.0" y2="57.0" stroke-width="2"/>
+<polygon class="fill-mut" points="301,57 291.0,62.5 291.0,51.5"/>
+<rect class="box" x="305" y="30" width="245" height="54" rx="8" stroke-width="1.5"/>
+<text x="427.5" y="52.5" text-anchor="middle" class="b">Hearing panel</text>
+<text x="427.5" y="70.5" text-anchor="middle" class="sm mut">decides it and sets the penalty</text>
+<text x="10" y="108" text-anchor="start" class="b">Appeals, in this order</text>
+<rect class="box-hi" x="10" y="116" width="250" height="54" rx="8" stroke-width="1.5"/>
+<text x="135.0" y="138.5" text-anchor="middle" class="b">National Adjudicatory Council</text>
+<text x="135.0" y="156.5" text-anchor="middle" class="sm mut">NAC: the first appeal</text>
+<line class="ln-mut" x1="264" y1="143" x2="274.0" y2="143.0" stroke-width="2"/>
+<polygon class="fill-mut" points="284,143 274.0,148.5 274.0,137.5"/>
+<rect class="box" x="288" y="116" width="110" height="54" rx="8" stroke-width="1.5"/>
+<text x="343.0" y="147.5" text-anchor="middle" class="b">SEC</text>
+<line class="ln-mut" x1="402" y1="143" x2="412.0" y2="143.0" stroke-width="2"/>
+<polygon class="fill-mut" points="422,143 412.0,148.5 412.0,137.5"/>
+<rect class="box" x="426" y="116" width="124" height="54" rx="8" stroke-width="1.5"/>
+<text x="488.0" y="147.5" text-anchor="middle" class="b">Federal court</text>
+<text x="280" y="194" text-anchor="middle" class="trap">An arbitration award is final: no appeal</text>
 </svg>
-<figcaption>Discipline can be appealed. Arbitration cannot. That difference is a common test point.</figcaption>
+<figcaption>Discipline can be appealed up this chain. Arbitration cannot. That difference is a common test point.</figcaption>
 </figure>
 
 Red flags a supervisor must follow up include repeated complaints against one rep, customer mail sent to a rep's address, and a rep named as a customer's beneficiary.
+
+### How a disciplinary case moves
+
+A case under the Code of Procedure passes through the same hands every time.
+
+| Step | Who | What happens |
+| --- | --- | --- |
+| 1 | FINRA's Department of Enforcement | Investigates the alleged violation and brings the case |
+| 2 | A hearing panel | Hears the case and sets the penalty |
+| 3 | The National Adjudicatory Council (NAC) | Hears the first appeal |
+| 4 | The SEC, then a federal court | Hear any further appeal |
+
+When a question asks who handles investigations and hearings, the answer is the Department of Enforcement. The NAC appears only on appeal. An arbitration panel settles money disputes and has no part in discipline.
 
 ## Same thing, different names
 
@@ -213,6 +241,12 @@ Red flags a supervisor must follow up include repeated complaints against one re
 
 ## Check yourself
 
+- A person was charged with a securities-related misdemeanor and never convicted. Is the person disqualified?
+
+  No. Only a conviction disqualifies. A charge may still have to be reported on Form U4.
+- Which FINRA body investigates violations, and which hears the first appeal?
+
+  The Department of Enforcement investigates and brings the case. The National Adjudicatory Council hears the first appeal.
 - A rep wants to work weekends as a paid real estate agent. What must the rep do?
 
   Give the firm written notice before starting. It is an outside business activity, and the firm may restrict or prohibit it.

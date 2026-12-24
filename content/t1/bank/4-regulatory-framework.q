@@ -116,6 +116,20 @@ Q Which of these events disqualifies a person from registration?
 - An unpaid tax lien
 ! A money-related or securities-related conviction in the past 10 years disqualifies. Bankruptcies and liens must be reported on the U4 but do not disqualify, and neither does a misdemeanor unrelated to money.
 
+Q Which of these does NOT cause a statutory disqualification?
++ Being charged with a securities-related misdemeanor, with no conviction
+- Being convicted of a felony four years ago
+- Being expelled from a self-regulatory organization
+- Making a false statement on a registration application
+! A charge is not a conviction. Convictions, bars and expulsions, and false statements on an application all disqualify.
+
+Q A person was arrested and charged with theft last year, and the case has not gone to trial. For registration purposes the person is:
++ Not disqualified, because a charge is not a conviction
+- Disqualified for 10 years from the date of the charge
+- Disqualified until the trial ends
+- Disqualified from principal registrations only
+! Only a conviction disqualifies. The charge may still have to be reported on Form U4.
+
 @ part-4 | Continuing education
 Q The Firm Element of continuing education is:
 + Training the firm plans each year from its own needs analysis
@@ -210,3 +224,17 @@ Q Two broker-dealers disagree about the terms of a trade between them. Under FIN
 - A vote of the exchange
 - The SEC
 ! Disputes between industry members go to arbitration. A customer's dispute goes there when the customer has agreed to it or asks for it.
+
+Q Within FINRA, which body investigates alleged rule violations and brings disciplinary cases under the Code of Procedure?
++ The Department of Enforcement
+- The National Adjudicatory Council
+- An arbitration panel
+- The MSRB
+! The Department of Enforcement investigates and brings the case. The National Adjudicatory Council only hears appeals, and arbitration is for money disputes.
+
+Q A rep loses a FINRA disciplinary hearing and wants to appeal. The first appeal goes to:
++ The National Adjudicatory Council
+- The SEC
+- A federal court
+- An arbitration panel
+! The order of appeal is the National Adjudicatory Council, then the SEC, then a federal court.

@@ -71,6 +71,13 @@ Q NASAA is best described as:
 - A division of the SEC
 ! NASAA is the administrators' association. The power to register, suspend or revoke in a state belongs to that state's own administrator.
 
+Q Which of these is NOT a self-regulatory organization?
++ The SEC
+- The MSRB
+- FINRA
+- The New York Stock Exchange
+! The SEC is a federal agency that oversees the SROs. The MSRB, FINRA and the exchanges are all SROs.
+
 @ 1-1 | Two insurers that are not regulators
 Q A customer loses money in each of these ways. Which loss does SIPC cover?
 + The broker-dealer fails and shares are missing from the customer's account
@@ -156,6 +163,13 @@ Q A company's shares have traded on an exchange for years. Trading in those shar
 - Trust Indenture Act of 1939
 - Investment Company Act of 1940
 ! The 1934 Act covers the secondary market: trading after issuance. The 1933 Act covers new issues, registration and the prospectus.
+
+Q Which of these is the correct name of the law that created the SEC?
++ The Securities Exchange Act of 1934
+- The Securities Act of 1934
+- The Securities Exchange Act of 1933
+- The Securities Act of 1933
+! The Exchange Act created the Exchange Commission, in 1934. The Securities Act of 1933 covers new issues. The other two names are not real Acts.
 
 @ 1-1 | Market participants
 Q A firm fills a customer's buy order by selling the shares out of its own inventory. In this trade the firm is acting as:

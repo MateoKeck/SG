@@ -36,6 +36,13 @@ Q A new customer's name matches a name on OFAC's list of Specially Designated Na
 - Open the account as a cash account only
 ! Firms may not do business with anyone on the sanctions list. A match means block and report.
 
+Q After a customer account is open, the firm must send the customer the account record to confirm or correct at least every:
++ 36 months
+- 12 months
+- 24 months
+- 3 months
+! The first copy goes out within 30 days of opening. After that the rule is at least every 36 months, not every year.
+
 @ 3-3 | Money laundering
 Q A drug dealer deposits the cash from street sales into several bank accounts. Which stage of money laundering is this?
 + Placement
@@ -186,6 +193,20 @@ Q A rep answers investors' questions in real time in an online forum. FINRA trea
 - Institutional communications
 - Outside its rules, because they are informal
 ! A live exchange is interactive content. It does not need approval in advance, but the firm must supervise it and keep records, as it does for correspondence.
+
+Q A firm prepares a retail communication that recommends one specific mutual fund. Besides a principal's approval before use, the firm must:
++ File it with FINRA within 10 business days of first use
+- File it with the SEC before use
+- Send it to the fund's custodian
+- Do nothing more
+! Retail communications that promote or recommend a specific investment company are filed with FINRA within 10 business days of first use. Approval inside the firm and filing with FINRA are two separate steps.
+
+Q A bank asks a rep for an article on a particular bond fund, to reprint in the bank's newsletter for its retail depositors. What does the rep's firm need?
++ A principal's approval before use, and a filing with FINRA
+- Nothing, because the bank is an institution
+- A principal's review afterwards, with no filing
+- A filing with FINRA, with no principal's approval
+! The readers are retail investors, so the article is a retail communication and needs approval first. It is about a specific fund, so it is also filed with FINRA.
 
 @ 3-3 | Telemarketing
 Q A rep may call a person whose number is on the national do-not-call registry if:

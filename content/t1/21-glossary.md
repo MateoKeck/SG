@@ -178,6 +178,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Defined benefit plan | Pension plan | A plan that promises a set retirement benefit. The employer bears the investment risk | [3.2 Customer accounts](#t1-3-2) |
 | Defined contribution plan |  | A plan that fixes what goes in, not what comes out. The employee bears the investment risk | [3.2 Customer accounts](#t1-3-2) |
 | Deflation |  | A general fall in prices | [1.3 Economic factors](#t1-1-3) |
+| Department of Enforcement |  | The part of FINRA that investigates alleged rule violations and brings disciplinary cases | [4 Regulatory framework](#t1-part-4) |
 | Depletion |  | A tax deduction for a natural resource that is used up as it is sold: oil, gas, minerals or timber | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | Depreciation deduction |  | Writing off the cost of a building or equipment a little each year. Land cannot be depreciated | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | Depression |  | GDP falls for six straight quarters (18 months) | [1.3 Economic factors](#t1-1-3) |
@@ -404,6 +405,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Narrow-based index |  | An index that covers one sector or industry | [2.3 Options](#t1-2-3) |
 | NASAA | North American Securities Administrators Association | The association of state securities regulators. It has no power to register or discipline anyone | [1.1 Regulators and participants](#t1-1-1) |
 | Nasdaq Composite |  | An index of every stock listed on Nasdaq. Heavy in technology | [3.1 Trading and settlement](#t1-3-1) |
+| National Adjudicatory Council | NAC | FINRA's appeals body. It hears the first appeal of a disciplinary decision, before the SEC and the courts | [4 Regulatory framework](#t1-part-4) |
 | NAV | Net asset value | An investment company's value per share: (assets - liabilities) / shares outstanding | [2.4 Funds and annuities](#t1-2-4) |
 | Negotiable CD | Jumbo CD | A bank's unsecured promissory note of $100,000 or more that trades in the secondary market | [2.2 Debt](#t1-2-2) |
 | Negotiated underwriting | Negotiated sale | The issuer picks its underwriter and negotiates the terms. Typical for revenue bonds | [1.4 Offerings](#t1-1-4) |
