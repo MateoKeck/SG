@@ -23,6 +23,7 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - CBOE
 - Conduct Rules
 - Uniform Practice Code
+- DK notice
 - Code of Procedure
 - Code of Arbitration Procedure
 
@@ -240,6 +241,7 @@ Every word and formula in this guide on one sheet. Words that belong together si
 > An exempt security is exempt because of who issues it. An exempt transaction is exempt because of how it is sold.
 - Exempt security
 - Exempt transaction
+- Federal covered security
 - Regulation D
 - Regulation A
 - Rule 147

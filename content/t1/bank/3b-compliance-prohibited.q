@@ -43,6 +43,13 @@ Q After a customer account is open, the firm must send the customer the account 
 - 3 months
 ! The first copy goes out within 30 days of opening. After that the rule is at least every 36 months, not every year.
 
+Q A firm opens a new customer account on March 1. By when must it send the customer a copy of the account record?
++ Within 30 days of opening
+- Within 10 business days
+- Within 45 days
+- By the end of the quarter
+! The first copy goes to the customer within 30 days of opening, and again at least every 36 months.
+
 @ 3-3 | Money laundering
 Q A drug dealer deposits the cash from street sales into several bank accounts. Which stage of money laundering is this?
 + Placement
@@ -100,6 +107,13 @@ Q Suspicious activity reports are received and analyzed by FinCEN. FinCEN is a b
 - The Federal Reserve
 ! FinCEN sits inside the Treasury. When a question asks who receives the reports and offers both, the answer is FinCEN, because it is the office that does the job.
 
+Q How do FINRA and FinCEN differ?
++ FINRA regulates broker-dealers, and FinCEN receives money laundering reports
+- FINRA receives money laundering reports, and FinCEN regulates broker-dealers
+- Both are bureaus of the Treasury
+- Both are self-regulatory organizations
+! The names look alike. FINRA is the SRO for broker-dealers. FinCEN is the Treasury bureau that receives suspicious activity reports and currency transaction reports.
+
 @ 3-3 | Books and records
 Q A firm must keep records of written customer complaints for:
 + 4 years
@@ -129,6 +143,20 @@ Q At a minimum, a firm must send a customer an account statement:
 - Once a year
 ! Statements go out at least quarterly. They go out monthly for accounts that had activity.
 
+Q A trade confirmation for a corporate bond would NOT be expected to show:
++ The bond's credit rating
+- The CUSIP number
+- The commission charged
+- The settlement date
+! A confirmation records the trade: the security and its CUSIP, the price, the dates, the capacity and any commission. A rating is an opinion and is not on it.
+
+Q Which of these records must a broker-dealer keep for as long as the firm exists?
++ Its stock certificate books
+- Its general ledger
+- Customer account statements
+- Order tickets
+! Founding papers, minute books and stock certificate books are kept for the life of the firm. Ledgers are kept 6 years and order tickets 3.
+
 @ 3-3 | Privacy: Regulation S-P
 Q Under Regulation S-P, a firm gives a customer its privacy notice:
 + When the account is opened and once a year afterwards
@@ -150,6 +178,13 @@ Q A person makes a single transaction through a broker-dealer and never opens an
 - Outside the rule, because there is no account
 - An institutional investor
 ! A one-time transaction makes the person a consumer. The firm must give a privacy notice before sharing the person's information with an unaffiliated third party. Yearly notices go only to customers.
+
+Q Under Regulation S-P, which of these is NOT nonpublic personal information?
++ A customer's home address that appears in a public directory
+- A customer's account balance
+- A customer's Social Security number
+- Data about a customer collected by a website cookie
+! Information the public can look up is not nonpublic. Balances, Social Security numbers and cookie data are all learned from the customer or the account.
 
 @ 3-3 | Communications with the public
 Q A rep sends the same letter to 20 retail customers in one week and to no one else. The letter is:

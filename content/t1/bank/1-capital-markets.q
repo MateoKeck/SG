@@ -78,6 +78,20 @@ Q Which of these is NOT a self-regulatory organization?
 - The New York Stock Exchange
 ! The SEC is a federal agency that oversees the SROs. The MSRB, FINRA and the exchanges are all SROs.
 
+Q Communications with the public are governed by which set of FINRA rules?
++ The Conduct Rules
+- The Uniform Practice Code
+- The Code of Procedure
+- The Code of Arbitration Procedure
+! The Conduct Rules cover how firms and reps deal with customers, including what they say to the public. The Uniform Practice Code covers trade mechanics between firms.
+
+Q A dealer is sent a comparison for a trade it does not recognize and answers with a DK notice. The procedure comes from:
++ The Uniform Practice Code
+- The Conduct Rules
+- The Code of Procedure
+- The Code of Arbitration Procedure
+! DK means don't know. Like settlement dates, good delivery and ex-dates, it is part of the mechanics of trades between firms, which is the Uniform Practice Code.
+
 @ 1-1 | Two insurers that are not regulators
 Q A customer loses money in each of these ways. Which loss does SIPC cover?
 + The broker-dealer fails and shares are missing from the customer's account
@@ -543,6 +557,20 @@ Q The most a company may raise in 12 months under Regulation A Tier 2 is:
 - $20 million
 - $100 million
 ! Regulation A is a small public offering sold with an offering circular: up to $20 million under Tier 1 and $75 million under Tier 2.
+
+Q A mutual fund is sold in 40 states. How many of those states can require the fund's shares to be registered there?
++ None, because the shares are federal covered securities
+- All 40
+- Only the state where the fund is based
+- Only states where it has more than 35 investors
+! Securities of a registered investment company are federal covered, so state registration cannot be required. A state may ask for a notice filing and a fee.
+
+Q Which of these is a federal covered security?
++ Common stock listed on the New York Stock Exchange
+- Stock of a small company sold only to residents of its own state
+- An unlisted stock quoted over the counter
+- A partnership interest sold to the public in three states
+! Listed stocks and investment company securities are federal covered. The other three still face state registration unless an exemption applies.
 
 @ 1-4 | Municipal offerings
 Q The disclosure document for a new issue of municipal bonds is the:

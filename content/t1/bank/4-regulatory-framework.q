@@ -145,6 +145,13 @@ Q A rep does not complete the Regulatory Element by the deadline. The rep's regi
 - Limited to taking unsolicited orders only
 ! An inactive person cannot act as a rep or receive commissions until the requirement is met.
 
+Q A registered person must complete continuing education every year. Which elements does that cover?
++ Both the Regulatory Element and the Firm Element
+- The Regulatory Element only
+- The Firm Element only
+- Neither, unless the firm asks for it
+! Both parts are yearly. The Regulatory Element comes from FINRA and the Firm Element from the employer.
+
 @ part-4 | Activities that must be reported to the firm
 Q A rep gives her firm written notice that she plans to work weekends as a paid real estate agent. The firm:
 + May limit or forbid the activity
@@ -238,3 +245,10 @@ Q A rep loses a FINRA disciplinary hearing and wants to appeal. The first appeal
 - A federal court
 - An arbitration panel
 ! The order of appeal is the National Adjudicatory Council, then the SEC, then a federal court.
+
+Q A branch office receives a written customer complaint about one of its reps. Which of these is NOT told about it right away?
++ FINRA
+- The principal who supervises the rep
+- The branch manager
+- The rep, if someone else opened the letter
+! A complaint is handled inside the firm first. FINRA receives quarterly statistics on complaints, not a notice of each one.

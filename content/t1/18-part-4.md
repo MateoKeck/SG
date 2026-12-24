@@ -16,7 +16,8 @@ Section 4 is 7 questions on registering with FINRA, continuing education and the
 - **Statutory disqualification: any felony, or a securities-related misdemeanor, in the past 10 years.**
 - **Trap: charged is not convicted.** A charge or an arrest does not disqualify anyone. A conviction does.
 - **The Department of Enforcement investigates and brings the case. The National Adjudicatory Council (NAC) only hears appeals.**
-- **Continuing education comes in two parts, both yearly:** the Regulatory Element from FINRA and the Firm Element from the employer.
+- **Continuing education comes in two parts, both yearly:** the Regulatory Element from FINRA and the Firm Element from the employer. If a question about yearly training offers both as a choice, the answer is both.
+- **A written complaint goes to the rep's supervising principal at once. FINRA is not told about each one:** it receives quarterly totals.
 - **Outside work: tell the firm in writing before you start.**
 - **Gifts: no more than $300 a year to a person at another firm.**
 - **Discipline runs under the Code of Procedure. Money disputes run under the Code of Arbitration Procedure.** Discipline can be appealed. An arbitration award cannot.
@@ -143,6 +144,8 @@ The word to watch is convicted. A question that says charged, arrested or accuse
 
 A person who misses the Regulatory Element becomes inactive and may not do securities business or be paid for it.
 
+Every registered person owes both elements in every calendar year. A choice that names only one of them is incomplete.
+
 ## Activities that must be reported to the firm
 
 | Activity | The rule |
@@ -168,7 +171,7 @@ From October 25, 2027, a single new rule on outside activities replaces the two 
 
 | Topic | The rule |
 | --- | --- |
-| **Written complaints** | Sent to a supervisor at once. Kept for 4 years. Reported to FINRA in quarterly totals. |
+| **Written complaints** | Sent at once to the principal who supervises the rep. Kept for 4 years. FINRA is not told about each one: it receives quarterly totals. |
 | **Reportable events** | The firm reports within 30 days when it or an employee has violated securities laws, been charged with or convicted of a felony or a money-related misdemeanor, or been disciplined by a regulator |
 | **Disciplinary action** | Handled under the Code of Procedure. FINRA may censure, fine, suspend, expel or bar. A decision can be appealed to FINRA's National Adjudicatory Council (NAC), then the SEC, then federal court. |
 | **Arbitration** | Run under the Code of Arbitration Procedure. Binding and final, with no appeal. Mandatory for disputes between industry members, and for customer disputes when the customer agreed to it or asks for it. |
@@ -203,6 +206,17 @@ From October 25, 2027, a single new rule on outside activities replaces the two 
 </figure>
 
 Red flags a supervisor must follow up include repeated complaints against one rep, customer mail sent to a rep's address, and a rep named as a customer's beneficiary.
+
+### Who is told about a complaint
+
+A complaint is handled inside the firm first.
+
+| Who | Told right away? |
+| --- | --- |
+| The principal who supervises the rep | Yes |
+| The branch manager of the office that services the account | Yes |
+| The rep on the account, if someone else received the complaint | Yes |
+| FINRA | No. It gets quarterly statistics, and a separate report within 30 days of certain serious events. |
 
 ### How a disciplinary case moves
 
@@ -241,6 +255,9 @@ When a question asks who handles investigations and hearings, the answer is the 
 
 ## Check yourself
 
+- A firm receives a written complaint about a rep. Is FINRA notified at once?
+
+  No. The complaint goes to the rep's supervising principal. FINRA receives quarterly totals.
 - A person was charged with a securities-related misdemeanor and never convicted. Is the person disqualified?
 
   No. Only a conviction disqualifies. A charge may still have to be reported on Form U4.

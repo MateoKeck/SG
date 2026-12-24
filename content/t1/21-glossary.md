@@ -127,7 +127,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Competitive bid |  | Underwriters submit sealed bids and the lowest interest cost wins. Typical for general obligation bonds | [1.4 Offerings](#t1-1-4) |
 | Conduct Rules |  | FINRA's rules on how members and their reps must treat customers | [1.1 Regulators and participants](#t1-1-1) |
 | Conduit theory | Pipeline theory, Subchapter M | A fund that passes at least 90% of its net investment income to shareholders pays no tax itself | [2.4 Funds and annuities](#t1-2-4) |
-| Confirmation |  | The written record of one trade | [3.3 Compliance](#t1-3-3) |
+| Confirmation |  | The written record of one trade: the security and its CUSIP, price, dates, capacity and commission. It shows no credit rating | [3.3 Compliance](#t1-3-3) |
 | Consumer, Regulation S-P |  | A person who does a one-time transaction with a firm, with no ongoing relationship. Protected by the privacy rule, but sent no yearly notice | [3.3 Compliance](#t1-3-3) |
 | Continuing education |  | Yearly training in two parts: the Regulatory Element and the Firm Element | [4 Regulatory framework](#t1-part-4) |
 | Continuous primary offering |  | A mutual fund never stops issuing new shares, so every sale is a new issue and comes with a prospectus | [2.4 Funds and annuities](#t1-2-4) |
@@ -193,6 +193,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Dividend distribution |  | A fund's payout of its net investment income | [2.4 Funds and annuities](#t1-2-4) |
 | Dividend yield |  | A stock's annual dividend divided by its current market price | [2.1 Equity](#t1-2-1) |
 | Dividends in arrears |  | Missed dividends on cumulative preferred, which must be paid before common stock gets anything | [2.1 Equity](#t1-2-1) |
+| DK notice | Don't know notice | One firm's notice to another that it does not recognize a trade. Part of the Uniform Practice Code | [1.1 Regulators and participants](#t1-1-1) |
 | Do-not-call list |  | The national registry and each firm's own list of people who must not be cold called | [3.3 Compliance](#t1-3-3) |
 | Dollar cost averaging |  | Investing a fixed amount at regular intervals. It works against timing risk | [2.6 Investment risks](#t1-2-6) |
 | Dow Jones Industrial Average | DJIA, the Dow | An index of 30 large US companies, weighted by price | [3.1 Trading and settlement](#t1-3-1) |
@@ -230,6 +231,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Face-amount certificate company | FAC | An investment company that issues certificates promising a stated sum on a set future date, paid for in a lump sum or in installments. Not managed, and redeemed only with the issuer. Rare today | [2.4 Funds and annuities](#t1-2-4) |
 | Farm Credit System | FCS | A privately owned government-sponsored network of lenders that finances farming | [2.2 Debt](#t1-2-2) |
 | FDIC | Federal Deposit Insurance Corporation | Insures bank deposits up to $250,000 per depositor, per bank, per ownership category. Never covers securities | [1.1 Regulators and participants](#t1-1-1) |
+| Federal covered security | Covered security | A security that federal law takes out of state registration, such as listed stock and mutual fund shares. A state may ask for a notice filing and a fee at most | [1.4 Offerings](#t1-1-4) |
 | Federal funds | Fed funds, excess reserves | The reserves a bank holds at the Federal Reserve above its requirement, lent overnight to other banks | [1.3 Economic factors](#t1-1-3) |
 | Federal funds rate | Fed funds rate | The overnight rate at which banks lend their excess reserves to each other | [1.3 Economic factors](#t1-1-3) |
 | Federal Reserve | The Fed | The US central bank. Runs monetary policy and sets margin rules through Regulation T | [1.1 Regulators and participants](#t1-1-1) |
@@ -422,7 +424,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Non-traded REIT | Non-listed REIT | A registered REIT that is not listed on an exchange. Hard to sell and hard to value | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | Nonequity option |  | An option on something other than a stock, such as an index, a foreign currency or an interest rate. Settled in cash | [2.3 Options](#t1-2-3) |
 | Nonpublic information |  | Not yet released to the market as a whole | [3.4 Prohibited activities](#t1-3-4) |
-| Nonpublic personal information | NPI | Private customer data such as a Social Security number or account balance | [3.3 Compliance](#t1-3-3) |
+| Nonpublic personal information | NPI | Private customer data such as a Social Security number or account balance. A publicly available home address is not included | [3.3 Compliance](#t1-3-3) |
 | Nonrated bond | NR, unrated bond | A bond no agency has rated, which says nothing about its quality | [2.2 Debt](#t1-2-2) |
 | Normal yield curve | Positive yield curve, ascending yield curve | Long-term yields above short-term yields. Signals expansion | [1.3 Economic factors](#t1-1-3) |
 | Not-held order |  | The customer picks the trade and leaves only the time and price to the rep. Not discretionary | [3.1 Trading and settlement](#t1-3-1) |
