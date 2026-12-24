@@ -27,6 +27,22 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Code of Procedure
 - Code of Arbitration Procedure
 
+## Other financial regulators
+> Bodies outside the securities core. Of these, the outline names only the FTC.
+- Comptroller of the Currency
+- Bureau of the Fiscal Service
+- CFTC
+- NFA
+- PCAOB
+- FTC
+- Department of Justice
+- Department of Labor
+- CFPB
+- NCUA
+- FHFA
+- FSOC
+- NAIC
+
 ## The federal securities laws
 > The 1933 Act covers the paper: new issues and the prospectus. The 1934 Act covers the people and places: trading, firms and exchanges.
 - Securities Act of 1933
@@ -41,6 +57,7 @@ Every word and formula in this guide on one sheet. Words that belong together si
 > These hold, record and insure securities. None of them protects against a fall in price.
 - SIPC
 - DTCC
+- Clearing agency
 - Transfer agent
 - FDIC
 - Registrar
@@ -1043,6 +1060,7 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Regulatory Element
 - Firm Element
 - CE inactive status
+- Administrative termination
 
 ## What a rep must tell the firm
 - Outside business activity

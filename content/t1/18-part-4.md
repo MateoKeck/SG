@@ -16,11 +16,13 @@ Section 4 is 7 questions on registering with FINRA, continuing education and the
 - **Statutory disqualification: any felony, or a securities-related misdemeanor, in the past 10 years.**
 - **Trap: charged is not convicted.** A charge or an arrest does not disqualify anyone. A conviction does.
 - **The Department of Enforcement investigates and brings the case. The National Adjudicatory Council (NAC) only hears appeals.**
+- **Trap: a missed Regulatory Element makes a registration CE inactive, not suspended.** Inactive is automatic paperwork that ends when the training is done. A suspension is a penalty handed down after a disciplinary case for breaking a rule.
 - **Continuing education comes in two parts, both yearly:** the Regulatory Element from FINRA and the Firm Element from the employer. If a question about yearly training offers both as a choice, the answer is both.
 - **A written complaint goes to the rep's supervising principal at once. FINRA is not told about each one:** it receives quarterly totals.
 - **Outside work: tell the firm in writing before you start.**
 - **Gifts: no more than $300 a year to a person at another firm.**
 - **Discipline runs under the Code of Procedure. Money disputes run under the Code of Arbitration Procedure.** Discipline can be appealed. An arbitration award cannot.
+- **SIE = 4 years, top-off exams and lapsed registrations = 2, stretched to 5 by continuing education while out.**
 - **Trap: passing the SIE does not register you.** It is valid for four years, and you still need a firm to sponsor a top-off exam.
 
 ## Who must register
@@ -47,9 +49,14 @@ Passing the SIE does not register anyone. Registration needs a sponsoring firm a
 
 | Timing rule | Limit |
 | --- | --- |
-| SIE result | Valid for 4 years |
-| Registration after leaving the industry | Lapses after 2 years. A continuing education program can extend this to 5 years. |
+| SIE result, with no firm yet | Valid for 4 years from the day it is passed. After that, take it again. |
+| A top-off exam passed, but never registered | Valid for 2 years |
+| Registration after leaving the industry | Lapses after 2 years. The Maintaining Qualifications Program, which means doing continuing education each year while out, can extend this to 5 years. |
+| CE inactive (Regulatory Element missed) | Registration ended after 2 years in a row |
 | Updating a U4 after a change | 30 days |
+| Filing a U5 after a rep leaves | 30 days |
+
+Memory hook: the SIE gets 4. Everything else gets 2. Continuing education while out stretches 2 to 5.
 
 ## Forms U4, U5 and U6
 
@@ -142,7 +149,67 @@ The word to watch is convicted. A question that says charged, arrested or accuse
 | **Regulatory Element** | FINRA | Every registered person | Every year, by December 31 |
 | **Firm Element** | The firm, based on its own training needs analysis | Registered persons | Every year |
 
-A person who misses the Regulatory Element becomes inactive and may not do securities business or be paid for it.
+A person who misses the Regulatory Element becomes CE inactive and may not do securities business or be paid for it.
+
+### Inactive is not suspended
+
+Both stop the work, so they are easy to mix up. The difference is why it happens and how it ends.
+
+<figure class="diagram" data-fig="ce-inactive" style="max-width:600px">
+<svg class="dg r" viewBox="0 0 560 214" role="img" aria-label="Two paths. Top: the Regulatory Element is missed by December 31, the registration becomes CE inactive automatically, and finishing the training makes it active again. If it stays inactive for two years, FINRA ends the registration and the exams must be passed again. Bottom: a rule is broken, a disciplinary case and hearing follow, and a suspension runs for a fixed period set in the decision.">
+<text x="10" y="22" text-anchor="start" class="b">CE inactive</text>
+<text x="10" y="40" text-anchor="start" class="sm mut">paperwork</text>
+<rect class="box" x="120" y="8" width="128" height="52" rx="8" stroke-width="1.5"/>
+<text x="184.0" y="29.5" text-anchor="middle" class="sm">Missed by</text>
+<text x="184.0" y="47.5" text-anchor="middle" class="sm">December 31</text>
+<line class="ln-mut" x1="250" y1="34" x2="258.0" y2="34.0" stroke-width="2"/>
+<polygon class="fill-mut" points="268,34 258.0,39.5 258.0,28.5"/>
+<rect class="box-hi" x="270" y="8" width="128" height="52" rx="8" stroke-width="1.5"/>
+<text x="334.0" y="29.5" text-anchor="middle" class="b">CE inactive</text>
+<text x="334.0" y="47.5" text-anchor="middle" class="sm mut">automatic</text>
+<line class="ln-mut" x1="400" y1="34" x2="408.0" y2="34.0" stroke-width="2"/>
+<polygon class="fill-mut" points="418,34 408.0,39.5 408.0,28.5"/>
+<rect class="box-acc" x="420" y="8" width="130" height="52" rx="8" stroke-width="1.5"/>
+<text x="485.0" y="29.5" text-anchor="middle" class="sm">Training done</text>
+<text x="485.0" y="47.5" text-anchor="middle" class="sm">active again</text>
+<line class="ln-mut" x1="334" y1="62" x2="334.0" y2="70.0" stroke-width="2"/>
+<polygon class="fill-mut" points="334,80 328.5,70.0 339.5,70.0"/>
+<rect class="box-trap" x="120" y="82" width="430" height="34" rx="8" stroke-width="1.5"/>
+<text x="335.0" y="103.5" text-anchor="middle" class="sm">Inactive 2 years in a row: registration ended, exams again</text>
+<line class="ln-rule" x1="10" y1="130" x2="550" y2="130" stroke-width="1.5"/>
+<text x="10" y="160" text-anchor="start" class="b">Suspended</text>
+<text x="10" y="178" text-anchor="start" class="sm mut">a penalty</text>
+<rect class="box" x="120" y="144" width="128" height="52" rx="8" stroke-width="1.5"/>
+<text x="184.0" y="165.5" text-anchor="middle" class="sm">Broke</text>
+<text x="184.0" y="183.5" text-anchor="middle" class="sm">a rule</text>
+<line class="ln-mut" x1="250" y1="170" x2="258.0" y2="170.0" stroke-width="2"/>
+<polygon class="fill-mut" points="268,170 258.0,175.5 258.0,164.5"/>
+<rect class="box-trap" x="270" y="144" width="128" height="52" rx="8" stroke-width="1.5"/>
+<text x="334.0" y="165.5" text-anchor="middle" class="sm">Case and</text>
+<text x="334.0" y="183.5" text-anchor="middle" class="sm">hearing</text>
+<line class="ln-mut" x1="400" y1="170" x2="408.0" y2="170.0" stroke-width="2"/>
+<polygon class="fill-mut" points="418,170 408.0,175.5 408.0,164.5"/>
+<rect class="box" x="420" y="144" width="130" height="52" rx="8" stroke-width="1.5"/>
+<text x="485.0" y="165.5" text-anchor="middle" class="sm">Fixed period,</text>
+<text x="485.0" y="183.5" text-anchor="middle" class="sm">then it ends</text>
+</svg>
+<figcaption>Inactive ends when the homework is done. A suspension ends when its time is served.</figcaption>
+</figure>
+
+| | CE inactive | Suspended |
+| --- | --- | --- |
+| **What it is** | An automatic status. Paperwork, not a penalty. | A penalty for breaking a rule |
+| **Cause** | The Regulatory Element was not finished by December 31 | A rule violation, decided in a disciplinary case |
+| **Hearing** | None. FINRA's system sets the status by itself. | Yes: a complaint, a hearing panel and the right to appeal |
+| **How it ends** | As soon as the missing training is done | When the fixed period in the decision runs out. Training does not end it. |
+| **While it lasts** | No business that needs a registration, and no pay for it | The same |
+| **On the record** | Not a disciplinary mark | A public disciplinary mark, and a statutory disqualification while it runs |
+
+If a registration stays CE inactive for two years in a row, FINRA ends it. This is called administrative termination, and the person must pass the qualification exams again to come back.
+
+Memory hook: inactive means you forgot your homework. Suspended means you got in trouble.
+
+A rule change starts on January 1, 2027. The December 31 deadline stays, but a person who misses it gets 30 more days to finish and may keep working during those 30 days, unless the firm says otherwise. After that the inactive status bites as before. Exams written before the change will describe the older rule: inactive from January 1.
 
 Every registered person owes both elements in every calendar year. A choice that names only one of them is incomplete.
 
@@ -245,6 +312,7 @@ When a question asks who handles investigations and hearings, the answer is the 
 | U4 and U5 | The U4 opens a registration. The U5 closes it. Changing firms needs both: a U5 from the old firm and a new U4 from the new one. |
 | Outside business activity and private securities transaction | An outside business activity is any outside work. A private securities transaction is specifically a securities deal away from the firm. |
 | Regulatory Element and Firm Element | FINRA's standard content versus the firm's own training. |
+| CE inactive and suspended | Inactive is automatic and ends when the training is done. Suspended is a penalty for a violation and lasts a set time. |
 | Gift and entertainment | A gift is given. Entertainment is hosted, with the rep present. |
 | Arbitration and mediation | Arbitration is binding. Mediation is not. |
 | Felony and misdemeanor | Any felony disqualifies for 10 years. Only misdemeanors about money or securities do. |
@@ -273,6 +341,10 @@ When a question asks who handles investigations and hearings, the answer is the 
 - A rep was convicted of felony drunk driving 6 years ago. Is the rep disqualified?
 
   Yes. Any felony within the last 10 years is a statutory disqualification, whatever the subject.
+- A rep misses the Regulatory Element deadline. Is the rep suspended?
+
+  No. The registration becomes CE inactive: automatic, no hearing, and it ends as soon as the training is done. A suspension is a penalty after a disciplinary case.
+
 - How often must a registered person complete the Regulatory Element?
 
   Every year, by December 31.

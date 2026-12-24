@@ -72,6 +72,13 @@ Q A registered person moves to a new home address. Form U4 must be amended withi
 - 90 days
 ! Changes to the information on a U4 must be filed within 30 days.
 
+Q A college student passes the SIE during a summer job, then goes back to school and has no firm. How long is the SIE result good for?
++ 4 years
+- 2 years
+- 5 years
+- It never expires
+! The SIE stays valid for 4 years from the day it is passed. The 2-year limit is for top-off exams and lapsed registrations, and 5 years is the most continuing education can stretch a lapsed registration.
+
 @ part-4 | Forms U4, U5 and U6
 Q When a rep's employment ends, Form U5 must be filed within:
 + 30 days
@@ -151,6 +158,20 @@ Q A registered person must complete continuing education every year. Which eleme
 - The Firm Element only
 - Neither, unless the firm asks for it
 ! Both parts are yearly. The Regulatory Element comes from FINRA and the Firm Element from the employer.
+
+Q A registered rep has not finished the Regulatory Element by the December 31 deadline. Which statement is true?
++ The registration is inactive until the training is done, and this is not a disciplinary action
+- The rep is suspended for a fixed period set after a hearing
+- The rep may keep doing business but may not be paid for it
+- The rep's firm must file a Form U5 at once
+! Missing the Regulatory Element sets CE inactive status automatically. No hearing, no penalty on the record, and it ends when the training is done. A suspension is a penalty for a violation and runs for a set time.
+
+Q A registration stays CE inactive for two years in a row. What happens?
++ FINRA ends the registration, and the person must pass the exams again to return
+- It stays inactive with no end date
+- The firm can restore it by filing a new Form U4
+- The person is barred from the industry
+! After two years of CE inactive status FINRA terminates the registration. It is not a bar: the person may come back by requalifying.
 
 @ part-4 | Activities that must be reported to the firm
 Q A rep gives her firm written notice that she plans to work weekends as a paid real estate agent. The firm:

@@ -43,12 +43,26 @@ Q Two member firms need to know what counts as good delivery of the securities i
 - The Code of Arbitration Procedure
 ! The Uniform Practice Code sets the mechanics of trades between firms: settlement dates, delivery and ex-dates.
 
-Q Which of these is NOT a regulator?
-+ The Options Clearing Corporation
+Q The Options Clearing Corporation is best described as:
++ A clearing agency that issues and guarantees listed options and sets rules for its member firms
+- A federal agency that regulates the options exchanges
+- An insurer that covers options customers when a firm fails
+- A Treasury bureau that supervises national banks
+! The OCC is a registered clearing agency, an SRO for its own members, overseen by the SEC. The Treasury bureau that supervises banks is the Comptroller of the Currency, also shortened to OCC.
+
+Q Which pairing is correct for municipal securities rules?
++ The MSRB writes them, and FINRA enforces them for broker-dealers
+- FINRA writes them, and the MSRB enforces them
+- The SEC writes them, and the MSRB enforces them
+- The MSRB writes them and enforces them itself
+! The MSRB regulates by writing rules but has no enforcement power. FINRA enforces for broker-dealers and the bank regulators for bank dealers.
+
+Q Futures contracts are regulated by:
++ The CFTC
 - The SEC
-- FINRA
-- A state securities administrator
-! The OCC is a clearinghouse: it issues and guarantees listed options. The SEC, FINRA and the state administrators all make or enforce rules.
+- The MSRB
+- SIPC
+! Futures are not securities. The Commodity Futures Trading Commission regulates them, and the NFA is the futures industry's SRO.
 
 Q Which of these is part of the Treasury Department?
 + OFAC
@@ -92,7 +106,7 @@ Q A dealer is sent a comparison for a trade it does not recognize and answers wi
 - The Code of Arbitration Procedure
 ! DK means don't know. Like settlement dates, good delivery and ex-dates, it is part of the mechanics of trades between firms, which is the Uniform Practice Code.
 
-@ 1-1 | Two insurers that are not regulators
+@ 1-1 | Two insurers that are not securities regulators
 Q A customer loses money in each of these ways. Which loss does SIPC cover?
 + The broker-dealer fails and shares are missing from the customer's account
 - The customer's stock falls 40% in a market decline

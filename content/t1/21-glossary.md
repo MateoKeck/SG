@@ -25,6 +25,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Accumulation unit |  | The unit an annuity owner buys while paying in | [2.4 Funds and annuities](#t1-2-4) |
 | Adjustable-rate preferred |  | Preferred stock whose dividend resets with a benchmark rate, keeping its price steadier | [2.1 Equity](#t1-2-1) |
 | Administration fee |  | What a fund pays for its accounting, legal and office work. A fund expense, so it is part of the expense ratio | [2.4 Funds and annuities](#t1-2-4) |
+| Administrative termination |  | FINRA ending a registration that has been CE inactive for two years in a row. The exams must be passed again | [4 Regulatory framework](#t1-part-4) |
 | ADR | American depositary receipt, ADS | A US-traded receipt for shares of a foreign company | [2.1 Equity](#t1-2-1) |
 | After-tax yield | Tax-free equivalent yield | What a taxable bond pays after tax: taxable yield x (100% - tax bracket) | [2.2 Debt](#t1-2-2) |
 | Agency capacity | Broker | The firm arranges a trade for a commission | [3.1 Trading and settlement](#t1-3-1) |
@@ -80,6 +81,7 @@ Every key term in plain English, with its other names and the page that covers i
 | BrokerCheck |  | FINRA's free public view of part of the CRD record of firms and reps | [4 Regulatory framework](#t1-part-4) |
 | Build America Bond | BAB | A municipal bond sold in 2009 and 2010 whose interest is taxable at the federal level | [2.2 Debt](#t1-2-2) |
 | Bullish |  | Expecting prices to rise | [3.1 Trading and settlement](#t1-3-1) |
+| Bureau of the Fiscal Service |  | The Treasury bureau that runs the government's payments and borrowing, including the sale of Treasury securities | [1.1 Regulators and participants](#t1-1-1) |
 | Business continuity plan | BCP | A firm's written plan for a major disruption, reviewed yearly and disclosed to customers | [3.3 Compliance](#t1-3-3) |
 | Business cycle |  | The economy's repeating pattern: expansion, peak, contraction, trough | [1.3 Economic factors](#t1-1-3) |
 | Business entertainment |  | Hosting a client with the rep present. No dollar limit, provided it is not lavish or too frequent | [4 Regulatory framework](#t1-part-4) |
@@ -102,13 +104,16 @@ Every key term in plain English, with its other names and the page that covers i
 | Cash-settled option |  | An option that pays the in-the-money amount in cash when exercised, with nothing delivered. Index options are the main example | [2.3 Options](#t1-2-3) |
 | CBOE | Cboe | An options exchange that is also the SRO for listed options trading | [1.1 Regulators and participants](#t1-1-1) |
 | CDSC | Contingent deferred sales charge, deferred sales charge, back-end load | A sales charge paid when shares are sold, shrinking the longer they are held. Paid by the investor, so it is not in the expense ratio | [2.4 Funds and annuities](#t1-2-4) |
-| CE inactive status |  | What happens when the Regulatory Element is missed: no securities business and no pay for it | [4 Regulatory framework](#t1-part-4) |
+| CE inactive status |  | What happens when the Regulatory Element is missed: no securities business and no pay for it until the training is done. Automatic, not a disciplinary suspension | [4 Regulatory framework](#t1-part-4) |
 | Certificate of limited partnership |  | The public filing with the state that creates a limited partnership | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
+| CFPB | Consumer Financial Protection Bureau | Enforces consumer finance laws for banks and lenders. No role in securities | [1.1 Regulators and participants](#t1-1-1) |
+| CFTC | Commodity Futures Trading Commission | The federal regulator of futures and most swaps. A sibling of the SEC, not under it | [1.1 Regulators and participants](#t1-1-1) |
 | Churning | Excessive trading | Overtrading a customer's account to earn commissions | [3.4 Prohibited activities](#t1-3-4) |
 | CIP | Customer identification program | Before opening an account, collect name, date of birth, address and an ID number, then verify the identity | [3.3 Compliance](#t1-3-3) |
 | Class A shares | Front-end load shares | Fund shares with a sales charge paid at purchase, reduced by breakpoints | [2.4 Funds and annuities](#t1-2-4) |
 | Class B shares | Back-end load shares | Fund shares with a sales charge paid on sale that shrinks each year held | [2.4 Funds and annuities](#t1-2-4) |
 | Class C shares | Level load shares | Fund shares with little or no up-front charge and the highest yearly 12b-1 fee | [2.4 Funds and annuities](#t1-2-4) |
+| Clearing agency |  | A firm registered with the SEC to clear and settle trades, such as the OCC or DTCC's companies. By law an SRO for its own members | [1.1 Regulators and participants](#t1-1-1) |
 | Clearing broker | Carrying firm, clearing firm | A firm that holds customer assets, settles trades and sends confirmations and statements | [1.1 Regulators and participants](#t1-1-1) |
 | Closed-end fund |  | A fund with a fixed number of shares that trade on an exchange | [2.4 Funds and annuities](#t1-2-4) |
 | Closing transaction | Closing sale, closing purchase | The opposite trade that ends an option position. A closing sale ends a long position and a closing purchase ends a short one | [2.3 Options](#t1-2-3) |
@@ -125,6 +130,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Commission |  | The fee a firm charges for arranging a trade as agent | [3.1 Trading and settlement](#t1-3-1) |
 | Common stock |  | The basic ownership share, with voting rights | [2.1 Equity](#t1-2-1) |
 | Competitive bid |  | Underwriters submit sealed bids and the lowest interest cost wins. Typical for general obligation bonds | [1.4 Offerings](#t1-1-4) |
+| Comptroller of the Currency | Office of the Comptroller of the Currency | The Treasury bureau that charters and supervises national banks. Not the Options Clearing Corporation | [1.1 Regulators and participants](#t1-1-1) |
 | Conduct Rules |  | FINRA's rules on how members and their reps must treat customers | [1.1 Regulators and participants](#t1-1-1) |
 | Conduit theory | Pipeline theory, Subchapter M | A fund that passes at least 90% of its net investment income to shareholders pays no tax itself | [2.4 Funds and annuities](#t1-2-4) |
 | Confirmation |  | The written record of one trade: the security and its CUSIP, price, dates, capacity and commission. It shows no credit rating | [3.3 Compliance](#t1-3-3) |
@@ -179,6 +185,8 @@ Every key term in plain English, with its other names and the page that covers i
 | Defined contribution plan |  | A plan that fixes what goes in, not what comes out. The employee bears the investment risk | [3.2 Customer accounts](#t1-3-2) |
 | Deflation |  | A general fall in prices | [1.3 Economic factors](#t1-1-3) |
 | Department of Enforcement |  | The part of FINRA that investigates alleged rule violations and brings disciplinary cases | [4 Regulatory framework](#t1-part-4) |
+| Department of Justice | DOJ | Prosecutes federal crimes, including securities fraud. The only route to prison | [1.1 Regulators and participants](#t1-1-1) |
+| Department of Labor | DOL | Enforces ERISA, the law for employer retirement plans | [1.1 Regulators and participants](#t1-1-1) |
 | Depletion |  | A tax deduction for a natural resource that is used up as it is sold: oil, gas, minerals or timber | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | Depreciation deduction |  | Writing off the cost of a building or equipment a little each year. Land cannot be depreciated | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | Depression |  | GDP falls for six straight quarters (18 months) | [1.3 Economic factors](#t1-1-3) |
@@ -236,6 +244,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Federal funds rate | Fed funds rate | The overnight rate at which banks lend their excess reserves to each other | [1.3 Economic factors](#t1-1-3) |
 | Federal Reserve | The Fed | The US central bank. Runs monetary policy and sets margin rules through Regulation T | [1.1 Regulators and participants](#t1-1-1) |
 | Fee-based account | Wrap account | An account charging a percentage of assets instead of a commission per trade. Unsuitable for a customer who rarely trades | [3.2 Customer accounts](#t1-3-2) |
+| FHFA | Federal Housing Finance Agency | Regulates Fannie Mae, Freddie Mac and the Federal Home Loan Banks | [1.1 Regulators and participants](#t1-1-1) |
 | FHLMC | Freddie Mac | A government-sponsored enterprise that buys mortgages and issues mortgage-backed securities. Owned by investors. | [2.2 Debt](#t1-2-2) |
 | Final prospectus | Statutory prospectus | The disclosure document with the final price, delivered no later than the confirmation | [1.4 Offerings](#t1-1-4) |
 | FinCEN | Financial Crimes Enforcement Network | The Treasury bureau that receives and analyzes anti-money laundering reports, including CTRs and SARs | [1.1 Regulators and participants](#t1-1-1) |
@@ -265,6 +274,8 @@ Every key term in plain English, with its other names and the page that covers i
 | Freeriding |  | Buying a security and selling it without paying for the purchase. The account is frozen for 90 days | [3.4 Prohibited activities](#t1-3-4) |
 | Front running |  | Trading ahead of a customer's large order | [3.4 Prohibited activities](#t1-3-4) |
 | Front-end load |  | A sales charge paid at purchase. Class A shares | [2.4 Funds and annuities](#t1-2-4) |
+| FSOC | Financial Stability Oversight Council | The heads of the main regulators, chaired by the Treasury Secretary, watching for risk to the whole financial system | [1.1 Regulators and participants](#t1-1-1) |
+| FTC | Federal Trade Commission | The federal consumer protection agency. Its Telemarketing Sales Rule and the Do Not Call list shape cold calling | [1.1 Regulators and participants](#t1-1-1) |
 | Full power of attorney | Full trading authorization | Authority to buy, sell and withdraw money from someone else's account | [3.2 Customer accounts](#t1-3-2) |
 | Fund custodian | Custodian bank | Usually a bank. Holds a fund's cash and securities for safekeeping. It does not manage or guarantee them | [2.4 Funds and annuities](#t1-2-4) |
 | Fund manager | Fund's investment adviser, portfolio manager | The firm that picks a fund's investments, within the objective in the prospectus. Paid the management fee | [2.4 Funds and annuities](#t1-2-4) |
@@ -404,17 +415,20 @@ Every key term in plain English, with its other names and the page that covers i
 | Municipal fund security |  | A state-run investment program, such as a 529 plan, ABLE account or LGIP, sold under MSRB rules | [2.4 Funds and annuities](#t1-2-4) |
 | Municipal note | Muni note | Short-term municipal borrowing repaid when expected money arrives, usually within 12 months | [2.2 Debt](#t1-2-2) |
 | Mutual fund | Open-end fund | A fund that issues and redeems its own shares at NAV | [2.4 Funds and annuities](#t1-2-4) |
+| NAIC | National Association of Insurance Commissioners | The association of state insurance regulators. Like NASAA, it has no powers of its own | [1.1 Regulators and participants](#t1-1-1) |
 | Narrow-based index |  | An index that covers one sector or industry | [2.3 Options](#t1-2-3) |
 | NASAA | North American Securities Administrators Association | The association of state securities regulators. It has no power to register or discipline anyone | [1.1 Regulators and participants](#t1-1-1) |
 | Nasdaq Composite |  | An index of every stock listed on Nasdaq. Heavy in technology | [3.1 Trading and settlement](#t1-3-1) |
 | National Adjudicatory Council | NAC | FINRA's appeals body. It hears the first appeal of a disciplinary decision, before the SEC and the courts | [4 Regulatory framework](#t1-part-4) |
 | NAV | Net asset value | An investment company's value per share: (assets - liabilities) / shares outstanding | [2.4 Funds and annuities](#t1-2-4) |
+| NCUA | National Credit Union Administration | Supervises federal credit unions and insures their deposits, as the FDIC does for banks | [1.1 Regulators and participants](#t1-1-1) |
 | Negotiable CD | Jumbo CD | A bank's unsecured promissory note of $100,000 or more that trades in the secondary market | [2.2 Debt](#t1-2-2) |
 | Negotiated underwriting | Negotiated sale | The issuer picks its underwriter and negotiates the terms. Typical for revenue bonds | [1.4 Offerings](#t1-1-4) |
 | Net income |  | Profit after operating costs, interest and taxes | [1.3 Economic factors](#t1-1-3) |
 | Net investment income | NII | The dividends and interest a fund's portfolio collects, minus the fund's expenses. Capital gains are not part of it | [2.4 Funds and annuities](#t1-2-4) |
 | Net transaction |  | A purchase or sale at NAV with no sales charge added | [2.4 Funds and annuities](#t1-2-4) |
 | New issue rule | FINRA Rule 5130 | Broker-dealer employees and their immediate family may not buy IPO shares of common stock | [1.4 Offerings](#t1-1-4) |
+| NFA | National Futures Association | The SRO for the futures industry, under the CFTC | [1.1 Regulators and participants](#t1-1-1) |
 | No-load fund |  | A fund with no sales charge. It may still charge a 12b-1 fee of up to 0.25% | [2.4 Funds and annuities](#t1-2-4) |
 | Non-cash compensation |  | Gifts, meals and events tied to selling funds, variable products and partnerships. Limited, and no product-specific sales contests | [4 Regulatory framework](#t1-part-4) |
 | Non-diversified company |  | A management company that does not meet the 75-5-10 test | [2.4 Funds and annuities](#t1-2-4) |
@@ -454,6 +468,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Passive loss |  | A loss from a DPP. It can offset passive income only, never wages or investment income | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | Pay to play | Political contribution rule, MSRB Rule G-37 | A contribution to a municipal issuer's official bars the firm from that issuer's negotiated underwriting for 2 years | [4 Regulatory framework](#t1-part-4) |
 | Payable date |  | The day the dividend is paid | [3.1 Trading and settlement](#t1-3-1) |
+| PCAOB | Public Company Accounting Oversight Board | Oversees the auditors of public companies and broker-dealers. Its board is appointed by the SEC | [1.1 Regulators and participants](#t1-1-1) |
 | Peak |  | The top of the business cycle | [1.3 Economic factors](#t1-1-3) |
 | Penny stock |  | An unlisted stock priced under $5 | [2.1 Equity](#t1-2-1) |
 | Performance fee |  | A share of profits paid to a hedge fund manager, classically 20% | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
@@ -645,7 +660,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Tranche |  | One slice of an asset-backed security or CMO, with its own maturity, risk and return | [2.2 Debt](#t1-2-2) |
 | Transfer agent |  | The keeper of the list of shareholders | [1.1 Regulators and participants](#t1-1-1) |
 | Transfer on death | TOD account | An individual account with a named beneficiary, who receives it outside probate | [3.2 Customer accounts](#t1-3-2) |
-| Treasury Department |  | The federal department that issues Treasury securities and houses the IRS, FinCEN and OFAC | [1.1 Regulators and participants](#t1-1-1) |
+| Treasury Department |  | The federal department that issues Treasury securities. Its seven bureaus include the IRS, FinCEN and the Comptroller of the Currency; OFAC is an office inside it | [1.1 Regulators and participants](#t1-1-1) |
 | Treasury receipt |  | A zero-coupon bond a brokerage firm creates from Treasury notes and bonds. Not backed by the US government | [2.2 Debt](#t1-2-2) |
 | Treasury stock |  | Shares a company has bought back | [2.1 Equity](#t1-2-1) |
 | Triple tax-free | Triple tax-exempt | Interest that escapes federal, state and local tax | [2.2 Debt](#t1-2-2) |
