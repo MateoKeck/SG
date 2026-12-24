@@ -86,6 +86,13 @@ Q Which of these is the strongest red flag for money laundering?
 - A customer who makes a $2,000 purchase by check
 ! To a launderer, losses and fees are a cost of cleaning the money. Caring about costs, moving money within a family and making a small purchase are all ordinary.
 
+Q Suspicious activity reports are received and analyzed by FinCEN. FinCEN is a bureau of:
++ The Department of the Treasury
+- The SEC
+- The Department of Justice
+- The Federal Reserve
+! FinCEN sits inside the Treasury. When a question asks who receives the reports and offers both, the answer is FinCEN, because it is the office that does the job.
+
 @ 3-3 | Books and records
 Q A firm must keep records of written customer complaints for:
 + 4 years
@@ -122,6 +129,20 @@ Q Under Regulation S-P, a firm gives a customer its privacy notice:
 - Only when the customer asks for it
 - Each time the firm shares the customer's information
 ! The notice explains what information the firm collects and shares. Customers may opt out of sharing with unaffiliated third parties.
+
+Q Under Regulation S-P, what separates a customer from a consumer?
++ A customer has an ongoing relationship with the firm
+- A customer places more than six trades a year
+- A customer has at least $100,000 at the firm
+- Only a customer's information is protected by the rule
+! A consumer does a one-time transaction. A customer has a continuing relationship, such as an account. The rule protects both.
+
+Q A person makes a single transaction through a broker-dealer and never opens an account. Under Regulation S-P this person is:
++ A consumer, whose information is still protected
+- A customer, who must be sent a privacy notice every year
+- Outside the rule, because there is no account
+- An institutional investor
+! A one-time transaction makes the person a consumer. The firm must give a privacy notice before sharing the person's information with an unaffiliated third party. Yearly notices go only to customers.
 
 @ 3-3 | Communications with the public
 Q A rep sends the same letter to 20 retail customers in one week and to no one else. The letter is:

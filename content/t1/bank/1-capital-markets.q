@@ -57,6 +57,20 @@ Q Which of these is part of the Treasury Department?
 - SIPC
 ! OFAC, FinCEN and the IRS all sit inside the Treasury. The SEC is its own federal agency, FINRA is a self-regulatory organization, and SIPC is a nonprofit insurer.
 
+Q A broker-dealer is registered to do business in Ohio. Who has the power to revoke that Ohio registration?
++ Ohio's securities administrator
+- FINRA
+- NASAA
+- The Federal Reserve
+! A state registration is granted and taken away by that state's administrator. FINRA can expel a firm from membership, and NASAA is only an association of the administrators.
+
+Q NASAA is best described as:
++ An association of state securities administrators, with no power to register or discipline firms
+- The federal agency that oversees state securities regulators
+- The self-regulatory organization for state-registered broker-dealers
+- A division of the SEC
+! NASAA is the administrators' association. The power to register, suspend or revoke in a state belongs to that state's own administrator.
+
 @ 1-1 | Two insurers that are not regulators
 Q A customer loses money in each of these ways. Which loss does SIPC cover?
 + The broker-dealer fails and shares are missing from the customer's account

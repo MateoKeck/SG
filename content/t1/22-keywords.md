@@ -939,6 +939,8 @@ Every word and formula in this guide on one sheet. Words that belong together si
 ## Customer privacy
 - Regulation S-P
 - Nonpublic personal information
+- Consumer, Regulation S-P
+- Customer, Regulation S-P
 - Privacy notice
 
 ## Communications with the public

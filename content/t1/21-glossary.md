@@ -128,6 +128,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Conduct Rules |  | FINRA's rules on how members and their reps must treat customers | [1.1 Regulators and participants](#t1-1-1) |
 | Conduit theory | Pipeline theory, Subchapter M | A fund that passes at least 90% of its net investment income to shareholders pays no tax itself | [2.4 Funds and annuities](#t1-2-4) |
 | Confirmation |  | The written record of one trade | [3.3 Compliance](#t1-3-3) |
+| Consumer, Regulation S-P |  | A person who does a one-time transaction with a firm, with no ongoing relationship. Protected by the privacy rule, but sent no yearly notice | [3.3 Compliance](#t1-3-3) |
 | Continuing education |  | Yearly training in two parts: the Regulatory Element and the Firm Element | [4 Regulatory framework](#t1-part-4) |
 | Continuous primary offering |  | A mutual fund never stops issuing new shares, so every sale is a new issue and comes with a prospectus | [2.4 Funds and annuities](#t1-2-4) |
 | Contraction |  | The phase of the business cycle when the economy shrinks | [1.3 Economic factors](#t1-1-3) |
@@ -162,6 +163,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Custodian |  | A bank holding assets, or an adult managing a minor's account | [3.2 Customer accounts](#t1-3-2) |
 | Customer complaint |  | A written grievance. Sent to a supervisor at once, kept for 4 years and reported to FINRA each quarter | [4 Regulatory framework](#t1-part-4) |
 | Customer protection rule |  | Customer securities must be kept separate from the firm's own | [3.3 Compliance](#t1-3-3) |
+| Customer, Regulation S-P |  | A consumer with an ongoing relationship with the firm, such as an account. Gets a privacy notice at the start and once a year | [3.3 Compliance](#t1-3-3) |
 | Customer-specific suitability |  | The recommendation must fit this customer's profile | [3.3 Compliance](#t1-3-3) |
 | Cyclical industry |  | An industry that rises and falls with the economy, such as autos and steel | [1.3 Economic factors](#t1-1-3) |
 | Dark pool |  | A private ATS that does not display its quotes, used by institutions for large trades | [1.2 Market structure](#t1-1-2) |
@@ -233,7 +235,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Fee-based account | Wrap account | An account charging a percentage of assets instead of a commission per trade. Unsuitable for a customer who rarely trades | [3.2 Customer accounts](#t1-3-2) |
 | FHLMC | Freddie Mac | A government-sponsored enterprise that buys mortgages and issues mortgage-backed securities. Owned by investors. | [2.2 Debt](#t1-2-2) |
 | Final prospectus | Statutory prospectus | The disclosure document with the final price, delivered no later than the confirmation | [1.4 Offerings](#t1-1-4) |
-| FinCEN | Financial Crimes Enforcement Network | The Treasury bureau that receives anti-money laundering reports | [1.1 Regulators and participants](#t1-1-1) |
+| FinCEN | Financial Crimes Enforcement Network | The Treasury bureau that receives and analyzes anti-money laundering reports, including CTRs and SARs | [1.1 Regulators and participants](#t1-1-1) |
 | Fingerprinting |  | Required for registered persons and for staff who handle cash, securities or records | [4 Regulatory framework](#t1-part-4) |
 | FINRA |  | The self-regulatory organization for broker-dealers | [1.1 Regulators and participants](#t1-1-1) |
 | Firm commitment |  | An underwriting where the underwriter buys the whole issue | [1.4 Offerings](#t1-1-4) |
@@ -400,7 +402,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Municipal note | Muni note | Short-term municipal borrowing repaid when expected money arrives, usually within 12 months | [2.2 Debt](#t1-2-2) |
 | Mutual fund | Open-end fund | A fund that issues and redeems its own shares at NAV | [2.4 Funds and annuities](#t1-2-4) |
 | Narrow-based index |  | An index that covers one sector or industry | [2.3 Options](#t1-2-3) |
-| NASAA | North American Securities Administrators Association | The association of state securities regulators | [1.1 Regulators and participants](#t1-1-1) |
+| NASAA | North American Securities Administrators Association | The association of state securities regulators. It has no power to register or discipline anyone | [1.1 Regulators and participants](#t1-1-1) |
 | Nasdaq Composite |  | An index of every stock listed on Nasdaq. Heavy in technology | [3.1 Trading and settlement](#t1-3-1) |
 | NAV | Net asset value | An investment company's value per share: (assets - liabilities) / shares outstanding | [2.4 Funds and annuities](#t1-2-4) |
 | Negotiable CD | Jumbo CD | A bank's unsecured promissory note of $100,000 or more that trades in the secondary market | [2.2 Debt](#t1-2-2) |
@@ -467,7 +469,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Prime rate |  | The rate banks charge their best corporate customers | [1.3 Economic factors](#t1-1-3) |
 | Principal capacity | Dealer | The firm trades with the customer from its own account | [3.1 Trading and settlement](#t1-3-1) |
 | Principal, person |  | A supervisor who approves accounts and communications | [4 Regulatory framework](#t1-part-4) |
-| Privacy notice |  | Sent when an account opens and once a year, explaining how customer information is used and shared | [3.3 Compliance](#t1-3-3) |
+| Privacy notice |  | Explains how personal information is used and shared. Goes to a customer when the relationship begins and once a year, and to a consumer before information is shared with an unaffiliated third party | [3.3 Compliance](#t1-3-3) |
 | Private equity |  | Funds that buy stakes in private companies. Illiquid and long-term | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | Private placement |  | A sale of unregistered securities, mostly to accredited and institutional investors | [1.4 Offerings](#t1-1-4) |
 | Private placement memorandum | PPM, offering memorandum | The disclosure document for a private placement | [1.4 Offerings](#t1-1-4) |
@@ -511,7 +513,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Regulation D | Private placement rule | The exemption for private offerings | [1.4 Offerings](#t1-1-4) |
 | Regulation FD | Fair disclosure | A public company may not give material information to analysts or large investors before the public | [3.4 Prohibited activities](#t1-3-4) |
 | Regulation S |  | The exemption for offshore sales to non-US investors | [1.4 Offerings](#t1-1-4) |
-| Regulation S-P |  | The SEC privacy rule: protect customers' nonpublic personal information, send privacy notices, allow opt-outs | [3.3 Compliance](#t1-3-3) |
+| Regulation S-P |  | The SEC privacy rule: protect the nonpublic personal information of consumers and customers, send privacy notices, allow opt-outs | [3.3 Compliance](#t1-3-3) |
 | Regulation T |  | The Fed rule setting 50% initial margin and payment deadlines | [3.2 Customer accounts](#t1-3-2) |
 | Regulatory Element |  | FINRA's continuing education, taken by every registered person each year by December 31 | [4 Regulatory framework](#t1-part-4) |
 | Reinvestment risk |  | The risk that income must be reinvested at lower rates after rates fall | [2.6 Investment risks](#t1-2-6) |
