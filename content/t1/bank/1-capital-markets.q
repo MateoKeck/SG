@@ -586,6 +586,13 @@ Q Which of these is a federal covered security?
 - A partnership interest sold to the public in three states
 ! Listed stocks and investment company securities are federal covered. The other three still face state registration unless an exemption applies.
 
+Q Shares of a mutual fund registered under the Investment Company Act of 1940 must be registered:
++ With the SEC only. They are federal covered, so a state may ask only for a notice filing and a fee.
+- With the SEC and with every state where they are sold
+- With the states only
+- Nowhere, because mutual funds are exempt securities
+! Funds registered under the 1940 Act are federal covered securities. They are not exempt: they register with the SEC. The states lose the power to require registration.
+
 @ 1-4 | Municipal offerings
 Q The disclosure document for a new issue of municipal bonds is the:
 + Official statement

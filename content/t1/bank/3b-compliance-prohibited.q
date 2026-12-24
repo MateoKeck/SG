@@ -157,6 +157,13 @@ Q Which of these records must a broker-dealer keep for as long as the firm exist
 - Order tickets
 ! Founding papers, minute books and stock certificate books are kept for the life of the firm. Ledgers are kept 6 years and order tickets 3.
 
+Q A firm buys stock for a customer as agent and sells a different stock to the same customer from its own inventory. On the confirmations, the customer will see:
++ The commission on the agency trade, and a single net price on the principal trade
+- The markup on the principal trade, and a single net price on the agency trade
+- Both the commission and the markup listed separately
+- Neither; both appear only on the monthly statement
+! An agency trade always shows the commission. A principal trade usually shows one net price with the markup built in.
+
 @ 3-3 | Privacy: Regulation S-P
 Q Under Regulation S-P, a firm gives a customer its privacy notice:
 + When the account is opened and once a year afterwards
@@ -242,6 +249,13 @@ Q A bank asks a rep for an article on a particular bond fund, to reprint in the 
 - A principal's review afterwards, with no filing
 - A filing with FINRA, with no principal's approval
 ! The readers are retail investors, so the article is a retail communication and needs approval first. It is about a specific fund, so it is also filed with FINRA.
+
+Q Which of these would be allowed in a firm's communications?
++ A job ad that describes the firm's real training program for new hires
+- A flyer saying that stop orders make losses impossible
+- A chart showing only the firm's five best stock picks of the last three years
+- A rep's bio saying a physics degree makes them better at picking energy stocks
+! A true statement about training misleads no one. A promise against loss, cherry-picked winners and an unrelated credential used as expertise all give a false picture.
 
 @ 3-3 | Telemarketing
 Q A rep may call a person whose number is on the national do-not-call registry if:
