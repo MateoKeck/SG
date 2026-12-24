@@ -103,6 +103,10 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Auction market
 - Dealer market
 - Designated market maker
+- Floor broker
+- Floor trader
+- Two-dollar broker
+- Double-auction market
 
 ## Electronic markets
 - ATS

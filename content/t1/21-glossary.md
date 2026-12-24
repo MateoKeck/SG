@@ -204,6 +204,7 @@ Every key term in plain English, with its other names and the page that covers i
 | DK notice | Don't know notice | One firm's notice to another that it does not recognize a trade. Part of the Uniform Practice Code | [1.1 Regulators and participants](#t1-1-1) |
 | Do-not-call list |  | The national registry and each firm's own list of people who must not be cold called | [3.3 Compliance](#t1-3-3) |
 | Dollar cost averaging |  | Investing a fixed amount at regular intervals. It works against timing risk | [2.6 Investment risks](#t1-2-6) |
+| Double-auction market | Auction market | An exchange: buyers compete to bid higher while sellers compete to offer lower | [1.2 Market structure](#t1-1-2) |
 | Dow Jones Industrial Average | DJIA, the Dow | An index of 30 large US companies, weighted by price | [3.1 Trading and settlement](#t1-3-1) |
 | DPP | Direct participation program, limited partnership | A business that passes income and losses to its investors | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | DTCC |  | The central depository and clearinghouse | [1.1 Regulators and participants](#t1-1-1) |
@@ -257,6 +258,8 @@ Every key term in plain English, with its other names and the page that covers i
 | Fixed annuity |  | An annuity paying a guaranteed rate. The insurer bears the risk, so it is not a security | [2.4 Funds and annuities](#t1-2-4) |
 | Fixed assets |  | Property, plant and equipment | [1.3 Economic factors](#t1-1-3) |
 | Flat yield curve |  | Short-term and long-term yields about equal. A turning point | [1.3 Economic factors](#t1-1-3) |
+| Floor broker |  | An exchange member's employee who carries out orders for the firm and its customers | [1.2 Market structure](#t1-1-2) |
+| Floor trader |  | An exchange member who trades only for its own account | [1.2 Market structure](#t1-1-2) |
 | Flow-through | Pass-through entity | A business that pays no tax itself and passes its income and losses to its investors | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | FNMA | Fannie Mae | A government-sponsored enterprise that buys mortgages and issues mortgage-backed securities. Owned by investors. | [2.2 Debt](#t1-2-2) |
 | FOK order | Fill-or-kill order | Fill the whole order now or cancel all of it | [3.1 Trading and settlement](#t1-3-1) |
@@ -668,6 +671,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Trust Indenture Act of 1939 |  | Requires a written indenture and an independent trustee for corporate bond issues above $50 million | [1.1 Regulators and participants](#t1-1-1) |
 | Trusted contact person |  | An adult the firm may contact if it suspects exploitation or cannot reach the customer. The firm must ask; the customer may decline | [3.3 Compliance](#t1-3-3) |
 | Trustee |  | Someone who acts for the benefit of another, such as a bond trustee protecting bondholders | [1.1 Regulators and participants](#t1-1-1) |
+| Two-dollar broker |  | An exchange member who handles overflow orders for busy floor brokers, for a fee | [1.2 Market structure](#t1-1-2) |
 | UIT | Unit investment trust | An unmanaged investment company with a fixed portfolio. Units are redeemed with the trust and do not trade in the secondary market | [2.4 Funds and annuities](#t1-2-4) |
 | Unauthorized trading |  | Placing a trade the customer did not approve, without discretionary authority | [3.4 Prohibited activities](#t1-3-4) |
 | Uncovered call | Naked call | Writing a call without owning the stock. The loss is unlimited | [2.3 Options](#t1-2-3) |

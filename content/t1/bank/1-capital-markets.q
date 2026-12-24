@@ -303,6 +303,20 @@ Q Which statement describes a dealer market?
 - Orders are filled once a day at net asset value
 ! The over-the-counter market is a dealer, or negotiated, market: market makers quote two-sided prices. An exchange is an auction market.
 
+Q An exchange member who carries out orders on the floor for a firm and its customers is a:
++ Floor broker
+- Designated market maker
+- Floor trader
+- Transfer agent
+! The floor broker acts as agent for the firm and its customers. The DMM keeps order in assigned stocks, and a floor trader trades only for itself.
+
+Q An exchange is called a double-auction market because:
++ Buyers compete to bid higher while sellers compete to offer lower, at the same time
+- Each stock is auctioned twice a day
+- Two exchanges must agree on every price
+- The DMM sets every price twice
+! Both sides compete at once. A trade happens where the highest bid meets the lowest offer.
+
 @ 1-2 | Electronic markets
 Q A large pension fund wants to sell a big block of stock without showing its order to the public. It would most likely use:
 + A dark pool
