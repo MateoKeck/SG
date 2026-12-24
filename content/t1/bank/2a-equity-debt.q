@@ -215,6 +215,27 @@ Q A bond bought at a discount is held to maturity. Compared with the same bond b
 - Par only, because discount bonds pay no final coupon
 ! The issuer repays par and pays interest on par, whatever the investor paid in the market. The discount shows up in the investor's return, not in the amount the issuer pays.
 
+Q Interest rates rise after a corporate bond is issued. What happens to the bond's current yield?
++ It rises, because the price falls and the interest paid stays the same
+- It falls, because yields move opposite to interest rates
+- It stays the same, because the coupon is fixed
+- It falls, because the price falls
+! Prices move opposite to interest rates. Yields move with them: the same annual interest divided by a lower price is a higher current yield.
+
+Q Which two of these move in the same direction as market interest rates?
+: I. The price of a bond already trading
+:
+: II. Its current yield
+:
+: III. Its yield to maturity
+:
+: IV. Its nominal yield
++ II and III
+- I and II
+- I and IV
+- III and IV
+! Current yield and yield to maturity rise when rates rise and fall when rates fall. Price moves the opposite way, and the nominal yield never changes.
+
 @ 2-2 | The four yields
 Q For a callable bond bought at a premium, which yield is the lowest?
 + Yield to call
@@ -365,6 +386,13 @@ Q A guaranteed bond is:
 - Insured by the federal government
 - Certain to be repaid, whatever happens to the issuer
 ! Guaranteed means another company, often the parent, promises to pay if the issuer cannot. No asset is pledged, so the bond is still unsecured.
+
+Q A corporation issues bonds with no specific property pledged behind them. These bonds are:
++ Debentures
+- Mortgage bonds
+- Equipment trust certificates
+- Collateral trust bonds
+! A debenture is unsecured corporate debt, backed only by the issuer's general credit. The other three are each secured by named property: real estate, equipment or securities.
 
 @ 2-2 | US Treasury securities
 Q Treasury bills:

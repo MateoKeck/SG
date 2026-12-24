@@ -124,6 +124,20 @@ Q A retail communication must be approved by a principal:
 - Never, if it is sent by email
 ! Anything that reaches more than 25 retail investors within 30 days needs a principal's approval in advance.
 
+Q A rep emails brochures about a 401(k) plan's funds to the plan's administrator, who will print them for the plan's 600 employees. FINRA treats the brochures as:
++ A retail communication
+- An institutional communication
+- Correspondence
+- Exempt from the communications rules
+! The administrator is an institution, but the firm knows the brochures will reach retail investors. Material that will be passed on to more than 25 retail investors is a retail communication and needs a principal's approval before use.
+
+Q A firm sends a market commentary only to banks and insurance companies, and has no reason to think it will be passed on. This is:
++ An institutional communication, needing no approval before use
+- A retail communication, needing approval before use
+- Correspondence, because fewer than 25 firms received it
+- A retail communication, because banks have retail customers
+! A message that goes only to institutions and stays there is an institutional communication. It would become a retail communication only if the firm had reason to believe it would be forwarded to retail investors.
+
 @ 3-3 | Telemarketing
 Q A rep may call a person whose number is on the national do-not-call registry if:
 + The person has an established business relationship with the firm

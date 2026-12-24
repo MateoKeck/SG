@@ -1,7 +1,7 @@
 /* Offline support for the hosted copy of the site (GitHub Pages).
    Network first, saved copy as the fallback: with a connection the newest build is shown,
    without one the copy saved on the device is used. build.py stamps the version below. */
-const CACHE = 'sg-223e1e71b3';
+const CACHE = 'sg-5452808721';
 const CORE = ['./', 'index.html', 'content.js', 'manifest.webmanifest', 'icon-180.png', 'icon-512.png'];
 
 self.addEventListener('install', (e) => {

@@ -297,6 +297,20 @@ Q A stock trades at 44 and the 50 put on it trades at 6. The put is:
 - Trading with 6 points of time value
 ! Intrinsic value is 50 - 44 = 6, the same as the premium, so no time value is left. That is parity.
 
+Q XYZ stock trades at $63 and an XYZ Mar 70 put trades at $9. Which two statements are true?
+: I. The intrinsic value is $7.
+:
+: II. The intrinsic value is $2.
+:
+: III. The time value is $2.
+:
+: IV. The time value is $9.
++ I and III
+- I and II
+- II and IV
+- III and IV
+! A put is in the money by the strike minus the stock price: 70 - 63 = $7. Time value is the rest of the premium: 9 - 7 = $2. Statements I and II give two numbers for the same thing, so they cannot both be true.
+
 @ 2-3 | The life of an option
 Q Listed stock options expire on:
 + The third Friday of the expiration month
@@ -451,6 +465,20 @@ Q Which two statements about the assignment of exercise notices are true?
 - II and III
 - II and IV
 ! The OCC uses random selection only. A broker-dealer has a choice: random selection, first in first out, or any other fair and reasonable method.
+
+Q A customer's first options trade is the purchase of 2 calls. The signed options agreement has not been returned 15 days after the account was approved. The customer may now:
++ Sell the 2 calls to close the position, and nothing else
+- Buy 2 more of the same calls
+- Write 2 puts to open a new position
+- Trade freely until a principal withdraws the approval
+! Without the signed agreement the account is limited to closing transactions. The customer opened by buying, so the only closing trade is a sale of those calls.
+
+Q An investor wrote 1 ABC Jun 30 call last week. Which trade closes this position?
++ A closing purchase of 1 ABC Jun 30 call
+- A closing sale of 1 ABC Jun 30 call
+- An opening purchase of 1 ABC Jun 30 put
+- Exercising the call
+! A position is closed with the opposite trade in the same contract. The investor sold to open, so the investor buys to close. Only a buyer can exercise.
 
 @ 2-3 | Covered, uncovered and hedged
 Q An investor who owns 100 shares of a stock writes a call against them. The main purpose is to:

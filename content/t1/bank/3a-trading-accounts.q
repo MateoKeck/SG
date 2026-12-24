@@ -249,6 +249,13 @@ Q Before a rep makes the first discretionary trade in a customer's account, the 
 - An order ticket signed by the customer for each trade
 ! Discretion needs written trading authority from the customer, accepted by a principal. Discretionary accounts are also reviewed more often.
 
+Q A customer has not returned the signed options agreement 15 days after the options account was approved. The firm must:
++ Allow only closing transactions in the account
+- Close out every open position at once
+- Freeze the account for 90 days
+- Allow covered call writing only
+! The account is limited to closing transactions until the signed agreement arrives. Existing positions may be ended, but no new position may be opened.
+
 @ 3-2 | Margin basics
 Q A customer buys $20,000 of stock in a new margin account and deposits the Regulation T requirement. The debit balance is:
 + $10,000

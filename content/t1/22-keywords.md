@@ -489,6 +489,9 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - European style
 - LEAPS
 - Options disclosure document
+- Options agreement
+- Opening transaction
+- Closing transaction
 = Total exercise price: Strike x 100 shares x number of contracts
 
 ## Options used with stock

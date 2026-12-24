@@ -111,6 +111,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Class C shares | Level load shares | Fund shares with little or no up-front charge and the highest yearly 12b-1 fee | [2.4 Funds and annuities](#t1-2-4) |
 | Clearing broker | Carrying firm, clearing firm | A firm that holds customer assets, settles trades and sends confirmations and statements | [1.1 Regulators and participants](#t1-1-1) |
 | Closed-end fund |  | A fund with a fixed number of shares that trade on an exchange | [2.4 Funds and annuities](#t1-2-4) |
+| Closing transaction | Closing sale, closing purchase | The opposite trade that ends an option position. A closing sale ends a long position and a closing purchase ends a short one | [2.3 Options](#t1-2-3) |
 | CMO | Collateralized mortgage obligation | A mortgage pool split into slices called tranches, each with its own maturity, risk and return | [2.2 Debt](#t1-2-2) |
 | Coincident indicator |  | A measure that moves with the economy, such as employment and personal income | [1.3 Economic factors](#t1-1-3) |
 | Cold call | Telemarketing call | An unrequested sales call. Allowed from 8 am to 9 pm in the time zone of the person called | [3.3 Compliance](#t1-3-3) |
@@ -300,7 +301,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Information barrier | Firewall, Chinese wall | The separation a firm keeps between investment banking and its trading and sales staff | [3.4 Prohibited activities](#t1-3-4) |
 | Insider |  | An officer, director or owner of 10% or more, and anyone given confidential information for work, such as a lawyer or banker | [3.4 Prohibited activities](#t1-3-4) |
 | Insider trading |  | Trading on material nonpublic information | [3.4 Prohibited activities](#t1-3-4) |
-| Institutional communication |  | A message sent only to institutional investors. No advance approval, and it must not be passed to retail investors | [3.3 Compliance](#t1-3-3) |
+| Institutional communication |  | A message sent only to institutional investors. No advance approval. If it will be passed on to retail investors, it is a retail communication instead | [3.3 Compliance](#t1-3-3) |
 | Institutional investor |  | A bank, fund or insurer, or anyone with $50 million in assets | [1.1 Regulators and participants](#t1-1-1) |
 | Intangible drilling costs | IDCs | Oil and gas drilling costs that leave nothing to resell, such as wages and fuel | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | Integration, money laundering |  | Stage three: the money returns to the economy looking clean | [3.3 Compliance](#t1-3-3) |
@@ -423,10 +424,12 @@ Every key term in plain English, with its other names and the page that covers i
 | Official statement |  | The disclosure document for a municipal bond issue | [1.4 Offerings](#t1-1-4) |
 | Open market operations |  | The FOMC buying or selling Treasury securities. The Fed's most used tool | [1.3 Economic factors](#t1-1-3) |
 | Open-end management company |  | A management company that issues new common shares continuously and redeems them at NAV. The mutual fund is the main example | [2.4 Funds and annuities](#t1-2-4) |
+| Opening transaction | Opening purchase, opening sale | A trade that starts an option position. An opening purchase makes the investor long and an opening sale makes the investor short | [2.3 Options](#t1-2-3) |
 | Option |  | A contract to buy or sell at a fixed price | [2.3 Options](#t1-2-3) |
 | Option holder | Option buyer, option owner | The buyer of an option, who pays the premium and holds the right | [2.3 Options](#t1-2-3) |
 | Option writer | Option seller | The seller of an option, who receives the premium and takes on the obligation | [2.3 Options](#t1-2-3) |
-| Options account |  | An account approved for options: disclosure document first, principal approval, signed agreement within 15 days | [3.2 Customer accounts](#t1-3-2) |
+| Options account |  | An account approved for options: disclosure document first, principal approval, signed agreement within 15 days or closing trades only | [3.2 Customer accounts](#t1-3-2) |
+| Options agreement |  | The customer's signed promise to follow the options rules. Due back within 15 days after the account is approved, or only closing transactions are allowed | [2.3 Options](#t1-2-3) |
 | Options disclosure document | ODD | The risk booklet a firm must deliver before a customer's first options trade | [2.3 Options](#t1-2-3) |
 | OTC | Over-the-counter | Trading through dealers instead of on an exchange | [1.2 Market structure](#t1-1-2) |
 | Out of the money |  | A call when the stock is below the strike, or a put when the stock is above it | [2.3 Options](#t1-2-3) |
@@ -570,7 +573,7 @@ Every key term in plain English, with its other names and the page that covers i
 | SIMPLE IRA |  | A plan for employers with 100 or fewer employees: employee deferrals plus a required employer contribution | [3.2 Customer accounts](#t1-3-2) |
 | Sinking fund |  | Money an issuer sets aside to retire its bonds | [2.2 Debt](#t1-2-2) |
 | SIPA | Securities Investor Protection Act of 1970 | The law that created SIPC | [1.1 Regulators and participants](#t1-1-1) |
-| SIPC |  | The insurer of customer accounts at failed broker-dealers | [1.1 Regulators and participants](#t1-1-1) |
+| SIPC |  | The insurer of customer accounts at failed broker-dealers. Covers securities and cash up to $500,000, of which $250,000 may be cash. Never futures or market losses | [1.1 Regulators and participants](#t1-1-1) |
 | SLMA | Sallie Mae | A student loan company that began as a government-sponsored enterprise and is now fully private | [2.2 Debt](#t1-2-2) |
 | Solicited order |  | A trade the rep recommended | [3.1 Trading and settlement](#t1-3-1) |
 | Specified adult |  | Anyone 65 or older, or anyone 18 or older with an impairment that stops them protecting their own interests | [3.4 Prohibited activities](#t1-3-4) |

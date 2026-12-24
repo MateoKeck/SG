@@ -51,6 +51,20 @@ Q Which of these is protected by FDIC insurance?
 - Stock held through the bank's brokerage affiliate
 ! The FDIC insures bank deposits, up to $250,000 per depositor per bank. Securities are not deposits, even when a bank sells them.
 
+Q A broker-dealer fails. Which customer account is NOT fully covered by SIPC?
++ $400,000 of mutual funds and $60,000 of silver futures
+- $300,000 of stock and $200,000 of an oil ETF
+- $150,000 of junk bonds and $350,000 of money market fund shares
+- $120,000 of Treasury bonds and $80,000 of cash
+! SIPC covers securities and cash. Futures contracts are not securities, so they are left out. An ETF and money market fund shares are securities whatever they hold, and a low credit rating does not matter.
+
+Q For SIPC coverage, shares of a money market mutual fund are treated as:
++ Securities, counted toward the $500,000 limit
+- Cash, counted toward the $250,000 cash limit
+- Bank deposits, which only the FDIC covers
+- Commodities, which SIPC does not cover
+! A money market fund is a mutual fund, so its shares are securities. The $250,000 cash limit applies only to actual cash left in the account.
+
 @ 1-1 | The federal Acts
 Q The Securities Act of 1933 is mainly concerned with:
 + Registration and full disclosure for new issues
@@ -407,6 +421,20 @@ Q A tombstone ad for a new stock issue would be expected to show:
 - The issuer's financial statements
 - The underwriters' recommendation to buy
 ! A tombstone lists bare facts: the issuer, the security, the price or price range, the underwriters, where to get a prospectus, and a line saying it is not an offer. Risks and financial statements are in the prospectus.
+
+Q A customer asks a rep to highlight the fee table in a mutual fund prospectus before mailing it. The rep should:
++ Send the prospectus unmarked, because a prospectus may not be highlighted or altered
+- Highlight the table, because the customer asked for it
+- Highlight the table and note on the cover that the customer asked
+- Send only the page with the fee table
+! A prospectus goes out exactly as filed. Marking a section is not allowed, even at the customer's request, because it makes one part look more important than the rest.
+
+Q Which of these is permitted with a prospectus?
++ Mailing it to a person who has not asked about the security
+- Underlining the section on past performance
+- Writing a note in the margin beside the risk section
+- Putting a tab on the page the rep thinks matters most
+! A prospectus may be sent to anyone. What is not allowed is marking it, altering it or drawing attention to one part of it.
 
 @ 1-4 | Deal terms worth knowing
 Q A greenshoe clause in an underwriting agreement lets the underwriters:
