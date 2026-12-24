@@ -317,6 +317,13 @@ Q An exchange is called a double-auction market because:
 - The DMM sets every price twice
 ! Both sides compete at once. A trade happens where the highest bid meets the lowest offer.
 
+Q All of these trade on the floor of the NYSE EXCEPT:
++ A registered representative
+- A floor broker
+- A two-dollar broker
+- A designated market maker
+! Only exchange members trade on the floor. A registered rep takes customer orders at the firm and sends them to the exchange.
+
 @ 1-2 | Electronic markets
 Q A large pension fund wants to sell a big block of stock without showing its order to the public. It would most likely use:
 + A dark pool

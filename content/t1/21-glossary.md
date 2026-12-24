@@ -258,8 +258,8 @@ Every key term in plain English, with its other names and the page that covers i
 | Fixed annuity |  | An annuity paying a guaranteed rate. The insurer bears the risk, so it is not a security | [2.4 Funds and annuities](#t1-2-4) |
 | Fixed assets |  | Property, plant and equipment | [1.3 Economic factors](#t1-1-3) |
 | Flat yield curve |  | Short-term and long-term yields about equal. A turning point | [1.3 Economic factors](#t1-1-3) |
-| Floor broker |  | An exchange member's employee who carries out orders for the firm and its customers | [1.2 Market structure](#t1-1-2) |
-| Floor trader |  | An exchange member who trades only for its own account | [1.2 Market structure](#t1-1-2) |
+| Floor broker | Commission house broker | An exchange member's employee who carries out orders for the firm and its customers | [1.2 Market structure](#t1-1-2) |
+| Floor trader | Registered competitive trader, local | An exchange member who trades only for its own account | [1.2 Market structure](#t1-1-2) |
 | Flow-through | Pass-through entity | A business that pays no tax itself and passes its income and losses to its investors | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | FNMA | Fannie Mae | A government-sponsored enterprise that buys mortgages and issues mortgage-backed securities. Owned by investors. | [2.2 Debt](#t1-2-2) |
 | FOK order | Fill-or-kill order | Fill the whole order now or cancel all of it | [3.1 Trading and settlement](#t1-3-1) |
