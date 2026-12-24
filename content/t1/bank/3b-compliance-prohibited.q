@@ -72,6 +72,20 @@ Q Currency transaction reports and suspicious activity reports are filed with:
 - SIPC
 ! FinCEN, a bureau of the Treasury, receives both reports.
 
+Q A customer places a string of trades in unrelated, hard-to-value securities and shows no interest in whether they make or lose money. This pattern most likely points to:
++ Layering
+- Placement
+- Integration
+- Front running
+! Layering is moving money through many transactions to hide its source, and the launderer does not care about the result of each trade. Placement is getting the cash into the system in the first place.
+
+Q Which of these is the strongest red flag for money laundering?
++ A customer who does not care about losses, commissions or other costs
+- A customer who complains that the commissions are too high
+- A customer who moves money between her own account and her husband's
+- A customer who makes a $2,000 purchase by check
+! To a launderer, losses and fees are a cost of cleaning the money. Caring about costs, moving money within a family and making a small purchase are all ordinary.
+
 @ 3-3 | Books and records
 Q A firm must keep records of written customer complaints for:
 + 4 years
@@ -137,6 +151,20 @@ Q A firm sends a market commentary only to banks and insurance companies, and ha
 - Correspondence, because fewer than 25 firms received it
 - A retail communication, because banks have retail customers
 ! A message that goes only to institutions and stays there is an institutional communication. It would become a retail communication only if the firm had reason to believe it would be forwarded to retail investors.
+
+Q Under FINRA rules, which of these must be approved by a principal before it is used?
++ A blog post on the firm's website
+- A rep's reply in a live online chat
+- An email answering one customer's question
+- A text message to three customers
+! A blog post is static content, which is a retail communication and needs approval first. A live chat is interactive content, and a message to 25 or fewer retail investors is correspondence. Both are reviewed afterwards.
+
+Q A rep answers investors' questions in real time in an online forum. FINRA treats these posts as:
++ Interactive content, supervised like correspondence and reviewed after use
+- Static content, approved by a principal before use
+- Institutional communications
+- Outside its rules, because they are informal
+! A live exchange is interactive content. It does not need approval in advance, but the firm must supervise it and keep records, as it does for correspondence.
 
 @ 3-3 | Telemarketing
 Q A rep may call a person whose number is on the national do-not-call registry if:

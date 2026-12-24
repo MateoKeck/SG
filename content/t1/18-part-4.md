@@ -17,6 +17,7 @@ Section 4 is 7 questions on registering with FINRA, continuing education and the
 - **Continuing education comes in two parts, both yearly:** the Regulatory Element from FINRA and the Firm Element from the employer.
 - **Outside work: tell the firm in writing before you start.**
 - **Gifts: no more than $300 a year to a person at another firm.**
+- **Discipline runs under the Code of Procedure. Money disputes run under the Code of Arbitration Procedure.** Discipline can be appealed. An arbitration award cannot.
 - **Trap: passing the SIE does not register you.** It is valid for four years, and you still need a firm to sponsor a top-off exam.
 
 ## Who must register
@@ -157,8 +158,8 @@ From October 25, 2027, a single new rule on outside activities replaces the two 
 | --- | --- |
 | **Written complaints** | Sent to a supervisor at once. Kept for 4 years. Reported to FINRA in quarterly totals. |
 | **Reportable events** | The firm reports within 30 days when it or an employee has violated securities laws, been charged with or convicted of a felony or a money-related misdemeanor, or been disciplined by a regulator |
-| **Disciplinary action** | FINRA may censure, fine, suspend, expel or bar. A decision can be appealed to FINRA's appeals council, then the SEC, then federal court. |
-| **Arbitration** | Binding and final, with no appeal. Mandatory for disputes between industry members, and for customer disputes when the customer agreed to it or asks for it. |
+| **Disciplinary action** | Handled under the Code of Procedure. FINRA may censure, fine, suspend, expel or bar. A decision can be appealed to FINRA's appeals council, then the SEC, then federal court. |
+| **Arbitration** | Run under the Code of Arbitration Procedure. Binding and final, with no appeal. Mandatory for disputes between industry members, and for customer disputes when the customer agreed to it or asks for it. |
 | **Mediation** | Voluntary and non-binding |
 
 <figure class="diagram" data-fig="appeal-ladder" style="max-width:600px">

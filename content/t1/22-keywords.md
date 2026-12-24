@@ -21,6 +21,10 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - State administrator
 - NASAA
 - CBOE
+- Conduct Rules
+- Uniform Practice Code
+- Code of Procedure
+- Code of Arbitration Procedure
 
 ## The federal securities laws
 > The 1933 Act covers the paper: new issues and the prospectus. The 1934 Act covers the people and places: trading, firms and exchanges.
@@ -942,6 +946,8 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Retail communication
 - Correspondence
 - Institutional communication
+- Static content
+- Interactive content
 - Cold call
 - Do-not-call list
 

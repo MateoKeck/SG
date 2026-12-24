@@ -22,6 +22,41 @@ Q Which body sets the amount a customer must deposit when buying stock on margin
 - The firm's clearing corporation
 ! The Securities Exchange Act of 1934 gave the Federal Reserve authority over credit for securities purchases. Regulation T is a Federal Reserve rule.
 
+Q FINRA brings a disciplinary case against a member firm for breaking its rules. Which set of rules governs how the case is handled?
++ The Code of Procedure
+- The Code of Arbitration Procedure
+- The Uniform Practice Code
+- The Conduct Rules
+! The Code of Procedure covers how violations are investigated, heard and punished. The Conduct Rules say how to behave, the Uniform Practice Code covers trade mechanics, and the Code of Arbitration Procedure covers money disputes.
+
+Q A customer and a broker-dealer disagree over who owes money on a trade. The process for settling the dispute is set out in:
++ The Code of Arbitration Procedure
+- The Code of Procedure
+- The Uniform Practice Code
+- The Conduct Rules
+! Arbitration settles disputes about money. The Code of Procedure is for discipline when a rule has been broken.
+
+Q Two member firms need to know what counts as good delivery of the securities in a trade between them. The rules are in:
++ The Uniform Practice Code
+- The Code of Procedure
+- The Conduct Rules
+- The Code of Arbitration Procedure
+! The Uniform Practice Code sets the mechanics of trades between firms: settlement dates, delivery and ex-dates.
+
+Q Which of these is NOT a regulator?
++ The Options Clearing Corporation
+- The SEC
+- FINRA
+- A state securities administrator
+! The OCC is a clearinghouse: it issues and guarantees listed options. The SEC, FINRA and the state administrators all make or enforce rules.
+
+Q Which of these is part of the Treasury Department?
++ OFAC
+- The SEC
+- FINRA
+- SIPC
+! OFAC, FinCEN and the IRS all sit inside the Treasury. The SEC is its own federal agency, FINRA is a self-regulatory organization, and SIPC is a nonprofit insurer.
+
 @ 1-1 | Two insurers that are not regulators
 Q A customer loses money in each of these ways. Which loss does SIPC cover?
 + The broker-dealer fails and shares are missing from the customer's account
@@ -64,6 +99,13 @@ Q For SIPC coverage, shares of a money market mutual fund are treated as:
 - Bank deposits, which only the FDIC covers
 - Commodities, which SIPC does not cover
 ! A money market fund is a mutual fund, so its shares are securities. The $250,000 cash limit applies only to actual cash left in the account.
+
+Q A customer has $180,000 in a certificate of deposit at a commercial bank. The bank fails. How much of the loss does SIPC cover?
++ Nothing, because SIPC covers customers of broker-dealers, not bank depositors
+- $180,000, because it is under the $250,000 cash limit
+- $180,000, because it is under the $500,000 limit
+- $90,000, because SIPC and the FDIC share the loss
+! Check which insurer the question names. A bank deposit is covered by the FDIC. SIPC steps in only when a broker-dealer fails.
 
 @ 1-1 | The federal Acts
 Q The Securities Act of 1933 is mainly concerned with:

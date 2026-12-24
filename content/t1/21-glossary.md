@@ -113,6 +113,8 @@ Every key term in plain English, with its other names and the page that covers i
 | Closed-end fund |  | A fund with a fixed number of shares that trade on an exchange | [2.4 Funds and annuities](#t1-2-4) |
 | Closing transaction | Closing sale, closing purchase | The opposite trade that ends an option position. A closing sale ends a long position and a closing purchase ends a short one | [2.3 Options](#t1-2-3) |
 | CMO | Collateralized mortgage obligation | A mortgage pool split into slices called tranches, each with its own maturity, risk and return | [2.2 Debt](#t1-2-2) |
+| Code of Arbitration Procedure |  | FINRA's rules for settling money disputes between members, and between members and customers | [1.1 Regulators and participants](#t1-1-1) |
+| Code of Procedure |  | FINRA's rules for handling violations: how a complaint is investigated, heard and punished | [1.1 Regulators and participants](#t1-1-1) |
 | Coincident indicator |  | A measure that moves with the economy, such as employment and personal income | [1.3 Economic factors](#t1-1-3) |
 | Cold call | Telemarketing call | An unrequested sales call. Allowed from 8 am to 9 pm in the time zone of the person called | [3.3 Compliance](#t1-3-3) |
 | Collateral trust bond |  | A corporate bond secured by a portfolio of securities held in trust. The securities must be liquid, worth more than the loan, and mature no sooner than the bond | [2.2 Debt](#t1-2-2) |
@@ -123,6 +125,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Commission |  | The fee a firm charges for arranging a trade as agent | [3.1 Trading and settlement](#t1-3-1) |
 | Common stock |  | The basic ownership share, with voting rights | [2.1 Equity](#t1-2-1) |
 | Competitive bid |  | Underwriters submit sealed bids and the lowest interest cost wins. Typical for general obligation bonds | [1.4 Offerings](#t1-1-4) |
+| Conduct Rules |  | FINRA's rules on how members and their reps must treat customers | [1.1 Regulators and participants](#t1-1-1) |
 | Conduit theory | Pipeline theory, Subchapter M | A fund that passes at least 90% of its net investment income to shareholders pays no tax itself | [2.4 Funds and annuities](#t1-2-4) |
 | Confirmation |  | The written record of one trade | [3.3 Compliance](#t1-3-3) |
 | Continuing education |  | Yearly training in two parts: the Regulatory Element and the Firm Element | [4 Regulatory framework](#t1-part-4) |
@@ -305,6 +308,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Institutional investor |  | A bank, fund or insurer, or anyone with $50 million in assets | [1.1 Regulators and participants](#t1-1-1) |
 | Intangible drilling costs | IDCs | Oil and gas drilling costs that leave nothing to resell, such as wages and fuel | [2.5 DPPs, REITs, alternatives](#t1-2-5) |
 | Integration, money laundering |  | Stage three: the money returns to the economy looking clean | [3.3 Compliance](#t1-3-3) |
+| Interactive content |  | A live exchange online, such as a chat or a reply on social media. Treated like correspondence: reviewed after use | [3.3 Compliance](#t1-3-3) |
 | Interest rate risk |  | The risk that rising rates push down the price of bonds and preferred stock | [2.6 Investment risks](#t1-2-6) |
 | International fund |  | A mutual fund holding only securities from outside the US | [2.4 Funds and annuities](#t1-2-4) |
 | Intrinsic value |  | The amount an option is in the money | [2.3 Options](#t1-2-3) |
@@ -584,6 +588,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Stagflation |  | Inflation and high unemployment at the same time | [1.3 Economic factors](#t1-1-3) |
 | Standby underwriting |  | The underwriter agrees to buy whatever shareholders leave unbought in a rights offering | [1.4 Offerings](#t1-1-4) |
 | State administrator | Administrator | A state's securities regulator, enforcing that state's securities law | [1.1 Regulators and participants](#t1-1-1) |
+| Static content |  | Online content that stays posted until it is changed, such as a website, blog or profile page. A retail communication: approved by a principal before use | [3.3 Compliance](#t1-3-3) |
 | Statutory disqualification |  | A legal bar from working in the industry | [4 Regulatory framework](#t1-part-4) |
 | Statutory voting | Regular voting | One vote per share for each open seat, with no pooling. Helps large shareholders | [2.1 Equity](#t1-2-1) |
 | Stock dividend |  | A dividend paid in extra shares. It works like a small split | [3.1 Trading and settlement](#t1-3-1) |
@@ -648,6 +653,7 @@ Every key term in plain English, with its other names and the page that covers i
 | Underlying value |  | For an index option, the level of the index. Times $100, it is the dollar value one contract stands for | [2.3 Options](#t1-2-3) |
 | Underwriter | Investment banker | The broker-dealer hired to run an offering and distribute the securities, for an issuer or for a large selling shareholder | [1.4 Offerings](#t1-1-4) |
 | Underwriting spread |  | The underwriters' pay: the public offering price minus the price paid to the issuer | [1.4 Offerings](#t1-1-4) |
+| Uniform Practice Code | UPC | FINRA's rules on the mechanics of trades between firms: settlement, delivery and ex-dates | [1.1 Regulators and participants](#t1-1-1) |
 | Unrealized gain | paper gain | A profit on something still owned. Not taxable yet | [3.1 Trading and settlement](#t1-3-1) |
 | Unsolicited order |  | A trade that was the customer's own idea, marked unsolicited on the ticket | [3.1 Trading and settlement](#t1-3-1) |
 | Unsystematic risk | Nonsystematic risk, diversifiable risk | Risk tied to one company or industry, which diversification reduces | [2.6 Investment risks](#t1-2-6) |
