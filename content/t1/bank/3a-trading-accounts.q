@@ -22,6 +22,20 @@ Q Before a firm accepts a customer's order to sell stock short, it must:
 - Wait for the stock to trade down
 ! A short sale delivers borrowed shares, so the firm has to find shares to borrow first. Short sales are made in a margin account.
 
+Q An investor who owns no shares of a company sells 200 shares of it. This is:
++ An opening sale that creates a bearish short position
+- A closing sale of a long position
+- A closing purchase
+- A bullish position with limited risk
+! With no position to close, the sale opens one. Selling shares you do not own is a short sale, which profits if the price falls.
+
+Q "Selling long" means:
++ Selling shares you own, which closes a long position
+- Selling borrowed shares to open a short position
+- Selling to open, then buying to close
+- Selling an option to open
+! Long means owned. Selling what you own is a closing sale. Selling short is the opening sale.
+
 @ 3-1 | Bid, ask and spread
 Q A stock is quoted 25.40 bid, 25.55 ask. A customer enters a market order to buy 300 shares. The likely price is:
 + 25.55
@@ -29,6 +43,20 @@ Q A stock is quoted 25.40 bid, 25.55 ask. A customer enters a market order to bu
 - 25.475
 - 25.15
 ! A customer buys at the ask and sells at the bid. The 15 cents between them is the spread, which is the market maker's pay.
+
+Q A firm fills a customer's buy order by purchasing the bonds from another firm that holds them in inventory. The customer's firm acted as:
++ A broker
+- A dealer
+- A market maker
+- An underwriter
+! The customer's firm did not sell from its own inventory, so it was an agent. The other firm, selling from inventory, was the dealer.
+
+Q Which two describe the bid? I. What a dealer will pay when buying II. What a customer pays when buying III. What a customer receives when selling IV. What a dealer receives when selling
++ I and III
+- I and II
+- II and IV
+- II and III
+! The bid is the buy side: the dealer pays it and the selling customer receives it. The ask is what the customer pays when buying.
 
 @ 3-1 | Order types
 Q Which order guarantees a price but does not guarantee that the trade will happen?
@@ -79,6 +107,13 @@ Q Which order must be filled in full straight away or else be cancelled entirely
 - All-or-none
 - Good-til-cancelled
 ! Fill-or-kill means all of it, now. Immediate-or-cancel accepts a partial fill now. All-or-none wants the whole order but will wait for it.
+
+Q A stock trades at 60. A customer who owns it will sell only if she gets at least 63. She should enter:
++ A sell limit at 63
+- A sell stop at 63
+- A sell stop limit at 63
+- A market order
+! A sell limit sets the lowest price she will accept and sits above the market. Sell stops sit below the market to protect against a fall.
 
 @ 3-1 | Who decided the trade
 Q A customer calls a rep and says, "Buy me 100 shares of XYZ." The rep had never mentioned XYZ. The order ticket is marked:
