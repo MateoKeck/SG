@@ -6,105 +6,13 @@ kind: cheats
 level: 0
 ---
 
-These are the fast-review tables: synonyms, look-alike terms, the numbers to memorize, formulas and cause-and-effect chains.
+Everything to review before the exam, grouped by topic. Each topic opens with my own misses, then the tables. Read it on December 29 and the morning of December 30.
 
-## Before the test: my review list
+**How to use this page.** Each topic is one menu item: Options, Bonds, Stocks and trading, New issues, Funds, Taxes, Customers, Rules and regulators, Economy. Under each are its sub-sections, my misses first. After the topics: every **name** in one place, every **formula** in one place, and the **numbers** to memorize. Something that belongs to two topics appears in both on purpose.
 
-The points from my own misses and questions. Read this the morning of the exam.
+## Options
 
-| Topic | Remember |
-| --- | --- |
-| Stock dividend or split cost basis | New shares ÷ old shares = factor. Old price ÷ factor = new basis. 100 → 125 shares = 1.25; $40 ÷ 1.25 = $32. Check: 125 × $32 = $4,000. Never subtract the percent. |
-| Long or short | Assume long unless the question says or implies selling something not owned: borrowed, sold to open, wrote, bearish. |
-| Open and close words | Selling long = closing sale. Selling short = opening sale. Covering = closing purchase. No existing position means the trade opens one. |
-| Order placement | BLiSS: buy limits and sell stops go below the market. "At least this price" = a limit. |
-| The quote | Customer buys at the ask, sells at the bid. Size is in hundreds of shares at the best price only, bid first. |
-| Broker or dealer | Filled from the firm's own inventory = dealer. Bought from another firm for the customer = broker. |
-| Confirmations | Commission on agency trades always shown. Markup on principal trades usually hidden in one net price. |
-| Investment taxes | Short-term and long-term apply only to capital gains. Interest and dividends are income. Short-term gains taxed at ordinary rates; long-term at 0, 15 or 20%. |
-| Losses | Capital losses offset gains without limit, then $3,000 a year of other income; carry forward forever. Passive losses offset passive income only. |
-| Wash sale | Buy back within 30 days before or after a loss sale = loss disallowed (61-day window). Anything that lets you buy the stock counts as buying it back: calls, warrants, rights, convertibles. Puts do not. |
-| Current yield vs total return | CY = annual income ÷ today's price. Total return = (income ± gain or loss) ÷ cost basis. |
-| Estate tools | Only an irrevocable trust shrinks the taxable estate. TOD and revocable trusts only skip probate. |
-| Fiduciary | Trustee, custodian, executor, guardian. Not a joint owner or a beneficiary. |
-| Federal covered | Mutual funds and listed stocks: register with the SEC only. Covered is not exempt. |
-| Summary prospectus cover | Fund name, share classes, tickers, and where to get the full prospectus (website, phone, email). Not the adviser's name. |
-| FinCEN vs FINRA | FinCEN (Treasury) takes SARs and CTRs. FINRA regulates broker-dealers. |
-| MSRB | Writes municipal rules but cannot enforce them. FINRA enforces for broker-dealers. |
-| CE inactive vs suspended | Missed Regulatory Element = automatic CE inactive, ends when done; 2 years = registration ended. Suspended = penalty after a case. |
-| Time limits | SIE valid 4 years. Top-off exam or lapsed registration: 2 years, up to 5 with continuing education while out. U4 and U5 updates: 30 days. |
-| Financial vs nonfinancial | Financial = facts with a dollar figure: income, debts, interest costs, assets. Nonfinancial = feelings and plans: risk attitude, how they feel about debt, family goals, where to retire. |
-| Suitability picks | Pick the best fit for the stated goal; nothing is guaranteed. Money needed soon with a flexible date = money market fund. Elderly, income, keep principal = government (Treasury) income fund, not a balanced fund with stocks. |
-| Options value | Intrinsic value = how far in the money (call: stock - strike; put: strike - stock; never below 0). Time value = premium - intrinsic. 80 put, stock 75, premium 7: intrinsic 5, time 2. |
-| Penny stock rules | Risk disclosure document before the first penny stock trade. Monthly statements required. Exempt: established customers and unsolicited trades. |
-| Capital markets | Used by governments too (Treasuries, munis), not only companies. Long-term money; money markets are 1 year or less. |
-| Secondary market for funds | Closed-end fund shares trade on exchanges. Mutual fund shares and UIT units are redeemed with the issuer, not traded. |
-| ETNs | Senior unsecured debt of a bank or financial institution. Track an index; if the issuer fails, holders can lose. |
-| Current yield on a bond | Annual interest ÷ price paid. 5% coupon = $50; $50 ÷ $900 = 5.6%. Coupon is always % of $1,000 par. |
-| Zero-coupon volatility | No periodic interest, so all the return comes at maturity; prices swing the most when rates change. |
-| TOD vs joint account | Money for someone only after death, kept from their creditors now = TOD. A joint account gives the co-owner (and their creditors) access today. |
-| Account records | Copy sent to the customer within 30 days of opening, then at least every 36 months. Not every year. |
-
-## Same thing, different names: the exam set
-
-| Same thing | When to use which name |
-| --- | --- |
-| **Broker** = agent = agency capacity | Fills the order for the customer; paid a **commission** |
-| **Dealer** = principal = principal capacity; **market maker** when it quotes both sides all the time | Trades from its own inventory; paid a **markup or markdown** |
-| Buyer = holder = owner = long | Options and stock: the side that pays and owns |
-| Writer = seller = short | Options: the side that collects the premium |
-| Selling long = closing sale | Selling stock you own |
-| Selling short = opening sale | Selling stock you do not own |
-| Covering = closing purchase | Buying back a short |
-| Ask = offer | What the customer pays to buy |
-| Bid | What the customer receives to sell |
-| DMM = specialist | NYSE floor; older questions say specialist |
-| Floor broker = commission house broker | Executes customer orders on the floor |
-| Floor trader = registered competitive trader | Trades its own money on the floor |
-| Third market = Nasdaq Intermarket | Listed stock traded OTC |
-| Fourth market = ECNs = dark pools (exam usage) | Institutions trading directly |
-| Open-end company = mutual fund | |
-| Coupon = nominal yield = stated yield | % of $1,000 par paid each year |
-| Cost basis = adjusted cost basis after splits or stock dividends | Total paid ÷ shares held |
-
-## In or out of the money
-
-Compare the stock price with the strike. Calls want the stock above the strike; puts want it below.
-
-<figure class="diagram" data-fig="rv-itm" style="max-width:600px">
-<svg class="dg r" viewBox="0 0 560 150" role="img" aria-label="Number line with the strike price in the middle. Calls are in the money when the stock is above the strike and out of the money below it. Puts are the reverse: in the money below the strike, out of the money above it.">
-<line class="ln-ink" x1="40" y1="40" x2="520" y2="40" stroke-width="1.5"/>
-<text x="280" y="26" text-anchor="middle" class="b">Strike</text>
-<line class="ln-ink" x1="280" y1="32" x2="280" y2="48" stroke-width="1.5"/>
-<text x="140" y="26" text-anchor="middle" class="sm mut">Stock below strike</text>
-<text x="420" y="26" text-anchor="middle" class="sm mut">Stock above strike</text>
-<text x="20" y="78" text-anchor="start" class="b">Call</text>
-<rect class="box" x="60" y="60" width="210" height="34" rx="8" stroke-width="1.5"/>
-<text x="165.0" y="81.5" text-anchor="middle" class="sm">Out of the money</text>
-<rect class="box-acc" x="290" y="60" width="230" height="34" rx="8" stroke-width="1.5"/>
-<text x="405.0" y="81.5" text-anchor="middle" class="sm">In the money</text>
-<text x="20" y="122" text-anchor="start" class="b">Put</text>
-<rect class="box-acc" x="60" y="104" width="210" height="34" rx="8" stroke-width="1.5"/>
-<text x="165.0" y="125.5" text-anchor="middle" class="sm">In the money</text>
-<rect class="box" x="290" y="104" width="230" height="34" rx="8" stroke-width="1.5"/>
-<text x="405.0" y="125.5" text-anchor="middle" class="sm">Out of the money</text>
-</svg>
-<figcaption>Call up, put down: each is in the money on its own side of the strike.</figcaption>
-</figure>
-
-| | Stock above strike | Stock at strike | Stock below strike |
-| --- | --- | --- | --- |
-| **Call** | In the money | At the money | Out of the money |
-| **Put** | Out of the money | At the money | In the money |
-
-Memory hook: call up, put down. A 30 put with the stock at 40 is out of the money: nobody sells at 30 what the market pays 40 for.
-
-## Who buys, who sells in options
-
-| | Buyer (holder, long, owner) | Writer (seller, short) |
-| --- | --- | --- |
-| **Call** | Right to **buy** the stock. Bullish. | Must **sell** the stock if assigned. Bearish. |
-| **Put** | Right to **sell** the stock. Bearish. | Must **buy** the stock if assigned. Bullish. |
+### Who buys, who sells
 
 <figure class="diagram" data-fig="rv-buysell" style="max-width:600px">
 <svg class="dg r" viewBox="0 0 560 186" role="img" aria-label="Two by two grid. Call buyer: right to buy, bullish. Call writer: must sell, bearish. Put buyer: right to sell, bearish. Put writer: must buy, bullish.">
@@ -130,9 +38,12 @@ Memory hook: call up, put down. A 30 put with the stock at 40 is out of the mone
 <figcaption>Call buyer buys, call writer sells, put buyer sells, put writer buys.</figcaption>
 </figure>
 
-Buyers pay the premium and hold rights. Writers collect the premium and take on obligations.
+|  | Buyer (holder, long, owner) | Writer (seller, short) |
+| --- | --- | --- |
+| **Call** | Right to **buy** the stock. Bullish. | Must **sell** the stock if assigned. Bearish. |
+| **Put** | Right to **sell** the stock. Bearish. | Must **buy** the stock if assigned. Bullish. |
 
-How each position is opened and closed:
+Buyers pay the premium and hold rights. Writers collect the premium and take on obligations.
 
 | Action | Creates | To close it |
 | --- | --- | --- |
@@ -141,9 +52,51 @@ How each position is opened and closed:
 | Buy a put | Long put | Sell the put (closing sale) |
 | Sell (write) a put | Short put | Buy the put back (closing purchase) |
 
-Buy = long, sell or write = short, for every option. You cannot "buy a short" anything: buying back a short only closes it.
+Buy = long, sell or write = short, for every option. You cannot "buy a short": buying back a short only closes it.
 
-## Options: maximum gain, maximum loss, the risk
+### In or out of the money
+
+<figure class="diagram" data-fig="rv-itm" style="max-width:600px">
+<svg class="dg r" viewBox="0 0 560 150" role="img" aria-label="Number line with the strike price in the middle. Calls are in the money when the stock is above the strike and out of the money below it. Puts are the reverse: in the money below the strike, out of the money above it.">
+<line class="ln-ink" x1="40" y1="40" x2="520" y2="40" stroke-width="1.5"/>
+<text x="280" y="26" text-anchor="middle" class="b">Strike</text>
+<line class="ln-ink" x1="280" y1="32" x2="280" y2="48" stroke-width="1.5"/>
+<text x="140" y="26" text-anchor="middle" class="sm mut">Stock below strike</text>
+<text x="420" y="26" text-anchor="middle" class="sm mut">Stock above strike</text>
+<text x="20" y="78" text-anchor="start" class="b">Call</text>
+<rect class="box" x="60" y="60" width="210" height="34" rx="8" stroke-width="1.5"/>
+<text x="165.0" y="81.5" text-anchor="middle" class="sm">Out of the money</text>
+<rect class="box-acc" x="290" y="60" width="230" height="34" rx="8" stroke-width="1.5"/>
+<text x="405.0" y="81.5" text-anchor="middle" class="sm">In the money</text>
+<text x="20" y="122" text-anchor="start" class="b">Put</text>
+<rect class="box-acc" x="60" y="104" width="210" height="34" rx="8" stroke-width="1.5"/>
+<text x="165.0" y="125.5" text-anchor="middle" class="sm">In the money</text>
+<rect class="box" x="290" y="104" width="230" height="34" rx="8" stroke-width="1.5"/>
+<text x="405.0" y="125.5" text-anchor="middle" class="sm">Out of the money</text>
+</svg>
+<figcaption>Call up, put down: each is in the money on its own side of the strike.</figcaption>
+</figure>
+
+|  | Stock above strike | Stock at strike | Stock below strike |
+| --- | --- | --- | --- |
+| **Call** | In the money | At the money | Out of the money |
+| **Put** | Out of the money | At the money | In the money |
+
+Memory hook: call up, put down. A 30 put with the stock at 40 is out of the money.
+
+### Value and breakeven
+
+| To find | Calculate |
+| --- | --- |
+| Call intrinsic value | Stock price - strike, if positive |
+| Put intrinsic value | Strike - stock price, if positive |
+| Time value | Premium - intrinsic value |
+| Call breakeven | Strike + premium |
+| Put breakeven | Strike - premium |
+
+Worked example: an 80 put costs 7 with the stock at 75. Intrinsic = 80 - 75 = 5. Time value = 7 - 5 = 2.
+
+### Maximum gain, maximum loss, the risk
 
 Per share; multiply by 100 for one contract.
 
@@ -158,9 +111,9 @@ Per share; multiply by 100 for one contract.
 | Long stock | Unlimited | Price paid | Price paid | Falls |
 | Short stock | Price sold | **Unlimited** | Price sold | Rises |
 
-Rule of thumb: option buyers (long call, long put) can lose only the premium they paid. Option writers (short call, short put) collect the premium and carry the big risk; a short put writer may have to buy the stock, but is still a writer, not a buyer. Greatest risk if the stock goes up = short call (uncovered); if it falls = short put. Covered call = short call on stock you own, so the unlimited risk is gone.
+Rule of thumb: option buyers (long call, long put) can lose only the premium they paid. Option writers (short call, short put) collect the premium and carry the big risk; a short put writer may have to buy the stock, but is still a writer, not a buyer. Greatest risk if the stock rises = short call (uncovered); if it falls = short put.
 
-Covered or uncovered? Read the wording:
+### Covered or uncovered? Read the wording
 
 | Wording in the question | Means |
 | --- | --- |
@@ -170,19 +123,56 @@ Covered or uncovered? Read the wording:
 
 Rule: no stock in the question = uncovered.
 
-## Open-end, closed-end and UIT
+### What moves an option
 
-| | Open-end (mutual fund) | Closed-end | UIT |
-| --- | --- | --- | --- |
-| Managed? | Yes, by an adviser | Yes, by an adviser | **No**, fixed portfolio |
-| Shares | New shares sold all the time | Fixed number after the IPO | Units sold once |
-| How you buy | From the fund at **POP** (NAV + sales charge) | On an exchange at **market price** | From the sponsor |
-| How you get out | **Redeem** with the fund at NAV | **Sell** on the exchange | Redeem with the trust |
-| Price | NAV-based | Supply and demand: premium or discount to NAV | NAV-based |
-| Secondary market? | No | **Yes** | No (sponsor may keep one) |
-| Identify by | Redeemable, continuous offering, NAV | Trades like a stock, fixed shares | Unmanaged, fixed portfolio, end date |
+| When this happens | These follow |
+| --- | --- |
+| A stock rises | Calls gain, puts lose, and convertibles rise with the stock |
+| Volatility rises | Option premiums rise |
+| Time passes | An option's time value shrinks |
 
-## Who can issue municipal bonds
+### Look-alike pairs (do not confuse)
+
+| Same thing | Notes |
+| --- | --- |
+| Option buyer = holder = owner = long | Pays the premium |
+| Option seller = writer = short | Collects the premium |
+| Strike price = exercise price |  |
+| Uncovered = naked | Writing without the stock |
+
+| Pair | The one difference |
+| --- | --- |
+| Long put and short call | Bearish with limited risk versus bearish with unlimited risk |
+| Serial and series | A bond maturity type (a part repaid each year) versus an options term |
+
+The OCC issues and guarantees listed options. A signed options agreement is due within 15 days of approval.
+
+## Bonds
+
+### Price and yield
+
+| To find | Calculate |
+| --- | --- |
+| Current yield | Annual interest / current market price |
+| Bond quote to dollars | Quote x 10. One point = $10, 1/8 point = $1.25. 98 5/8 = $986.25. |
+| Tax-equivalent yield (municipal to taxable) | Municipal yield / (100% - tax bracket) |
+| After-tax yield (taxable to municipal) | Taxable yield x (100% - tax bracket) |
+| Conversion ratio | Par / conversion price |
+
+Worked example: a 5% bond pays 5% of $1,000 par = $50 a year. Bought at $900: $50 / $900 = 5.6% current yield. The coupon is always a percent of par, never of the price.
+
+| When this happens | These follow |
+| --- | --- |
+| Interest rates rise | Bond and preferred prices fall. New bonds pay more. The dollar tends to rise. |
+| Interest rates fall | Bond prices rise. Callable bonds get called. Mortgages are prepaid. Reinvestment risk appears. |
+| A bond's price falls below par | Its current yield and YTM rise above the coupon |
+| A credit rating falls | The bond's yield rises and its price falls |
+
+### Zero-coupon bonds
+
+No periodic interest: bought below par, paid $1,000 at maturity. Because all the return comes at the end, their prices swing the most when rates change. Never fit an income goal. The yearly growth is taxed as phantom income (accretion).
+
+### Municipal bonds: who can issue
 
 | Can issue municipal bonds | Cannot |
 | --- | --- |
@@ -192,9 +182,200 @@ Rule: no stock in the question = uncovered.
 | Authorities (port, airport, toll road, transit) | Corporations, on their own |
 | U.S. territories (Puerto Rico, Guam, U.S. Virgin Islands) | Foreign governments |
 
-Rule of thumb: municipal = state level or below, plus territories. Anything federal is not municipal. A city can issue an industrial development bond for a company, but the city is still the issuer.
+Rule of thumb: municipal = state level or below, plus territories. Anything federal is not municipal. A city can issue an industrial development bond for a company, but the city is still the issuer. The MSRB writes municipal rules but cannot enforce them; FINRA enforces for broker-dealers.
 
-## Financial vs nonfinancial considerations
+### Who taxes the interest, and when it is paid
+
+| Bond | Federal tax | State and local tax | Interest is paid |
+| --- | --- | --- | --- |
+| Corporate | Taxable | Taxable | Every six months |
+| Treasury bills and STRIPS | Taxable | Exempt | At maturity |
+| Treasury notes and bonds | Taxable | Exempt | Every six months |
+| GNMA | Taxable | Taxable | Every month |
+| FNMA and FHLMC pass-throughs | Taxable | Taxable | Every month |
+| US territory | Exempt | Exempt in every state | Every six months |
+| Municipal | Exempt | Exempt only for residents of the issuing state | Every six months |
+
+### Look-alike pairs (do not confuse)
+
+| Pair | The one difference |
+| --- | --- |
+| STRIPS and Treasury receipts | Issued by the Treasury and government backed, versus issued by a brokerage firm and not |
+| Callable and putable | Issuer's choice when rates fall (higher coupon) versus investor's choice when rates rise (lower coupon) |
+| GO and revenue bond | Taxes and a vote versus project income and no vote |
+| Treasury and municipal interest | No state tax versus no federal tax |
+| Municipal bond and territory bond | Free of state tax only in the issuing state versus free of all tax in every state |
+| Interest rate risk and reinvestment risk | Rates rise and prices fall versus rates fall and income falls |
+| Capital market and money market | Stocks and long-term bonds versus debt with a year or less to maturity |
+
+Capital markets are used by governments too (Treasuries, munis), not only companies.
+
+## Stocks and trading
+
+### Long or short, opening or closing
+
+Assume a position is long unless the question says, or clearly implies, that the person sold something they do not own: borrowed, sold to open, wrote, bearish.
+
+| Exam wording | Means |
+| --- | --- |
+| Opening purchase (buy to open) | Buy shares you do not have: long |
+| Closing sale (sell to close) = selling long | Sell shares you own: out |
+| Opening sale (sell to open) = selling short | Sell shares you do not own: short, bearish |
+| Closing purchase (buy to close) = covering | Buy back shares you sold short: out |
+
+Rule: no existing position means the trade opens one. A trade against an existing position closes it.
+
+### Orders and quotes
+
+| Rule | Remember |
+| --- | --- |
+| BLiSS | Buy limits and sell stops go below the market. Sell limits and buy stops go above. "At least this price" = a limit. |
+| The quote | Customer buys at the ask (offer), sells at the bid. Size is in hundreds of shares at the best price only, bid first: 10 x 12 = 1,000 bid, 1,200 offered. |
+| Spread | Ask - bid |
+| Limit and stop | A limit sets a price; a stop sets a trigger and then becomes a market order |
+
+### Broker or dealer, and the confirmation
+
+| Same thing | When to use which name |
+| --- | --- |
+| **Broker** = agent = agency capacity | Fills the order for the customer; paid a **commission** |
+| **Dealer** = principal = principal capacity; **market maker** when it quotes both sides all the time | Trades from its own inventory; paid a **markup or markdown** |
+
+Filled from the firm's own inventory = dealer. Bought from another firm for the customer = broker. On the confirmation, the commission on an agency trade is always shown; the markup on a principal trade is usually hidden in one net price.
+
+### Markets and who is on the floor
+
+| Same thing | Notes |
+| --- | --- |
+| Exchange trading = auction market = double-auction market = listed market = first market | Buyers bid up while sellers offer down |
+| Off-exchange trading = OTC = dealer market = negotiated market = second market | Unlisted stock through dealers |
+| Third market = Nasdaq Intermarket | Listed stock traded OTC through a dealer |
+| Fourth market = ECNs = dark pools (exam usage) | Institutions trading directly, no dealer |
+| DMM = designated market maker = specialist | Keeps a fair and orderly market in its stocks |
+| Floor broker = commission house broker | Executes customer orders on the floor |
+| Floor trader = registered competitive trader | Trades its own money on the floor |
+| Two-dollar broker | Takes overflow orders for busy floor brokers |
+
+Listed = approved by an exchange. Registered = filed with the SEC. Every listed stock is registered; not every registered stock is listed.
+
+### Corporate actions and cost basis
+
+Stock dividend or split, step by step: new shares / old shares = factor; old price / factor = new cost basis. 100 to 125 shares = 1.25; $40 / 1.25 = $32. Check: 125 x $32 = $4,000. Never subtract the percent.
+
+| To find | Calculate |
+| --- | --- |
+| After a split | Shares x ratio, price / ratio |
+| Cost basis after a stock dividend | Old price / (new shares / old shares) |
+| Shares outstanding | Issued - treasury |
+| Cumulative votes | Shares x open seats |
+| Earnings per share | (Net income - preferred dividends) / common shares |
+
+| When this happens | These follow |
+| --- | --- |
+| A company issues more shares | Existing owners are diluted, unless they use preemptive rights |
+| A company buys back shares | Fewer shares outstanding and higher earnings per share |
+
+### Penny stocks
+
+Under $5 and unlisted. A risk disclosure document goes out before the first penny stock trade, and monthly statements are required. Exempt: established customers and unsolicited trades.
+
+### Look-alike pairs (do not confuse)
+
+| Pair | The one difference |
+| --- | --- |
+| Secondary market and secondary offering | Ordinary trading versus an organized sale by existing holders |
+| Third market and fourth market | Listed stock through an OTC dealer versus institution to institution |
+| Restricted and control stock | Unregistered stock versus stock held by an insider |
+| Rights and warrants | Short and below market versus long and above market |
+| Statutory and cumulative voting | Votes per seat versus votes pooled |
+| Issued and outstanding | Includes treasury stock versus excludes it |
+| Ex-dividend and record date | Who is entitled versus when the list is read |
+
+## New issues and offerings
+
+| Pair | The one difference |
+| --- | --- |
+| Firm commitment and best efforts | Underwriter bears the risk versus issuer bears the risk |
+| 1933 Act and 1934 Act | New issues versus trading |
+
+Federal covered securities (mutual funds, listed stocks) register with the SEC only; states may ask only for a notice filing. Covered is not exempt.
+
+## Funds and packaged products
+
+### Open-end, closed-end and UIT
+
+|  | Open-end (mutual fund) | Closed-end | UIT |
+| --- | --- | --- | --- |
+| Managed? | Yes, by an adviser | Yes, by an adviser | **No**, fixed portfolio |
+| Shares | New shares sold all the time | Fixed number after the IPO | Units sold once |
+| How you buy | From the fund at **POP** (NAV + sales charge) | On an exchange at **market price** | From the sponsor |
+| How you get out | **Redeem** with the fund at NAV | **Sell** on the exchange | Redeem with the trust |
+| Price | NAV-based | Supply and demand: premium or discount to NAV | NAV-based |
+| Secondary market? | No | **Yes** | No (sponsor may keep one) |
+| Identify by | Redeemable, continuous offering, NAV | Trades like a stock, fixed shares | Unmanaged, fixed portfolio, end date |
+
+### Fund math
+
+| To find | Calculate |
+| --- | --- |
+| NAV per share | (Assets - liabilities) / shares outstanding |
+| Public offering price | NAV + sales charge |
+| Sales charge percentage | (POP - NAV) / POP |
+
+### Summary prospectus, ETFs and ETNs
+
+Summary prospectus cover: fund name, share classes, tickers, and where to get the full prospectus (website, phone, email). Not the adviser's name. ETF = owns a portfolio of securities. ETN = senior unsecured debt of a bank or financial institution that tracks an index; if the issuer fails, holders can lose.
+
+### Look-alike pairs (do not confuse)
+
+| Pair | The one difference |
+| --- | --- |
+| Open-end and closed-end fund | Bought from the fund at NAV versus traded on an exchange |
+| ETF and ETN | Owns a portfolio versus a bank's unsecured promise |
+| Fixed and variable annuity | Insurer bears the risk versus investor bears it |
+| REIT and DPP | Passes income only versus passes income and losses |
+
+## Taxes and returns
+
+### Measuring return
+
+| Measure | Calculate |
+| --- | --- |
+| Current yield | Annual income (dividends or interest) / today's price |
+| Total return | (Income + gain or - loss) / cost basis |
+
+Income = dividends or interest received while holding. Gain or loss = sale price - cost basis (including commissions).
+
+### How returns are taxed
+
+| Return | Taxed as |
+| --- | --- |
+| Interest | Ordinary income |
+| Nonqualified dividends | Ordinary income |
+| Qualified dividends (stock held about 60 days around the ex-date) | Lower long-term rate, but still called dividends |
+| Short-term capital gain (held 1 year or less) | Ordinary income rates, though not earned income |
+| Long-term capital gain (held more than 1 year) | Lower rate: 0%, 15% or 20% |
+| Mutual fund capital gains distribution | Always long-term |
+
+Short-term and long-term apply only to capital gains and losses. Interest and dividends are income.
+
+### Losses and the wash sale
+
+| Loss | Can offset | Leftover |
+| --- | --- | --- |
+| Capital loss | Capital gains without limit, then up to $3,000 a year of other income ($1,500 married filing separately) | Carries forward with no time limit |
+| Passive loss (DPPs, most rental real estate) | Passive income only | Carries forward; freed against any income when the whole activity is sold |
+
+Wash sale: buying back within 30 days before or after a loss sale (a 61-day window) disallows the loss. Calls, warrants, rights and convertibles on the stock count as buying it back; puts do not.
+
+| Pair | The one difference |
+| --- | --- |
+| Traditional and Roth IRA | Deduct now and pay later versus pay now and withdraw tax-free |
+| Rollover and transfer | 60 days through the owner versus custodian to custodian |
+
+## Customers, accounts and suitability
+
+### Financial vs nonfinancial
 
 Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 
@@ -207,52 +388,123 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | Monthly expenses and budget | Investment goals and time horizon |
 | Tax bracket | Investment experience |
 | Insurance coverage | Plans: kids' college, where to retire, buying a home |
-| Existing retirement accounts and balances | Values and attitudes, such as wanting only certain kinds of investments |
+| Existing retirement accounts and balances | Values and attitudes |
 
-Trap: "how concerned are they about debt" is nonfinancial even though it mentions debt. Feelings are always nonfinancial; the debt amount and its interest cost are financial.
+Trap: "how concerned are they about debt" is nonfinancial. Feelings are always nonfinancial.
 
-## Matching the investment to the goal
+### Matching the investment to the goal
 
 | Goal | Good fits | Poor fits (common traps) |
 | --- | --- | --- |
 | Safety / keep the money | Treasuries and agency bonds, CDs, money market funds, fixed annuities, investment-grade bonds and bond funds | Stocks, high-yield bonds, options |
+| Money needed soon, date flexible | Money market fund | A T-bill that locks the money until maturity |
 | Moderate growth | Blue-chip and defensive stocks, diversified stock funds | Options, penny stocks |
 | Aggressive growth | Technology stocks, sector funds, small companies | Bonds, money market funds |
-| Income | Bonds, REITs, CMOs, preferred stock, utility stocks | Zero-coupon bonds (no payments until maturity), growth stocks |
+| Income | Bonds, REITs, CMOs, preferred stock, utility stocks | Zero-coupon bonds, growth stocks |
+| Income for an elderly, risk-averse client | Government (Treasury) income fund | Balanced fund (has stocks), growth or sector funds |
 | Tax-free income | Municipal bonds and muni funds; Roth IRA withdrawals | Munis in an IRA (already tax-sheltered) |
 | High income, more risk | High-yield (junk) bonds and their funds | Treasuries for this goal: too little income |
 | Liquidity | Exchange-listed and Nasdaq stocks, mutual funds, public REITs | DPPs, non-traded REITs, thinly traded OTC stocks |
 | Diversification | Mutual funds, especially balanced and asset allocation funds; add bonds to stocks, foreign to domestic | A single stock or sector fund |
 | Speculation | Options, futures, commodities, high-yield bonds, DPPs, thinly traded stocks | Anything for a retiree's safety money |
 
-Rule of thumb: match the investment to the one goal the question stresses. Income means regular payments, so zero-coupon bonds never fit. Liquidity means sold quickly at a fair price, so partnerships never fit.
+Pick the best fit for the one goal the question stresses; nothing is guaranteed.
 
-## Same thing, different names
+### Accounts, estates and fiduciaries
 
-The exam uses these terms interchangeably. If you know one name in each row, you know them all.
+| Topic | Remember |
+| --- | --- |
+| Estate tools | Only an irrevocable trust shrinks the taxable estate. TOD and revocable trusts only skip probate. A will goes through probate. |
+| TOD vs joint account | Money for someone only after death, kept from their creditors now = TOD. A joint account gives the co-owner (and their creditors) access today. |
+| Fiduciary | Trustee, custodian, executor, guardian. Not a joint owner or a beneficiary. |
+| Account records | Copy sent to the customer within 30 days of opening, then at least every 36 months. |
+
+| Pair | The one difference |
+| --- | --- |
+| JTWROS and TIC | Survivor takes all versus share goes to the estate |
+
+## Rules, regulators and registration
+
+### Who does it
+
+| Question | Answer |
+| --- | --- |
+| Who guarantees listed options | The OCC |
+| Who sets Regulation T | The Federal Reserve |
+| Who writes municipal rules | The MSRB (cannot enforce them) |
+| Who enforces MSRB rules for broker-dealers | FINRA |
+| Who insures brokerage accounts | SIPC |
+| Who insures bank deposits | FDIC |
+| Who receives CTRs and SARs | FinCEN (Treasury) |
+| Who regulates broker-dealers day to day | FINRA |
+| Who keeps the sanctions list | OFAC |
+| Who declares a dividend and sets the record and payable dates | The board of directors |
+| Who sets the ex-dividend date | FINRA or the exchange |
+| Who approves new accounts and retail communications | A principal |
+| Who keeps the list of shareholders | The transfer agent |
+| Who holds a mutual fund's assets | The custodian bank |
+| Who settles trades between firms | DTCC |
+| Who bears the investment risk in a fixed annuity | The insurance company |
+| Who bears it in a variable annuity | The investor |
+| Who bears it in a defined benefit plan | The employer |
+| Who bears it in a defined contribution plan | The employee |
+| Who manages a limited partnership | The general partner |
+
+### Registration
+
+| Topic | Remember |
+| --- | --- |
+| CE inactive vs suspended | Missed Regulatory Element = automatic CE inactive, ends when done; 2 years inactive = registration ended. Suspended = a penalty after a disciplinary case. |
+| Time limits | SIE valid 4 years. Top-off exam or lapsed registration: 2 years, up to 5 with continuing education while out. U4 and U5 updates: 30 days. |
+
+| Pair | The one difference |
+| --- | --- |
+| SIPC and FDIC | Failed broker-dealer versus failed bank |
+| U4 and U5 | Opens a registration versus closes it |
+| Outside business activity and private securities transaction | Any outside work versus an outside securities deal |
+
+### Communications, AML and prohibited acts
+
+| Pair | The one difference |
+| --- | --- |
+| CTR and SAR | Cash over $10,000 versus suspicion at $5,000, kept secret |
+| Retail communication and correspondence | More than 25 retail investors versus 25 or fewer |
+| Front running and insider trading | Knowledge of an order versus knowledge about a company |
+
+## Economy and risk
+
+| When this happens | These follow |
+| --- | --- |
+| The Fed buys securities | Money supply rises and rates fall |
+| The Fed sells securities | Money supply falls and rates rise |
+| Inflation rises | The Fed tightens. Fixed payments lose value. TIPS and stocks hold up better. |
+| The dollar strengthens | Exports fall, imports rise, and foreign holdings are worth fewer dollars |
+
+Balance sheet: assets = liabilities + shareholders' equity. Working capital = current assets - current liabilities. Margin equity = market value - debit balance.
+
+## Names: same thing, different names
+
+### Options
+
+| Same thing | Notes |
+| --- | --- |
+| Writer = seller = short | The side that collects the premium |
+
+| Same thing | Notes |
+| --- | --- |
+| Option buyer = holder = owner = long | Pays the premium |
+| Option seller = writer = short | Collects the premium |
+| Strike price = exercise price |  |
+| Uncovered = naked | Writing without the stock |
+
+### Bonds
+
+| Same thing | Notes |
+| --- | --- |
+| Coupon = nominal yield = stated yield | % of $1,000 par paid each year |
 
 | Idea | All the names it goes by |
 | --- | --- |
-| Acting for a customer, for a commission | Broker, agent, agency capacity |
-| Trading from the firm's own account, for a markup | Dealer, principal, principal capacity |
-| Firm that helps sell a new issue | Underwriter, investment banker, syndicate member |
-| Lead firm in an offering | Managing underwriter, syndicate manager, lead underwriter, book runner |
-| Firm that holds customer assets | Clearing firm, carrying firm |
-| Firm that only takes the orders | Introducing firm, correspondent firm |
-| State securities law | Blue-sky law, Uniform Securities Act |
-| Securities Act of 1933 | Paper Act, Truth in Securities Act, Prospectus Act |
-| Securities Exchange Act of 1934 | People Act, Exchange Act |
-| Exchange trading | Auction market, listed market, first market |
-| Off-exchange trading | OTC, dealer market, negotiated market, unlisted market, second market |
-| NYSE floor market maker | Designated market maker, DMM, specialist |
-| Price a dealer sells at | Ask, offer |
-| Preliminary prospectus | Red herring |
-| Final prospectus | Statutory prospectus |
-| The 20-day review period | Cooling-off period, waiting period |
-| Private placement | Regulation D offering |
-| Unregistered stock | Restricted stock, legend stock, letter stock |
-| Option to sell extra shares in an offering | Greenshoe, overallotment option |
-| Right of holders to buy new shares first | Preemptive right, subscription right, stock right |
 | Bond's repayment amount | Par, face value, principal |
 | Bond's fixed interest rate | Coupon, nominal yield, stated rate |
 | Bond's total return to maturity | Yield to maturity, YTM, basis |
@@ -266,37 +518,156 @@ The exam uses these terms interchangeably. If you know one name in each row, you
 | Property tax | Ad valorem tax |
 | Large bank CD that trades | Negotiable CD, jumbo CD |
 | Corporation's short-term unsecured note | Commercial paper, prime paper |
-| Option buyer | Holder, owner, long |
-| Option seller | Writer, short |
-| Option's fixed price | Strike price, exercise price |
-| Writing an option without the stock | Uncovered, naked |
+| Upward-sloping yield curve | Normal, positive, ascending |
+| Downward-sloping yield curve | Inverted, negative, descending |
+
+### Stocks and trading
+
+| Same thing | Notes |
+| --- | --- |
+| Ask = offer | What the customer pays to buy |
+| Bid | What the customer gets when selling |
+| Selling long = closing sale | Selling stock you own |
+| Selling short = opening sale | Selling stock you do not own |
+| Covering = closing purchase | Buying back a short |
+| Cost basis = adjusted cost basis after splits or stock dividends | Total paid / shares held |
+
+| Same thing | When to use which name |
+| --- | --- |
+| **Broker** = agent = agency capacity | Fills the order for the customer; paid a **commission** |
+| **Dealer** = principal = principal capacity; **market maker** when it quotes both sides all the time | Trades from its own inventory; paid a **markup or markdown** |
+
+| Same thing | Notes |
+| --- | --- |
+| Exchange trading = auction market = double-auction market = listed market = first market | Buyers bid up while sellers offer down |
+| Off-exchange trading = OTC = dealer market = negotiated market = second market | Unlisted stock through dealers |
+| Third market = Nasdaq Intermarket | Listed stock traded OTC through a dealer |
+| Fourth market = ECNs = dark pools (exam usage) | Institutions trading directly, no dealer |
+| DMM = designated market maker = specialist | Keeps a fair and orderly market in its stocks |
+| Floor broker = commission house broker | Executes customer orders on the floor |
+| Floor trader = registered competitive trader | Trades its own money on the floor |
+| Two-dollar broker | Takes overflow orders for busy floor brokers |
+
+| Idea | All the names it goes by |
+| --- | --- |
+| Unregistered stock | Restricted stock, legend stock, letter stock |
+| Right of holders to buy new shares first | Preemptive right, subscription right, stock right |
+| Stop order | Stop-loss order |
+| Order that stays open | GTC order, open order |
+| Profit not yet taken | Unrealized gain, paper gain |
+| Electronic ownership | Book entry |
+| Cost basis after a split or stock dividend | Adjusted cost basis |
+
+### New issues and offerings
+
+| Idea | All the names it goes by |
+| --- | --- |
+| Firm that helps sell a new issue | Underwriter, investment banker, syndicate member |
+| Lead firm in an offering | Managing underwriter, syndicate manager, lead underwriter, book runner |
+| Preliminary prospectus | Red herring |
+| Final prospectus | Statutory prospectus |
+| The 20-day review period | Cooling-off period, waiting period |
+| Private placement | Regulation D offering |
+| Option to sell extra shares in an offering | Greenshoe, overallotment option |
+
+### Funds and packaged products
+
+| Same thing | Notes |
+| --- | --- |
+| Open-end company = mutual fund | |
+
+| Idea | All the names it goes by |
+| --- | --- |
 | Mutual fund | Open-end fund, open-end management company |
 | Fund sales charge | Load |
 | Back-end load | Contingent deferred sales charge, CDSC |
 | Fund tax pass-through | Conduit theory, pipeline theory, Subchapter M |
 | Partnership program | DPP, limited partnership, flow-through entity |
 | Exploratory drilling | Wildcatting |
+| 403(b) plan | Tax-sheltered annuity, TSA |
+
+### Customers, accounts and suitability
+
+| Idea | All the names it goes by |
+| --- | --- |
+| Custodial account for a minor | UTMA account, UGMA account |
+| Firm that holds customer assets | Clearing firm, carrying firm |
+| Firm that only takes the orders | Introducing firm, correspondent firm |
+
+### Rules, regulators and registration
+
+| Idea | All the names it goes by |
+| --- | --- |
+| State securities law | Blue-sky law, Uniform Securities Act |
+| Securities Act of 1933 | Paper Act, Truth in Securities Act, Prospectus Act |
+| Securities Exchange Act of 1934 | People Act, Exchange Act |
+| Excessive trading for commissions | Churning |
+| Fake trading to show activity | Painting the tape, matched orders |
+| Inside information | Material nonpublic information, MNPI |
+| Unapproved outside securities deal | Selling away, private securities transaction |
+
+### Economy and risk
+
+| Idea | All the names it goes by |
+| --- | --- |
 | Market-wide risk | Systematic risk, market risk, non-diversifiable risk |
 | Single-company risk | Unsystematic risk, non-systematic risk, diversifiable risk, business risk |
 | Risk that money buys less | Inflation risk, purchasing power risk |
 | Risk the issuer cannot pay | Credit risk, default risk |
 | Risk of not being able to sell | Liquidity risk, marketability risk |
-| Stop order | Stop-loss order |
-| Order that stays open | GTC order, open order |
-| Profit not yet taken | Unrealized gain, paper gain |
-| Electronic ownership | Book entry |
-| Custodial account for a minor | UTMA account, UGMA account |
-| 403(b) plan | Tax-sheltered annuity, TSA |
-| Excessive trading for commissions | Churning |
-| Fake trading to show activity | Painting the tape, matched orders |
-| Inside information | Material nonpublic information, MNPI |
-| Unapproved outside securities deal | Selling away, private securities transaction |
 | Fed stimulus | Easing, loosening, expansionary or accommodative policy |
 | Fed restraint | Tightening, contractionary or restrictive policy |
-| Upward-sloping yield curve | Normal, positive, ascending |
-| Downward-sloping yield curve | Inverted, negative, descending |
 
-## Numbers to memorize: time
+## Formulas: all in one place
+
+### Options
+
+| To find | Calculate |
+| --- | --- |
+| Call intrinsic value | Stock price - strike, if positive |
+| Put intrinsic value | Strike - stock price, if positive |
+| Time value | Premium - intrinsic value |
+| Call breakeven | Strike + premium |
+| Put breakeven | Strike - premium |
+
+### Bonds
+
+| To find | Calculate |
+| --- | --- |
+| Current yield | Annual interest / current market price |
+| Bond quote to dollars | Quote x 10. One point = $10, 1/8 point = $1.25. 98 5/8 = $986.25. |
+| Tax-equivalent yield (municipal to taxable) | Municipal yield / (100% - tax bracket) |
+| After-tax yield (taxable to municipal) | Taxable yield x (100% - tax bracket) |
+| Conversion ratio | Par / conversion price |
+
+### Stocks and trading
+
+| To find | Calculate |
+| --- | --- |
+| After a split | Shares x ratio, price / ratio |
+| Cost basis after a stock dividend | Old price / (new shares / old shares) |
+| Shares outstanding | Issued - treasury |
+| Cumulative votes | Shares x open seats |
+| Earnings per share | (Net income - preferred dividends) / common shares |
+
+### Funds and packaged products
+
+| To find | Calculate |
+| --- | --- |
+| NAV per share | (Assets - liabilities) / shares outstanding |
+| Public offering price | NAV + sales charge |
+| Sales charge percentage | (POP - NAV) / POP |
+
+### Taxes and returns
+
+| Measure | Calculate |
+| --- | --- |
+| Current yield | Annual income (dividends or interest) / today's price |
+| Total return | (Income + gain or - loss) / cost basis |
+
+## Numbers to memorize
+
+### Time
 
 | Number | What it is |
 | --- | --- |
@@ -322,7 +693,7 @@ The exam uses these terms interchangeably. If you know one name in each row, you
 | 10 years | Look-back for statutory disqualification |
 | 8:00 am to 9:00 pm | Cold calling hours, in the prospect's time zone |
 
-## Numbers to memorize: money and percentages
+### Money and percentages
 
 | Number | What it is |
 | --- | --- |
@@ -355,121 +726,3 @@ The exam uses these terms interchangeably. If you know one name in each row, you
 | 15% | Greenshoe size |
 | 1% | Rule 144 volume test |
 | 59 1/2, 65, 73 | Penalty-free withdrawals; specified adult; RMDs begin |
-
-## Formulas
-
-| To find | Calculate |
-| --- | --- |
-| Current yield | Annual income / current market price |
-| Bond quote to dollars | Quote x 10. One point = $10, 1/8 point = $1.25. 98 5/8 = $986.25. |
-| Tax-equivalent yield (municipal to taxable) | Municipal yield / (100% - tax bracket) |
-| After-tax yield (taxable to municipal) | Taxable yield x (100% - tax bracket) |
-| Shares outstanding | Issued - treasury |
-| Cumulative votes | Shares x open seats |
-| NAV per share | (Assets - liabilities) / shares outstanding |
-| Public offering price | NAV + sales charge |
-| Sales charge percentage | (POP - NAV) / POP |
-| Conversion ratio | Par / conversion price |
-| Call breakeven | Strike + premium |
-| Put breakeven | Strike - premium |
-| Call intrinsic value | Stock price - strike, if positive |
-| Put intrinsic value | Strike - stock price, if positive |
-| Time value | Premium - intrinsic value |
-| Total return | (Income + gain or - loss) / cost basis |
-| Cost basis after a stock dividend | Old price / (new shares / old shares). $40 / (125/100) = $32 |
-| Margin equity | Market value - debit balance |
-| Spread | Ask - bid |
-| After a split | Shares x ratio, price / ratio |
-| Balance sheet | Assets = liabilities + shareholders' equity |
-| Working capital | Current assets - current liabilities |
-| Earnings per share | (Net income - preferred dividends) / common shares |
-
-## Bond interest: who taxes it and when it is paid
-
-| Bond | Federal tax | State and local tax | Interest is paid |
-| --- | --- | --- | --- |
-| Corporate | Taxable | Taxable | Every six months |
-| Treasury bills and STRIPS | Taxable | Exempt | At maturity |
-| Treasury notes and bonds | Taxable | Exempt | Every six months |
-| GNMA | Taxable | Taxable | Every month |
-| FNMA and FHLMC pass-throughs | Taxable | Taxable | Every month |
-| US territory | Exempt | Exempt in every state | Every six months |
-| Municipal | Exempt | Exempt only for residents of the issuing state | Every six months |
-
-## Cause and effect
-
-| When this happens | These follow |
-| --- | --- |
-| Interest rates rise | Bond and preferred prices fall. New bonds pay more. The dollar tends to rise. |
-| Interest rates fall | Bond prices rise. Callable bonds get called. Mortgages are prepaid. Reinvestment risk appears. |
-| The Fed buys securities | Money supply rises and rates fall |
-| The Fed sells securities | Money supply falls and rates rise |
-| Inflation rises | The Fed tightens. Fixed payments lose value. TIPS and stocks hold up better. |
-| The dollar strengthens | Exports fall, imports rise, and foreign holdings are worth fewer dollars |
-| A stock rises | Calls gain, puts lose, and convertibles rise with the stock |
-| Volatility rises | Option premiums rise |
-| Time passes | An option's time value shrinks |
-| A bond's price falls below par | Its current yield and YTM rise above the coupon |
-| A credit rating falls | The bond's yield rises and its price falls |
-| A company issues more shares | Existing owners are diluted, unless they use preemptive rights |
-| A company buys back shares | Fewer shares outstanding and higher earnings per share |
-
-## Who does it
-
-| Question | Answer |
-| --- | --- |
-| Who guarantees listed options | The OCC |
-| Who sets Regulation T | The Federal Reserve |
-| Who enforces MSRB rules for broker-dealers | FINRA |
-| Who insures brokerage accounts | SIPC |
-| Who insures bank deposits | FDIC |
-| Who receives CTRs and SARs | FinCEN |
-| Who keeps the sanctions list | OFAC |
-| Who declares a dividend and sets the record and payable dates | The board of directors |
-| Who sets the ex-dividend date | FINRA or the exchange |
-| Who approves new accounts and retail communications | A principal |
-| Who keeps the list of shareholders | The transfer agent |
-| Who holds a mutual fund's assets | The custodian bank |
-| Who settles trades between firms | DTCC |
-| Who bears the investment risk in a fixed annuity | The insurance company |
-| Who bears it in a variable annuity | The investor |
-| Who bears it in a defined benefit plan | The employer |
-| Who bears it in a defined contribution plan | The employee |
-| Who manages a limited partnership | The general partner |
-
-## The pairs most often confused
-
-| Pair | The one difference |
-| --- | --- |
-| SIPC and FDIC | Failed broker-dealer versus failed bank |
-| 1933 Act and 1934 Act | New issues versus trading |
-| STRIPS and Treasury receipts | Issued by the Treasury and government backed, versus issued by a brokerage firm and not |
-| Serial and series | A bond maturity type (a part repaid each year) versus an options term |
-| Capital market and money market | Stocks and long-term bonds versus debt with a year or less to maturity |
-| Secondary market and secondary offering | Ordinary trading versus an organized sale by existing holders |
-| Third market and fourth market | Listed stock through an OTC dealer versus institution to institution |
-| Firm commitment and best efforts | Underwriter bears the risk versus issuer bears the risk |
-| Restricted and control stock | Unregistered stock versus stock held by an insider |
-| Rights and warrants | Short and below market versus long and above market |
-| Statutory and cumulative voting | Votes per seat versus votes pooled |
-| Issued and outstanding | Includes treasury stock versus excludes it |
-| Callable and putable | Issuer's choice when rates fall (higher coupon) versus investor's choice when rates rise (lower coupon) |
-| GO and revenue bond | Taxes and a vote versus project income and no vote |
-| Treasury and municipal interest | No state tax versus no federal tax |
-| Municipal bond and territory bond | Free of state tax only in the issuing state versus free of all tax in every state |
-| Interest rate risk and reinvestment risk | Rates rise and prices fall versus rates fall and income falls |
-| Long put and short call | Bearish with limited risk versus bearish with unlimited risk |
-| Open-end and closed-end fund | Bought from the fund at NAV versus traded on an exchange |
-| ETF and ETN | Owns a portfolio versus a bank's unsecured promise |
-| Fixed and variable annuity | Insurer bears the risk versus investor bears it |
-| REIT and DPP | Passes income only versus passes income and losses |
-| Limit and stop order | Sets a price versus sets a trigger |
-| Ex-dividend and record date | Who is entitled versus when the list is read |
-| JTWROS and TIC | Survivor takes all versus share goes to the estate |
-| Traditional and Roth IRA | Deduct now and pay later versus pay now and withdraw tax-free |
-| Rollover and transfer | 60 days through the owner versus custodian to custodian |
-| CTR and SAR | Cash over $10,000 versus suspicion at $5,000, kept secret |
-| Retail communication and correspondence | More than 25 retail investors versus 25 or fewer |
-| Front running and insider trading | Knowledge of an order versus knowledge about a company |
-| Outside business activity and private securities transaction | Any outside work versus an outside securities deal |
-| U4 and U5 | Opens a registration versus closes it |
