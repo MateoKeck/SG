@@ -23,7 +23,7 @@ The points from my own misses and questions. Read this the morning of the exam.
 | Confirmations | Commission on agency trades always shown. Markup on principal trades usually hidden in one net price. |
 | Investment taxes | Short-term and long-term apply only to capital gains. Interest and dividends are income. Short-term gains taxed at ordinary rates; long-term at 0, 15 or 20%. |
 | Losses | Capital losses offset gains without limit, then $3,000 a year of other income; carry forward forever. Passive losses offset passive income only. |
-| Wash sale | Buy back within 30 days before or after a loss sale = loss disallowed (61-day window). |
+| Wash sale | Buy back within 30 days before or after a loss sale = loss disallowed (61-day window). Anything that lets you buy the stock counts as buying it back: calls, warrants, rights, convertibles. Puts do not. |
 | Current yield vs total return | CY = annual income ÷ today's price. Total return = (income ± gain or loss) ÷ cost basis. |
 | Estate tools | Only an irrevocable trust shrinks the taxable estate. TOD and revocable trusts only skip probate. |
 | Fiduciary | Trustee, custodian, executor, guardian. Not a joint owner or a beneficiary. |
