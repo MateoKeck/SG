@@ -377,6 +377,20 @@ Q Assets that a person places in an irrevocable trust:
 - Must be invested only in Treasury securities
 ! Irrevocable means the creator gives up control for good, which removes the assets from the taxable estate. A revocable trust can be changed, so its assets stay in the estate.
 
+Q Which of these is a fiduciary?
++ The trustee of a trust
+- A joint owner of a brokerage account
+- The minor named in a custodial account
+- The beneficiary of a trust
+! A fiduciary manages assets for someone else. A joint owner manages their own money, and minors and beneficiaries are the people a fiduciary serves.
+
+Q A wealthy client wants to reduce the size of his taxable estate and keep his heirs' inheritance out of probate. Which fits?
++ An irrevocable trust
+- A revocable living trust
+- A transfer on death account
+- A will
+! A revocable trust and a TOD account skip probate but leave the assets in the estate. Only an irrevocable trust removes them, because the owner gives up control. A will goes through probate.
+
 @ 3-2 | IRAs
 Q A 45-year-old withdraws $10,000 from a traditional IRA that was funded with deductible contributions, to pay for a vacation. The withdrawal is:
 + Taxed as ordinary income, with a 10% penalty
