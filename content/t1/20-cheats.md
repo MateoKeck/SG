@@ -45,6 +45,28 @@ The points from my own misses and questions. Read this the morning of the exam.
 | TOD vs joint account | Money for someone only after death, kept from their creditors now = TOD. A joint account gives the co-owner (and their creditors) access today. |
 | Account records | Copy sent to the customer within 30 days of opening, then at least every 36 months. Not every year. |
 
+## Same thing, different names: the exam set
+
+| Same thing | When to use which name |
+| --- | --- |
+| **Broker** = agent = agency capacity | Fills the order for the customer; paid a **commission** |
+| **Dealer** = principal = principal capacity; **market maker** when it quotes both sides all the time | Trades from its own inventory; paid a **markup or markdown** |
+| Buyer = holder = owner = long | Options and stock: the side that pays and owns |
+| Writer = seller = short | Options: the side that collects the premium |
+| Selling long = closing sale | Selling stock you own |
+| Selling short = opening sale | Selling stock you do not own |
+| Covering = closing purchase | Buying back a short |
+| Ask = offer | What the customer pays to buy |
+| Bid | What the customer receives to sell |
+| DMM = specialist | NYSE floor; older questions say specialist |
+| Floor broker = commission house broker | Executes customer orders on the floor |
+| Floor trader = registered competitive trader | Trades its own money on the floor |
+| Third market = Nasdaq Intermarket | Listed stock traded OTC |
+| Fourth market = ECNs = dark pools (exam usage) | Institutions trading directly |
+| Open-end company = mutual fund | |
+| Coupon = nominal yield = stated yield | % of $1,000 par paid each year |
+| Cost basis = adjusted cost basis after splits or stock dividends | Total paid ÷ shares held |
+
 ## In or out of the money
 
 Compare the stock price with the strike. Calls want the stock above the strike; puts want it below.
@@ -147,28 +169,6 @@ Covered or uncovered? Read the wording:
 | "Uncovered" or "naked" call | Uncovered: unlimited risk |
 
 Rule: no stock in the question = uncovered.
-
-## Same thing, different names: the exam set
-
-| Same thing | When to use which name |
-| --- | --- |
-| **Broker** = agent = agency capacity | Fills the order for the customer; paid a **commission** |
-| **Dealer** = principal = principal capacity; **market maker** when it quotes both sides all the time | Trades from its own inventory; paid a **markup or markdown** |
-| Buyer = holder = owner = long | Options and stock: the side that pays and owns |
-| Writer = seller = short | Options: the side that collects the premium |
-| Selling long = closing sale | Selling stock you own |
-| Selling short = opening sale | Selling stock you do not own |
-| Covering = closing purchase | Buying back a short |
-| Ask = offer | What the customer pays to buy |
-| Bid | What the customer receives to sell |
-| DMM = specialist | NYSE floor; older questions say specialist |
-| Floor broker = commission house broker | Executes customer orders on the floor |
-| Floor trader = registered competitive trader | Trades its own money on the floor |
-| Third market = Nasdaq Intermarket | Listed stock traded OTC |
-| Fourth market = ECNs = dark pools (exam usage) | Institutions trading directly |
-| Open-end company = mutual fund | |
-| Coupon = nominal yield = stated yield | % of $1,000 par paid each year |
-| Cost basis = adjusted cost basis after splits or stock dividends | Total paid ÷ shares held |
 
 ## Open-end, closed-end and UIT
 
