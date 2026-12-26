@@ -37,6 +37,23 @@ The points from my own misses and questions. Read this the morning of the exam.
 | Suitability picks | Pick the best fit for the stated goal; nothing is guaranteed. Money needed soon with a flexible date = money market fund. Elderly, income, keep principal = government (Treasury) income fund, not a balanced fund with stocks. |
 | Account records | Copy sent to the customer within 30 days of opening, then at least every 36 months. Not every year. |
 
+## Financial vs nonfinancial considerations
+
+Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
+
+| Financial (facts and numbers) | Nonfinancial (feelings, plans, situation) |
+| --- | --- |
+| Annual income and salary | Age |
+| Net worth and liquid net worth | Marital status, number and ages of children |
+| Assets: home, savings, investments | Risk tolerance: how they feel about losing money |
+| Debts and monthly interest costs | How they feel about carrying debt |
+| Monthly expenses and budget | Investment goals and time horizon |
+| Tax bracket | Investment experience |
+| Insurance coverage | Plans: kids' college, where to retire, buying a home |
+| Existing retirement accounts and balances | Values and attitudes, such as wanting only certain kinds of investments |
+
+Trap: "how concerned are they about debt" is nonfinancial even though it mentions debt. Feelings are always nonfinancial; the debt amount and its interest cost are financial.
+
 ## Matching the investment to the goal
 
 | Goal | Good fits | Poor fits (common traps) |
