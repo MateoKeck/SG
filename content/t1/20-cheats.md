@@ -128,6 +128,22 @@ Per share; × 100 for one contract. Buyer = long. Writer = short. There is no "l
 | Biggest risk if the stock **falls** | **Put writer** (strike − premium) |
 | Writer's obligation is the **opposite** of the buyer's right | Call writer **sells**, put writer **buys** |
 
+### Hedging: what protects (mitigates the risk of) a position
+
+**Rule: buy the option that makes money when your position loses money.**
+
+| Your position | You lose if the stock | Best protection | Partial protection (only the premium) |
+| --- | --- | --- | --- |
+| **Call writer, uncovered** (short call) | **Rises** | **Buy a call** (long call), or buy the stock (makes it covered) | Write a put |
+| **Put writer** (short put) | **Falls** | **Buy a put** (long put), or short the stock | Write a call |
+| **You own the stock** (long stock) | **Falls** | **Buy a put** (protective put) | Write a call (covered call) |
+| **You shorted the stock** (short stock) | **Rises** | **Buy a call** | Write a put |
+| **Call buyer or put buyer** | Moves the wrong way | Nothing needed: the most you can lose is the premium | |
+
+- **Short call → long call. Short put → long put.** Hedge an option you wrote with the same type of option, bought.
+- **Own stock → buy a put. Short stock → buy a call.**
+- **Trap:** a long put does not protect a short call. The put gains when the stock falls, but the short call loses when it rises.
+
 ### Covered or uncovered? Read the wording
 
 | Wording in the question | Means |
