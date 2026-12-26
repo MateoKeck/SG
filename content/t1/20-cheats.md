@@ -129,6 +129,31 @@ Per share; × 100 for one contract. Buyer = long. Writer = short. There is no "l
 | Biggest risk if the stock **falls** | **Put writer** (strike − premium) |
 | Writer's obligation is the **opposite** of the buyer's right | Call writer **sells**, put writer **buys** |
 
+### Stock positions (not options): long and short shares
+
+Not options, but the exam mixes them into options questions. Per share.
+
+| Position | Max gain | Max loss | Breakeven | Wants the stock to |
+| --- | --- | --- | --- | --- |
+| **Long stock** (you bought shares) | **Unlimited** | **Price paid** (stock to 0) | Price paid | Rise |
+| **Short stock** (you sold borrowed shares) | **Price sold** (stock to 0) — **limited** | **Unlimited** | Price sold | Fall |
+
+**Limited or unlimited? The one test:** a stock can rise forever but can only fall to $0.
+
+| Makes money when the stock | Gain is | Positions |
+| --- | --- | --- |
+| **Rises** | **Unlimited** | Long stock, long call |
+| **Falls** | **Limited** (stops at $0) | Short stock, long put |
+| Stays flat or moves against the buyer | **Limited** to the premium | Short call, short put |
+
+| Loses money when the stock | Loss is | Positions |
+| --- | --- | --- |
+| **Rises** with nothing to cover it | **Unlimited** | Short stock, uncovered short call |
+| **Falls** | **Limited** (stops at $0) | Long stock, short put |
+| Moves against a bought option | **Limited** to the premium | Long call, long put |
+
+- **Bearish positions (short stock, long put) can never have unlimited gain.** Example: short 1,000 shares + 10 long puts → **limited gains on both**.
+
 ### Hedging: what protects (mitigates the risk of) a position
 
 **Rule: buy the option that makes money when your position loses money.**
