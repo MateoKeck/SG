@@ -125,7 +125,7 @@ Per share; multiply by 100 for one contract.
 | Long stock | Unlimited | Price paid | Price paid | Falls |
 | Short stock | Price sold | **Unlimited** | Price sold | Rises |
 
-Rule of thumb: buyers can lose only the premium. Greatest risk if the stock goes up = short call (uncovered); if it falls = short put. Covered call = short call on stock you own, so the unlimited risk is gone.
+Rule of thumb: option buyers (long call, long put) can lose only the premium they paid. Option writers (short call, short put) collect the premium and carry the big risk; a short put writer may have to buy the stock, but is still a writer, not a buyer. Greatest risk if the stock goes up = short call (uncovered); if it falls = short put. Covered call = short call on stock you own, so the unlimited risk is gone.
 
 Covered or uncovered? Read the wording:
 
