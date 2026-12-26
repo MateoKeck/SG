@@ -86,6 +86,7 @@ Everything to review before the exam, grouped by topic. Each topic opens with my
 
 - **Call up, put down:** a call is in the money when the stock is *above* the strike; a put when it is *below*.
 - Example: 30 put, stock at 40 → **out** of the money.
+- Example: 45 put, stock at 42.50 → **in** the money, intrinsic value **2.50**.
 
 ### Value and breakeven
 
@@ -128,6 +129,9 @@ Per share; × 100 for one contract. Buyer = long. Writer = short. There is no "l
 | Biggest risk if the stock **rises** | **Call writer, uncovered** (unlimited) |
 | Biggest risk if the stock **falls** | **Put writer** (strike − premium) |
 | Writer's obligation is the **opposite** of the buyer's right | Call writer **sells**, put writer **buys** |
+| Covered call: what kind of strategy? | **Conservative way to earn income** (the premium) on stock you own; best if you expect little growth |
+
+- **Contracts × 100.** Example: write 4 70 puts at 5 → max loss (70 − 5) × 100 × 4 = **$26,000**. A short put is never unlimited.
 
 ### Stock positions (not options): long and short shares
 
@@ -203,7 +207,16 @@ Not options, but the exam mixes them into options questions. Per share.
 | Serial and series | A bond maturity type (a part repaid each year) versus an options term |
 
 - **OCC** issues and guarantees listed options. It standardizes **contract size (100 shares), strike, and expiration**. The **premium is not standardized**: the market sets it.
-- **Options agreement:** signed within **15 days** of account approval.
+### Opening an options account: the order
+
+| Step | What happens |
+| --- | --- |
+| 1 | **Determine suitability** (financial and nonfinancial info) and deliver the options disclosure document (ODD) |
+| 2 | **Principal approves** the account |
+| 3 | **First trade** can be made |
+| 4 | **Signed options agreement** returned within **15 days** of approval |
+
+- The signed agreement comes **last**. No agreement within 15 days → closing trades only.
 
 ## Bonds
 
@@ -254,11 +267,13 @@ Not options, but the exam mixes them into options questions. Per share.
 | --- | --- | --- | --- |
 | Corporate | Taxable | Taxable | Every six months |
 | Treasury bills and STRIPS | Taxable | Exempt | At maturity |
-| Treasury notes and bonds | Taxable | Exempt | Every six months |
+| Treasury notes and bonds (T-notes, T-bonds) | Taxable | Exempt | Every six months |
 | GNMA | Taxable | Taxable | Every month |
 | FNMA and FHLMC pass-throughs | Taxable | Taxable | Every month |
 | US territory | Exempt | Exempt in every state | Every six months |
 | Municipal | Exempt | Exempt only for residents of the issuing state | Every six months |
+
+- **Treasuries: federal tax yes, state tax no.** Munis: the reverse.
 
 ### Look-alike pairs (do not confuse)
 
@@ -297,6 +312,9 @@ Not options, but the exam mixes them into options questions. Per share.
 | The quote | Customer buys at the ask (offer), sells at the bid. Size is in hundreds of shares at the best price only, bid first: 10 x 12 = 1,000 bid, 1,200 offered. |
 | Spread | Ask - bid |
 | Limit and stop | A limit sets a price; a stop sets a trigger and then becomes a market order |
+| Stop-limit | Trigger first, then it becomes a **limit** order: fills only at the limit price or better |
+
+- **Stop-limit example:** sell 30 stop limit; trades 32, 29, 31, 33. The 29 trade **triggers** it (at or below 30), but 29 is below the 30 limit, so no fill. Next trade 31 is 30 or better → **fills at 31**.
 
 ### Broker or dealer, and the confirmation
 
@@ -359,7 +377,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | --- | --- |
 | Secondary market and secondary offering | Ordinary trading versus an organized sale by existing holders |
 | Third market and fourth market | Listed stock through an OTC dealer versus institution to institution |
-| Restricted and control stock | Unregistered stock versus stock held by an insider |
+| Restricted and control stock | **Restricted** = acquired other than through a registered public offering (private placement). **Control** = any stock held by an affiliate (insider, 10%+ owner), even if bought in the open market |
 | Rights and warrants | Short and below market versus long and above market |
 | Statutory and cumulative voting | Votes per seat versus votes pooled |
 | Issued and outstanding | Includes treasury stock versus excludes it |
@@ -372,6 +390,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | Firm commitment and best efforts | Underwriter bears the risk versus issuer bears the risk |
 | 1933 Act and 1934 Act | New issues versus trading |
 
+- **Shelf registration (Rule 415):** register once, sell in pieces over up to **3 years**. A prospectus supplement is filed for each sale.
 - **Federal covered** (mutual funds, listed stocks): register with the SEC only; states get a notice filing.
 - **Covered is not exempt.**
 
@@ -389,6 +408,17 @@ Not options, but the exam mixes them into options questions. Per share.
 | Secondary market? | No | **Yes** | No (sponsor may keep one) |
 | Identify by | Redeemable, continuous offering, NAV | Trades like a stock, fixed shares | Unmanaged, fixed portfolio, end date |
 
+### Share classes and sales charges
+
+| Class | Sales charge paid | 12b-1 fee | Clue in the question |
+| --- | --- | --- | --- |
+| **A** | **At purchase** (front-end load); lower at breakpoints | Low | Large amount, held for years |
+| **B** | **At sale** (back-end load, CDSC); shrinks each year, then converts to A | Higher | Charge declines over several years |
+| **C** | Little or none up front; usually **1% if sold within the first year** (level load) | Highest, every year | **"1% fee if sold in the first year"**, short holding period |
+
+- **The sales charge is paid by the investor, not the fund.** It pays the **underwriter and sales reps**. It is not a fund expense.
+- **Fund expenses** (management fee, salaries, operating costs) come from the expense ratio. 12b-1 fees are a fund expense for marketing.
+
 ### Fund math
 
 | To find | Calculate |
@@ -401,7 +431,7 @@ Not options, but the exam mixes them into options questions. Per share.
 
 - **Summary prospectus cover:** fund name, share classes, tickers, where to get the full prospectus. **Not** the adviser's name.
 - **ETF** owns a portfolio of securities.
-- **ETN** = a bank's unsecured debt tracking an index. Issuer fails → holders can lose.
+- **ETN** = a bank's **senior unsecured debt** tracking an index. Trades on an exchange, **pays no interest**, has a **maturity date**, owns no portfolio. Issuer fails → holders can lose.
 
 ### Look-alike pairs (do not confuse)
 
@@ -497,6 +527,8 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | TOD vs joint account | Money for someone only after death, kept from their creditors now = TOD. A joint account gives the co-owner (and their creditors) access today. |
 | Fiduciary | Trustee, custodian (UTMA/UGMA), executor, administrator, guardian, conservator, receiver in bankruptcy. Not a joint owner or a beneficiary. |
 | Account records | Copy sent to the customer within 30 days of opening, then at least every 36 months. |
+| Margin in a partnership account | Allowed **unless the partnership agreement restricts it** |
+| Margin in a corporate account | Allowed if the corporate charter or bylaws permit it |
 
 | Pair | The one difference |
 | --- | --- |
