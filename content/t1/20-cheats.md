@@ -8,6 +8,33 @@ level: 0
 
 These are the fast-review tables: synonyms, look-alike terms, the numbers to memorize, formulas and cause-and-effect chains.
 
+## Before the test: my review list
+
+The points from my own misses and questions. Read this the morning of the exam.
+
+| Topic | Remember |
+| --- | --- |
+| Stock dividend or split cost basis | New shares ÷ old shares = factor. Old price ÷ factor = new basis. 100 → 125 shares = 1.25; $40 ÷ 1.25 = $32. Check: 125 × $32 = $4,000. Never subtract the percent. |
+| Long or short | Assume long unless the question says or implies selling something not owned: borrowed, sold to open, wrote, bearish. |
+| Open and close words | Selling long = closing sale. Selling short = opening sale. Covering = closing purchase. No existing position means the trade opens one. |
+| Order placement | BLiSS: buy limits and sell stops go below the market. "At least this price" = a limit. |
+| The quote | Customer buys at the ask, sells at the bid. Size is in hundreds of shares at the best price only, bid first. |
+| Broker or dealer | Filled from the firm's own inventory = dealer. Bought from another firm for the customer = broker. |
+| Confirmations | Commission on agency trades always shown. Markup on principal trades usually hidden in one net price. |
+| Investment taxes | Short-term and long-term apply only to capital gains. Interest and dividends are income. Short-term gains taxed at ordinary rates; long-term at 0, 15 or 20%. |
+| Losses | Capital losses offset gains without limit, then $3,000 a year of other income; carry forward forever. Passive losses offset passive income only. |
+| Wash sale | Buy back within 30 days before or after a loss sale = loss disallowed (61-day window). |
+| Current yield vs total return | CY = annual income ÷ today's price. Total return = (income ± gain or loss) ÷ cost basis. |
+| Estate tools | Only an irrevocable trust shrinks the taxable estate. TOD and revocable trusts only skip probate. |
+| Fiduciary | Trustee, custodian, executor, guardian. Not a joint owner or a beneficiary. |
+| Federal covered | Mutual funds and listed stocks: register with the SEC only. Covered is not exempt. |
+| Summary prospectus cover | Fund name, share classes, tickers, and where to get the full prospectus (website, phone, email). Not the adviser's name. |
+| FinCEN vs FINRA | FinCEN (Treasury) takes SARs and CTRs. FINRA regulates broker-dealers. |
+| MSRB | Writes municipal rules but cannot enforce them. FINRA enforces for broker-dealers. |
+| CE inactive vs suspended | Missed Regulatory Element = automatic CE inactive, ends when done; 2 years = registration ended. Suspended = penalty after a case. |
+| Time limits | SIE valid 4 years. Top-off exam or lapsed registration: 2 years, up to 5 with continuing education while out. U4 and U5 updates: 30 days. |
+| Account records | Copy sent to the customer within 30 days of opening, then at least every 36 months. Not every year. |
+
 ## Same thing, different names
 
 The exam uses these terms interchangeably. If you know one name in each row, you know them all.
@@ -156,7 +183,8 @@ The exam uses these terms interchangeably. If you know one name in each row, you
 | Call intrinsic value | Stock price - strike, if positive |
 | Put intrinsic value | Strike - stock price, if positive |
 | Time value | Premium - intrinsic value |
-| Total return | (Income + change in price) / starting value |
+| Total return | (Income + gain or - loss) / cost basis |
+| Cost basis after a stock dividend | Old price / (new shares / old shares). $40 / (125/100) = $32 |
 | Margin equity | Market value - debit balance |
 | Spread | Ask - bid |
 | After a split | Shares x ratio, price / ratio |
