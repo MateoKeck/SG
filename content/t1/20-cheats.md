@@ -122,8 +122,9 @@ Per share; × 100 for one contract. Buyer = long. Writer = short. There is no "l
 
 | Quick answer | |
 | --- | --- |
-| Most any **buyer** can lose | The **premium** |
-| Most any **writer** can make | The **premium** |
+| Most a call or put **buyer** can lose (no stock involved) | The **premium** |
+| Most an **uncovered writer** can make | The **premium** |
+| Covered call / protective put | Stock is involved, so use the formulas in the tables above |
 | Biggest risk if the stock **rises** | **Call writer, uncovered** (unlimited) |
 | Biggest risk if the stock **falls** | **Put writer** (strike − premium) |
 | Writer's obligation is the **opposite** of the buyer's right | Call writer **sells**, put writer **buys** |
@@ -206,7 +207,7 @@ Per share; × 100 for one contract. Buyer = long. Writer = short. There is no "l
 - **No interest payments.** Buy below par, get $1,000 at maturity.
 - **Most price swing** when rates change.
 - **Never for an income goal.**
-- Taxed yearly on growth = **phantom income** (accretion).
+- Taxed yearly on growth = **phantom income** (accretion). Not on municipal zeros (no federal tax).
 
 ### Municipal bonds: who can issue
 
@@ -267,7 +268,7 @@ Per share; × 100 for one contract. Buyer = long. Writer = short. There is no "l
 
 | Rule | Remember |
 | --- | --- |
-| BLiSS | Buy limits and sell stops go below the market. Sell limits and buy stops go above. "At least this price" = a limit. |
+| BLiSS | Buy limits and sell stops go below the market. Sell limits and buy stops go above. Buy limit = this price **or lower**; sell limit = this price **or higher**. |
 | The quote | Customer buys at the ask (offer), sells at the bid. Size is in hundreds of shares at the best price only, bid first: 10 x 12 = 1,000 bid, 1,200 offered. |
 | Spread | Ask - bid |
 | Limit and stop | A limit sets a price; a stop sets a trigger and then becomes a market order |
@@ -325,7 +326,7 @@ Per share; × 100 for one contract. Buyer = long. Writer = short. There is no "l
 
 - **Penny stock = under $5 and unlisted.**
 - **Risk disclosure document** before the first trade; **monthly statements**.
-- **Exempt:** established customers, unsolicited trades.
+- **Exempt:** established customers, unsolicited trades, institutional accredited investors.
 
 ### Look-alike pairs (do not confuse)
 
@@ -337,7 +338,7 @@ Per share; × 100 for one contract. Buyer = long. Writer = short. There is no "l
 | Rights and warrants | Short and below market versus long and above market |
 | Statutory and cumulative voting | Votes per seat versus votes pooled |
 | Issued and outstanding | Includes treasury stock versus excludes it |
-| Ex-dividend and record date | Who is entitled versus when the list is read |
+| Ex-dividend date and record date | Ex-date: buy on or after it → **no dividend** (set by FINRA or the exchange). Record date: must be on the books that day (set by the board). **Under T+1 they are the same day** for stocks. Mutual funds: ex-date is the business day after the record date, set by the fund's board. |
 
 ## New issues and offerings
 
@@ -423,7 +424,7 @@ Per share; × 100 for one contract. Buyer = long. Writer = short. There is no "l
 
 | Pair | The one difference |
 | --- | --- |
-| Traditional and Roth IRA | Deduct now and pay later versus pay now and withdraw tax-free |
+| Traditional and Roth IRA | Contributions may be deductible, withdrawals taxed, versus after-tax contributions, qualified withdrawals tax-free |
 | Rollover and transfer | 60 days through the owner versus custodian to custodian |
 
 ## Customers, accounts and suitability
@@ -469,7 +470,7 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | --- | --- |
 | Estate tools | Only an irrevocable trust shrinks the taxable estate. TOD and revocable trusts only skip probate. A will goes through probate. |
 | TOD vs joint account | Money for someone only after death, kept from their creditors now = TOD. A joint account gives the co-owner (and their creditors) access today. |
-| Fiduciary | Trustee, custodian, executor, guardian. Not a joint owner or a beneficiary. |
+| Fiduciary | Trustee, custodian (UTMA/UGMA), executor, administrator, guardian, conservator, receiver in bankruptcy. Not a joint owner or a beneficiary. |
 | Account records | Copy sent to the customer within 30 days of opening, then at least every 36 months. |
 
 | Pair | The one difference |
@@ -492,7 +493,7 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | Who regulates broker-dealers day to day | FINRA |
 | Who keeps the sanctions list | OFAC |
 | Who declares a dividend and sets the record and payable dates | The board of directors |
-| Who sets the ex-dividend date | FINRA or the exchange |
+| Who sets the ex-dividend date | FINRA (OTC) or the exchange (listed). Under T+1 it is the same day as the record date. |
 | Who approves new accounts and retail communications | A principal |
 | Who keeps the list of shareholders | The transfer agent |
 | Who holds a mutual fund's assets | The custodian bank |
@@ -543,10 +544,6 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 
 | Same thing | Notes |
 | --- | --- |
-| Writer = seller = short | The side that collects the premium |
-
-| Same thing | Notes |
-| --- | --- |
 | Option buyer = holder = owner = long | Pays the premium |
 | Option seller = writer = short | Collects the premium |
 | Strike price = exercise price |  |
@@ -565,7 +562,7 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | Bond's total return to maturity | Yield to maturity, YTM, basis |
 | Risk-free rate of return | 13-week T-bill, 91-day T-bill |
 | Tax each year on a zero-coupon bond's growth | Phantom income, annual accretion of the discount |
-| Unsecured corporate bond | Debenture, senior debt |
+| Unsecured corporate bond | Debenture |
 | Lowest-ranking bond | Subordinated debenture, subordinated debt, junior debt |
 | Low-rated bond | High-yield, junk, speculative, non-investment grade, below investment grade |
 | Lowest investment grade rating | BBB (S&P, Fitch), Baa (Moody's) |
@@ -731,7 +728,7 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | Same day | Cash settlement |
 | 7 calendar days | Mutual fund must pay redemption proceeds |
 | 15 days | File a CTR; return a signed options agreement |
-| 15, then 10, then 30 business days | Temporary holds for suspected exploitation of a senior |
+| 15, then 10, then 30 business days | Temporary hold for suspected exploitation of a specified adult (55 business days max; the 30 only if reported to a state agency) |
 | 20 days | Minimum cooling-off period |
 | 20 business days | Minimum time a tender offer stays open |
 | 25, 40, 90 days | Prospectus delivery after an offering: listed IPO, unlisted follow-on, unlisted IPO |
