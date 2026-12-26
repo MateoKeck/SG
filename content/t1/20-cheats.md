@@ -33,6 +33,8 @@ The points from my own misses and questions. Read this the morning of the exam.
 | MSRB | Writes municipal rules but cannot enforce them. FINRA enforces for broker-dealers. |
 | CE inactive vs suspended | Missed Regulatory Element = automatic CE inactive, ends when done; 2 years = registration ended. Suspended = penalty after a case. |
 | Time limits | SIE valid 4 years. Top-off exam or lapsed registration: 2 years, up to 5 with continuing education while out. U4 and U5 updates: 30 days. |
+| Financial vs nonfinancial | Financial = facts with a dollar figure: income, debts, interest costs, assets. Nonfinancial = feelings and plans: risk attitude, how they feel about debt, family goals, where to retire. |
+| Suitability picks | Pick the best fit for the stated goal; nothing is guaranteed. Money needed soon with a flexible date = money market fund. Elderly, income, keep principal = government (Treasury) income fund, not a balanced fund with stocks. |
 | Account records | Copy sent to the customer within 30 days of opening, then at least every 36 months. Not every year. |
 
 ## Matching the investment to the goal
