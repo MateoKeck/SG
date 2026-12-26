@@ -43,7 +43,8 @@ Everything to review before the exam, grouped by topic. Each topic opens with my
 | **Call** | Right to **buy** the stock. Bullish. | Must **sell** the stock if assigned. Bearish. |
 | **Put** | Right to **sell** the stock. Bearish. | Must **buy** the stock if assigned. Bullish. |
 
-Buyers pay the premium and hold rights. Writers collect the premium and take on obligations.
+- **Buyer** pays the premium, gets a **right**.
+- **Writer** collects the premium, takes on an **obligation**.
 
 | Action | Creates | To close it |
 | --- | --- | --- |
@@ -52,7 +53,8 @@ Buyers pay the premium and hold rights. Writers collect the premium and take on 
 | Buy a put | Long put | Sell the put (closing sale) |
 | Sell (write) a put | Short put | Buy the put back (closing purchase) |
 
-Buy = long, sell or write = short, for every option. You cannot "buy a short": buying back a short only closes it.
+- **Buy = long. Sell or write = short.** True for calls and puts.
+- **You cannot "buy a short."** Buying back a short only closes it.
 
 ### In or out of the money
 
@@ -82,7 +84,8 @@ Buy = long, sell or write = short, for every option. You cannot "buy a short": b
 | **Call** | In the money | At the money | Out of the money |
 | **Put** | Out of the money | At the money | In the money |
 
-Memory hook: call up, put down. A 30 put with the stock at 40 is out of the money.
+- **Call up, put down:** a call is in the money when the stock is *above* the strike; a put when it is *below*.
+- Example: 30 put, stock at 40 → **out** of the money.
 
 ### Value and breakeven
 
@@ -94,7 +97,7 @@ Memory hook: call up, put down. A 30 put with the stock at 40 is out of the mone
 | Call breakeven | Strike + premium |
 | Put breakeven | Strike - premium |
 
-Worked example: an 80 put costs 7 with the stock at 75. Intrinsic = 80 - 75 = 5. Time value = 7 - 5 = 2.
+- Example: 80 put, premium 7, stock at 75 → intrinsic **5** (80 − 75), time value **2** (7 − 5).
 
 ### Maximum gain, maximum loss, the risk
 
@@ -111,7 +114,13 @@ Per share; multiply by 100 for one contract.
 | Long stock | Unlimited | Price paid | Price paid | Falls |
 | Short stock | Price sold | **Unlimited** | Price sold | Rises |
 
-Rule of thumb: option buyers (long call, long put) can lose only the premium they paid. Option writers (short call, short put) collect the premium and carry the big risk; a short put writer may have to buy the stock, but is still a writer, not a buyer. Greatest risk if the stock rises = short call (uncovered); if it falls = short put.
+| Quick answer | |
+| --- | --- |
+| Most a **buyer** (long call, long put) can lose | The **premium** |
+| Most a **writer** (short call, short put) can make | The **premium** |
+| Biggest risk if the stock **rises** | **Short call, uncovered** (unlimited) |
+| Biggest risk if the stock **falls** | **Short put** (strike − premium) |
+| Short put writer is assigned | Must **buy** the stock, but is still a **writer** |
 
 ### Covered or uncovered? Read the wording
 
@@ -121,7 +130,7 @@ Rule of thumb: option buyers (long call, long put) can lose only the premium the
 | "Writes a call", "sells a call", "short call" with no stock mentioned | **Uncovered (naked)**: unlimited risk |
 | "Uncovered" or "naked" call | Uncovered: unlimited risk |
 
-Rule: no stock in the question = uncovered.
+- **No stock mentioned = uncovered.**
 
 ### What moves an option
 
@@ -145,7 +154,8 @@ Rule: no stock in the question = uncovered.
 | Long put and short call | Bearish with limited risk versus bearish with unlimited risk |
 | Serial and series | A bond maturity type (a part repaid each year) versus an options term |
 
-The OCC issues and guarantees listed options. A signed options agreement is due within 15 days of approval.
+- **OCC** issues and guarantees listed options.
+- **Options agreement:** signed within **15 days** of account approval.
 
 ## Bonds
 
@@ -159,7 +169,8 @@ The OCC issues and guarantees listed options. A signed options agreement is due 
 | After-tax yield (taxable to municipal) | Taxable yield x (100% - tax bracket) |
 | Conversion ratio | Par / conversion price |
 
-Worked example: a 5% bond pays 5% of $1,000 par = $50 a year. Bought at $900: $50 / $900 = 5.6% current yield. The coupon is always a percent of par, never of the price.
+- **Coupon is a % of $1,000 par**, never of the price.
+- Example: 5% bond = $50 a year. Bought at $900 → $50 ÷ $900 = **5.6%** current yield.
 
 | When this happens | These follow |
 | --- | --- |
@@ -170,7 +181,10 @@ Worked example: a 5% bond pays 5% of $1,000 par = $50 a year. Bought at $900: $5
 
 ### Zero-coupon bonds
 
-No periodic interest: bought below par, paid $1,000 at maturity. Because all the return comes at the end, their prices swing the most when rates change. Never fit an income goal. The yearly growth is taxed as phantom income (accretion).
+- **No interest payments.** Buy below par, get $1,000 at maturity.
+- **Most price swing** when rates change.
+- **Never for an income goal.**
+- Taxed yearly on growth = **phantom income** (accretion).
 
 ### Municipal bonds: who can issue
 
@@ -182,7 +196,9 @@ No periodic interest: bought below par, paid $1,000 at maturity. Because all the
 | Authorities (port, airport, toll road, transit) | Corporations, on their own |
 | U.S. territories (Puerto Rico, Guam, U.S. Virgin Islands) | Foreign governments |
 
-Rule of thumb: municipal = state level or below, plus territories. Anything federal is not municipal. A city can issue an industrial development bond for a company, but the city is still the issuer. The MSRB writes municipal rules but cannot enforce them; FINRA enforces for broker-dealers.
+- **Municipal = state level or below, plus territories.** Anything federal is not municipal.
+- **Industrial development bond:** the city is the issuer, the company pays it back.
+- **MSRB writes** muni rules, cannot enforce. **FINRA enforces** for broker-dealers.
 
 ### Who taxes the interest, and when it is paid
 
@@ -208,13 +224,13 @@ Rule of thumb: municipal = state level or below, plus territories. Anything fede
 | Interest rate risk and reinvestment risk | Rates rise and prices fall versus rates fall and income falls |
 | Capital market and money market | Stocks and long-term bonds versus debt with a year or less to maturity |
 
-Capital markets are used by governments too (Treasuries, munis), not only companies.
+- **Capital markets** are used by governments too (Treasuries, munis), not only companies.
 
 ## Stocks and trading
 
 ### Long or short, opening or closing
 
-Assume a position is long unless the question says, or clearly implies, that the person sold something they do not own: borrowed, sold to open, wrote, bearish.
+- **Default = long.** Short only if the question says borrowed, sold to open, wrote, or bearish.
 
 | Exam wording | Means |
 | --- | --- |
@@ -223,7 +239,7 @@ Assume a position is long unless the question says, or clearly implies, that the
 | Opening sale (sell to open) = selling short | Sell shares you do not own: short, bearish |
 | Closing purchase (buy to close) = covering | Buy back shares you sold short: out |
 
-Rule: no existing position means the trade opens one. A trade against an existing position closes it.
+- **No position yet → the trade opens one.** A trade against an existing position closes it.
 
 ### Orders and quotes
 
@@ -241,7 +257,8 @@ Rule: no existing position means the trade opens one. A trade against an existin
 | **Broker** = agent = agency capacity | Fills the order for the customer; paid a **commission** |
 | **Dealer** = principal = principal capacity; **market maker** when it quotes both sides all the time | Trades from its own inventory; paid a **markup or markdown** |
 
-Filled from the firm's own inventory = dealer. Bought from another firm for the customer = broker. On the confirmation, the commission on an agency trade is always shown; the markup on a principal trade is usually hidden in one net price.
+- **From the firm's own inventory = dealer.** From another firm for the customer = broker.
+- **Confirmation:** commission (broker) always shown; markup (dealer) usually hidden in one net price.
 
 ### Markets and who is on the floor
 
@@ -256,11 +273,18 @@ Filled from the firm's own inventory = dealer. Bought from another firm for the 
 | Floor trader = registered competitive trader | Trades its own money on the floor |
 | Two-dollar broker | Takes overflow orders for busy floor brokers |
 
-Listed = approved by an exchange. Registered = filed with the SEC. Every listed stock is registered; not every registered stock is listed.
+- **Listed** = approved by an exchange. **Registered** = filed with the SEC.
+- Every listed stock is registered; not every registered stock is listed.
 
 ### Corporate actions and cost basis
 
-Stock dividend or split, step by step: new shares / old shares = factor; old price / factor = new cost basis. 100 to 125 shares = 1.25; $40 / 1.25 = $32. Check: 125 x $32 = $4,000. Never subtract the percent.
+| Step | Example: 25% stock dividend, 100 shares at $40 |
+| --- | --- |
+| 1. New shares ÷ old shares = factor | 125 ÷ 100 = **1.25** |
+| 2. Old price ÷ factor = new basis | $40 ÷ 1.25 = **$32** |
+| 3. Check: total cost unchanged | 125 × $32 = **$4,000** |
+
+- **Never subtract the percent** ($40 − 25% = $30 is wrong).
 
 | To find | Calculate |
 | --- | --- |
@@ -277,7 +301,9 @@ Stock dividend or split, step by step: new shares / old shares = factor; old pri
 
 ### Penny stocks
 
-Under $5 and unlisted. A risk disclosure document goes out before the first penny stock trade, and monthly statements are required. Exempt: established customers and unsolicited trades.
+- **Penny stock = under $5 and unlisted.**
+- **Risk disclosure document** before the first trade; **monthly statements**.
+- **Exempt:** established customers, unsolicited trades.
 
 ### Look-alike pairs (do not confuse)
 
@@ -298,7 +324,8 @@ Under $5 and unlisted. A risk disclosure document goes out before the first penn
 | Firm commitment and best efforts | Underwriter bears the risk versus issuer bears the risk |
 | 1933 Act and 1934 Act | New issues versus trading |
 
-Federal covered securities (mutual funds, listed stocks) register with the SEC only; states may ask only for a notice filing. Covered is not exempt.
+- **Federal covered** (mutual funds, listed stocks): register with the SEC only; states get a notice filing.
+- **Covered is not exempt.**
 
 ## Funds and packaged products
 
@@ -324,7 +351,9 @@ Federal covered securities (mutual funds, listed stocks) register with the SEC o
 
 ### Summary prospectus, ETFs and ETNs
 
-Summary prospectus cover: fund name, share classes, tickers, and where to get the full prospectus (website, phone, email). Not the adviser's name. ETF = owns a portfolio of securities. ETN = senior unsecured debt of a bank or financial institution that tracks an index; if the issuer fails, holders can lose.
+- **Summary prospectus cover:** fund name, share classes, tickers, where to get the full prospectus. **Not** the adviser's name.
+- **ETF** owns a portfolio of securities.
+- **ETN** = a bank's unsecured debt tracking an index. Issuer fails → holders can lose.
 
 ### Look-alike pairs (do not confuse)
 
@@ -344,7 +373,8 @@ Summary prospectus cover: fund name, share classes, tickers, and where to get th
 | Current yield | Annual income (dividends or interest) / today's price |
 | Total return | (Income + gain or - loss) / cost basis |
 
-Income = dividends or interest received while holding. Gain or loss = sale price - cost basis (including commissions).
+- **Income** = dividends or interest received while holding.
+- **Gain or loss** = sale price − cost basis (commissions included).
 
 ### How returns are taxed
 
@@ -357,7 +387,7 @@ Income = dividends or interest received while holding. Gain or loss = sale price
 | Long-term capital gain (held more than 1 year) | Lower rate: 0%, 15% or 20% |
 | Mutual fund capital gains distribution | Always long-term |
 
-Short-term and long-term apply only to capital gains and losses. Interest and dividends are income.
+- **Short-term / long-term apply only to capital gains and losses.** Interest and dividends are income.
 
 ### Losses and the wash sale
 
@@ -366,7 +396,8 @@ Short-term and long-term apply only to capital gains and losses. Interest and di
 | Capital loss | Capital gains without limit, then up to $3,000 a year of other income ($1,500 married filing separately) | Carries forward with no time limit |
 | Passive loss (DPPs, most rental real estate) | Passive income only | Carries forward; freed against any income when the whole activity is sold |
 
-Wash sale: buying back within 30 days before or after a loss sale (a 61-day window) disallows the loss. Calls, warrants, rights and convertibles on the stock count as buying it back; puts do not.
+- **Wash sale:** buy back within **30 days before or after** a loss sale (61-day window) → loss disallowed.
+- **Counts as buying back:** calls, warrants, rights, convertibles. **Does not:** puts.
 
 | Pair | The one difference |
 | --- | --- |
@@ -390,7 +421,7 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | Insurance coverage | Plans: kids' college, where to retire, buying a home |
 | Existing retirement accounts and balances | Values and attitudes |
 
-Trap: "how concerned are they about debt" is nonfinancial. Feelings are always nonfinancial.
+- **Feelings are always nonfinancial** ("how concerned are they about debt").
 
 ### Matching the investment to the goal
 
@@ -408,7 +439,7 @@ Trap: "how concerned are they about debt" is nonfinancial. Feelings are always n
 | Diversification | Mutual funds, especially balanced and asset allocation funds; add bonds to stocks, foreign to domestic | A single stock or sector fund |
 | Speculation | Options, futures, commodities, high-yield bonds, DPPs, thinly traded stocks | Anything for a retiree's safety money |
 
-Pick the best fit for the one goal the question stresses; nothing is guaranteed.
+- **Pick the best fit for the one goal the question stresses.** Nothing is guaranteed.
 
 ### Accounts, estates and fiduciaries
 
@@ -480,7 +511,9 @@ Pick the best fit for the one goal the question stresses; nothing is guaranteed.
 | Inflation rises | The Fed tightens. Fixed payments lose value. TIPS and stocks hold up better. |
 | The dollar strengthens | Exports fall, imports rise, and foreign holdings are worth fewer dollars |
 
-Balance sheet: assets = liabilities + shareholders' equity. Working capital = current assets - current liabilities. Margin equity = market value - debit balance.
+- **Assets = liabilities + shareholders' equity**
+- **Working capital = current assets − current liabilities**
+- **Margin equity = market value − debit balance**
 
 ## Names: same thing, different names
 
