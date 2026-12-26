@@ -536,6 +536,155 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 
 ## Rules, regulators and registration
 
+### Regulator map: who is under whom
+
+<figure class="diagram" data-fig="rv-reg-sec" style="max-width:600px">
+<svg class="dg r" viewBox="0 0 560 432" role="img" aria-label="The SEC and the self-regulatory organizations under it. Congress writes the laws. The SEC is the top federal securities regulator. Under it: FINRA for broker-dealers and the OTC market; the MSRB, which writes municipal rules only; the exchanges for their own markets; the OCC for listed options; and DTCC for settlement. MSRB rules are enforced by FINRA and the SEC for broker-dealers and by the bank regulators for banks.">
+<rect class="box" x="170" y="6" width="220" height="34" rx="8" stroke-width="1.5"/>
+<text x="280.0" y="27.5" text-anchor="middle" class="b">Congress: writes the laws</text>
+<line class="ln-mut" x1="280" y1="40" x2="280.0" y2="52.0" stroke-width="2"/>
+<polygon class="fill-mut" points="280,62 274.5,52.0 285.5,52.0"/>
+<rect class="box-acc" x="20" y="62" width="520" height="76" rx="8" stroke-width="1.5"/>
+<text x="280.0" y="86.5" text-anchor="middle" class="b">SEC: top federal securities regulator</text>
+<text x="280.0" y="104.5" text-anchor="middle" class="sm">Registers securities, broker-dealers and exchanges</text>
+<text x="280.0" y="122.5" text-anchor="middle" class="sm">Civil cases only. Criminal cases go to the DOJ</text>
+<text x="280" y="162" text-anchor="middle" class="sm mut">Self-regulatory organizations (SROs) under the SEC</text>
+<line class="ln-mut" x1="103" y1="138" x2="103.0" y2="160.0" stroke-width="2"/>
+<polygon class="fill-mut" points="103,170 97.5,160.0 108.5,160.0"/>
+<line class="ln-mut" x1="280" y1="138" x2="280.0" y2="160.0" stroke-width="2"/>
+<polygon class="fill-mut" points="280,170 274.5,160.0 285.5,160.0"/>
+<line class="ln-mut" x1="457" y1="138" x2="457.0" y2="160.0" stroke-width="2"/>
+<polygon class="fill-mut" points="457,170 451.5,160.0 462.5,160.0"/>
+<rect class="box" x="20" y="172" width="166" height="124" rx="8" stroke-width="1.5"/>
+<text x="103.0" y="196.0" text-anchor="middle" class="b">FINRA</text>
+<text x="103.0" y="213.0" text-anchor="middle" class="sm">Broker-dealers + reps</text>
+<text x="103.0" y="230.0" text-anchor="middle" class="sm">OTC market</text>
+<text x="103.0" y="247.0" text-anchor="middle" class="sm">Exams, U4 / U5</text>
+<text x="103.0" y="264.0" text-anchor="middle" class="sm">Fines, bars, arbitration</text>
+<text x="103.0" y="281.0" text-anchor="middle" class="sm">Enforces MSRB for BDs</text>
+<rect class="box" x="197" y="172" width="166" height="124" rx="8" stroke-width="1.5"/>
+<text x="280.0" y="196.0" text-anchor="middle" class="b">MSRB</text>
+<text x="280.0" y="213.0" text-anchor="middle" class="sm">Writes muni rules ONLY</text>
+<text x="280.0" y="230.0" text-anchor="middle" class="sm">No enforcement</text>
+<text x="280.0" y="247.0" text-anchor="middle" class="sm">Covers BDs + banks</text>
+<text x="280.0" y="264.0" text-anchor="middle" class="sm">NOT issuers</text>
+<text x="280.0" y="281.0" text-anchor="middle" class="sm">Pay-to-play: $250</text>
+<rect class="box" x="374" y="172" width="166" height="124" rx="8" stroke-width="1.5"/>
+<text x="457.0" y="204.5" text-anchor="middle" class="b">Exchanges</text>
+<text x="457.0" y="221.5" text-anchor="middle" class="sm">NYSE, Nasdaq, Cboe</text>
+<text x="457.0" y="238.5" text-anchor="middle" class="sm">Listing + trading</text>
+<text x="457.0" y="255.5" text-anchor="middle" class="sm">rules for their</text>
+<text x="457.0" y="272.5" text-anchor="middle" class="sm">own markets only</text>
+<rect class="box" x="20" y="308" width="166" height="110" rx="8" stroke-width="1.5"/>
+<text x="103.0" y="333.5" text-anchor="middle" class="b">OCC</text>
+<text x="103.0" y="350.5" text-anchor="middle" class="sm">Options Clearing Corp</text>
+<text x="103.0" y="367.5" text-anchor="middle" class="sm">Issues + guarantees</text>
+<text x="103.0" y="384.5" text-anchor="middle" class="sm">every listed option</text>
+<text x="103.0" y="401.5" text-anchor="middle" class="sm">SRO for its members</text>
+<rect class="box" x="197" y="308" width="166" height="110" rx="8" stroke-width="1.5"/>
+<text x="280.0" y="333.5" text-anchor="middle" class="b">DTCC</text>
+<text x="280.0" y="350.5" text-anchor="middle" class="sm">Holds securities</text>
+<text x="280.0" y="367.5" text-anchor="middle" class="sm">electronically</text>
+<text x="280.0" y="384.5" text-anchor="middle" class="sm">Settles trades</text>
+<text x="280.0" y="401.5" text-anchor="middle" class="sm">SRO for its members</text>
+<rect class="box-trap" x="374" y="308" width="166" height="110" rx="8" stroke-width="1.5"/>
+<text x="457.0" y="333.5" text-anchor="middle" class="b">Who enforces MSRB?</text>
+<text x="457.0" y="350.5" text-anchor="middle" class="sm">Broker-dealers:</text>
+<text x="457.0" y="367.5" text-anchor="middle" class="sm">FINRA (+ SEC)</text>
+<text x="457.0" y="384.5" text-anchor="middle" class="sm">Banks: Comptroller,</text>
+<text x="457.0" y="401.5" text-anchor="middle" class="sm">the Fed, FDIC</text>
+</svg>
+<figcaption>Congress → SEC → the SROs. FINRA polices broker-dealers and the OTC market. The MSRB only writes rules; others enforce them.</figcaption>
+</figure>
+
+<figure class="diagram" data-fig="rv-reg-gov" style="max-width:600px">
+<svg class="dg r" viewBox="0 0 560 470" role="img" aria-label="Government bodies outside the SEC. The Treasury Department contains the IRS for taxes, FinCEN for anti-money laundering reports, OFAC for the sanctions list, and the Comptroller of the Currency for national banks. The Federal Reserve runs monetary policy and Regulation T. State administrators enforce state securities law; NASAA is their association. The FTC runs the Do Not Call list, the DOJ prosecutes crimes, and the CFTC with the NFA covers futures.">
+<rect class="box-acc" x="20" y="6" width="520" height="46" rx="8" stroke-width="1.5"/>
+<text x="280.0" y="24.5" text-anchor="middle" class="b">Treasury Department</text>
+<text x="280.0" y="42.5" text-anchor="middle" class="sm">Issues Treasury bills, notes and bonds</text>
+<line class="ln-mut" x1="147" y1="52" x2="147.0" y2="56.0" stroke-width="2"/>
+<polygon class="fill-mut" points="147,66 141.5,56.0 152.5,56.0"/>
+<line class="ln-mut" x1="413" y1="52" x2="413.0" y2="56.0" stroke-width="2"/>
+<polygon class="fill-mut" points="413,66 407.5,56.0 418.5,56.0"/>
+<rect class="box" x="20" y="66" width="255" height="82" rx="8" stroke-width="1.5"/>
+<text x="147.5" y="102.5" text-anchor="middle" class="b">IRS</text>
+<text x="147.5" y="120.5" text-anchor="middle" class="sm">Collects federal taxes</text>
+<rect class="box" x="285" y="66" width="255" height="82" rx="8" stroke-width="1.5"/>
+<text x="412.5" y="86.0" text-anchor="middle" class="b">FinCEN</text>
+<text x="412.5" y="103.0" text-anchor="middle" class="sm">Bank Secrecy Act / AML</text>
+<text x="412.5" y="120.0" text-anchor="middle" class="sm">CTR: cash over $10,000 (15 days)</text>
+<text x="412.5" y="137.0" text-anchor="middle" class="sm">SAR: $5,000+ suspicious (30 days)</text>
+<rect class="box" x="20" y="156" width="255" height="82" rx="8" stroke-width="1.5"/>
+<text x="147.5" y="184.5" text-anchor="middle" class="b">OFAC (an office)</text>
+<text x="147.5" y="201.5" text-anchor="middle" class="sm">Sanctions (SDN) list</text>
+<text x="147.5" y="218.5" text-anchor="middle" class="sm">Match → block + report</text>
+<rect class="box" x="285" y="156" width="255" height="82" rx="8" stroke-width="1.5"/>
+<text x="412.5" y="176.0" text-anchor="middle" class="b">Comptroller of the Currency</text>
+<text x="412.5" y="193.0" text-anchor="middle" class="sm">Charters national banks</text>
+<text x="412.5" y="210.0" text-anchor="middle" class="sm">Enforces MSRB for them</text>
+<text x="412.5" y="227.0" text-anchor="middle" class="sm">Not the Options Clearing Corp</text>
+<rect class="box" x="20" y="254" width="255" height="112" rx="8" stroke-width="1.5"/>
+<text x="147.5" y="280.5" text-anchor="middle" class="b">Federal Reserve (the Fed)</text>
+<text x="147.5" y="297.5" text-anchor="middle" class="sm">Central bank, independent</text>
+<text x="147.5" y="314.5" text-anchor="middle" class="sm">Monetary policy (FOMC)</text>
+<text x="147.5" y="331.5" text-anchor="middle" class="sm">Reg T: 50%, pay by T+3</text>
+<text x="147.5" y="348.5" text-anchor="middle" class="sm">Reg U: bank loans for securities</text>
+<rect class="box" x="285" y="254" width="255" height="112" rx="8" stroke-width="1.5"/>
+<text x="412.5" y="280.5" text-anchor="middle" class="b">State administrators</text>
+<text x="412.5" y="297.5" text-anchor="middle" class="sm">Blue-sky law (Uniform Securities Act)</text>
+<text x="412.5" y="314.5" text-anchor="middle" class="sm">Register firms, agents, securities</text>
+<text x="412.5" y="331.5" text-anchor="middle" class="sm">in their state</text>
+<text x="412.5" y="348.5" text-anchor="middle" class="sm">NASAA = association, no power</text>
+<rect class="box" x="20" y="380" width="166" height="82" rx="8" stroke-width="1.5"/>
+<text x="103.0" y="408.5" text-anchor="middle" class="b">FTC</text>
+<text x="103.0" y="425.5" text-anchor="middle" class="sm">Do Not Call list,</text>
+<text x="103.0" y="442.5" text-anchor="middle" class="sm">telemarketing</text>
+<rect class="box" x="197" y="380" width="166" height="82" rx="8" stroke-width="1.5"/>
+<text x="280.0" y="408.5" text-anchor="middle" class="b">DOJ</text>
+<text x="280.0" y="425.5" text-anchor="middle" class="sm">Criminal cases,</text>
+<text x="280.0" y="442.5" text-anchor="middle" class="sm">prison. SEC refers</text>
+<rect class="box" x="374" y="380" width="166" height="82" rx="8" stroke-width="1.5"/>
+<text x="457.0" y="408.5" text-anchor="middle" class="b">CFTC → NFA</text>
+<text x="457.0" y="425.5" text-anchor="middle" class="sm">Futures, not</text>
+<text x="457.0" y="442.5" text-anchor="middle" class="sm">securities</text>
+</svg>
+<figcaption>The Treasury holds the IRS, FinCEN, OFAC and the Comptroller. The Fed and the states stand on their own.</figcaption>
+</figure>
+
+<figure class="diagram" data-fig="rv-reg-insure" style="max-width:600px">
+<svg class="dg r" viewBox="0 0 560 250" role="img" aria-label="The two insurers, which are not securities regulators. SIPC protects customers of a failed broker-dealer: up to $500,000 total, of which up to $250,000 cash. It does not cover market losses. The FDIC protects bank depositors up to $250,000 per depositor, per bank, per ownership category.">
+<text x="280" y="18" text-anchor="middle" class="sm mut">Insurers: they pay when a firm FAILS. Neither is a securities regulator.</text>
+<rect class="box-acc" x="20" y="30" width="255" height="212" rx="8" stroke-width="1.5"/>
+<text x="147.5" y="64.0" text-anchor="middle" class="b">SIPC</text>
+<text x="147.5" y="81.0" text-anchor="middle" class="sm">Securities Investor Protection Corp</text>
+<text x="147.5" y="98.0" text-anchor="middle" class="sm">Hook: what do you hold at a</text>
+<text x="147.5" y="115.0" text-anchor="middle" class="b">BROKER? SECURITIES.</text>
+<text x="147.5" y="132.0" text-anchor="middle" class="sm">Broker-dealer fails → customers</text>
+<text x="147.5" y="149.0" text-anchor="middle" class="sm">get missing cash + securities</text>
+<text x="147.5" y="166.0" text-anchor="middle" class="sm">$500,000 total, $250,000 cash</text>
+<text x="147.5" y="183.0" text-anchor="middle" class="sm">No market losses, commodities,</text>
+<text x="147.5" y="200.0" text-anchor="middle" class="sm">fixed annuities, currency</text>
+<text x="147.5" y="217.0" text-anchor="middle" class="sm">Funded by members, not government</text>
+<rect class="box-acc" x="285" y="30" width="255" height="212" rx="8" stroke-width="1.5"/>
+<text x="412.5" y="64.0" text-anchor="middle" class="b">FDIC</text>
+<text x="412.5" y="81.0" text-anchor="middle" class="sm">Federal Deposit Insurance Corp</text>
+<text x="412.5" y="98.0" text-anchor="middle" class="sm">Hook: what do you do at a</text>
+<text x="412.5" y="115.0" text-anchor="middle" class="b">BANK? You DEPOSIT.</text>
+<text x="412.5" y="132.0" text-anchor="middle" class="sm">Bank fails → bank depositors</text>
+<text x="412.5" y="149.0" text-anchor="middle" class="sm">$250,000 per depositor,</text>
+<text x="412.5" y="166.0" text-anchor="middle" class="sm">per bank, per ownership category</text>
+<text x="412.5" y="183.0" text-anchor="middle" class="sm">Federal agency</text>
+<text x="412.5" y="200.0" text-anchor="middle" class="sm">Nothing to do with</text>
+<text x="412.5" y="217.0" text-anchor="middle" class="sm">brokerage accounts</text>
+</svg>
+<figcaption>SIPC = your broker failed. FDIC = your bank failed.</figcaption>
+</figure>
+
+- **FDIC:** Federal **Deposit**. What do you do at a **BANK**? You **DEPOSIT**. FDIC covers **bank depositors**.
+- **SIPC:** **Securities** Investor Protection. What do you hold at a **BROKER**? **SECURITIES**. SIPC covers **broker-dealer customers** when the firm fails.
+- **The MSRB has no power over issuers.** It covers firms (BDs, banks) that underwrite and trade munis, not the municipalities that issue them.
+- **OTC market = FINRA.** Exchanges police only their own markets.
+
 ### Who does it
 
 | Question | Answer |
@@ -576,11 +725,62 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 
 ### Communications, AML and prohibited acts
 
+| Type | Who gets it | Principal approval? |
+| --- | --- | --- |
+| **Retail communication** | More than 25 retail investors in 30 days | **Before use** |
+| **Correspondence** | 25 or fewer retail investors in 30 days | **No preapproval**; review after use is fine |
+| **Institutional communication** | Institutions only: BDs, banks, insurers, fund companies, governments (a municipality), anyone with $50M+, or a person acting for an institution | No preapproval; covered by supervisory procedures |
+| **Not communications with the public** | **Internal memos** to the firm's own staff | — |
+
+| Rule | Remember |
+| --- | --- |
+| Outside business activity | **Written notice before any outside paid work** (parking cars, real estate sales). A passive investment (being a limited partner) needs no notice |
+| Private securities transaction (selling away) | Offering to sell a securities deal outside the firm (an LP interest): written notice, and approval if paid |
+| Sharing in profits and losses | **Joint account + prior written approval of the firm.** Share in proportion to money put in, unless immediate family |
+| Fee-based account | Suits **active traders**. Buy-and-hold → a commission account (fee-based would be reverse churning) |
+| MSRB pay-to-play (G-37) | A municipal finance professional may give **up to $250 per election** only to a candidate **she can vote for**. Over that → 2-year ban on business with that issuer |
+
 | Pair | The one difference |
 | --- | --- |
 | CTR and SAR | Cash over $10,000 versus suspicion at $5,000, kept secret |
 | Retail communication and correspondence | More than 25 retail investors versus 25 or fewer |
 | Front running and insider trading | Knowledge of an order versus knowledge about a company |
+
+## Records: how long firms keep them
+
+<figure class="diagram" data-fig="rv-records" style="max-width:600px">
+<svg class="dg r" viewBox="0 0 560 236" role="img" aria-label="How long broker-dealers keep records. Organizational documents: life of the firm. Blotters, ledgers and account records: six years. Anti-money laundering records: five years. Written complaints: four years. Most other records, including communications, confirmations and order tickets: three years. The first two years must be easily accessible.">
+<text x="110" y="36" text-anchor="end" class="b">Life of the firm</text>
+<rect class="box" x="120" y="14" width="420" height="34" rx="8" stroke-width="1.5"/>
+<text x="130" y="36" text-anchor="start" class="sm">Articles, minute books, Form BD</text>
+<text x="110" y="78" text-anchor="end" class="b">6 years</text>
+<rect class="box" x="120" y="56" width="360" height="34" rx="8" stroke-width="1.5"/>
+<text x="130" y="78" text-anchor="start" class="sm">Blotters, ledgers, account records</text>
+<text x="110" y="120" text-anchor="end" class="b">5 years</text>
+<rect class="box" x="120" y="98" width="300" height="34" rx="8" stroke-width="1.5"/>
+<text x="130" y="120" text-anchor="start" class="sm">AML: CTR, SAR, ID records</text>
+<text x="110" y="162" text-anchor="end" class="b">4 years</text>
+<rect class="box-acc" x="120" y="140" width="240" height="34" rx="8" stroke-width="1.5"/>
+<text x="130" y="162" text-anchor="start" class="sm">Written complaints</text>
+<text x="110" y="204" text-anchor="end" class="b">3 years</text>
+<rect class="box" x="120" y="182" width="180" height="34" rx="8" stroke-width="1.5"/>
+<text x="130" y="204" text-anchor="start" class="sm">Almost everything else</text>
+<text x="280" y="228" text-anchor="middle" class="sm mut">First 2 years: easily accessible (at the office). After that: offsite is fine.</text>
+</svg>
+<figcaption>Life, 6, 5, 4, 3. Complaints are the only 4-year record.</figcaption>
+</figure>
+
+| Kept | Records |
+| --- | --- |
+| **Life of the firm** | Articles of incorporation or partnership, minute books, stock certificate books, **Form BD** and its amendments, licenses |
+| **6 years** | **Blotters** (daily record of trades, cash and securities in and out) · **General ledger** (assets, liabilities, net worth) · **Stock record** (every security held and where) · **Customer ledgers** (account statements) · **Customer account records** (new account form, margin agreement): 6 years after the account closes · Designation of principals |
+| **5 years** | **AML:** CTRs, SARs and their backup, customer ID (CIP) records after the account closes, wire transfers of $3,000+ |
+| **4 years** | **Written customer complaints** |
+| **3 years** | **Communications** (retail, correspondence, institutional, advertising) · Confirmations · Order tickets · Trial balances · Ledgers of securities and money borrowed or loaned, dividends and interest received · U4 / U5 and fingerprints, after a person leaves · Office lists · Compensation records · Compliance manuals |
+
+- **Hook: Life, 6, 5, 4, 3.** Founding papers forever. Money and positions 6. AML 5. Complaints 4. Everything else 3.
+- **First 2 years** of 3- and 6-year records must be easily accessible. After that, offsite is fine if retrievable.
+- **No time stated in a rule** → FINRA's default is 6 years.
 
 ## Economy and risk
 
