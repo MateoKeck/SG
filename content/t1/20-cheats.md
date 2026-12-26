@@ -35,7 +35,141 @@ The points from my own misses and questions. Read this the morning of the exam.
 | Time limits | SIE valid 4 years. Top-off exam or lapsed registration: 2 years, up to 5 with continuing education while out. U4 and U5 updates: 30 days. |
 | Financial vs nonfinancial | Financial = facts with a dollar figure: income, debts, interest costs, assets. Nonfinancial = feelings and plans: risk attitude, how they feel about debt, family goals, where to retire. |
 | Suitability picks | Pick the best fit for the stated goal; nothing is guaranteed. Money needed soon with a flexible date = money market fund. Elderly, income, keep principal = government (Treasury) income fund, not a balanced fund with stocks. |
+| Options value | Intrinsic value = how far in the money (call: stock - strike; put: strike - stock; never below 0). Time value = premium - intrinsic. 80 put, stock 75, premium 7: intrinsic 5, time 2. |
+| Penny stock rules | Risk disclosure document before the first penny stock trade. Monthly statements required. Exempt: established customers and unsolicited trades. |
+| Capital markets | Used by governments too (Treasuries, munis), not only companies. Long-term money; money markets are 1 year or less. |
+| Secondary market for funds | Closed-end fund shares trade on exchanges. Mutual fund shares and UIT units are redeemed with the issuer, not traded. |
+| ETNs | Senior unsecured debt of a bank or financial institution. Track an index; if the issuer fails, holders can lose. |
+| Current yield on a bond | Annual interest ÷ price paid. 5% coupon = $50; $50 ÷ $900 = 5.6%. Coupon is always % of $1,000 par. |
+| Zero-coupon volatility | No periodic interest, so all the return comes at maturity; prices swing the most when rates change. |
+| TOD vs joint account | Money for someone only after death, kept from their creditors now = TOD. A joint account gives the co-owner (and their creditors) access today. |
 | Account records | Copy sent to the customer within 30 days of opening, then at least every 36 months. Not every year. |
+
+## In or out of the money
+
+Compare the stock price with the strike. Calls want the stock above the strike; puts want it below.
+
+<figure class="diagram" data-fig="rv-itm" style="max-width:600px">
+<svg class="dg r" viewBox="0 0 560 150" role="img" aria-label="Number line with the strike price in the middle. Calls are in the money when the stock is above the strike and out of the money below it. Puts are the reverse: in the money below the strike, out of the money above it.">
+<line class="ln-ink" x1="40" y1="40" x2="520" y2="40" stroke-width="1.5"/>
+<text x="280" y="26" text-anchor="middle" class="b">Strike</text>
+<line class="ln-ink" x1="280" y1="32" x2="280" y2="48" stroke-width="1.5"/>
+<text x="140" y="26" text-anchor="middle" class="sm mut">Stock below strike</text>
+<text x="420" y="26" text-anchor="middle" class="sm mut">Stock above strike</text>
+<text x="20" y="78" text-anchor="start" class="b">Call</text>
+<rect class="box" x="60" y="60" width="210" height="34" rx="8" stroke-width="1.5"/>
+<text x="165.0" y="81.5" text-anchor="middle" class="sm">Out of the money</text>
+<rect class="box-acc" x="290" y="60" width="230" height="34" rx="8" stroke-width="1.5"/>
+<text x="405.0" y="81.5" text-anchor="middle" class="sm">In the money</text>
+<text x="20" y="122" text-anchor="start" class="b">Put</text>
+<rect class="box-acc" x="60" y="104" width="210" height="34" rx="8" stroke-width="1.5"/>
+<text x="165.0" y="125.5" text-anchor="middle" class="sm">In the money</text>
+<rect class="box" x="290" y="104" width="230" height="34" rx="8" stroke-width="1.5"/>
+<text x="405.0" y="125.5" text-anchor="middle" class="sm">Out of the money</text>
+</svg>
+<figcaption>Call up, put down: each is in the money on its own side of the strike.</figcaption>
+</figure>
+
+| | Stock above strike | Stock at strike | Stock below strike |
+| --- | --- | --- | --- |
+| **Call** | In the money | At the money | Out of the money |
+| **Put** | Out of the money | At the money | In the money |
+
+Memory hook: call up, put down. A 30 put with the stock at 40 is out of the money: nobody sells at 30 what the market pays 40 for.
+
+## Who buys, who sells in options
+
+| | Buyer (holder, long, owner) | Writer (seller, short) |
+| --- | --- | --- |
+| **Call** | Right to **buy** the stock. Bullish. | Must **sell** the stock if assigned. Bearish. |
+| **Put** | Right to **sell** the stock. Bearish. | Must **buy** the stock if assigned. Bullish. |
+
+<figure class="diagram" data-fig="rv-buysell" style="max-width:600px">
+<svg class="dg r" viewBox="0 0 560 186" role="img" aria-label="Two by two grid. Call buyer: right to buy, bullish. Call writer: must sell, bearish. Put buyer: right to sell, bearish. Put writer: must buy, bullish.">
+<text x="200" y="18" text-anchor="middle" class="b">Buyer (long)</text>
+<text x="200" y="34" text-anchor="middle" class="sm mut">pays the premium, has a right</text>
+<text x="440" y="18" text-anchor="middle" class="b">Writer (short)</text>
+<text x="440" y="34" text-anchor="middle" class="sm mut">collects the premium, has a duty</text>
+<text x="20" y="78" text-anchor="start" class="b">Call</text>
+<rect class="box-acc" x="90" y="52" width="220" height="52" rx="8" stroke-width="1.5"/>
+<text x="200.0" y="73.5" text-anchor="middle" class="b">BUY</text>
+<text x="200.0" y="91.5" text-anchor="middle" class="sm">right to buy · bullish</text>
+<rect class="box-trap" x="330" y="52" width="220" height="52" rx="8" stroke-width="1.5"/>
+<text x="440.0" y="73.5" text-anchor="middle" class="b">SELL</text>
+<text x="440.0" y="91.5" text-anchor="middle" class="sm">must sell · bearish</text>
+<text x="20" y="148" text-anchor="start" class="b">Put</text>
+<rect class="box-trap" x="90" y="122" width="220" height="52" rx="8" stroke-width="1.5"/>
+<text x="200.0" y="143.5" text-anchor="middle" class="b">SELL</text>
+<text x="200.0" y="161.5" text-anchor="middle" class="sm">right to sell · bearish</text>
+<rect class="box-acc" x="330" y="122" width="220" height="52" rx="8" stroke-width="1.5"/>
+<text x="440.0" y="143.5" text-anchor="middle" class="b">BUY</text>
+<text x="440.0" y="161.5" text-anchor="middle" class="sm">must buy · bullish</text>
+</svg>
+<figcaption>Call buyer buys, call writer sells, put buyer sells, put writer buys.</figcaption>
+</figure>
+
+Buyers pay the premium and hold rights. Writers collect the premium and take on obligations.
+
+## Options: maximum gain, maximum loss, the risk
+
+Per share; multiply by 100 for one contract.
+
+| Position | Max gain | Max loss | Breakeven | Hurt if the stock |
+| --- | --- | --- | --- | --- |
+| **Long call** | Unlimited | Premium | Strike + premium | Falls |
+| **Short call** (uncovered) | Premium | **Unlimited** | Strike + premium | **Rises** |
+| **Long put** | Strike - premium (stock to 0) | Premium | Strike - premium | Rises |
+| **Short put** | Premium | Strike - premium (stock to 0) | Strike - premium | Falls |
+| Long stock | Unlimited | Price paid | Price paid | Falls |
+| Short stock | Price sold | **Unlimited** | Price sold | Rises |
+
+Rule of thumb: buyers can lose only the premium. Greatest risk if the stock goes up = short call (uncovered); if it falls = short put. Covered call = short call on stock you own, so the unlimited risk is gone.
+
+## Same thing, different names: the exam set
+
+| Same thing | When to use which name |
+| --- | --- |
+| **Broker** = agent = agency capacity | Fills the order for the customer; paid a **commission** |
+| **Dealer** = principal = principal capacity; **market maker** when it quotes both sides all the time | Trades from its own inventory; paid a **markup or markdown** |
+| Buyer = holder = owner = long | Options and stock: the side that pays and owns |
+| Writer = seller = short | Options: the side that collects the premium |
+| Selling long = closing sale | Selling stock you own |
+| Selling short = opening sale | Selling stock you do not own |
+| Covering = closing purchase | Buying back a short |
+| Ask = offer | What the customer pays to buy |
+| Bid | What the customer receives to sell |
+| DMM = specialist | NYSE floor; older questions say specialist |
+| Floor broker = commission house broker | Executes customer orders on the floor |
+| Floor trader = registered competitive trader | Trades its own money on the floor |
+| Third market = Nasdaq Intermarket | Listed stock traded OTC |
+| Fourth market = ECNs = dark pools (exam usage) | Institutions trading directly |
+| Open-end company = mutual fund | |
+| Coupon = nominal yield = stated yield | % of $1,000 par paid each year |
+| Cost basis = adjusted cost basis after splits or stock dividends | Total paid ÷ shares held |
+
+## Open-end, closed-end and UIT
+
+| | Open-end (mutual fund) | Closed-end | UIT |
+| --- | --- | --- | --- |
+| Managed? | Yes, by an adviser | Yes, by an adviser | **No**, fixed portfolio |
+| Shares | New shares sold all the time | Fixed number after the IPO | Units sold once |
+| How you buy | From the fund at **POP** (NAV + sales charge) | On an exchange at **market price** | From the sponsor |
+| How you get out | **Redeem** with the fund at NAV | **Sell** on the exchange | Redeem with the trust |
+| Price | NAV-based | Supply and demand: premium or discount to NAV | NAV-based |
+| Secondary market? | No | **Yes** | No (sponsor may keep one) |
+| Identify by | Redeemable, continuous offering, NAV | Trades like a stock, fixed shares | Unmanaged, fixed portfolio, end date |
+
+## Who can issue municipal bonds
+
+| Can issue municipal bonds | Cannot |
+| --- | --- |
+| States and their agencies (state housing finance agencies, state universities) | The federal government (Treasury) |
+| Cities, counties, towns, villages | Federal agencies (GNMA, TVA) |
+| School districts and special districts (water, sewer, fire) | Government-sponsored enterprises (Fannie Mae, Freddie Mac, Federal Home Loan Banks) |
+| Authorities (port, airport, toll road, transit) | Corporations, on their own |
+| U.S. territories (Puerto Rico, Guam, U.S. Virgin Islands) | Foreign governments |
+
+Rule of thumb: municipal = state level or below, plus territories. Anything federal is not municipal. A city can issue an industrial development bond for a company, but the city is still the issuer.
 
 ## Financial vs nonfinancial considerations
 
