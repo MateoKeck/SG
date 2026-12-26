@@ -35,6 +35,22 @@ The points from my own misses and questions. Read this the morning of the exam.
 | Time limits | SIE valid 4 years. Top-off exam or lapsed registration: 2 years, up to 5 with continuing education while out. U4 and U5 updates: 30 days. |
 | Account records | Copy sent to the customer within 30 days of opening, then at least every 36 months. Not every year. |
 
+## Matching the investment to the goal
+
+| Goal | Good fits | Poor fits (common traps) |
+| --- | --- | --- |
+| Safety / keep the money | Treasuries and agency bonds, CDs, money market funds, fixed annuities, investment-grade bonds and bond funds | Stocks, high-yield bonds, options |
+| Moderate growth | Blue-chip and defensive stocks, diversified stock funds | Options, penny stocks |
+| Aggressive growth | Technology stocks, sector funds, small companies | Bonds, money market funds |
+| Income | Bonds, REITs, CMOs, preferred stock, utility stocks | Zero-coupon bonds (no payments until maturity), growth stocks |
+| Tax-free income | Municipal bonds and muni funds; Roth IRA withdrawals | Munis in an IRA (already tax-sheltered) |
+| High income, more risk | High-yield (junk) bonds and their funds | Treasuries for this goal: too little income |
+| Liquidity | Exchange-listed and Nasdaq stocks, mutual funds, public REITs | DPPs, non-traded REITs, thinly traded OTC stocks |
+| Diversification | Mutual funds, especially balanced and asset allocation funds; add bonds to stocks, foreign to domestic | A single stock or sector fund |
+| Speculation | Options, futures, commodities, high-yield bonds, DPPs, thinly traded stocks | Anything for a retiree's safety money |
+
+Rule of thumb: match the investment to the one goal the question stresses. Income means regular payments, so zero-coupon bonds never fit. Liquidity means sold quickly at a fair price, so partnerships never fit.
+
 ## Same thing, different names
 
 The exam uses these terms interchangeably. If you know one name in each row, you know them all.
