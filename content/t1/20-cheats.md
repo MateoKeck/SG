@@ -121,6 +121,7 @@ Per share; multiply by 100 for one contract.
 | **Covered call** (own the stock + short call) | Strike - stock cost + premium | Stock cost - premium (stock to 0) | Stock cost - premium | Falls |
 | **Long put** | Strike - premium (stock to 0) | Premium | Strike - premium | Rises |
 | **Short put** | Premium | Strike - premium (stock to 0) | Strike - premium | Falls |
+| **Protective put** (own the stock + long put) | Unlimited | Stock cost + premium - strike | Stock cost + premium | Falls (but only to the strike) |
 | Long stock | Unlimited | Price paid | Price paid | Falls |
 | Short stock | Price sold | **Unlimited** | Price sold | Rises |
 
