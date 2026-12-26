@@ -110,6 +110,17 @@ Memory hook: call up, put down. A 30 put with the stock at 40 is out of the mone
 
 Buyers pay the premium and hold rights. Writers collect the premium and take on obligations.
 
+How each position is opened and closed:
+
+| Action | Creates | To close it |
+| --- | --- | --- |
+| Buy a call | Long call | Sell the call (closing sale) |
+| Sell (write) a call | Short call | Buy the call back (closing purchase) |
+| Buy a put | Long put | Sell the put (closing sale) |
+| Sell (write) a put | Short put | Buy the put back (closing purchase) |
+
+Buy = long, sell or write = short, for every option. You cannot "buy a short" anything: buying back a short only closes it.
+
 ## Options: maximum gain, maximum loss, the risk
 
 Per share; multiply by 100 for one contract.
