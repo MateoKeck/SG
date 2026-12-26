@@ -118,12 +118,23 @@ Per share; multiply by 100 for one contract.
 | --- | --- | --- | --- | --- |
 | **Long call** | Unlimited | Premium | Strike + premium | Falls |
 | **Short call** (uncovered) | Premium | **Unlimited** | Strike + premium | **Rises** |
+| **Covered call** (own the stock + short call) | Strike - stock cost + premium | Stock cost - premium (stock to 0) | Stock cost - premium | Falls |
 | **Long put** | Strike - premium (stock to 0) | Premium | Strike - premium | Rises |
 | **Short put** | Premium | Strike - premium (stock to 0) | Strike - premium | Falls |
 | Long stock | Unlimited | Price paid | Price paid | Falls |
 | Short stock | Price sold | **Unlimited** | Price sold | Rises |
 
 Rule of thumb: buyers can lose only the premium. Greatest risk if the stock goes up = short call (uncovered); if it falls = short put. Covered call = short call on stock you own, so the unlimited risk is gone.
+
+Covered or uncovered? Read the wording:
+
+| Wording in the question | Means |
+| --- | --- |
+| "Covered call", "writes a call against stock owned", "owns 100 shares and sells 1 call" | **Covered**: limited risk; the stock is already there to deliver |
+| "Writes a call", "sells a call", "short call" with no stock mentioned | **Uncovered (naked)**: unlimited risk |
+| "Uncovered" or "naked" call | Uncovered: unlimited risk |
+
+Rule: no stock in the question = uncovered.
 
 ## Same thing, different names: the exam set
 
