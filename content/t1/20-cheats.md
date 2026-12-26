@@ -97,30 +97,36 @@ Everything to review before the exam, grouped by topic. Each topic opens with my
 | Call breakeven | Strike + premium |
 | Put breakeven | Strike - premium |
 
+- **Intrinsic value ignores the premium and who bought or sold.** Never negative. 30 call, stock at 40 → **$10**, even if "sold at 3".
 - Example: 80 put, premium 7, stock at 75 → intrinsic **5** (80 − 75), time value **2** (7 − 5).
 
 ### Maximum gain, maximum loss, the risk
 
-Per share; multiply by 100 for one contract.
+Per share; × 100 for one contract. Buyer = long. Writer = short. There is no "long writer."
 
-| Position | Max gain | Max loss | Breakeven | Hurt if the stock |
-| --- | --- | --- | --- | --- |
-| **Long call** | Unlimited | Premium | Strike + premium | Falls |
-| **Short call** (uncovered) | Premium | **Unlimited** | Strike + premium | **Rises** |
-| **Covered call** (own the stock + short call) | Strike - stock cost + premium | Stock cost - premium (stock to 0) | Stock cost - premium | Falls |
-| **Long put** | Strike - premium (stock to 0) | Premium | Strike - premium | Rises |
-| **Short put** | Premium | Strike - premium (stock to 0) | Strike - premium | Falls |
-| **Protective put** (own the stock + long put) | Unlimited | Stock cost + premium - strike | Stock cost + premium | Falls (but only to the strike) |
-| Long stock | Unlimited | Price paid | Price paid | Falls |
-| Short stock | Price sold | **Unlimited** | Price sold | Rises |
+**Buyers (long): pay the premium, get a right**
+
+| Position | Right | Max gain | Max loss | Breakeven | Wants the stock to |
+| --- | --- | --- | --- | --- | --- |
+| **Call buyer** (long call) | **Buy** at the strike | **Unlimited** | **Premium** | Strike + premium | Rise |
+| **Put buyer** (long put) | **Sell** at the strike | **Strike − premium** (stock to 0) | **Premium** | Strike − premium | Fall |
+| **Put buyer who owns the stock** (protective put) | Sell own stock at the strike | Unlimited | Stock cost + premium − strike | Stock cost + premium | Rise, with a floor |
+
+**Writers (short): collect the premium, take an obligation**
+
+| Position | Obligation if assigned | Max gain | Max loss | Breakeven | Wants the stock to |
+| --- | --- | --- | --- | --- | --- |
+| **Call writer, uncovered** (short call) | **Sell** at the strike | **Premium** | **Unlimited** | Strike + premium | Fall or stay flat |
+| **Call writer who owns the stock** (covered call) | Sell own stock at the strike | Strike − stock cost + premium | Stock cost − premium (stock to 0) | Stock cost − premium | Stay flat or rise a little |
+| **Put writer** (short put) | **Buy** at the strike | **Premium** | **Strike − premium** (stock to 0) | Strike − premium | Rise or stay flat |
 
 | Quick answer | |
 | --- | --- |
-| Most a **buyer** (long call, long put) can lose | The **premium** |
-| Most a **writer** (short call, short put) can make | The **premium** |
-| Biggest risk if the stock **rises** | **Short call, uncovered** (unlimited) |
-| Biggest risk if the stock **falls** | **Short put** (strike − premium) |
-| Short put writer is assigned | Must **buy** the stock, but is still a **writer** |
+| Most any **buyer** can lose | The **premium** |
+| Most any **writer** can make | The **premium** |
+| Biggest risk if the stock **rises** | **Call writer, uncovered** (unlimited) |
+| Biggest risk if the stock **falls** | **Put writer** (strike − premium) |
+| Writer's obligation is the **opposite** of the buyer's right | Call writer **sells**, put writer **buys** |
 
 ### Covered or uncovered? Read the wording
 
@@ -154,7 +160,7 @@ Per share; multiply by 100 for one contract.
 | Long put and short call | Bearish with limited risk versus bearish with unlimited risk |
 | Serial and series | A bond maturity type (a part repaid each year) versus an options term |
 
-- **OCC** issues and guarantees listed options.
+- **OCC** issues and guarantees listed options. It standardizes **contract size (100 shares), strike, and expiration**. The **premium is not standardized**: the market sets it.
 - **Options agreement:** signed within **15 days** of account approval.
 
 ## Bonds
