@@ -259,7 +259,8 @@ Not options, but the exam mixes them into options questions. Per share.
 
 - **Municipal = state level or below, plus territories.** Anything federal is not municipal.
 - **Industrial development bond:** the city is the issuer, the company pays it back.
-- **MSRB writes** muni rules, cannot enforce. **FINRA enforces** for broker-dealers.
+- **MSRB writes** muni rules, cannot enforce. **FINRA enforces** for broker-dealers. MSRB has no power over the issuers.
+- **Pay-to-play (G-37):** up to **$250 per election**, only to a candidate the municipal finance professional can vote for.
 
 ### Who taxes the interest, and when it is paid
 
@@ -529,6 +530,7 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | Account records | Copy sent to the customer within 30 days of opening, then at least every 36 months. |
 | Margin in a partnership account | Allowed **unless the partnership agreement restricts it** |
 | Margin in a corporate account | Allowed if the corporate charter or bylaws permit it |
+| Fee-based account | Suits **active traders**. Buy-and-hold → a commission account (fee-based would be reverse churning) |
 
 | Pair | The one difference |
 | --- | --- |
@@ -683,6 +685,7 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 - **FDIC:** Federal **Deposit**. What do you do at a **BANK**? You **DEPOSIT**. FDIC covers **bank depositors**.
 - **SIPC:** **Securities** Investor Protection. What do you hold at a **BROKER**? **SECURITIES**. SIPC covers **broker-dealer customers** when the firm fails.
 - **The MSRB has no power over issuers.** It covers firms (BDs, banks) that underwrite and trade munis, not the municipalities that issue them.
+- **MSRB pay-to-play (G-37):** a municipal finance professional may give **up to $250 per election** only to a candidate **she can vote for**. Over that → 2-year ban on muni business with that issuer.
 - **OTC market = FINRA.** Exchanges police only their own markets.
 
 ### Who does it
@@ -721,9 +724,8 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | --- | --- |
 | SIPC and FDIC | Failed broker-dealer versus failed bank |
 | U4 and U5 | Opens a registration versus closes it |
-| Outside business activity and private securities transaction | Any outside work versus an outside securities deal |
 
-### Communications, AML and prohibited acts
+### Communications with the public
 
 | Type | Who gets it | Principal approval? |
 | --- | --- | --- |
@@ -732,19 +734,28 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | **Institutional communication** | Institutions only: BDs, banks, insurers, fund companies, governments (a municipality), anyone with $50M+, or a person acting for an institution | No preapproval; covered by supervisory procedures |
 | **Not communications with the public** | **Internal memos** to the firm's own staff | — |
 
+| Pair | The one difference |
+| --- | --- |
+| Retail communication and correspondence | More than 25 retail investors versus 25 or fewer |
+
+### A rep's outside work, shared accounts and prohibited acts
+
 | Rule | Remember |
 | --- | --- |
 | Outside business activity | **Written notice before any outside paid work** (parking cars, real estate sales). A passive investment (being a limited partner) needs no notice |
 | Private securities transaction (selling away) | Offering to sell a securities deal outside the firm (an LP interest): written notice, and approval if paid |
 | Sharing in profits and losses | **Joint account + prior written approval of the firm.** Share in proportion to money put in, unless immediate family |
-| Fee-based account | Suits **active traders**. Buy-and-hold → a commission account (fee-based would be reverse churning) |
-| MSRB pay-to-play (G-37) | A municipal finance professional may give **up to $250 per election** only to a candidate **she can vote for**. Over that → 2-year ban on business with that issuer |
 
 | Pair | The one difference |
 | --- | --- |
-| CTR and SAR | Cash over $10,000 versus suspicion at $5,000, kept secret |
-| Retail communication and correspondence | More than 25 retail investors versus 25 or fewer |
+| Outside business activity and private securities transaction | Any outside paid work versus an outside securities deal |
 | Front running and insider trading | Knowledge of an order versus knowledge about a company |
+
+### Anti-money laundering
+
+| Pair | The one difference |
+| --- | --- |
+| CTR and SAR | Cash over $10,000 (filed in 15 days) versus suspicion at $5,000+ (filed in 30 days, kept secret from the customer) |
 
 ## Records: how long firms keep them
 
