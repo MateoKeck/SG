@@ -274,6 +274,13 @@ Not options, but the exam mixes them into options questions. Per share.
 | After-tax yield (taxable to municipal) | Taxable yield x (100% - tax bracket) |
 | Conversion ratio | Par / conversion price |
 
+| Compare coupon with yield ("basis" = YTM) | Bond trades at |
+| --- | --- |
+| Yield **higher** than coupon (6% bond on a 7% basis) | **Discount** (below $1,000) |
+| Yield **lower** than coupon | **Premium** (above $1,000) |
+| Yield = coupon | Par |
+
+- **At maturity you get par + the last six-month interest payment**, whatever you paid. 8% bond bought at 93 → $1,000 + $40 = **$1,040**.
 - **Coupon is a % of $1,000 par**, never of the price.
 - Example: 5% bond = $50 a year. Bought at $900 → $50 ÷ $900 = **5.6%** current yield.
 
@@ -426,6 +433,8 @@ Not options, but the exam mixes them into options questions. Per share.
 | Third market and fourth market | Listed stock through an OTC dealer versus institution to institution |
 | Restricted and control stock | **Restricted** = acquired other than through a registered public offering (private placement). **Control** = any stock held by an affiliate (insider, 10%+ owner), even if bought in the open market |
 | Rights and warrants | Short and below market versus long and above market |
+| Cumulative preferred: who gets paid first | **Bond interest → preferred dividends in arrears → current preferred → common** |
+| Rule 144 stock after it is sold | The **buyer gets registered (unrestricted) stock**, no holding period |
 | Statutory and cumulative voting | Votes per seat versus votes pooled |
 | Issued and outstanding | Includes treasury stock versus excludes it |
 | Ex-dividend date and record date | Ex-date: buy on or after it → **no dividend** (set by FINRA or the exchange). Record date: must be on the books that day (set by the board). **Under T+1 they are the same day** for stocks. Mutual funds: ex-date is the business day after the record date, set by the fund's board. |
@@ -447,6 +456,20 @@ Not options, but the exam mixes them into options questions. Per share.
 | Holding period (restricted) | 6 months (reporting company) |
 | Most that can be sold per 90 days | **Greater of** 1% of shares outstanding **or** average weekly volume over the last **4 weeks** |
 | How often | File Form 144 → sell every 90 days = up to **4 times a year** |
+
+| Offering | Shares are | Money goes to |
+| --- | --- | --- |
+| IPO | New | The **company** |
+| Additional primary offering (APO, follow-on) | New | The **company** |
+| Secondary offering | Already owned | The **selling shareholders** |
+| Combined (split) offering | Both | Both |
+
+| 1933 Act: exempt from registration | Must register |
+| --- | --- |
+| **U.S. government** and agency securities, municipal bonds, bank securities, commercial paper (270 days or less), insurance policies and fixed annuities | Corporate stocks and bonds, **REITs**, mutual funds, variable annuities |
+
+- **1933 Act = issuing new securities. 1934 Act = trading, broker-dealers, exchanges, manipulation.** Issuance is never a 1934 topic.
+- **The SEC never approves** a security or a broker-dealer. It registers, and can fine, limit, suspend or revoke.
 
 - **Shelf registration (Rule 415):** register once, sell in pieces over up to **3 years**. A prospectus supplement is filed for each sale.
 - **Federal covered** (mutual funds, listed stocks): register with the SEC only; states get a notice filing.
@@ -486,6 +509,9 @@ Not options, but the exam mixes them into options questions. Per share.
 - **Expense ratio** = yearly expenses ÷ average **net** assets, shown as a **percentage**.
 - **Lowest expense ratio: ETF** (passive index) → mutual fund → **variable annuity highest** (adds insurance charges).
 - **Offered at NAV = no-load fund** (no sales charge). A closed-end fund trades at market price, not NAV.
+- **Forward pricing:** open-end fund **purchases and redemptions** both use the **next** NAV calculated.
+- **Closed-end funds can issue preferred stock and bonds.** Open-end funds issue only common shares (they may borrow from a bank).
+- **Margin:** listed stocks, ETFs and listed **closed-end** funds can be bought on margin. **Not** open-end funds, options, or anything in a custodial account or IRA.
 - **Prospectus:** never mark, highlight or underline it, or steer the customer to one section. Sending one to anyone is legal.
 
 ### Fund math
@@ -520,7 +546,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | Current yield | Annual income (dividends or interest) / today's price |
 | Total return | (Income + gain or - loss) / cost basis |
 
-- **Income** = dividends or interest received while holding.
+- **Income** = dividends or interest received while holding. **Add up every year.** 100 shares at $10, $0.50 dividend for 2 years, sold at $11 → ($1.00 + $1.00) ÷ $10 = **20%**.
 - **Gain or loss** = sale price − cost basis (commissions included).
 
 ### How returns are taxed
@@ -789,6 +815,8 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | Who bears it in a variable annuity | The investor |
 | Who bears it in a defined benefit plan | The employer |
 | Who bears it in a defined contribution plan | The employee |
+| Defined benefit or contribution? | **Defined benefit = traditional pension.** Defined contribution = 401(k), 403(b), profit sharing, money purchase |
+| Prime broker | Provides **custody and clearing**; other broker-dealers may execute the trades |
 | Who manages a limited partnership | The general partner |
 
 ### Registration
@@ -820,7 +848,7 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 
 | Rule | Remember |
 | --- | --- |
-| Outside business activity | **Written notice before any outside paid work** (parking cars, real estate sales). A passive investment (being a limited partner) needs no notice |
+| Outside business activity | **Written notice before any outside paid work** (parking cars, a restaurant job, real estate sales). The firm may **reject or restrict** it; no written approval is required. A passive investment (being a limited partner) needs no notice |
 | Private securities transaction (selling away) | Offering to sell a securities deal outside the firm (an LP interest): written notice, and approval if paid |
 | Sharing in profits and losses | **Joint account + prior written approval of the firm.** Share in proportion to money put in, unless immediate family |
 
@@ -872,6 +900,10 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 - **No time stated in a rule** → FINRA's default is 6 years.
 
 ## Economy and risk
+
+| Leading (move first) | Coincident (move with) | Lagging (move after) |
+| --- | --- | --- |
+| **Stock prices (S&P 500)**, building permits, new orders, average weekly hours, initial jobless claims, money supply, consumer expectations | **GDP**, industrial production, personal income, payroll employment | **Average duration of unemployment**, **corporate profits**, prime rate, consumer debt, inventory-to-sales |
 
 | When this happens | These follow |
 | --- | --- |
