@@ -395,6 +395,12 @@ body.quizrun article>h1,body.quizrun article>.pager,body.quizrun article>.discla
   h2{font-size:1.25rem}
 }
 html[data-offline] .disclaimer::after{content:" Saved on this device for offline use."}
+
+/* cheat sheet: make each topic an obvious block */
+body[data-k=cheats] article>section{border:2px solid var(--a1);border-radius:14px;padding:0 16px 18px;margin:2.6em 0;background:var(--surface)}
+body[data-k=cheats] article>section>h2{margin:0 -16px 1em;padding:14px 16px;background:var(--a1);color:#fff;border-radius:11px 11px 0 0;font-size:1.6rem}
+body[data-k=cheats] article.insec>section>h2{font-size:1.6rem}
+body[data-k=cheats] article>section h3{border-left:5px solid var(--a1);padding-left:10px;margin-top:1.8em}
 </style>
 </head>
 <body data-g="t1">
@@ -450,7 +456,7 @@ html[data-offline] .disclaimer::after{content:" Saved on this device for offline
     rev.sort(function (a, b) { return rank(a) - rank(b); });
     return { learn: learn, rev: rev, all: learn.concat(rev) };
   }
-  function sectioned(p) { return view === 'sections' && p.k === 'topic' && secs(p).learn.length > 1; }
+  function sectioned(p) { return view === 'sections' && (p.k === 'topic' || p.k === 'cheats') && secs(p).learn.length > 1; }
   function hasSub(p) { return !!p.toc && p.toc.length > 1 && (p.k === 'topic' || p.k === 'part' || p.toc.length <= 24); }
   function hostId(el) { if (el.tagName === 'DETAILS') return el.id; var h = el.querySelector('h2'); return h ? h.id : ''; }
   function go(pid, hid) {
@@ -488,13 +494,14 @@ html[data-offline] .disclaimer::after{content:" Saved on this device for offline
     var fresh = current !== id || main.dataset.mode !== (by ? 's' : 'p');
     current = id;
     document.body.dataset.g = p.g;
+    document.body.dataset.k = p.k;
     store.set('sg1-last', id);
     renderGuides(p.g);
     if (fresh) {
       stopTimer(); quizKey = null; document.body.classList.remove('quizrun');
       var i = g.pages.indexOf(id), prev = g.pages[i - 1], next = g.pages[i + 1];
       var h = '<article><h1>' + esc(p.t) + '</h1>' + (p.w ? '<p class="weight"><b>' + p.w + '</b> of the exam</p>' : '');
-      if (p.k === 'topic' && secs(p).learn.length > 1) {
+      if ((p.k === 'topic' || p.k === 'cheats') && secs(p).learn.length > 1) {
         h += '<div class="viewbar" role="group" aria-label="How to read this page">' +
           '<button type="button" data-view="sections"' + (by ? ' class="on" aria-pressed="true"' : ' aria-pressed="false"') + '>One section at a time</button>' +
           '<button type="button" data-view="page"' + (by ? ' aria-pressed="false"' : ' class="on" aria-pressed="true"') + '>Whole page</button></div>';

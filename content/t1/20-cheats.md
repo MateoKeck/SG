@@ -8,7 +8,7 @@ level: 0
 
 Everything to review before the exam, grouped by topic. Each topic opens with my own misses, then the tables. Read it on December 29 and the morning of December 30.
 
-**How to use this page.** Each topic is one menu item: Options, Bonds, Stocks and trading, New issues, Funds, Taxes, Customers, Rules and regulators, Economy. Under each are its sub-sections, my misses first. After the topics: every **name** in one place, every **formula** in one place, and the **numbers** to memorize. Something that belongs to two topics appears in both on purpose.
+**How to use this page.** Pick **One section at a time** (button above) to see one topic per screen, with Previous and Next at the bottom. Or pick **Whole page** to scroll; each topic is then a boxed block with a green title bar. Topics: Options, Bonds, Stocks and trading, New issues, Funds, Taxes, Customers, Rules and regulators, Records, Economy, then every **name**, every **formula** and the **numbers** to memorize. Something that belongs to two topics appears in both on purpose.
 
 ## Options
 
