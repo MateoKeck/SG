@@ -162,6 +162,39 @@ Not options, but the exam mixes them into options questions. Per share.
 
 ### Hedging: what protects (mitigates the risk of) a position
 
+<figure class="diagram" data-fig="rv-hedge" style="max-width:600px">
+<svg class="dg r" viewBox="0 0 560 270" role="img" aria-label="Full hedges. Short stock: buy a call. Long stock: buy a put. Short call: buy a call. Short put: buy a put. A full hedge is always a long, bought, option.">
+<text x="140" y="20" text-anchor="middle" class="b">You have</text>
+<text x="420" y="20" text-anchor="middle" class="b">Full hedge = buy</text>
+<rect class="box-trap" x="40" y="34" width="200" height="40" rx="8" stroke-width="1.5"/>
+<text x="140.0" y="58.5" text-anchor="middle">Short stock</text>
+<line class="ln-ink" x1="246" y1="54" x2="304.0" y2="54.0" stroke-width="2"/>
+<polygon class="fill-ink" points="314,54 304.0,59.5 304.0,48.5"/>
+<rect class="box-acc" x="320" y="34" width="200" height="40" rx="8" stroke-width="1.5"/>
+<text x="420.0" y="58.5" text-anchor="middle" class="b">Long call</text>
+<rect class="box-trap" x="40" y="84" width="200" height="40" rx="8" stroke-width="1.5"/>
+<text x="140.0" y="108.5" text-anchor="middle">Long stock (you own it)</text>
+<line class="ln-ink" x1="246" y1="104" x2="304.0" y2="104.0" stroke-width="2"/>
+<polygon class="fill-ink" points="314,104 304.0,109.5 304.0,98.5"/>
+<rect class="box-acc" x="320" y="84" width="200" height="40" rx="8" stroke-width="1.5"/>
+<text x="420.0" y="108.5" text-anchor="middle" class="b">Long put</text>
+<rect class="box-trap" x="40" y="134" width="200" height="40" rx="8" stroke-width="1.5"/>
+<text x="140.0" y="158.5" text-anchor="middle">Short call</text>
+<line class="ln-ink" x1="246" y1="154" x2="304.0" y2="154.0" stroke-width="2"/>
+<polygon class="fill-ink" points="314,154 304.0,159.5 304.0,148.5"/>
+<rect class="box-acc" x="320" y="134" width="200" height="40" rx="8" stroke-width="1.5"/>
+<text x="420.0" y="158.5" text-anchor="middle" class="b">Long call</text>
+<rect class="box-trap" x="40" y="184" width="200" height="40" rx="8" stroke-width="1.5"/>
+<text x="140.0" y="208.5" text-anchor="middle">Short put</text>
+<line class="ln-ink" x1="246" y1="204" x2="304.0" y2="204.0" stroke-width="2"/>
+<polygon class="fill-ink" points="314,204 304.0,209.5 304.0,198.5"/>
+<rect class="box-acc" x="320" y="184" width="200" height="40" rx="8" stroke-width="1.5"/>
+<text x="420.0" y="208.5" text-anchor="middle" class="b">Long put</text>
+<text x="280" y="248" text-anchor="middle" class="b">A full hedge is ALWAYS a long (bought) option.</text>
+</svg>
+<figcaption>Stock you own → long put. Stock you shorted → long call. A short option → buy the same type.</figcaption>
+</figure>
+
 **Rule: buy the option that makes money when your position loses money.**
 
 | Your position | You lose if the stock | Best protection | Partial protection (only the premium) |
@@ -227,7 +260,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | 3 | **First trade** can be made |
 | 4 | **Signed options agreement** returned within **15 days** of approval |
 
-- The signed agreement comes **last**. No agreement within 15 days → closing trades only.
+- The signed agreement comes **last**. No agreement within 15 days → **closing trades only**: if long (bought a put or call), a **closing sale**; if short, a **closing purchase**. No new positions.
 
 ## Bonds
 
