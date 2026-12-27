@@ -331,6 +331,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | Municipal bond and territory bond | Free of state tax only in the issuing state versus free of all tax in every state |
 | Interest rate risk and reinvestment risk | Rates rise and prices fall versus rates fall and income falls |
 | Capital market and money market | Stocks and long-term bonds versus debt with a year or less to maturity |
+| Money market securities | **Short term, highly liquid, high credit quality.** Never a "limited market" |
 
 - **Capital markets** are used by governments too (Treasuries, munis), not only companies.
 
@@ -347,6 +348,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | Opening sale (sell to open) = selling short | Sell shares you do not own: short, bearish |
 | Closing purchase (buy to close) = covering | Buy back shares you sold short: out |
 
+- **An opening trade can be a buy (long) or a sell (short).** To close a short stock position: **buy** the shares back.
 - **No position yet → the trade opens one.** A trade against an existing position closes it.
 
 ### Orders and quotes
@@ -435,6 +437,17 @@ Not options, but the exam mixes them into options questions. Per share.
 | Firm commitment and best efforts | Underwriter bears the risk versus issuer bears the risk |
 | 1933 Act and 1934 Act | New issues versus trading |
 
+| Prospectus delivery to buyers after the offering | IPO | Follow-on (company already public) |
+| --- | --- | --- |
+| Listed on an exchange or Nasdaq | 25 days | 0 days |
+| Not listed (OTC) | 90 days | **40 days** |
+
+| Rule 144 (restricted and control stock) | Remember |
+| --- | --- |
+| Holding period (restricted) | 6 months (reporting company) |
+| Most that can be sold per 90 days | **Greater of** 1% of shares outstanding **or** average weekly volume over the last **4 weeks** |
+| How often | File Form 144 → sell every 90 days = up to **4 times a year** |
+
 - **Shelf registration (Rule 415):** register once, sell in pieces over up to **3 years**. A prospectus supplement is filed for each sale.
 - **Federal covered** (mutual funds, listed stocks): register with the SEC only; states get a notice filing.
 - **Covered is not exempt.**
@@ -463,6 +476,17 @@ Not options, but the exam mixes them into options questions. Per share.
 
 - **The sales charge is paid by the investor, not the fund.** It pays the **underwriter and sales reps**. It is not a fund expense.
 - **Fund expenses** (management fee, salaries, operating costs) come from the expense ratio. 12b-1 fees are a fund expense for marketing.
+
+| Fund **expense** (paid by the fund, in the expense ratio) | **Not** a fund expense (paid by the investor) |
+| --- | --- |
+| Investment adviser's (management) fee: the biggest | Sales charges and loads (front-end, CDSC) |
+| Transfer agent: **shareholder records and service** | Broker-dealer and underwriter compensation |
+| Custodian, legal, audit, 12b-1 fees | |
+
+- **Expense ratio** = yearly expenses ÷ average **net** assets, shown as a **percentage**.
+- **Lowest expense ratio: ETF** (passive index) → mutual fund → **variable annuity highest** (adds insurance charges).
+- **Offered at NAV = no-load fund** (no sales charge). A closed-end fund trades at market price, not NAV.
+- **Prospectus:** never mark, highlight or underline it, or steer the customer to one section. Sending one to anyone is legal.
 
 ### Fund math
 
@@ -564,6 +588,15 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 
 - **Pick the best fit for the one goal the question stresses.** Nothing is guaranteed.
 
+### Education, ABLE and retirement accounts
+
+| Account | Key facts |
+| --- | --- |
+| **529 plan** | Two types: **savings plan** and **prepaid tuition plan**. State sponsored. **No income limit** on donors. Contributions not federally deductible; qualified withdrawals tax-free |
+| **Coverdell ESA** | $2,000 a year per child. **Donor income limits apply.** Qualified withdrawals tax-free |
+| **ABLE account** | Disability that began **before age 46** (since 2026; was 26). **Anyone can contribute**, including the beneficiary. Contributions **not federally deductible**. Earnings tax-free for qualified disability expenses |
+| **Roth IRA for an older worker** | Needs earned income, no age limit, **no required distributions for the owner**, heirs get it tax-free → best to grow money for grandchildren |
+
 ### Accounts, estates and fiduciaries
 
 | Topic | Remember |
@@ -571,6 +604,7 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | Estate tools | Only an irrevocable trust shrinks the taxable estate. TOD and revocable trusts only skip probate. A will goes through probate. |
 | TOD vs joint account | Money for someone only after death, kept from their creditors now = TOD. A joint account gives the co-owner (and their creditors) access today. |
 | Fiduciary | Trustee, custodian (UTMA/UGMA), executor, administrator, guardian, conservator, receiver in bankruptcy. Not a joint owner or a beneficiary. |
+| Before the first trade | **Principal approval** of the new account. The customer does not have to sign (except margin and options agreements); nothing is filed with an SRO |
 | Account records | Copy sent to the customer within 30 days of opening, then at least every 36 months. |
 | Margin in a partnership account | Allowed **unless the partnership agreement restricts it** |
 | Margin in a corporate account | Allowed if the corporate charter or bylaws permit it |
@@ -848,6 +882,7 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 
 - **Assets = liabilities + shareholders' equity**
 - **Working capital = current assets − current liabilities**
+- **Current liabilities** (due within a year): money owed to suppliers (accounts payable), wages, taxes. **Long-term liabilities:** mortgages and bonds
 - **Margin equity = market value − debit balance**
 
 ## Names: same thing, different names
@@ -1043,7 +1078,7 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | 15, then 10, then 30 business days | Temporary hold for suspected exploitation of a specified adult (55 business days max; the 30 only if reported to a state agency) |
 | 20 days | Minimum cooling-off period |
 | 20 business days | Minimum time a tender offer stays open |
-| 25, 40, 90 days | Prospectus delivery after an offering: listed IPO, unlisted follow-on, unlisted IPO |
+| 0, 25, 40, 90 days | Prospectus delivery after an offering: listed follow-on, listed IPO, unlisted follow-on, unlisted IPO |
 | 30 days | File a SAR; file a U5; update a U4; wash sale window on each side; firm reports to FINRA |
 | 60 days | Complete an IRA rollover |
 | 90 days | Frozen account after freeriding; Rule 144 volume window; LOI backdating |
@@ -1088,5 +1123,5 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | 25% | Penalty on a missed RMD |
 | 6% | Penalty on excess IRA contributions |
 | 15% | Greenshoe size |
-| 1% | Rule 144 volume test |
+| 1% | Rule 144: greater of 1% of shares outstanding or average weekly volume (last 4 weeks), per 90 days |
 | 59 1/2, 65, 73 | Penalty-free withdrawals; specified adult; RMDs begin |
