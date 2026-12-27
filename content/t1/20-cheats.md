@@ -98,6 +98,7 @@ Everything to review before the exam, grouped by topic. Each topic opens with my
 | Call breakeven | Strike + premium |
 | Put breakeven | Strike - premium |
 
+- **Breakeven is the same number for the buyer and the writer.** 50 call at 2 → 52 for both: one side's gain is the other's loss.
 - **Intrinsic value ignores the premium and who bought or sold.** Never negative. 30 call, stock at 40 → **$10**, even if "sold at 3".
 - Example: 80 put, premium 7, stock at 75 → intrinsic **5** (80 − 75), time value **2** (7 − 5).
 
@@ -129,6 +130,7 @@ Per share; × 100 for one contract. Buyer = long. Writer = short. There is no "l
 | Biggest risk if the stock **rises** | **Call writer, uncovered** (unlimited) |
 | Biggest risk if the stock **falls** | **Put writer** (strike − premium) |
 | Writer's obligation is the **opposite** of the buyer's right | Call writer **sells**, put writer **buys** |
+| Want to buy a stock **and** collect premium? | **Write puts** (short put): paid now, buy at the strike if assigned |
 | Covered call: what kind of strategy? | **Conservative way to earn income** (the premium) on stock you own; best if you expect little growth |
 
 - **Contracts × 100.** Example: write 4 70 puts at 5 → max loss (70 − 5) × 100 × 4 = **$26,000**. A short put is never unlimited.
@@ -207,12 +209,21 @@ Not options, but the exam mixes them into options questions. Per share.
 | Serial and series | A bond maturity type (a part repaid each year) versus an options term |
 
 - **OCC** issues and guarantees listed options. It standardizes **contract size (100 shares), strike, and expiration**. The **premium is not standardized**: the market sets it.
+### Exercise and assignment
+
+| Step | Who |
+| --- | --- |
+| 1. Exercise | **Only the buyer (long)** can exercise. The writer must perform. |
+| 2. Notice goes to | The **OCC** |
+| 3. OCC assigns it | **Randomly**, to a **broker-dealer (clearing member) that is short** that contract |
+| 4. Firm assigns it | To one of its short customers: **random, FIFO (oldest position first), or any fair and reasonable method**. Never "largest position." |
+
 ### Opening an options account: the order
 
 | Step | What happens |
 | --- | --- |
 | 1 | **Determine suitability** (financial and nonfinancial info) and deliver the options disclosure document (ODD) |
-| 2 | **Principal approves** the account |
+| 2 | **Registered Options Principal (ROP)** approves the account (a branch manager can be the ROP) |
 | 3 | **First trade** can be made |
 | 4 | **Signed options agreement** returned within **15 days** of approval |
 
