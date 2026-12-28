@@ -239,7 +239,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | Pair | The one difference |
 | --- | --- |
 | Long put and short call | Bearish with limited risk versus bearish with unlimited risk |
-| Serial and series | A bond maturity type (a part repaid each year) versus an options term |
+| Serial and series | A bond maturity type (portions mature every year) versus an options term |
 
 - **OCC** issues and guarantees listed options. It standardizes **contract size (100 shares), strike, and expiration**. The **premium is not standardized**: the market sets it.
 ### Exercise and assignment
@@ -280,6 +280,13 @@ Not options, but the exam mixes them into options questions. Per share.
 | Yield **lower** than coupon | **Premium** (above $1,000) |
 | Yield = coupon | Par |
 
+| Bond maturity type | Principal repaid |
+| --- | --- |
+| **Term** | All at once, at one maturity date |
+| **Serial** | **In portions, at intervals over several years**, until all is repaid |
+| **Balloon** | Some early, the **largest part at the end** |
+
+- **Commercial paper:** **unsecured**, issued by corporations, matures in **270 days (9 months) or less**.
 - **At maturity you get par + the last six-month interest payment**, whatever you paid. 8% bond bought at 93 → $1,000 + $40 = **$1,040**.
 - **Coupon is a % of $1,000 par**, never of the price.
 - Example: 5% bond = $50 a year. Bought at $900 → $50 ÷ $900 = **5.6%** current yield.
@@ -355,6 +362,8 @@ Not options, but the exam mixes them into options questions. Per share.
 | Opening sale (sell to open) = selling short | Sell shares you do not own: short, bearish |
 | Closing purchase (buy to close) = covering | Buy back shares you sold short: out |
 
+- **A short sale (sell to open stock) must be done in a margin account.** Buying, and selling stock you own, can be done in a cash account.
+- **Quote example:** 17.00 – 17.25, 6 × 12 → customer can **sell 600 at $17.00** or **buy 1,200 at $17.25**.
 - **An opening trade can be a buy (long) or a sell (short).** To close a short stock position: **buy** the shares back.
 - **No position yet → the trade opens one.** A trade against an existing position closes it.
 
@@ -457,12 +466,26 @@ Not options, but the exam mixes them into options questions. Per share.
 | Most that can be sold per 90 days | **Greater of** 1% of shares outstanding **or** average weekly volume over the last **4 weeks** |
 | How often | File Form 144 → sell every 90 days = up to **4 times a year** |
 
+- **Company issues new stock or bonds to raise money = primary offering.** Existing holders selling = secondary.
+
 | Offering | Shares are | Money goes to |
 | --- | --- | --- |
 | IPO | New | The **company** |
 | Additional primary offering (APO, follow-on) | New | The **company** |
 | Secondary offering | Already owned | The **selling shareholders** |
 | Combined (split) offering | Both | Both |
+
+| During the 20-day cooling-off period | |
+| --- | --- |
+| **May:** take indications of interest, hand out the **preliminary prospectus** (red herring), run a **tombstone** ad | **May not:** sell, take orders or money, hand out **sales literature or advertising** |
+
+| 1933 Act **exempt transactions** (the offering is exempt, the security is not) | |
+| --- | --- |
+| **Regulation D** | Private placements |
+| **Regulation A** | Small offerings |
+| **Rule 147** | Intrastate (one state only) |
+| **Regulation S** | Sold only outside the U.S. |
+| **Not an exemption:** "access equals delivery" (a rule about delivering a prospectus online) | |
 
 | 1933 Act: exempt from registration | Must register |
 | --- | --- |
@@ -536,6 +559,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | ETF and ETN | Owns a portfolio versus a bank's unsecured promise |
 | Fixed and variable annuity | Insurer bears the risk versus investor bears it |
 | REIT and DPP | Passes income only versus passes income and losses |
+| Limited partnership and corporation | **Ends on a set date** (or earlier by vote) versus exists forever |
 
 ## Taxes and returns
 
@@ -561,6 +585,14 @@ Not options, but the exam mixes them into options questions. Per share.
 | Mutual fund capital gains distribution | Always long-term |
 
 - **Short-term / long-term apply only to capital gains and losses.** Interest and dividends are income.
+
+### Retirement account taxes
+
+| Rule | Remember |
+| --- | --- |
+| **Traditional 401(k) / IRA** | **Pre-tax** contributions: lower this year's taxable income; withdrawals taxed |
+| **Roth** | After-tax contributions; qualified withdrawals tax-free |
+| **Missed RMD (age 73)** | **25% penalty on the shortfall only** (10% if fixed quickly). $30,000 required, $25,000 taken → $5,000 × 25% = **$1,250** |
 
 ### Losses and the wash sale
 
@@ -627,6 +659,7 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 
 | Topic | Remember |
 | --- | --- |
+| Trust types | **Living** (made while alive; revocable or irrevocable) vs **decedent / testamentary** (formed **after the grantor dies**, usually through a will) |
 | Estate tools | Only an irrevocable trust shrinks the taxable estate. TOD and revocable trusts only skip probate. A will goes through probate. |
 | TOD vs joint account | Money for someone only after death, kept from their creditors now = TOD. A joint account gives the co-owner (and their creditors) access today. |
 | Fiduciary | Trustee, custodian (UTMA/UGMA), executor, administrator, guardian, conservator, receiver in bankruptcy. Not a joint owner or a beneficiary. |
@@ -815,7 +848,7 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | Who bears it in a variable annuity | The investor |
 | Who bears it in a defined benefit plan | The employer |
 | Who bears it in a defined contribution plan | The employee |
-| Defined benefit or contribution? | **Defined benefit = traditional pension.** Defined contribution = 401(k), 403(b), profit sharing, money purchase |
+| Defined benefit or contribution? | **Defined benefit = traditional pension**: pays a **set monthly amount in retirement**, employer bears the risk. Defined contribution = 401(k), 403(b), profit sharing, money purchase: payout depends on investments |
 | Prime broker | Provides **custody and clearing**; other broker-dealers may execute the trades |
 | Who manages a limited partnership | The general partner |
 
@@ -823,6 +856,7 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 
 | Topic | Remember |
 | --- | --- |
+| Continuing education | **Regulatory Element** = FINRA's yearly course. **Firm Element** = the **firm's own yearly training plan** (its products, new rules, supervisory needs) |
 | CE inactive vs suspended | Missed Regulatory Element = automatic CE inactive, ends when done; 2 years inactive = registration ended. Suspended = a penalty after a disciplinary case. |
 | Time limits | SIE valid 4 years. Top-off exam or lapsed registration: 2 years, up to 5 with continuing education while out. U4 and U5 updates: 30 days. |
 
@@ -909,6 +943,8 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | --- | --- |
 | The Fed buys securities | Money supply rises and rates fall |
 | The Fed sells securities | Money supply falls and rates rise |
+| The Fed tightens (fights inflation) | **Sells** securities, **raises** the discount rate, **raises** reserve requirements. It does **not** set the prime rate (banks do) |
+| Money supply measures | **M1** = cash + checking (narrowest) → **M2** = M1 + savings, small CDs, money market → **M3** = M2 + large CDs (>$100,000), repos (broadest, includes M1 and M2) |
 | Inflation rises | The Fed tightens. Fixed payments lose value. TIPS and stocks hold up better. |
 | The dollar strengthens | Exports fall, imports rise, and foreign holdings are worth fewer dollars |
 
