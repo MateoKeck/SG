@@ -605,14 +605,14 @@ Not options, but the exam mixes them into options questions. Per share.
 | Type | Remember |
 | --- | --- |
 | **Common stock** | Ownership. Rights: **vote** (directors, splits, mergers; not dividends), **preemptive rights**, dividends **if declared**, inspect certain books, **limited liability**, **residual claim** (paid last) |
-| **Preferred stock** | Fixed dividend, paid before common, usually **no vote**. Price moves with **interest rates** |
+| **Preferred stock** | Fixed dividend. **Two benefits over common: dividends paid first and paid first at liquidation.** Still behind every bond, wages and taxes. **No voting and no preemptive rights.** Dividends not guaranteed. Price **falls when rates rise** |
 | Cumulative preferred | Missed dividends (arrears) must be paid before common gets any |
 | Noncumulative preferred | Missed dividends are lost |
 | Participating preferred | Can get **extra** dividends beyond the fixed rate |
 | Convertible preferred | Can be swapped for common; lower dividend; price follows the stock |
 | Callable preferred | Issuer can buy it back; higher dividend |
 | Adjustable-rate preferred | Dividend resets with a benchmark rate; **most stable price** |
-| **ADR** (American depositary receipt) | A U.S. bank's receipt for **foreign shares**. Trades in dollars, pays dividends in dollars. **Currency risk** remains. Holder can ask for the actual foreign shares |
+| **ADR** (American depositary receipt) | A U.S. bank's receipt for **foreign shares**. Trades in dollars, pays dividends in dollars. **Currency risk** remains. Holder can ask for the actual foreign shares. **Why a foreign company sponsors one: to attract U.S. investors** |
 | **Rights** | Let current holders buy new shares **below market**, short life (about 30 to 45 days). Can be sold |
 | **Warrants** | Long-term (years), exercise price **above market** when issued, often attached to bonds or preferred as a **sweetener** |
 
@@ -754,6 +754,8 @@ Not options, but the exam mixes them into options questions. Per share.
 | Additional primary offering (APO, follow-on) | New | The **company** |
 | Secondary offering | Already owned | The **selling shareholders** |
 | Combined (split) offering | Both | Both |
+
+- **A firm that runs a sale of a large block for an issuer or a big holder (a founder) = investment banker (underwriter).** Not a dealer, not the issuer (the issuer is the company itself).
 
 | During the 20-day cooling-off period | |
 | --- | --- |
@@ -1075,7 +1077,7 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | Account | Key facts |
 | --- | --- |
 | **529 plan** | Two types: **savings plan** and **prepaid tuition plan**. State sponsored. **No income limit** on donors. Contributions not federally deductible; qualified withdrawals tax-free |
-| **Coverdell ESA** | $2,000 a year per child. **Donor income limits apply.** Qualified withdrawals tax-free |
+| **Coverdell ESA** | $2,000 a year per child. **Donor income limits apply** (the only one of the two where donor income matters). Qualified withdrawals tax-free |
 | **ABLE account** | Disability that began **before age 46** (since 2026; was 26). **Anyone can contribute**, including the beneficiary. Contributions **not federally deductible**. Earnings tax-free for qualified disability expenses |
 | **Roth IRA for an older worker** | Needs earned income, no age limit, **no required distributions for the owner**, heirs get it tax-free → best to grow money for grandchildren |
 
@@ -1097,7 +1099,7 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | | **Defined benefit (DB)** | **Defined contribution (DC)** |
 | --- | --- | --- |
 | What is "defined" | The **payout**: a set monthly amount for life, from a formula (salary, years worked) | The **contribution** going in |
-| Payout | Guaranteed, set in advance | Depends on how the investments do |
+| Payout | Guaranteed, set in advance (often based on final salary) | **No guaranteed benefit**: depends on how the investments do |
 | Who bears the investment risk | **Employer** | **Employee** |
 | Examples | **Traditional pension** | **401(k), 403(b), 457, profit sharing, money purchase** |
 
@@ -1117,6 +1119,7 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 **Rules for all of them**
 
 - **ERISA** protects **private-sector employer plans**. It does **not** cover government plans, church plans or IRAs.
+- **After 59½:** traditional IRA/401(k) withdrawals are **taxed as ordinary income, no penalty**. Never tax-free, never capital gains rates.
 - **Before 59½:** 10% penalty plus income tax on taxable withdrawals (exceptions exist; 457 has none after leaving the job).
 - **RMDs start at 73.** Not for a Roth IRA owner, and not for Roth 401(k)s since 2024.
 - **IRA limit:** $7,500 a year plus $1,100 catch-up at 50+ (2026 and 2027), and you need earned income.
@@ -1199,7 +1202,7 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | Before the first trade | **Principal approval** of the new account. The customer does not have to sign (except margin and options agreements); nothing is filed with an SRO |
 | Account records | Copy sent to the customer within 30 days of opening, then at least every 36 months. |
 | Margin in a partnership account | Allowed **unless the partnership agreement restricts it** |
-| Margin in a corporate account | Allowed if the corporate charter or bylaws permit it |
+| Margin in a corporate account | Needs a **new account form, corporate resolution, and credit agreement**. The charter/bylaws must **not prohibit** margin; they do **not** have to specifically allow it |
 | Margin in a trust account | **Only if the trust document says so. Silent = not allowed** (the opposite of a partnership) |
 | UTMA/UGMA: the minor dies | Assets go to the **minor's estate** (never the custodian's) |
 | Fee-based account | Suits **active traders**. Buy-and-hold → a commission account (fee-based would be reverse churning) |
@@ -1398,7 +1401,7 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | Time limits | SIE valid 4 years. Top-off exam or lapsed registration: 2 years, up to 5 with continuing education while out. U4 and U5 updates: 30 days. |
 | **Statutory disqualification** | Can't register if, within **10 years**: a **felony**, or a securities-related or dishonesty **misdemeanor**; also expulsion/bar by an SRO, or willful violation of securities laws. Must disclose on the U4 |
 | **Form U4** | Filed by the **firm** to register a rep: **5 years** of home addresses, **10 years** of employment history, **fingerprints**, disclosures (liens, bankruptcy, criminal) |
-| **Form U5** | Filed within **30 days** of termination. Copy to the rep. FINRA keeps jurisdiction **2 years** after |
+| **Form U5** | Filed within **30 days** of termination. Copy to the rep. FINRA keeps jurisdiction **2 years** after. **Amending a U5: no time limit.** If the firm later learns it is wrong or incomplete, it must amend (within 30 days of learning), however long ago |
 | Who must register | Anyone who sells securities or supervises. **Unregistered** staff can't take orders or give advice; they can do clerical work and (if allowed) set appointments |
 
 | Pair | The one difference |
@@ -1412,7 +1415,7 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | --- | --- | --- |
 | **Retail communication** | More than 25 retail investors in 30 days | **Before use** |
 | **Correspondence** | 25 or fewer retail investors in 30 days | **No preapproval**; review after use is fine |
-| **Institutional communication** | Institutions only: BDs, banks, insurers, fund companies, governments (a municipality), anyone with $50M+, or a person acting for an institution | No preapproval; covered by supervisory procedures |
+| **Institutional communication** | Institutions only: BDs, banks, insurers, fund companies, governments (a municipality), anyone with $50M+, or a person acting for an institution | **May** require principal approval before use (firm's choice). If not preapproved: firm's written procedures must **train** the staff who use it, and a principal **reviews it after use**. No experience minimum |
 | **Not communications with the public** | **Internal memos** to the firm's own staff | — |
 
 | Pair | The one difference |
@@ -1503,6 +1506,7 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 
 | Rule | Remember |
 | --- | --- |
+| **Reg S-P: customer vs consumer** | **Customer** = **ongoing** relationship with the firm. **Consumer** = a **one-time** transaction. Both are protected |
 | **Reg S-P** (privacy) | **Privacy notice** at account opening and **yearly** (unless nothing changed). Customer can **opt out** of sharing nonpublic personal info with **nonaffiliated** third parties |
 | **Reg S-ID** (identity theft) | Written **red flags** program to detect identity theft |
 | **TCPA cold-calling** | Calls only **8 am to 9 pm local time** of the person called. Give name, firm, phone or address, and that it's a sales call |
@@ -1572,13 +1576,13 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 
 | Risk | What it is | Hits hardest | Reduce it with |
 | --- | --- | --- | --- |
-| **Systematic (market) risk** | The whole market falls; **cannot be diversified away** | All stocks | Hedging (buy puts), not diversification |
-| **Unsystematic (nonsystematic) risk** | One company or industry goes wrong; **can be diversified away** | Single stocks, sector funds | Diversification |
+| **Systematic (market) risk** | The whole market falls; **cannot be diversified away**. Causes: **falling GDP, recession, war and global security threats, interest rates, inflation** | All stocks | Hedging (buy puts), not diversification |
+| **Unsystematic (nonsystematic) risk** | One company or industry goes wrong; **can be diversified away**. Examples: **falling net sales, bad management, call risk, credit risk of one issuer** | Single stocks, sector funds | Diversification |
 | **Business risk** | The company does badly (poor management, competition) | Stocks, junk bonds | Diversification |
 | **Interest rate risk** | Rates rise → fixed-income prices fall | **Long-term bonds, zero-coupon bonds**, preferred stock | Short maturities |
 | **Reinvestment risk** | Rates fall → interest and principal reinvested at lower rates | Callable bonds, MBS, coupon bonds. **Zeros have none** | Zero-coupon bonds |
 | **Call risk** | Bond is called (usually when rates fall) | Callable bonds | Call protection, noncallable bonds |
-| **Prepayment risk** | Homeowners pay mortgages early when rates fall | MBS, CMOs | PAC tranches |
+| **Prepayment risk** | Homeowners pay mortgages early when rates fall | **Mortgage-backed: GNMA, FNMA, FHLMC pass-throughs, CMOs.** Not Treasuries, corporates or munis | PAC tranches |
 | **Inflation (purchasing power) risk** | Money buys less in the future | **Fixed-income: long bonds, fixed annuities, CDs** | Stocks, TIPS, variable annuities, real estate |
 | **Credit (default) risk** | Issuer can't pay interest or principal | Junk bonds, debentures | Treasuries, high ratings |
 | **Liquidity (marketability) risk** | Can't sell quickly at a fair price | DPPs, non-traded REITs, thinly traded stocks, long-term munis | Listed securities, mutual funds |
