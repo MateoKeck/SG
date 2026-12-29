@@ -227,6 +227,20 @@ Not options, but the exam mixes them into options questions. Per share.
 | Volatility rises | Option premiums rise |
 | Time passes | An option's time value shrinks |
 
+### Multi-option strategies: straddles, spreads, collars
+
+| Strategy | Built from | Outlook | Breakevens / max |
+| --- | --- | --- | --- |
+| **Long straddle** | **Buy a call + buy a put**, same strike and expiration | Expects a **big move either way** (volatility) | **Two breakevens: strike + both premiums, strike − both premiums.** Max loss = both premiums |
+| **Short straddle** | **Write a call + write a put**, same strike | Expects **little movement** (neutral) | Same two breakevens. Max gain = both premiums. Max loss **unlimited** |
+| **Long strangle** | Buy a call and a put with **different strikes** | Big move either way, cheaper | Call strike + premiums; put strike − premiums |
+| **Spread** | **Buy one + sell one** of the **same type** (two calls or two puts), different strike or expiration | Limited gain and limited loss | **Bull spread** (call or put): buy the lower strike. **Bear spread**: buy the higher strike |
+| **Debit spread** | Pay more premium than you receive | Wants premiums to **widen** | Max loss = net debit |
+| **Credit spread** | Receive more premium than you pay | Wants premiums to **narrow** / expire | Max gain = net credit |
+| **Collar** | Long stock + **buy a put** + **sell a call** | Protect a long position cheaply | Downside floor at the put strike, upside capped at the call strike |
+
+- **Straddle example:** buy 1 XYZ 50 call at 3 and 1 XYZ 50 put at 2 → premiums = 5 → breakevens **55 and 45**; max loss **$500**.
+
 ### Look-alike pairs (do not confuse)
 
 | Same thing | Notes |
@@ -269,7 +283,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | Contract size | **1 contract = 100 shares**. Premium of 3 = $300 |
 | **American style** | Exercise **any time** up to expiration (most stock options) |
 | **European style** | Exercise **only at expiration** (most index options) |
-| Expiration | Standard options expire the **third Friday** of the month. **LEAPS** = long-term options, up to about **3 years** |
+| Expiration | Standard options expire the **third Friday** of the month. **LEAPS** = long-term options, **more than 1 year**, up to about **3 years**. **Weeklys** expire every week. **FLEX options** = exchange-traded with **custom** strike, expiration and style |
 | Trade settlement | Buying or selling an option settles **T+1** |
 | Exercise of a stock option | Shares delivered **T+1** after exercise |
 | **Index options** | **Cash-settled**: the writer pays the intrinsic value in cash, no shares change hands |
@@ -303,7 +317,8 @@ Not options, but the exam mixes them into options questions. Per share.
 | 102 1/2 | $1,020 + $5 | **$1,025** |
 | 1 basis point | 1/100 of 1% (yields) | 0.01% |
 
-- Shortcut: **move the decimal one place right**. 98.625 → $986.25.
+- Shortcut (corporate and muni quotes in decimals or eighths): **move the decimal one place right**. 98.625 → $986.25.
+- **Treasury notes and bonds use 32nds, not decimals:** 99-16 means 99 **16/32** = 99.5 → **$995** (not $991.60).
 
 <figure class="diagram" data-fig="rv-seesaw" style="max-width:600px">
 <svg class="dg r" viewBox="0 0 560 300" role="img" aria-label="Bond seesaw. Price and yield move in opposite directions. When rates rise, prices fall below par to a discount and yields rise: coupon is lowest, then current yield, then yield to maturity, then yield to call. When rates fall, prices rise above par to a premium and yields fall: yield to call is lowest, then yield to maturity, then current yield, then coupon.">
@@ -438,7 +453,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | **T-bills** | 1 year or less (4 to 52 weeks) | Sold at a **discount**, get par at maturity. No coupon |
 | **T-notes** | 2 to 10 years | Interest every 6 months |
 | **T-bonds** | 20 and 30 years | Interest every 6 months |
-| **TIPS** | 5, 10, 30 years | Principal **adjusts with inflation (CPI)**; the adjustment is taxed yearly (phantom income) |
+| **TIPS** | 5, 10, 30 years | Principal **adjusts with inflation (CPI)**. The **coupon rate is fixed** and is paid every 6 months **on the adjusted principal**. At maturity you get the **greater of** the adjusted or original principal. The adjustment is taxed yearly (phantom income); federally taxable, state-exempt |
 | **STRIPS** | Various | Zero-coupon: interest and principal sold separately |
 | Savings bonds (EE, I) | — | **Nonmarketable**: can't be traded |
 
@@ -524,6 +539,9 @@ Not options, but the exam mixes them into options questions. Per share.
 | --- | --- | --- |
 | **Investment grade** | AAA, AA, A, **BBB** | Aaa, Aa, A, **Baa** |
 | **Below investment grade (junk, high-yield)** | **BB** and lower | **Ba** and lower |
+| Notches | **+ and −** (AA+, AA, AA−) | **1, 2, 3** (Aa1, Aa2, Aa3) |
+| **Lowest investment grade** | **BBB−** | **Baa3** |
+| **Highest junk** | **BB+** | **Ba1** |
 
 | Feature | Who benefits | Effect |
 | --- | --- | --- |
@@ -578,6 +596,20 @@ Not options, but the exam mixes them into options questions. Per share.
 | **MSRB communications** | **Advertisement** = material for the public (TV ad, newsletter, OS summary). **Correspondence** = a letter to a client |
 | **Ratings** | Moody's Aaa > Aa1 > A1 > Baa. S&P **BB+** = highest junk rating |
 | Investment-grade | What safety-minded bond buyers limit themselves to |
+
+### Treasury quotes, convertible parity and revenue bond analysis
+
+| Topic | Remember |
+| --- | --- |
+| **Treasury notes and bonds are quoted in 32nds** | **99-16** = 99 16/32 = **99.5% of par = $995**. 1/32 = $0.3125 per $1,000 bond. (Corporates and munis use eighths/decimals) |
+| **T-bills** | Quoted on a **discount yield** basis (bid higher than ask in yield terms) |
+| **Conversion price** | The **per-share price** at which the bond converts into stock (set at issue) |
+| **Conversion ratio** | Par ÷ conversion price = **number of shares**, not a price. $1,000 ÷ $40 = **25 shares** |
+| **Parity price of the stock** | Bond price ÷ conversion ratio. Bond at $1,100 ÷ 25 = **$44** |
+| **Parity price of the bond** | Stock price × conversion ratio. Stock $42 × 25 = **$1,050** |
+| **Conversion value** | Stock price × number of shares you'd get |
+| **Revenue bond analysis** | **Feasibility study** before issue; **debt service coverage ratio** (net revenues ÷ annual interest and principal) is the key credit test; also **rate covenants**, **competing facilities** |
+| **GO bond analysis** | **Tax base**, **debt per capita** (per person), debt to assessed property value, **tax collection rate**, the issuer's debt limits |
 
 ### Look-alike pairs (do not confuse)
 
@@ -691,7 +723,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | Convertible preferred | Can be swapped for common; lower dividend; price follows the stock |
 | Callable preferred | Issuer can buy it back; higher dividend |
 | Adjustable-rate preferred | Dividend resets with a benchmark rate; **most stable price** |
-| **ADR** (American depositary receipt) | A U.S. bank's receipt for **foreign shares**. Trades in dollars, pays dividends in dollars. **Currency risk** remains. Holder can ask for the actual foreign shares. **Why a foreign company sponsors one: to attract U.S. investors** |
+| **ADR** (American depositary receipt) = **ADS** (American depositary share) | A U.S. bank's receipt for **foreign shares**. Trades in dollars, pays dividends in dollars. **Currency risk** remains. Holder can ask for the actual foreign shares. **Why a foreign company sponsors one: to attract U.S. investors** |
 | **Rights** | Let current holders buy new shares **below market**, short life (about 30 to 45 days). Can be sold |
 | **Warrants** | Long-term (years), exercise price **above market** when issued, often attached to bonds or preferred as a **sweetener** |
 
@@ -795,6 +827,25 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Frozen account** (failed Reg T call or freeriding) | **90 days**: sells allowed; buys only with **cash in the account first** |
 | **First margin purchase** | Deposit the **greater of $2,000 or 50%**, but never more than the cost. Buy $3,000 → deposit **$2,000**. Buy $1,500 → deposit $1,500 |
 | **Covered vs naked** | Owning the stock (covered) **hedges price risk** on a short call |
+
+### Quotes, preferred calls, rights and warrants
+
+| Topic | Remember |
+| --- | --- |
+| **Firm quote** | Market maker **must** trade at least one round lot at that price |
+| **Subject quote** | Needs confirmation before trading ("subject to" the market) |
+| **Nominal quote** | **For information only**: not an offer to trade. Must be labeled as such |
+| **Workout quote** | An approximate price for a deal that takes time to arrange |
+| **Locked market** | Bid **equals** ask |
+| **Crossed market** | Bid is **higher** than ask |
+| **Interpositioning** (prohibited) | Putting a needless third party between the customer and the best market, raising the customer's cost (a best-execution violation, FINRA 5310) |
+| **Short against the box** | Shorting a stock you already own. No longer defers taxes (treated as a constructive sale) |
+| **Callable preferred** | Once called, **dividends stop** on the call date; holders get the call price (they can't keep it) |
+| **Forced conversion** | Issuer **calls** a convertible when the stock is worth **more** than the call price, so holders **convert** instead of taking the call price |
+| **Convertible preferred** | Lower dividend than nonconvertible; converting **dilutes** common EPS |
+| **Rights** | Short-term (weeks), price **below** market, **trade** on exchanges, issued to existing holders |
+| **Warrants** | Long-term (years), price **above** market when issued, **also trade** on exchanges, often a sweetener |
+| **Rights and warrants in common** | A **fixed price** to buy the issuer's common stock, and both are **tradable** |
 
 ### Look-alike pairs (do not confuse)
 
@@ -900,7 +951,7 @@ Not options, but the exam mixes them into options questions. Per share.
 
 | 1933 Act: exempt from registration | Must register |
 | --- | --- |
-| **U.S. government** and agency securities, municipal bonds, bank securities, commercial paper (270 days or less), insurance policies and fixed annuities | Corporate stocks and bonds, **REITs**, mutual funds, variable annuities |
+| **U.S. government** and agency securities, municipal bonds, bank securities, commercial paper (270 days or less), insurance policies and fixed annuities | Corporate stocks and bonds, **ADRs**, **REITs**, **every investment company** (mutual funds, **closed-end funds, UITs, ETFs**), variable annuities |
 
 - **1933 Act = issuing new securities. 1934 Act = trading, broker-dealers, exchanges, manipulation.** Issuance is never a 1934 topic.
 - **The SEC never approves** a security or a broker-dealer. It registers, and can fine, limit, suspend or revoke.
@@ -974,6 +1025,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | --- | --- | --- | --- |
 | **A** | **At purchase** (front-end load): taken out of the money you invest. Gets cheaper at **breakpoints** | Lowest (about 0.25%) | Words like **"front-end," "up-front charge," "breakpoints," "letter of intent."** Best for a **large amount held for years** |
 | **B** | **At sale** (back-end load = **CDSC**, contingent deferred sales charge): all your money is invested on day one, but you pay a charge if you sell early. It **shrinks each year** (e.g., 5%, 4%, 3%...) to zero, then the shares **convert to A** | Higher (up to 1%) | Words like **"contingent deferred," "no up-front charge but a fee if sold early," "declines each year," "converts to A shares."** Medium amount held several years |
+| **I** (institutional) | **None** | Little or none | **High minimums**, for institutions |
 | **C** | Little or none up front; usually **1% if sold within the first year** (level load) | Highest, **every year, forever** (about 1%) | **"1% if sold in the first year," "level load,"** short holding period (1–3 years) |
 | **No-load** | **None**: bought and sold at **NAV** (POP = NAV) | 0.25% or less (more and it can't call itself no-load) | **"Offered at NAV," "no sales charge"** |
 
@@ -1172,7 +1224,8 @@ Not options, but the exam mixes them into options questions. Per share.
 | Passive loss (DPPs, most rental real estate) | Passive income only | Carries forward; freed against any income when the whole activity is sold |
 
 - **Wash sale:** buy back within **30 days before or after** a loss sale (61-day window) → loss disallowed.
-- **Counts as buying back:** calls, warrants, rights, convertibles. **Does not:** puts.
+- **Counts as buying back (substantially identical):** the same stock, its calls, warrants, rights, convertibles. **Does not:** puts, non-convertible bonds, a different company's stock. The new shares' holding period includes the old shares' time.
+- **Wash sale basis:** the disallowed loss is **added to the cost basis of the new shares** (not lost forever). Sold at a $500 loss, rebought at $20/share → new basis $20 + $5 = **$25/share** (100 shares).
 
 | Pair | The one difference |
 | --- | --- |
@@ -1352,7 +1405,7 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | **Customer signature** | **Only margin and options agreements** (and discretionary authorization) | A cash account needs **no** customer signature |
 | **Trusted contact person** | **Every non-institutional (retail) account** | Firm must make a **reasonable effort** to get one (age **18+**). Customer may refuse; account still opens |
 | **Missing information** | **Every account** | If the customer **refuses** some financial info (other than CIP), the account can still open; note it |
-| **Suitability (FINRA 2111)** | **Every recommendation** (Reg BI replaces it for retail customers) | **Reasonable-basis**, **customer-specific**, **quantitative** |
+| **Suitability (FINRA 2111)** / Reg BI care obligation | **Every recommendation** (Reg BI replaces it for retail customers) | **Reasonable-basis**: the product is suitable for **at least some** investors (rep did the research). **Customer-specific**: suitable for **this** customer's profile. **Quantitative**: the **amount/frequency** of trading isn't excessive (no churning), even if each trade is fine |
 | **Reg BI** | **Retail customers** getting a recommendation | Act in the **best interest**: **disclosure, care, conflict of interest, compliance** |
 | **Form CRS** | **Retail customers** | Given at or before the **earliest of**: a recommendation, opening an account, placing an order |
 | **Account record copy** | **Every account** | Sent within **30 days** of opening, then at least every **36 months** |
@@ -1379,6 +1432,8 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 
 | Margin rule | Remember |
 | --- | --- |
+| **Maintenance call trigger (long)** | Market value at which a call comes = **debit balance ÷ 0.75**. Debit $15,000 → call below **$20,000** |
+| **Equity** | Equity = market value − debit balance (long) |
 | **Reg T vs maintenance** | **Reg T = at purchase (50%, Fed).** **Maintenance = after, ongoing (25%, FINRA).** Reg T call = buying more; maintenance call = value fell |
 | **Pattern day trader** | 4+ day trades in 5 business days → **$25,000** minimum equity |
 | **Margin disclosure** | Risk statement given **before** opening and **yearly** |
@@ -1747,6 +1802,17 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | **1934 Act registration** | Registers **exchanges**, broker-dealers and the people who trade on them |
 | **FinCEN** | Enforces the **Bank Secrecy Act** |
 
+### Who registers where, mission and continuing education
+
+| Topic | Remember |
+| --- | --- |
+| **SEC's mission** | Protect investors; keep markets **fair, orderly and efficient**; help capital formation |
+| **Investment adviser registration** | **$110 million+** assets under management → registers with the **SEC**. **Under $100 million** → registers with the **state(s)**. ($100M–$110M: may choose.) Advisers to mutual funds always SEC |
+| **Continuing education: Regulatory Element** | **Every year**, finished by **December 31** |
+| **Continuing education: Firm Element** | Yearly training plan set by the firm |
+| **Accredited investor** | Income over **$200,000** (or **$300,000** with spouse) in **each of the last 2 years**, expecting the same this year; **or** net worth over **$1 million** without the home; or holding a Series 7, 65 or 82 license |
+| **Limited partners' rights** | **Vote** on major issues, **inspect the books**, **sue the general partner**, get their share of income and losses. They **can't manage** the business |
+
 ### A rep's outside work, shared accounts and prohibited acts
 
 | Rule | Remember |
@@ -1755,8 +1821,9 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | **Outside position, unpaid** | **Still needs written notice** if you are an **employee, officer, director, partner or independent contractor** of another business, **even with no pay** (e.g., unpaid director of a company) |
 | **Unpaid volunteer work** | **No notice** for ordinary volunteer work that isn't an officer/director role (coaching youth sports, volunteering at a food bank). Some firms still ask |
 | **Passive investment** | **No notice** (owning stock, being a limited partner) |
-| **Private securities transaction (FINRA 3280), unpaid** | Written notice to the firm; firm may require conditions |
+| **Private securities transaction (FINRA 3280), unpaid** | **Prior written notice** describing the deal, the rep's role, and whether the rep will be paid; firm may require conditions |
 | **Private securities transaction, paid** | **Written approval** first. The firm must then **record and supervise** it as its own trade. Denied → you can't do it |
+| **Rule change coming** | **FINRA Rule 3290 replaces 3270 and 3280 on Oct 25, 2027** (after your exam): outside activities need prior written notice; paid outside securities deals need firm approval, recording and supervision. Same ideas |
 | **Political office** | Notify the firm in writing (an outside activity) |
 | **Gifts given to others' employees (FINRA 3220)** | Up to **$300** per person per year; firm keeps records |
 | **Account at another firm (FINRA 3210)** | **Prior written consent** of your employer firm |
@@ -1781,6 +1848,8 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | 1. **Placement** | Dirty cash goes into the financial system (most vulnerable stage). **Structuring** = splitting deposits to stay under $10,000 |
 | 2. **Layering** | Moving the money through many transactions to hide its source |
 | 3. **Integration** | Money comes back looking legitimate (buys assets, businesses) |
+
+- **Tell layering from integration:** money **still moving** to hide the trail (wire after wire, **shell companies**, offshore accounts, buying and reselling property) = **layering**. Money **coming home clean** to be spent or invested for good (buying a business, luxury goods) = **integration**.
 
 | Requirement | Remember |
 | --- | --- |
@@ -1816,7 +1885,7 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | --- | --- |
 | Use | **Money disputes** (customer vs firm, firm vs firm, firm vs rep) |
 | Required? | **Member vs member: always.** Customer: only if they signed a **predispute arbitration agreement** |
-| Decision | **Final and binding**: **no appeal**. Award paid within **30 days** |
+| Decision | **Final and binding**. **No appeal** to FINRA; a court can overturn it only on **very limited grounds** (fraud, arbitrator misconduct). Award paid within **30 days** |
 | **Simplified arbitration** | Claims **$50,000 or less**: one arbitrator, usually no hearing (papers only) |
 | Time limit | Claim filed within **6 years** of the event |
 | **Mediation** | Neutral mediator helps settle; **not binding**; voluntary |
@@ -1952,7 +2021,7 @@ Examples: falling net sales, bad management, one issuer's credit.
 
 | Fed tool | To fight inflation (tighten) | To boost the economy (ease) |
 | --- | --- | --- |
-| **Open market operations** (most used; run by the FOMC) | **Sell** Treasuries → money supply falls, rates rise | **Buy** Treasuries → money supply rises, rates fall |
+| **Open market operations** (most used; run by the FOMC through the New York Fed; buys and sells **already-issued** Treasuries in the **secondary market**, never at auction) | **Sell** Treasuries → money supply falls, rates rise | **Buy** Treasuries → money supply rises, rates fall |
 | **Discount rate** (Fed lends to member banks) | Raise | Lower |
 | **Reserve requirement** (least used; 0% since 2020) | Raise | Lower |
 | Interest on reserve balances | Raise | Lower |
@@ -1961,7 +2030,7 @@ Examples: falling net sales, bad management, one issuer's credit.
 
 | Interest rate | Who lends to whom |
 | --- | --- |
-| **Fed funds rate** | Banks lend reserves to **each other overnight**. Lowest, most volatile; the Fed sets a target |
+| **Fed funds rate** | Banks lend reserves to **each other overnight**. Lowest, most volatile; the Fed sets a target. **Rises** when the Fed raises the target or **sells** securities (drains reserves); **falls** when the Fed **buys** |
 | **Discount rate** | The **Fed** lends to member banks |
 | **Prime rate** | Banks lend to their **best corporate customers** |
 | **Broker call loan rate** | Banks lend to **broker-dealers** for customer margin loans |
@@ -2292,7 +2361,8 @@ Examples: falling net sales, bad management, one issuer's credit.
 | $100,000 | Minimum negotiable CD |
 | $250,000 | FDIC limit; SIPC cash limit |
 | $500,000 | SIPC total limit |
-| $200,000, $300,000, $1 million | Accredited investor: income alone, income with spouse, net worth without home |
+| $200,000, $300,000, $1 million | Accredited investor: income alone (each of the last 2 years), income with spouse, net worth without home |
+| $100 million / $110 million | Investment adviser: under $100M registers with the state; $110M+ with the SEC |
 | $50 million | Institutional investor under FINRA rules |
 | $100 million | QIB under Rule 144A |
 | $1 million or 3 times | Insider trading penalty on a controlling person (firm): the greater of the two |
