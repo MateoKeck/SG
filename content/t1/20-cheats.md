@@ -381,6 +381,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | Interest rate risk and reinvestment risk | Rates rise and prices fall versus rates fall and income falls |
 | Capital market and money market | Stocks and long-term bonds versus debt with a year or less to maturity |
 | Money market securities | **Short term, highly liquid, high credit quality.** Never a "limited market" |
+| Banker's acceptance (BA) | Money market note **guaranteed by a bank**, used to finance **international trade** (imports and exports) |
 
 - **Capital markets** are used by governments too (Treasuries, munis), not only companies.
 
@@ -410,6 +411,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | The quote | Customer buys at the ask (offer), sells at the bid. Size is in hundreds of shares at the best price only, bid first: 10 x 12 = 1,000 bid, 1,200 offered. |
 | Spread | Ask - bid |
 | Limit and stop | A limit sets a price; a stop sets a trigger and then becomes a market order |
+| How long an order lasts | **Day** (default; expires at the close) · **GTC** (open until filled or canceled; use when the price may take **weeks**) · **FOK** (fill all now or cancel) · **IOC** (fill what you can now, cancel the rest) · **AON** (all or nothing, no time limit) |
 | Stop-limit | Trigger first, then it becomes a **limit** order: fills only at the limit price or better |
 
 - **Stop-limit example:** sell 30 stop limit; trades 32, 29, 31, 33. The 29 trade **triggers** it (at or below 30), but 29 is below the 30 limit, so no fill. Next trade 31 is 30 or better → **fills at 31**.
@@ -514,9 +516,11 @@ Not options, but the exam mixes them into options questions. Per share.
 | --- | --- |
 | **May:** take indications of interest, hand out the **preliminary prospectus** (red herring), run a **tombstone** ad | **May not:** sell, take orders or money, hand out **sales literature or advertising** |
 
+- **Tombstone ad shows:** issuer, type of security, amount or number of shares, price, underwriters, where to get the prospectus. It does **not** show how the money will be used.
+
 | 1933 Act **exempt transactions** (the offering is exempt, the security is not) | |
 | --- | --- |
-| **Regulation D** | Private placements |
+| **Regulation D** | Private placements. **Rule 506(b): unlimited accredited + up to 35 nonaccredited** investors, no general advertising. **Rule 506(c): accredited only**, advertising allowed |
 | **Regulation A** | Small offerings |
 | **Rule 147** | Intrastate (one state only) |
 | **Regulation S** | Sold only outside the U.S. |
@@ -568,6 +572,7 @@ Not options, but the exam mixes them into options questions. Per share.
 - **Expense ratio** = yearly expenses ÷ average **net** assets, shown as a **percentage**.
 - **Lowest expense ratio: ETF** (passive index) → mutual fund → **variable annuity highest** (adds insurance charges).
 - **Offered at NAV = no-load fund** (no sales charge). A closed-end fund trades at market price, not NAV.
+- **90% rule (Subchapter M, conduit theory):** a fund that pays out **at least 90%** of net investment income pays no tax on what it pays out. Pay out less (89%) → the **fund is taxed on all of it**. Either way, **shareholders pay tax on what they receive**.
 - **Forward pricing:** open-end fund **purchases and redemptions** both use the **next** NAV calculated.
 - **Closed-end funds can issue preferred stock and bonds.** Open-end funds issue only common shares (they may borrow from a bank).
 - **Margin:** listed stocks, ETFs and listed **closed-end** funds can be bought on margin. **Not** open-end funds, options, or anything in a custodial account or IRA.
@@ -597,6 +602,7 @@ Not options, but the exam mixes them into options questions. Per share.
 
 - **Summary prospectus cover:** fund name, share classes, tickers, where to get the full prospectus. **Not** the adviser's name.
 - **ETF** owns a portfolio of securities.
+- **ETF facts:** trades all day like a stock (limit and stop orders OK, **can be bought on margin**, can be sold short); **commission, no sales charge**; **different tax treatment** from mutual funds (usually fewer capital gains distributions).
 - **ETN** = a bank's **senior unsecured debt** tracking an index. Trades on an exchange, **pays no interest**, has a **maturity date**, owns no portfolio. Issuer fails → holders can lose.
 
 ### Look-alike pairs (do not confuse)
@@ -757,6 +763,8 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | Account records | Copy sent to the customer within 30 days of opening, then at least every 36 months. |
 | Margin in a partnership account | Allowed **unless the partnership agreement restricts it** |
 | Margin in a corporate account | Allowed if the corporate charter or bylaws permit it |
+| Margin in a trust account | **Only if the trust document says so. Silent = not allowed** (the opposite of a partnership) |
+| UTMA/UGMA: the minor dies | Assets go to the **minor's estate** (never the custodian's) |
 | Fee-based account | Suits **active traders**. Buy-and-hold → a commission account (fee-based would be reverse churning) |
 
 | Pair | The one difference |
@@ -922,6 +930,7 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | Who guarantees listed options | The OCC |
 | Who sets Regulation T | The Federal Reserve |
 | Who writes municipal rules | The MSRB (cannot enforce them) |
+| Municipal advisor | Advises a **municipality on issuing (selling) its securities**; registered with the SEC and MSRB |
 | Who enforces MSRB rules for broker-dealers | FINRA |
 | Who insures brokerage accounts | SIPC |
 | Who insures bank deposits | FDIC |
@@ -931,7 +940,8 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | Who declares a dividend and sets the record and payable dates | The board of directors |
 | Who sets the ex-dividend date | FINRA (OTC) or the exchange (listed). Under T+1 it is the same day as the record date. |
 | Who approves new accounts and retail communications | A principal |
-| Who keeps the list of shareholders | The transfer agent |
+| Who keeps the list of shareholders | The transfer agent: records ownership, cancels old and issues new certificates, makes sure shares are in the right name. **Not** a go-between for buyers and sellers (that's a broker). The **registrar** checks the transfer agent and the share count |
+| Business continuity plan (BCP) | Firm must have one. Summary given **at account opening**, **posted on the website**, **mailed on request**. Not mailed every year |
 | Who holds a mutual fund's assets | The custodian bank |
 | Who settles trades between firms | DTCC |
 | Who bears the investment risk in a fixed annuity | The insurance company |
@@ -1035,6 +1045,7 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | The Fed sells securities | Money supply falls and rates rise |
 | The Fed tightens (fights inflation) | **Sells** securities, **raises** the discount rate, **raises** reserve requirements. It does **not** set the prime rate (banks do) |
 | Money supply measures | **M1** = cash + checking (narrowest) → **M2** = M1 + savings, small CDs, money market → **M3** = M2 + large CDs (>$100,000), repos (broadest, includes M1 and M2) |
+| Rising prices + high unemployment + slow growth | **Stagflation** |
 | Inflation rises | The Fed tightens. Fixed payments lose value. TIPS and stocks hold up better. |
 | The dollar strengthens | Exports fall, imports rise, and foreign holdings are worth fewer dollars |
 
@@ -1170,6 +1181,7 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | Market-wide risk | Systematic risk, market risk, non-diversifiable risk |
 | Single-company risk | Unsystematic risk, non-systematic risk, diversifiable risk, business risk |
 | Risk that money buys less | Inflation risk, purchasing power risk |
+| Risk that a law or tax change hurts the investment | **Legislative risk** (also political or regulatory risk) |
 | Risk the issuer cannot pay | Credit risk, default risk |
 | Risk of not being able to sell | Liquidity risk, marketability risk |
 | Fed stimulus | Easing, loosening, expansionary or accommodative policy |
