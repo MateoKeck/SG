@@ -227,31 +227,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | Volatility rises | Option premiums rise |
 | Time passes | An option's time value shrinks |
 
-### Multi-option strategies: straddles, spreads, collars
-
-| Strategy | Built from | Outlook | Breakevens / max |
-| --- | --- | --- | --- |
-| **Long straddle** | **Buy a call + buy a put**, same strike and expiration | Expects a **big move either way** (volatility) | **Two breakevens: strike + both premiums, strike − both premiums.** Max loss = both premiums |
-| **Short straddle** | **Write a call + write a put**, same strike | Expects **little movement** (neutral) | Same two breakevens. Max gain = both premiums. Max loss **unlimited** |
-| **Long strangle** | Buy a call and a put with **different strikes** | Big move either way, cheaper | Call strike + premiums; put strike − premiums |
-| **Spread** | **Buy one + sell one** of the **same type** (two calls or two puts), different strike or expiration | Limited gain and limited loss | **Bull spread** (call or put): buy the lower strike. **Bear spread**: buy the higher strike |
-| **Debit spread** | Pay more premium than you receive | Wants premiums to **widen** | Max loss = net debit |
-| **Credit spread** | Receive more premium than you pay | Wants premiums to **narrow** / expire | Max gain = net credit |
-| **Collar** | Long stock + **buy a put** + **sell a call** | Protect a long position cheaply | Downside floor at the put strike, upside capped at the call strike |
-
-- **Straddle example:** buy 1 XYZ 50 call at 3 and 1 XYZ 50 put at 2 → premiums = 5 → breakevens **55 and 45**; max loss **$500**.
-
-### Spread math, exercise by exception and contract adjustments
-
-| Spread | Breakeven | Max gain | Max loss |
-| --- | --- | --- | --- |
-| **Call debit spread** (bull: buy lower strike, sell higher) | **Lower strike + net debit** | Difference in strikes − net debit | **Net debit** |
-| **Put debit spread** (bear: buy higher strike, sell lower) | **Higher strike − net debit** | Difference in strikes − net debit | **Net debit** |
-| **Call credit spread** (bear: sell lower, buy higher) | **Lower strike + net credit** | **Net credit** | Difference in strikes − net credit |
-| **Put credit spread** (bull: sell higher, buy lower) | **Higher strike − net credit** | **Net credit** | Difference in strikes − net credit |
-
-- **Example:** buy 50 call at 5, sell 60 call at 2 → net debit 3. Breakeven **53**; max gain (10 − 3) × 100 = **$700**; max loss **$300**.
-- **Hook:** calls → add to the **lower** strike; puts → subtract from the **higher** strike.
+### Exercise by exception and contract adjustments
 
 | Topic | Remember |
 | --- | --- |
@@ -319,7 +295,7 @@ Not options, but the exam mixes them into options questions. Per share.
 ### More to know: the rest of the FINRA outline
 
 - **Exercise cut-off**: An expiring equity option can be exercised until **5:30 p.m. ET** on its expiration day (a firm may set an earlier cut-off but can't take instructions after 5:30).
-- **Options approval levels**: When the ROP approves an options account, the approval states **which strategies** the customer may use (for example, covered calls only, or spreads, or uncovered writing). Uncovered writing needs the strictest approval and usually a minimum account equity.
+- **Options approval levels**: When the ROP approves an options account, the approval states **which strategies** the customer may use (for example, covered calls only, or uncovered writing). Uncovered writing needs the strictest approval and usually a minimum account equity.
 - **Index vs equity option exercise**: Exercising an equity option delivers shares (T+1). Exercising an index option pays the **intrinsic value in cash**, based on the index's closing value on the exercise day.
 - **Hedging vs speculation**: Buying options to protect a position you hold is hedging. Buying or writing options with no position in the stock (a naked call, a long call for leverage) is speculation.
 - Foreign currency options on Nasdaq PHLX are European style and settle in U.S. dollars (cash), not in the foreign currency.

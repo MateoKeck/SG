@@ -103,21 +103,6 @@ Per share; **× 100 per contract**.
 - **Trap:** a long put does **not** protect a short call.
 - **Currency:** U.S. **importer** **buys calls**; U.S. **exporter** **buys puts**. PHLX currency options: **European**, settle in **U.S. dollars**.
 
-### Strategies and spreads
-
-| Strategy | Built from | Outlook / math |
-| --- | --- | --- |
-| **Long straddle** | Buy call + buy put, **same strike** | **Big move either way**. Breakevens: strike ± **both premiums**. Max loss = both premiums |
-| **Short straddle** | Write call + write put, same strike | **Little movement**. Max gain = both premiums. Max loss **unlimited** |
-| **Spread** | Buy one + sell one of the **same type** | Limited gain and loss. **Bull** = buy the **lower** strike. **Bear** = buy the **higher** strike |
-| **Debit spread** | Pay net premium | Wants premiums to **widen**. Max loss = net debit |
-| **Credit spread** | Receive net premium | Wants premiums to **narrow**/expire. Max gain = net credit |
-| **Collar** | Long stock + **buy a put** + **sell a call** | Cheap protection: floor at put strike, cap at call strike |
-
-- Straddle: 50 call at 3 + 50 put at 2 → breakevens **55 and 45**; max loss **$500**.
-- **Spread breakeven hook:** calls → **lower strike + net**; puts → **higher strike − net** (debit or credit).
-- Other side of a spread = **difference in strikes − net**. Buy 50 call at 5, sell 60 call at 2 → breakeven **53**, max gain **$700**, max loss **$300**.
-
 ### Contract rules
 
 - **Size**: **1 contract = 100 shares**. Premium 3 = **$300**
@@ -1732,7 +1717,6 @@ Economic theories:
 - **Time value** = Premium − intrinsic value
 - **Call breakeven** = Strike + premium
 - **Put breakeven** = Strike − premium
-- **Straddle breakevens** = Strike ± both premiums
 
 ### Bonds
 
