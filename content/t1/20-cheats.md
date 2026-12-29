@@ -479,7 +479,7 @@ Not options, but the exam mixes them into options questions. Per share.
 
 | Type | Maturity | How it pays |
 | --- | --- | --- |
-| **T-bills** | 1 year or less (4 to 52 weeks) | Sold at a **discount**, get par at maturity. No coupon |
+| **T-bills** | 1 year or less (4 to 52 weeks) | Sold at a **discount**, get par at maturity. No coupon. The discount is taxed as **interest income** (federal only), not a capital gain |
 | **T-notes** | 2 to 10 years | Interest every 6 months |
 | **T-bonds** | 20 and 30 years | Interest every 6 months |
 | **TIPS** | 5, 10, 30 years | Principal **adjusts with inflation (CPI)**. The **coupon rate is fixed** and is paid every 6 months **on the adjusted principal**. At maturity you get the **greater of** the adjusted or original principal. The adjustment is taxed yearly (phantom income); federally taxable, state-exempt |
@@ -499,7 +499,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | --- | --- |
 | **PAC** (planned amortization class) | **Least prepayment and extension risk**: the companion absorbs it |
 | **TAC** (targeted amortization class) | Protected from prepayment only, not extension |
-| **Companion (support)** | **Most risk**, highest yield: absorbs the PAC's changes |
+| **Companion (support)** | **Most risk**, highest yield: absorbs the PAC's changes. Rates **fall** → its life gets **shorter** (gets the extra prepayments); rates rise → longer |
 | **Z-tranche (accrual)** | Paid **last**, gets no cash until earlier tranches retire (acts like a zero) |
 
 **Corporate**
@@ -593,7 +593,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Negotiable (jumbo) CDs** | **$100,000+**, issued by banks, tradable. Over $250,000 not FDIC-insured |
 | **Repurchase agreement (repo)** | Sell securities and agree to **buy them back** later at a higher price (a short-term loan). Reverse repo = buy now, sell back later |
 | **Federal funds** | Bank-to-bank overnight loans of reserves |
-| **Eurodollars** | U.S. dollars on deposit in banks **outside the U.S.** |
+| **Eurodollars** | U.S. dollars on deposit in banks **outside the U.S.**; **not FDIC-insured** |
 | Short-term muni notes | TAN, RAN, BAN and others (see above) |
 
 ### More bond facts that get tested
@@ -665,6 +665,18 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Price compression** | A callable bond's price **barely rises above the call price** when rates fall, because it will likely be called |
 | **High-yield spreads** | The extra yield of junk bonds over Treasuries **widens in a recession** (more default fear) and narrows in expansions |
 
+### Bond structures: step-ups, strips, CMO sequences, COPs
+
+| Topic | Remember |
+| --- | --- |
+| **Step-up bond** | Coupon **rises** on set dates during its life |
+| **Interest-only (IO) strip** | Gets only the **interest** from a mortgage pool. When rates **fall**, prepayments rise and IO value **falls** (less interest ever paid). IOs rise in value when rates rise |
+| **Principal-only (PO) strip** | Gets only the **principal**, bought at a deep discount. When rates **fall**, prepayments speed up and PO value **rises** |
+| **Sequential-pay (plain vanilla) CMO** | Tranches get principal **one after another**: the first tranche is paid off before the next gets any principal |
+| **Certificates of participation (COPs)** | Lease-backed muni debt paid from **lease payments** that depend on the government **appropriating money each year**: not backed by taxing power; no voter approval |
+| **Overlapping debt** | A GO investor counts **all governments taxing the same property** (city, county, school district) when judging the debt load |
+| **Partial calls** | When an issuer calls only part of an issue, the bonds called are chosen by **lottery** (random) |
+
 ### Look-alike pairs (do not confuse)
 
 | Pair | The one difference |
@@ -683,7 +695,7 @@ Not options, but the exam mixes them into options questions. Per share.
 
 - **Taxable municipal bonds**: Some munis pay **federally taxable** interest, because the project has too much private use to qualify for exemption (for example, a sports stadium) or because the program was designed that way (Build America Bonds, 2009–2010). They pay higher yields than tax-exempt munis.
 - **Bond registration forms**: **Bearer (coupon)** bonds have no owner on record; whoever holds them is paid (no new ones since 1983). **Registered as to principal only**: the owner is recorded for principal, but interest coupons are clipped. **Fully registered**: the owner of principal and interest is recorded. **Book entry**: no certificate at all, the most common form today.
-- **Insured municipal bonds**: A bond insurer guarantees payment of interest and principal if the issuer defaults, so the bond usually carries the **insurer's rating** and a lower yield.
+- **Insured municipal bonds**: A bond insurer guarantees payment of interest and principal if the issuer defaults, so the bond usually carries the **insurer's rating** (the higher of the insurer's and the issuer's own) and a lower yield.
 - **Rating agencies (NRSROs)**: Credit ratings come from **nationally recognized statistical rating organizations** registered with the SEC, chiefly Moody's, S&P and Fitch. A rating measures **credit (default) risk only**, not market or interest-rate risk.
 - **Muni spread terms**: In a muni syndicate, the **total takedown** = additional takedown + concession. The **concession** goes to a dealer outside the syndicate who sells the bonds; a syndicate member that sells keeps the total takedown.
 - **NIC vs TIC**: In a competitive sale, bids are compared by **net interest cost** (simple: total interest minus premium, or plus discount) or **true interest cost** (counts the time value of money). The issuer awards the bonds to the **lowest** cost bid.
@@ -875,6 +887,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | --- | --- |
 | **Inside market** | **Highest bid and lowest offer** across all market makers (NBBO) |
 | Spread | Narrows as trading volume rises |
+| **Best execution (FINRA 5310)** | Use reasonable diligence to get the most favorable price. Factors: market **character** (price, volatility, liquidity), **size and type** of the trade, **number of markets** checked, accessibility of quotes, the **terms of the order**. The firm's own compensation is **not** a factor |
 | Market maker | Must **honor firm quotes** for at least one round lot (else **backing away**) |
 | **Trade reported at the wrong price** | Customer pays the **actual execution price** |
 | **Trade reporting** | Equities (OTC, Nasdaq/TRF): **within 10 seconds**. Corporate bonds (TRACE) and munis (RTRS): **15 minutes** |
@@ -912,7 +925,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Callable preferred** | Once called, **dividends stop** on the call date; holders get the call price (they can't keep it) |
 | **Forced conversion** | Issuer **calls** a convertible when the stock is worth **more** than the call price, so holders **convert** instead of taking the call price |
 | **Convertible preferred** | Lower dividend than nonconvertible; converting **dilutes** common EPS |
-| **Rights** | Short-term (weeks), price **below** market, **trade** on exchanges, issued to existing holders |
+| **Rights** | Short-term (weeks), price **below** market, **trade** on exchanges, issued to existing holders. Receiving rights is **not taxable** |
 | **Warrants** | Long-term (years), price **above** market when issued, **also trade** on exchanges, often a sweetener |
 | **Rights and warrants in common** | A **fixed price** to buy the issuer's common stock, and both are **tradable** |
 
@@ -937,6 +950,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Restricted account** | Long account whose equity is **below 50% (Reg T)** but **above 25% maintenance**. No call; customer can still trade, but new buys need **50%** deposited |
 | **SMA** (special memorandum account) | **SMA = equity − 50% of market value** (excess equity). A credit line from it. It rises when the stock rises; **it doesn't fall** when the stock falls. Used to buy more or withdraw cash |
 | **Buying power** | **SMA × 2** (for marginable stock) |
+| **SMA cash withdrawal** | Allowed as long as the account **stays above the maintenance requirement** afterward |
 | **Short sale proceeds** | Stay in the account as a **credit balance**: credit = sale proceeds + the customer's deposit |
 | **Short account equity** | Equity = **credit balance − current market value** of the short stock |
 | **Short maintenance call trigger** | Credit balance ÷ **1.30**. Short $10,000 (credit $15,000) → call above **$11,538** |
@@ -962,6 +976,18 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Dividend payout ratio** | Annual dividends ÷ EPS |
 | **Dividend (current) yield** | Annual dividend ÷ price |
 | **Earnings yield** | EPS ÷ price (the inverse of P/E) |
+
+### Halts, low-priced short sales and other trading rules
+
+| Topic | Remember |
+| --- | --- |
+| **Limit Up-Limit Down (LULD)** | Each stock has a price band. If it trades outside the band for **15 seconds**, trading **pauses 5 minutes** |
+| **Market-wide circuit breakers timing** | Level 1 (7%) and Level 2 (13%) halt for 15 minutes only if hit **before 3:25 p.m. ET**; after that, no halt. Level 3 (20%) halts the rest of the day **at any time** |
+| **Short sale maintenance, stock $5 or more** | Greater of **$5 a share or 30%** of market value |
+| **Short sale maintenance, stock under $5** | Greater of **$2.50 a share or 100%** of market value. Example: short 1,000 at $3 → **$3,000** |
+| **Hypothecation limit (SEC 15c3-3)** | A firm may pledge customer margin securities worth up to **140% of the customer's debit balance**; the rest must stay segregated |
+| **Proxy contest** | A shareholder group asks other holders for their proxies to **vote out management** or push a change |
+| **Dual-class stock** | Two classes of common: one with **more votes per share** (usually founders), one with fewer or none |
 
 ### Look-alike pairs (do not confuse)
 
@@ -1081,7 +1107,7 @@ Not options, but the exam mixes them into options questions. Per share.
 
 | 1933 Act **exempt transactions** (the offering is exempt, the security is not) | |
 | --- | --- |
-| **Regulation D** | Private placements. **Rule 506(b): unlimited accredited + up to 35 nonaccredited** investors, no general advertising. **Rule 506(c): accredited only**, advertising allowed |
+| **Regulation D** | Private placements. **Rule 506 has no dollar limit.** **Rule 506(b): unlimited accredited + up to 35 nonaccredited** investors, no general advertising. **Rule 506(c): accredited only**, advertising allowed, and the issuer must **verify** accredited status |
 | **Regulation A (Reg A+)** | Smaller public offerings: **Tier 1 up to $20 million**, **Tier 2 up to $75 million** in 12 months. Offering circular instead of a full prospectus |
 | **Regulation CF (crowdfunding)** | Up to **$5 million** in 12 months, through a registered funding portal or broker-dealer |
 | **Rule 144A** | Resales of private placements to **QIBs** (qualified institutional buyers: **$100 million+** in securities) |
@@ -1141,6 +1167,14 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Penalty bid** | The managing underwriter **takes back the selling concession** from syndicate members whose customers **flip** (quickly resell) IPO shares |
 | **Statement of Additional Information (SAI)** | More detail than a fund prospectus (e.g., directors, financial statements); **free on request**, not delivered automatically |
 | **1975 Securities Acts Amendments** | Created the **MSRB** and brought munis dealers under regulation |
+
+### Seasoned issuers and research rules
+
+| Topic | Remember |
+| --- | --- |
+| **Well-known seasoned issuer (WKSI)** | A large public company (about **$700 million+** public float) that can use **automatic shelf registration**: its shelf filing is effective **immediately**, and it may communicate more freely before filing |
+| **Research analysts and banking** | Analysts may **not** take part in pitches for investment banking business or be paid based on banking deals (FINRA 2241) |
+| **Withholding hot issue shares** | A firm may **not keep** shares of an IPO that trades at a premium for its own account or give them to restricted persons (FINRA 5130) |
 
 ### Who cannot buy an equity IPO
 
@@ -1300,7 +1334,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Accumulation phase** | Paying in; buys **accumulation units** (number changes, value changes) |
 | **Annuitization (payout)** | Units converted to a **fixed number of annuity units**; value of each changes, so payments vary |
 | **AIR** (assumed interest rate) | Subaccount return **above AIR → payment rises**; equal → same; **below → falls** |
-| **Payout options** | **Life only (straight life)**: **highest** payment, nothing for heirs. Life with period certain. Unit refund. **Joint and last survivor**: lowest payment, covers two lives |
+| **Payout options** | **Life only (straight life)**: **highest** payment, nothing for heirs. **Life with period certain**: paid for life, but if the annuitant dies early, a beneficiary gets the payments for the **rest of the guaranteed period**. **Unit refund**: unpaid value goes to a beneficiary. **Joint and last survivor**: lowest payment, covers two lives |
 | Death benefit | During accumulation, heirs get at least what was paid in (or the higher value) |
 | Taxes | Paid in with after-tax money (nonqualified): earnings taxed as **ordinary income**, withdrawn **LIFO** (earnings first). **10% penalty before 59½** |
 | **1035 exchange** | Swap annuity → annuity (or life insurance → annuity) **tax-free** |
@@ -1332,7 +1366,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Variable life insurance** | Greatest risk = **market risk** in the separate account |
 | **Annuity payout amount** | Depends partly on the **payout option chosen** |
 | **Fund reports** | Shareholders get reports **semiannually** (one audited annual report) |
-| **Index funds** | Lowest fees (passive), low turnover, broad exposure; usually **no-load** |
+| **Index funds** | Lowest fees (passive), **low turnover** so few capital gains distributions (**tax-efficient**), broad exposure; usually **no-load** |
 | **ETF vs mutual fund** | ETF: **cheaper**, trades all day. Mutual fund: **continuous primary offering**, bought from the fund |
 | **Inverse ETFs** | Gain when the market **falls**; lose in a rising market |
 | **Structured products** | Offer yield, some downside protection, lower volatility. **Not** unlimited upside |
@@ -1375,6 +1409,17 @@ Not options, but the exam mixes them into options questions. Per share.
 | **DPP crossover point** | When the partnership's **income exceeds its deductions**: investors start owing tax (possibly more than the cash they receive) |
 
 | **Variable life insurance** | Death benefit has a **guaranteed minimum**; cash value and any extra death benefit **vary** with the separate account. Cash value isn't guaranteed. Sold with a prospectus (security + insurance) |
+
+### More product rules
+
+| Topic | Remember |
+| --- | --- |
+| **Qualified purchaser** | Individual (or family company) with **$5 million+** in investments; institutions **$25 million+**. Higher bar than accredited; can buy 3(c)(7) private funds |
+| **Liquid alternative funds** | Mutual funds or ETFs using **hedge-fund-like strategies** (long/short, managed futures), with daily liquidity. Higher fees; complex |
+| **GMWB rider** (guaranteed minimum withdrawal benefit) | VA rider letting the owner withdraw a set % a year for life (or until the payments recover the investment) **even if the account falls**. Extra fee |
+| **Inherited annuity** | **No step-up** in basis: heirs pay ordinary income tax on the gains (unlike inherited stock) |
+| **DPP drawbacks** | Illiquid; complex **Schedule K-1** tax reporting (often late); the **IRS may disallow** deductions after an audit |
+| **At-risk rules (DPPs)** | A partner can deduct losses only up to the amount **at risk** (cash put in plus debt they're personally liable for) |
 
 ### Look-alike pairs (do not confuse)
 
@@ -1454,6 +1499,8 @@ Not options, but the exam mixes them into options questions. Per share.
 
 - **Wash sale:** buy back within **30 days before or after** a loss sale (61-day window) → loss disallowed.
 - **Counts as buying back (substantially identical):** the same stock, its calls, warrants, rights, convertibles. **Does not:** puts, non-convertible bonds, a different company's stock. The new shares' holding period includes the old shares' time.
+- **Wash sale through an IRA:** selling at a loss in a taxable account and **buying back in your IRA** within 30 days still disallows the loss, and it's **lost for good** (no basis adjustment in the IRA).
+- **Expired options:** an option that expires worthless = a **capital loss for the buyer** (gain for the writer) on the **expiration date**.
 - **Wash sale basis:** the disallowed loss is **added to the cost basis of the new shares** (not lost forever). Sold at a $500 loss, rebought at $20/share → new basis $20 + $5 = **$25/share** (100 shares).
 
 | Pair | The one difference |
@@ -1470,7 +1517,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Average cost** | Allowed for mutual fund shares | |
 | **Gift** | **Donor's cost basis** carries over (for a gain) | **Carries over** from the donor |
 | **Inheritance** | **Stepped up** to the value on the **date of death** | **Always long-term** |
-| **Holding period** | Starts the **day after the trade date**; long-term = **more than 1 year** | |
+| **Holding period** | Starts the **day after the trade date**; long-term = **more than 1 year** (sold **exactly** 1 year later = still short-term) | |
 | Reinvested dividends and capital gains | **Add to cost basis** (they were already taxed) | |
 
 ### Gift and estate tax
@@ -1520,6 +1567,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | --- | --- |
 | **Short sale gains** | Generally **short-term**, no matter how long the short was open |
 | **IRA-to-IRA indirect rollover** | Only **one per 12 months** (trustee-to-trustee transfers are unlimited) |
+| **Direct (trustee-to-trustee) rollover** | **No 20% withholding**, no tax |
 | **Indirect rollover from a 401(k)** | Plan withholds **20%**. To avoid tax and penalty, deposit the **full amount** (including the withheld 20%, from other money) in the new IRA within **60 days** |
 | **Annuity payouts** | Exclusion ratio: part tax-free return of basis, part taxed as ordinary income |
 
@@ -1570,9 +1618,9 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 
 | Account | Key facts |
 | --- | --- |
-| **529 plan** | Two types: **savings plan** and **prepaid tuition plan**. State sponsored. **No income limit** on donors. Contributions not federally deductible; qualified withdrawals tax-free |
+| **529 plan** | Two types: **savings plan** (invested; value varies) and **prepaid tuition plan** (buys future tuition credits at **today's prices**, locking in tuition). State sponsored. **No income limit** on donors. Contributions not federally deductible; qualified withdrawals tax-free |
 | **Coverdell ESA** | $2,000 a year per child. **Donor income limits apply** (the only one of the two where donor income matters). Qualified withdrawals tax-free |
-| **ABLE account** | Disability that began **before age 46** (since 2026; was 26). **Anyone can contribute**, including the beneficiary. Contributions **not federally deductible**. Earnings tax-free for qualified disability expenses |
+| **ABLE account** | Disability that began **before age 46** (since 2026; was 26). Contributions capped at **$20,000 for 2026** (a new formula makes it slightly higher than the $19,000 gift exclusion). One ABLE account per person. **Anyone can contribute**, including the beneficiary. Contributions **not federally deductible**. Earnings tax-free for qualified disability expenses |
 | **Roth IRA for an older worker** | Needs earned income, no age limit, **no required distributions for the owner**, heirs get it tax-free → best to grow money for grandchildren |
 
 ### Retirement plans
@@ -1630,11 +1678,11 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | Account | Remember |
 | --- | --- |
 | **Individual** | One owner. A **sole proprietorship** is treated as an individual account |
-| **JTWROS** (joint tenants with right of survivorship) | Equal shares; on death the **survivor gets everything**. Common for spouses |
+| **JTWROS** (joint tenants with right of survivorship) | Equal shares; on death the **survivor gets everything**. Common for spouses, but **any adults** can open one (friends, siblings, parent and adult child) |
 | **TIC** (tenants in common) | Shares can be **unequal**; on death the share goes to the **owner's estate** |
 | **Community property** | Some states: spouses own property acquired in marriage **equally** |
 | Joint account rules | Any owner can trade; **checks are made out to all owners**; all sign to transfer out |
-| **UTMA / UGMA (custodial)** | **One custodian, one minor**. Gift is **irrevocable**. Minor's SSN on it; minor pays the tax. **No margin, no short sales, no uncovered options**. Minor gets control at the state's age of majority |
+| **UTMA / UGMA (custodial)** | **One custodian, one minor**. Registered in the **custodian's name for the benefit of** the minor; only the custodian trades. Gift is **irrevocable**. Minor's SSN on it; minor pays the tax. **No margin, no short sales, no uncovered options**. Minor gets control at the state's age of majority |
 | **Trust** | Run by the trustee under the trust document. Need the trust agreement |
 | **Estate** | Executor (named in a will) or administrator (no will) needs **letters testamentary / of administration** |
 | **Partnership** | Need the **partnership agreement** naming who can trade |
@@ -1655,14 +1703,14 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 
 | Requirement | Applies to | Remember |
 | --- | --- | --- |
-| **CIP** (Customer Identification Program, PATRIOT Act) | **Every new account** | Verify **4 items**: **name, date of birth, address** (not a P.O. box), **ID number** (SSN; passport for non-U.S.). Check the **OFAC list** |
+| **CIP** (Customer Identification Program, PATRIOT Act) | **Every new account** (customer refuses ID → **don't open** the account) | Verify **4 items**: **name, date of birth, address** (not a P.O. box), **ID number** (SSN; passport for non-U.S.). Check the **OFAC list** |
 | **Know your customer (FINRA 2090)** | **Every account** | Learn the essential facts **at opening and throughout the relationship** (keep them current) |
 | **Principal approval** | **Every account** | Before or promptly after the first trade. Rep and principal sign the new account form |
 | **Customer signature** | **Only margin and options agreements** (and discretionary authorization) | A cash account needs **no** customer signature |
 | **Trusted contact person** | **Every non-institutional (retail) account** | Firm must make a **reasonable effort** to get one (age **18+**). Customer may refuse; account still opens |
 | **Missing information** | **Every account** | If the customer **refuses** some financial info (other than CIP), the account can still open; note it |
 | **Suitability (FINRA 2111)** / Reg BI care obligation | **Every recommendation** (Reg BI replaces it for retail customers) | **Reasonable-basis**: the product is suitable for **at least some** investors (rep did the research). **Customer-specific**: suitable for **this** customer's profile. **Quantitative**: the **amount/frequency** of trading isn't excessive (no churning), even if each trade is fine |
-| **Reg BI** | **Retail customers** getting a recommendation | Act in the **best interest**: **disclosure, care, conflict of interest, compliance**. Care includes weighing the product's **costs** and **reasonably available alternatives**. **Conflict of interest**: identify and disclose conflicts; **eliminate** sales contests, quotas and bonuses tied to selling specific products in a limited time |
+| **Reg BI** | **Retail customers** getting a recommendation | Act in the **best interest**: **disclosure, care, conflict of interest, compliance**. **Disclosure** covers the firm's **capacity** (broker or adviser), **material fees and costs**, **type and scope of services**, and **conflicts**. Care includes weighing the product's **costs** and **reasonably available alternatives**. **Conflict of interest**: identify and disclose conflicts; **eliminate** sales contests, quotas and bonuses tied to selling specific products in a limited time |
 | **Form CRS** | **Retail customers** | Given at or before the **earliest of**: a recommendation, opening an account, placing an order |
 | **Account record copy** | **Every account** | Sent within **30 days** of opening, then at least every **36 months** |
 | **Margin disclosure + margin agreement** | **Margin accounts** | Risk disclosure before opening; credit and hypothecation agreements signed |
@@ -1721,6 +1769,7 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | Roth, disabled, account under 5 years | **Earnings taxed, no penalty** |
 | **10% penalty exceptions (before 59½)** | **Death, disability, first-time homebuyer ($10,000 lifetime, not if you've owned a home in the last 2 years), higher education, big medical bills, health insurance while unemployed, substantially equal periodic payments (72(t)), birth or adoption ($5,000)** |
 | **457 plan** | **No 10% penalty** after leaving the job, at any age (good for a 56-year-old who lost her job) |
+| **Age-55 rule (401(k), 403(b))** | Leave the job in or after the year you turn **55** → withdrawals from **that employer's plan** have **no 10% penalty** (still taxed). Doesn't apply to IRAs |
 | **RMDs** | Begin at **73**. First one due by **April 1 of the year after** turning 73; then by Dec 31 each year |
 | **What an IRA can't hold** | **Collectibles** (art, antiques, rare coins), life insurance. **Allowed exception: U.S.-minted gold and silver coins** (e.g., American Eagles) |
 | **Keogh** | For **self-employed** people |
@@ -1737,10 +1786,11 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | **Corporate account authority** | A **resolution of the board** names who can trade |
 | **Discretion until revoked** | Customer signs a **power of attorney** (trading authorization). Rep **can't withdraw** funds; a principal approves the account before the first discretionary trade, **approves each discretionary order promptly in writing**, and reviews the account often (churning risk) |
 | **Customer won't give financial info** | Account can still open; the firm should limit it to **unsolicited** trades (no recommendations without enough info) |
+| **Refusing orders** | A firm may refuse even **unsolicited** orders under its own policy (e.g., no penny stocks); that's not a violation |
 | **Investment club** | Group pooling money for joint investing |
 | **Irrevocable trust** | Changed only **with the beneficiary's consent** |
 | **Holding mail (FINRA 3150)** | Needs **written instructions** with the time period. Over **3 months** needs a reason beyond convenience (e.g., safety) |
-| **Account statements** | **Monthly if there was activity**, at least **quarterly** (even with no trades) |
+| **Account statements** | **Monthly if there was activity**, at least **quarterly** (even with no trades). Shows **all positions, money balances and account activity** since the last statement |
 | **Trusted contact** | **No trading authority**; the firm may contact them about suspected exploitation, the customer's **health status**, or to confirm contact info or a POA/guardian. Firm notifies them of a hold within **2 business days** (not if they're the **suspected exploiter**) |
 
 ### More retirement and education rules
@@ -1754,6 +1804,13 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | **Roth conversion** | Moving traditional IRA money to a Roth: converted pre-tax amount is **taxed as income, but no 10% penalty** |
 | **529 → Roth IRA rollover** | Unused 529 money can go to the **beneficiary's** Roth: lifetime max **$35,000**; the 529 must be open **15+ years**; subject to the yearly IRA limit |
 | **529 for K–12** | Up to **$20,000 a year** per student (from 2026; was $10,000) for K–12 tuition and some other school costs. **Coverdell ESAs also cover K–12** |
+
+### Vesting
+
+| Topic | Remember |
+| --- | --- |
+| **Your own 401(k) deferrals** | Always **100% vested** immediately |
+| **Employer contributions** | May vest over time: **cliff** (100% after up to **3 years**) or **graded** (gradually, full by **6 years**). Leaving earlier forfeits the unvested part |
 
 ### Concepts to remember: accounts
 
@@ -2061,7 +2118,7 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | **SIPC is** | A **nonprofit corporation**, funded by **member broker-dealers**, under **SEC oversight**. **Not a government agency** |
 | **SIPC first step** | **Return customer-name securities** and replace missing ones. Claims valued as of the **bankruptcy filing date** |
 | **SIPC limits example** | $200,000 cash reimbursed → up to **$300,000** more in securities ($500,000 total) |
-| **SIPC doesn't cover** | Market losses, bad advice, commodities/futures, fixed annuities, currency |
+| **SIPC doesn't cover** | Market losses, bad advice, commodities/futures, fixed annuities, currency, **unregistered investment contracts** (e.g., unregistered LP interests), investments held directly with an issuer |
 | **Insider trading penalties** | Person: civil up to **3x** the profit made/loss avoided; criminal up to **$5M and 20 years**. **Controlling person (the firm):** greater of **$1 million or 3x** |
 | **Misappropriation** | Anyone (a copier technician) trading or tipping on confidential info they took is liable, even if not an insider |
 | **Mosaic theory** | Trading on **public information plus analysis** (an analyst's public reasoning) is legal |
@@ -2075,6 +2132,7 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | Topic | Remember |
 | --- | --- |
 | **Investment adviser** | Gives advice and **manages portfolios for a fee**. Fiduciary |
+| **Other adviser exclusions** | **Lawyers, accountants, teachers and engineers** whose advice is **solely incidental** to their profession; **banks**; publishers of general newspapers/magazines; advisers only on U.S. government securities |
 | **Broker-dealer exclusion** | A BD isn't an adviser if advice is **solely incidental** to its brokerage **and** it gets **no special compensation** |
 | **Newsletter exclusion** | General-circulation publications are excluded; **advice tailored to individuals** must register |
 | **Municipal advisor** | Advises municipalities on issuing; owes a **fiduciary duty**; registered with SEC and MSRB |
@@ -2088,7 +2146,9 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | **Customer complaint** | Any **written** grievance from a customer or someone acting for the customer |
 | **OFAC match by a rep** | **Tell a supervisor immediately** |
 | **Arbitration panel** | Customer cases: chairperson is **public**; a customer may choose an **all-public panel** |
-| **Misleading communications** | Using past performance to **predict** future returns; promises of profit |
+| **Required in retail communications** | The **firm's name** shown prominently; who the communication is from; balanced risks and benefits; no promises |
+| **Comparisons in communications** | Allowed if they disclose **all material differences** (fees, risks, objectives, guarantees) between the things compared |
+| **Misleading communications** | Using past performance to **predict** future returns; promises of profit; **leaving out material facts** that make it misleading (FINRA 2210 content standards) |
 | **Noncash compensation** | Gifts, trips, meals, training. **Commissions are cash compensation** |
 | **1934 Act anti-fraud** | Applies to **all securities**, even exempt ones (munis, governments) |
 | **1934 Act registration** | Registers **exchanges**, broker-dealers and the people who trade on them |
@@ -2142,6 +2202,7 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | **Permissive registration** | Firms may register people who don't need to be registered (e.g., back-office staff) so they keep their exams current |
 | **Annual CEO certification (FINRA 3130)** | CEO certifies each year that the firm has processes to keep its compliance policies working |
 | **Supervisory controls testing (FINRA 3120)** | Firm tests its supervisory procedures and gives senior management a **report every year** |
+| **Written supervisory procedures (FINRA 3110)** | Every firm must **establish, maintain and keep current** written procedures, updated when rules or the business change |
 | **Annual compliance meeting (FINRA 3110)** | Every registered rep must attend a compliance meeting **at least once a year** |
 | **Fingerprinting (SEC Rule 17f-2)** | Staff who handle **cash or securities** or sell must be fingerprinted |
 | **Electronic records (SEC 17a-4)** | Kept in non-rewritable, non-erasable format (**WORM**) or a system with a complete audit trail |
@@ -2170,6 +2231,29 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | **GDP components** | **Consumer spending + business investment + government spending + net exports** (C + I + G + X−M). Consumer spending is the largest |
 | **PPI** (producer price index) | Prices **producers/wholesalers** get; often an early signal for CPI |
 
+### Exam, discipline and firm-office facts
+
+| Topic | Remember |
+| --- | --- |
+| **The SIE exam** | **75 scored + 5 unscored** questions (5 since Oct 27, 2025; it was 10 before), **1 hour 45 minutes**, passing score **70**. Valid 4 years; no sponsor needed |
+| **Answering a FINRA complaint (Rule 9215)** | Respondent has **25 days** to answer |
+| **Unpaid arbitration award (Rule 9554)** | Award due in **30 days**; otherwise FINRA can **suspend** the firm or person through an **expedited** proceeding |
+| **Form U6** | Filed by **regulators** (FINRA, states, SEC) to report disciplinary actions, not by firms |
+| **Form CRS length** | **2 pages** for a broker-dealer or an adviser (4 pages for a dual registrant) |
+| **Fund ads (SEC Rule 482)** | Performance must show standardized **1-, 5- and 10-year** returns (or since inception) and say past performance doesn't guarantee future results |
+| **Options communications (FINRA 2220)** | Retail options communications must be **preceded or accompanied by the Options Disclosure Document (ODD)** (except general educational pieces) and approved by a ROP/principal |
+| **OSJ (office of supervisory jurisdiction)** | An office where any of these happen: **order execution or market making**, **structuring public offerings**, **custody of customer funds or securities**, **final approval of new accounts**, **final approval of retail communications**, **review of customer accounts**, or **supervising other branches**. Needs an on-site principal and **yearly** inspection |
+| **Adviser custody rule** | An investment adviser with custody must keep client assets with a **qualified custodian** (bank or broker-dealer) and have a **surprise exam** each year |
+| **FinCEN travel rule** | For fund transfers of **$3,000 or more**, the firm must record and **pass along** sender and recipient information to the next institution |
+
+### Economy: the Fed and disintermediation
+
+| Topic | Remember |
+| --- | --- |
+| **Fed's dual mandate** | **Maximum employment** and **stable prices** (low inflation), plus moderate long-term rates |
+| **Discount window: primary credit** | Short-term Fed loans to **healthy banks** at the **discount rate** (primary credit rate) |
+| **Disintermediation** | Money **leaves banks** for higher-yielding investments (e.g., T-bills, money funds) when market rates rise above bank deposit rates |
+
 ### A rep's outside work, shared accounts and prohibited acts
 
 | Rule | Remember |
@@ -2183,7 +2267,7 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | **Rule change coming** | **FINRA Rule 3290 replaces 3270 and 3280 on Oct 25, 2027** (after your exam): outside activities need prior written notice; paid outside securities deals need firm approval, recording and supervision. Same ideas |
 | **Political office** | Notify the firm in writing (an outside activity) |
 | **Gifts given to others' employees (FINRA 3220)** | Up to **$300** per person per year; firm keeps records |
-| **Account at another firm (FINRA 3210)** | **Prior written consent** of your employer firm |
+| **Account at another firm (FINRA 3210)** | **Prior written consent** of your employer firm. **Exception:** accounts that can hold **only mutual funds/529s** (redeemable fund shares) or unit investment trusts need no consent |
 | **Borrowing from / lending to a customer (FINRA 3240)** | Only if the firm's procedures allow it **and** the customer is family, a lender, another registered person, or a personal/business relationship outside the firm |
 | Sharing in profits and losses | **Joint account + prior written approval of the firm.** Share in proportion to money put in, unless immediate family |
 
@@ -2223,7 +2307,7 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | **Reg S-P: customer vs consumer** | **Customer** = **ongoing** relationship with the firm. **Consumer** = a **one-time** transaction. Both are protected |
 | **Reg S-P** (privacy) | **Privacy notice** at account opening and **yearly** (unless nothing changed). Customer can **opt out** of sharing nonpublic personal info with **nonaffiliated** third parties |
 | **Reg S-ID** (identity theft) | Written **red flags** program to detect identity theft |
-| **TCPA cold-calling** | Calls only **8 am to 9 pm local time** of the person called. Give name, firm, phone or address, and that it's a sales call |
+| **TCPA cold-calling** | Calls only **8 am to 9 pm local time** of the person called (FINRA 3230: the time limit doesn't apply to someone with an **established business relationship** or who gave **prior permission**). Give name, firm, phone or address, and that it's a sales call |
 | Firm do-not-call list | Honor a request within **30 days**; keep the name **5 years** |
 | National Do Not Call list (FTC) | Can't call numbers on it |
 | Exempt from the do-not-call rules | **Established business relationship**: a customer who traded in the last **18 months**, or someone who **inquired** in the last **3 months**; people who gave **written consent**, **personal** relationships, **nonprofit** callers |
@@ -2235,7 +2319,7 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | **FINRA Code of Procedure** | Handles rule violations. Complaint → hearing panel → appeal to the **NAC** (National Adjudicatory Council) → **SEC** → **federal court** |
 | **AWC** (letter of acceptance, waiver and consent) | Settle without admitting or denying; give up the right to a hearing |
 | **Minor rule violation** | Fine up to **$2,500**, no hearing |
-| **Penalties** | **Censure**, **fine**, **suspension**, **expulsion** (firm), **bar** (person), any other fitting sanction |
+| **Penalties** | **Censure** (formal reprimand), **fine**, **suspension** (for a **set period**), **expulsion** (firm, permanent), **bar** (person, **permanent**), any other fitting sanction |
 | Jail | **Only courts** (DOJ). FINRA can't jail anyone |
 
 | Arbitration (FINRA Code of Arbitration) | Remember |
@@ -2384,11 +2468,11 @@ Examples: falling net sales, bad management, one issuer's credit.
 
 | Term | Meaning |
 | --- | --- |
-| Business cycle | **Expansion → peak → contraction → trough**, then expansion again |
+| Business cycle | **Expansion → peak → contraction → trough**, then expansion again. **Expansion:** rising GDP, jobs, profits, industrial production, consumer spending. **Contraction:** all of these falling |
 | **Recession** | GDP falls for **2 quarters (6 months) in a row** |
 | **Depression** | GDP falls for **6 quarters in a row** |
 | GDP | Total value of goods and services produced. **Real GDP** is adjusted for inflation: real growth ≈ **nominal growth − inflation** |
-| **CPI** | Consumer price index: the main measure of **inflation** (prices consumers pay) |
+| **CPI** | Consumer price index: the main measure of **inflation** (prices consumers pay). **Core CPI** leaves out **food and energy** (they swing too much) |
 | Inflation / deflation / disinflation | Prices rising / prices falling / prices still rising, but more slowly |
 | **Stagflation** | Rising prices + high unemployment + slow growth |
 
