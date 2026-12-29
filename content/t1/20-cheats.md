@@ -298,6 +298,41 @@ Not options, but the exam mixes them into options questions. Per share.
 | A bond's price falls below par | Its current yield and YTM rise above the coupon |
 | A credit rating falls | The bond's yield rises and its price falls |
 
+### Who gets paid first: senior to junior
+
+<figure class="diagram" data-fig="rv-liquidation" style="max-width:600px">
+<svg class="dg r" viewBox="0 0 560 330" role="img" aria-label="Liquidation priority from first paid to last paid: unpaid wages and taxes, secured bonds, debentures and general creditors, subordinated debentures, preferred stock, common stock.">
+<text x="280" y="18" text-anchor="middle" class="b">Company goes bankrupt: who gets paid first</text>
+<rect class="box" x="30" y="30" width="500" height="38" rx="8" stroke-width="1.5"/>
+<text x="280.0" y="53.5" text-anchor="middle">1. Unpaid wages and taxes (IRS)</text>
+<rect class="box-acc" x="45" y="76" width="470" height="38" rx="8" stroke-width="1.5"/>
+<text x="280.0" y="99.5" text-anchor="middle">2. Secured bonds: mortgage, equipment trust, collateral trust</text>
+<rect class="box-acc" x="60" y="122" width="440" height="38" rx="8" stroke-width="1.5"/>
+<text x="280.0" y="145.5" text-anchor="middle">3. Debentures (unsecured) + general creditors</text>
+<rect class="box-acc" x="75" y="168" width="410" height="38" rx="8" stroke-width="1.5"/>
+<text x="280.0" y="191.5" text-anchor="middle">4. Subordinated debentures (junior debt)</text>
+<rect class="box-trap" x="90" y="214" width="380" height="38" rx="8" stroke-width="1.5"/>
+<text x="280.0" y="237.5" text-anchor="middle">5. Preferred stock</text>
+<rect class="box-trap" x="105" y="260" width="350" height="38" rx="8" stroke-width="1.5"/>
+<text x="280.0" y="283.5" text-anchor="middle">6. Common stock (paid last, if anything is left)</text>
+<text x="60" y="312" text-anchor="start" class="sm mut">Debt (green) always before equity (red). Senior → junior.</text>
+</svg>
+<figcaption>Senior at the top, junior at the bottom. Creditors before owners; preferred before common.</figcaption>
+</figure>
+
+| Rank | Claim | Notes |
+| --- | --- | --- |
+| 1 (most senior) | **Unpaid wages and taxes** (IRS) | Paid before any investor |
+| 2 | **Secured bonds** | Backed by collateral: **mortgage bonds** (real estate), **equipment trust certificates** (equipment), **collateral trust bonds** (securities the company owns) |
+| 3 | **Debentures (unsecured bonds) and general creditors** (suppliers) | Backed only by the company's promise, same rank |
+| 4 | **Subordinated debentures** | Junior debt: paid after other debt |
+| 5 | **Preferred stock** | First among owners |
+| 6 (most junior) | **Common stock** | Residual claim: paid last, highest risk |
+
+- **Debt before equity.** Any bondholder is paid before any stockholder.
+- **More senior = safer = lower yield.** Subordinated debentures pay more than debentures, which pay more than secured bonds.
+- Same order for income: **bond interest is paid before any dividend**, preferred dividends before common.
+
 ### Zero-coupon bonds
 
 - **No interest payments.** Buy below par, get $1,000 at maturity.
