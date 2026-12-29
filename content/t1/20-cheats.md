@@ -546,6 +546,18 @@ Not options, but the exam mixes them into options questions. Per share.
 | Public offering price | NAV + sales charge |
 | Sales charge percentage | (POP - NAV) / POP |
 
+**Finding the sales charge in dollars** (the "sales charge" in POP = NAV + sales charge is a **dollar amount**)
+
+| The question gives | Sales charge ($) | Example |
+| --- | --- | --- |
+| The dollar sales charge | Use it as is | NAV $9.20 + $0.80 = **$10.00 POP** |
+| NAV and POP | **POP − NAV** | $10.00 − $9.20 = **$0.80** |
+| POP and the % | **POP × %** | $10.00 × 8% = **$0.80** |
+| Only NAV and the % | Find POP first: **NAV ÷ (1 − %)**, then POP − NAV | $9.20 ÷ 0.92 = $10.00 → **$0.80** |
+
+- **The % is always a percent of POP, never of NAV.** NAV × % gives the wrong answer ($9.20 × 8% = $0.74, not $0.80).
+- Maximum sales charge: **8.5% of POP**. No-load fund: POP = NAV.
+
 ### Summary prospectus, ETFs and ETNs
 
 - **Summary prospectus cover:** fund name, share classes, tickers, where to get the full prospectus. **Not** the adviser's name.
@@ -1125,6 +1137,8 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | NAV per share | (Assets - liabilities) / shares outstanding |
 | Public offering price | NAV + sales charge |
 | Sales charge percentage | (POP - NAV) / POP |
+| Sales charge in dollars | POP − NAV, or POP × %, or (if only NAV and %) NAV ÷ (1 − %) − NAV |
+| POP from NAV and % | NAV ÷ (1 − sales charge %) |
 
 ### Taxes and returns
 
