@@ -286,10 +286,52 @@ Not options, but the exam mixes them into options questions. Per share.
 | To find | Calculate |
 | --- | --- |
 | Current yield | Annual interest / current market price |
-| Bond quote to dollars | Quote x 10. One point = $10, 1/8 point = $1.25. 98 5/8 = $986.25. |
+| Bond quote to dollars | **Quote is a % of $1,000 par, so multiply by 10** (see the bond quote table in Bonds) |
 | Tax-equivalent yield (municipal to taxable) | Municipal yield / (100% - tax bracket) |
 | After-tax yield (taxable to municipal) | Taxable yield x (100% - tax bracket) |
 | Conversion ratio | Par / conversion price |
+
+**Bond quote to dollars** (a bond quote is a **percent of par**; par = $1,000)
+
+| Quote | Means | Dollars |
+| --- | --- | --- |
+| 100 | 100% of par | **$1,000** |
+| 98 | 98% of $1,000 | **$980** |
+| 1 point | 1% of $1,000 | **$10** |
+| 1/8 point | 1/8 of $10 | **$1.25** |
+| 98 5/8 | $980 + 5 × $1.25 | **$986.25** |
+| 102 1/2 | $1,020 + $5 | **$1,025** |
+| 1 basis point | 1/100 of 1% (yields) | 0.01% |
+
+- Shortcut: **move the decimal one place right**. 98.625 → $986.25.
+
+<figure class="diagram" data-fig="rv-seesaw" style="max-width:600px">
+<svg class="dg r" viewBox="0 0 560 300" role="img" aria-label="Bond seesaw. Price and yield move in opposite directions. When rates rise, prices fall below par to a discount and yields rise: coupon is lowest, then current yield, then yield to maturity, then yield to call. When rates fall, prices rise above par to a premium and yields fall: yield to call is lowest, then yield to maturity, then current yield, then coupon.">
+<text x="280" y="20" text-anchor="middle" class="b">The bond seesaw: price and yield always move opposite</text>
+<polygon class="fill-mut" points="280,190 262,222 298,222"/>
+<line class="ln-mut" x1="90" y1="150" x2="470" y2="230" stroke-width="5"/>
+<rect class="box-trap" x="40" y="96" width="150" height="46" rx="8" stroke-width="1.5"/>
+<text x="115" y="115" text-anchor="middle" class="b">PRICE up</text>
+<text x="115" y="132" text-anchor="middle" class="sm">Premium (above $1,000)</text>
+<rect class="box-acc" x="370" y="236" width="150" height="46" rx="8" stroke-width="1.5"/>
+<text x="445" y="255" text-anchor="middle" class="b">YIELD down</text>
+<text x="445" y="272" text-anchor="middle" class="sm">Rates fell</text>
+<rect class="box" x="20" y="40" width="250" height="46" rx="8" stroke-width="1.5"/>
+<text x="145" y="59" text-anchor="middle" class="sm b">Premium: YTC &lt; YTM &lt; CY &lt; Coupon</text>
+<text x="145" y="76" text-anchor="middle" class="sm">Coupon is the HIGHEST number</text>
+<rect class="box" x="290" y="40" width="250" height="46" rx="8" stroke-width="1.5"/>
+<text x="415" y="59" text-anchor="middle" class="sm b">Discount: Coupon &lt; CY &lt; YTM &lt; YTC</text>
+<text x="415" y="76" text-anchor="middle" class="sm">Coupon is the LOWEST number</text>
+<text x="280" y="295" text-anchor="middle" class="sm mut">Flip it: rates rise → price down to a discount → yields up. Par: all yields = coupon.</text>
+</svg>
+<figcaption>Rates up = prices down. Coupon never changes; it sits at one end of the yield order (lowest at a discount, highest at a premium).</figcaption>
+</figure>
+
+| Bond | Price | Yield order (low → high) | Coupon is |
+| --- | --- | --- | --- |
+| **Discount** | Below $1,000 | **Coupon < CY < YTM < YTC** | Lowest |
+| **Par** | $1,000 | All equal | Equal |
+| **Premium** | Above $1,000 | **YTC < YTM < CY < Coupon** | Highest |
 
 | Compare coupon with yield ("basis" = YTM) | Bond trades at |
 | --- | --- |
@@ -304,6 +346,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Balloon** | Some early, the **largest part at the end** |
 
 - **Commercial paper:** **unsecured**, issued by corporations, matures in **270 days (9 months) or less**.
+- **Every bond pays par ($1,000) at maturity**, whatever you paid: discount, premium or zero-coupon. Exceptions: default, a call (you get the call price early), conversion to stock, TIPS (par adjusted for inflation).
 - **At maturity you get par + the last six-month interest payment**, whatever you paid. 8% bond bought at 93 → $1,000 + $40 = **$1,040**.
 - **Coupon is a % of $1,000 par**, never of the price.
 - Example: 5% bond = $50 a year. Bought at $900 → $50 ÷ $900 = **5.6%** current yield.
@@ -403,7 +446,7 @@ Not options, but the exam mixes them into options questions. Per share.
 
 | Type | Remember |
 | --- | --- |
-| **GNMA (Ginnie Mae)** | **Only agency backed by full faith and credit.** Mortgage pass-throughs; pays monthly; minimum $25,000 |
+| **GNMA (Ginnie Mae)** | A **U.S. government agency** (part of HUD), so it is **backed by the full faith and credit of the U.S. government**: the only mortgage agency with that backing. Mortgage pass-throughs; pays monthly; minimum $25,000 |
 | **FNMA (Fannie Mae), FHLMC (Freddie Mac)** | Government-sponsored enterprises (public companies). **Not** full faith and credit |
 | Federal Home Loan Banks, Farm Credit System | GSEs. Interest is federally taxed; usually **state-exempt** |
 | **CMO** (collateralized mortgage obligation) | Mortgage pools split into **tranches** by when they're paid. Usually AAA. Monthly payments. Biggest risk: **prepayment** (rates fall) and **extension** (rates rise) |
@@ -417,16 +460,17 @@ Not options, but the exam mixes them into options questions. Per share.
 
 **Corporate**
 
-| Type | Backed by |
-| --- | --- |
-| **Mortgage bond** | Real estate (secured) |
-| **Equipment trust certificate** | Equipment (airplanes, rail cars); secured |
-| **Collateral trust bond** | Securities the company owns; secured |
-| **Debenture** | Only the company's promise (**unsecured**) |
-| **Subordinated debenture** | Unsecured, paid after other debt |
-| **Income (adjustment) bond** | Pays interest **only if the company earns enough**; issued in reorganizations. Highest risk |
-| **Convertible bond** | Can be swapped for common stock; lower coupon in return |
-| **Guaranteed bond** | Backed by another company (often a parent) |
+| Type | Backed by | When a company issues it |
+| --- | --- | --- |
+| **Mortgage bond** | Real estate (secured) | Owns buildings or land (utilities, real estate companies) |
+| **Equipment trust certificate** | Equipment (secured) | Buys costly movable equipment: **airlines (planes), railroads (rail cars), trucking** |
+| **Collateral trust bond** | Securities the company owns (secured) | A holding company that owns stock or bonds of other companies |
+| **Debenture** | Only the company's promise (**unsecured**) | Strong credit, no need to pledge assets |
+| **Subordinated debenture** | Unsecured, paid after other debt | Needs more money after senior debt; pays a higher rate |
+| **Income (adjustment) bond** | Pays interest **only if earned** | Coming out of **bankruptcy / reorganization**. Highest risk |
+| **Convertible bond** | Can be swapped for common stock | Wants a **lower interest rate** by giving buyers stock upside |
+| **Guaranteed bond** | Another company (often the parent) | A subsidiary borrowing on its parent's credit |
+| **Zero-coupon bond** | Pays nothing until maturity | Wants **no cash interest payments** now (growing companies) |
 
 **Municipal**
 
@@ -458,6 +502,22 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Eurodollar bond** | U.S.-dollar bond issued **outside the U.S.** by a foreign issuer. Not SEC-registered |
 | **Yankee bond** | U.S.-dollar bond issued **in the U.S.** by a foreign issuer. SEC-registered |
 
+### Every bond and its main risks
+
+| Bond | Main risks | Not much of |
+| --- | --- | --- |
+| **Treasuries** (bills, notes, bonds) | **Interest rate** (long ones), **inflation**, reinvestment | **No credit (default) risk** |
+| **T-bills** | Reinvestment, inflation | Almost no interest rate risk (short) |
+| **TIPS** | Interest rate (real rates) | **No inflation risk** |
+| **Zero-coupon / STRIPS** | **Most interest rate risk** (biggest price swings) | **No reinvestment risk** |
+| **GNMA, FNMA, FHLMC, CMOs** (mortgage-backed) | **Prepayment risk** (rates fall), **extension risk** (rates rise), interest rate. FNMA/FHLMC: some credit risk | GNMA: no credit risk |
+| **Corporate bonds** | **Credit (default)**, interest rate, call, inflation | — |
+| **Junk (high-yield) bonds** | **Credit risk** (highest), liquidity | Less interest rate sensitivity than credit sensitivity |
+| **Municipal bonds** | Credit, interest rate, **liquidity** (small issues), **legislative** (tax law), call | — |
+| **Callable bonds** (any issuer) | **Call risk**, reinvestment risk | — |
+| **Foreign bonds** | **Currency**, political, sovereign | — |
+| **Long-term bonds** (any issuer) | **Interest rate** and **inflation** risk, most | — |
+
 ### Ratings and bond features
 
 | | S&P and Fitch | Moody's |
@@ -474,24 +534,15 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Convertible** | Investor | Lower coupon; price follows the stock |
 | **Accrued interest** | Seller | **Buyer pays the seller** interest since the last payment, up to (not including) settlement. Corporates and munis: 30-day months/360. Treasuries: actual days/actual |
 
-### Yield order: discount vs premium
-
-| Bond trades at | Order (low → high) |
-| --- | --- |
-| **Discount** (below par) | **Nominal < current yield < YTM < YTC** |
-| **Premium** (above par) | **YTC < YTM < current yield < nominal** |
-| Par | All yields equal |
-
-- **Nominal = coupon** and never changes. Yield to call is the most extreme of the yields.
-- **Basis** = YTM. **Yield to worst** = the lower of YTM and YTC (for a premium bond, YTC).
-
 ### Money market instruments (1 year or less)
+
+**What makes something a money market instrument:** it is **debt**, matures in **1 year or less**, is **high quality** (low credit risk) and **highly liquid**. Many are sold at a **discount**. Stocks and long-term bonds are never money market. A **money market fund** owns these.
 
 | Instrument | Remember |
 | --- | --- |
 | **T-bills** | Safest; sold at a discount |
 | **Commercial paper** | Unsecured corporate note, **270 days or less**, exempt from registration, sold at a discount |
-| **Banker's acceptance (BA)** | Bank-guaranteed time draft for **international trade** |
+| **Banker's acceptance (BA)** | A note **guaranteed by a bank**, used to pay for **international trade** (imports and exports). Matures in 270 days or less |
 | **Negotiable (jumbo) CDs** | **$100,000+**, issued by banks, tradable. Over $250,000 not FDIC-insured |
 | **Repurchase agreement (repo)** | Sell securities and agree to **buy them back** later at a higher price (a short-term loan). Reverse repo = buy now, sell back later |
 | **Federal funds** | Bank-to-bank overnight loans of reserves |
@@ -509,8 +560,6 @@ Not options, but the exam mixes them into options questions. Per share.
 | Municipal bond and territory bond | Free of state tax only in the issuing state versus free of all tax in every state |
 | Interest rate risk and reinvestment risk | Rates rise and prices fall versus rates fall and income falls |
 | Capital market and money market | Stocks and long-term bonds versus debt with a year or less to maturity |
-| Money market securities | **Short term, highly liquid, high credit quality.** Never a "limited market" |
-| Banker's acceptance (BA) | Money market note **guaranteed by a bank**, used to finance **international trade** (imports and exports) |
 
 - **Capital markets** are used by governments too (Treasuries, munis), not only companies.
 
@@ -616,6 +665,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Rights** | Let current holders buy new shares **below market**, short life (about 30 to 45 days). Can be sold |
 | **Warrants** | Long-term (years), exercise price **above market** when issued, often attached to bonds or preferred as a **sweetener** |
 
+- **Who gets paid first (senior → junior):** wages and taxes → secured bonds → debentures → subordinated debentures → **preferred** → **common**. Full chart: Bonds → Who gets paid first.
 - **Voting:** statutory = votes per seat (helps the majority). Cumulative = pool votes on one candidate (**helps small holders**).
 - **Stock splits and stock dividends:** no vote needed for a dividend; owner's total value unchanged.
 
@@ -811,30 +861,33 @@ Not options, but the exam mixes them into options questions. Per share.
 |  | Open-end (mutual fund) | Closed-end | UIT |
 | --- | --- | --- | --- |
 | Managed? | Yes, by an adviser | Yes, by an adviser | **No**, fixed portfolio |
-| **Securities it can issue** | **Common shares only** (classes A, B, C are all common). No preferred, no bonds; may only borrow from a bank | **Common, preferred and bonds** (can use leverage) | **Redeemable units** (shares of beneficial interest) |
+| **Securities it can issue** | **Common shares only** (classes A, B, C are all common). No preferred, no bonds; may only **borrow from a bank** (needs $3 of assets per $1 borrowed). **Why:** shareholders can redeem at NAV any day, so the 1940 Act bars bonds or preferred that would get paid ahead of them | **Common, preferred and bonds** (can use leverage) | **Redeemable units** (shares of beneficial interest) |
 | Shares | New shares sold all the time | Fixed number after the IPO | Units sold once |
 | How you buy | From the fund at **POP** (NAV + sales charge) | On an exchange at **market price** | From the sponsor |
 | How you get out | **Redeem** with the fund at NAV | **Sell** on the exchange | Redeem with the trust |
 | Price | NAV-based | Supply and demand: premium or discount to NAV | NAV-based |
 | Secondary market? | No | **Yes** | No (sponsor may keep one) |
-| Identify by | Redeemable, continuous offering, NAV | Trades like a stock, fixed shares | Unmanaged, fixed portfolio, end date |
+| Identify by | **Redeemable** (the fund itself buys your shares back at NAV on any business day; closed-end shares are never bought back, you must sell them to another investor), continuous offering, managed | Trades like a stock, fixed shares | Unmanaged, fixed portfolio, end date (UIT units are also redeemable, but not managed) |
 
 ### Share classes and sales charges
 
 | Class | Sales charge paid | 12b-1 fee | Clue in the question |
 | --- | --- | --- | --- |
-| **A** | **At purchase** (front-end load); lower at breakpoints | Low | Large amount, held for years |
-| **B** | **At sale** (back-end load, CDSC); shrinks each year, then converts to A | Higher | Charge declines over several years |
-| **C** | Little or none up front; usually **1% if sold within the first year** (level load) | Highest, every year | **"1% fee if sold in the first year"**, short holding period |
+| **A** | **At purchase** (front-end load): taken out of the money you invest. Gets cheaper at **breakpoints** | Lowest (about 0.25%) | Words like **"front-end," "up-front charge," "breakpoints," "letter of intent."** Best for a **large amount held for years** |
+| **B** | **At sale** (back-end load = **CDSC**, contingent deferred sales charge): all your money is invested on day one, but you pay a charge if you sell early. It **shrinks each year** (e.g., 5%, 4%, 3%...) to zero, then the shares **convert to A** | Higher (up to 1%) | Words like **"contingent deferred," "no up-front charge but a fee if sold early," "declines each year," "converts to A shares."** Medium amount held several years |
+| **C** | Little or none up front; usually **1% if sold within the first year** (level load) | Highest, **every year, forever** (about 1%) | **"1% if sold in the first year," "level load,"** short holding period (1–3 years) |
+| **No-load** | **None**: bought and sold at **NAV** (POP = NAV) | 0.25% or less (more and it can't call itself no-load) | **"Offered at NAV," "no sales charge"** |
 
 - **The sales charge is paid by the investor, not the fund.** It pays the **underwriter and sales reps**. It is not a fund expense.
 - **Fund expenses** (management fee, salaries, operating costs) come from the expense ratio. 12b-1 fees are a fund expense for marketing.
 
-| Fund **expense** (paid by the fund, in the expense ratio) | **Not** a fund expense (paid by the investor) |
-| --- | --- |
-| Investment adviser's (management) fee: the biggest | Sales charges and loads (front-end, CDSC) |
-| Transfer agent: **shareholder records and service** | Broker-dealer and underwriter compensation |
-| Custodian, legal, audit, 12b-1 fees | |
+| Cost | Who pays it | In the expense ratio? | Same for every fund? |
+| --- | --- | --- | --- |
+| **Management (advisory) fee** | The fund (all shareholders) | **Yes**: the **biggest** fund expense | No: higher for active funds, lowest for index funds |
+| **12b-1 fee** (marketing and distribution) | The fund | **Yes** | No: depends on the share class (A low, C high; no-load ≤ 0.25%) |
+| **Transfer agent, custodian, legal, audit, board fees** | The fund | **Yes** | No: varies by fund size |
+| **Sales charge / load** (front-end, CDSC) | **The investor**, only when buying or selling | **No**: not a fund expense | No: depends on class and amount (breakpoints) |
+| **Commissions on the fund's own trades** | The fund | No (added to the cost of securities) | No |
 
 - **Expense ratio** = yearly expenses ÷ average **net** assets, shown as a **percentage**.
 - **Lowest expense ratio: ETF** (passive index) → mutual fund → **variable annuity highest** (adds insurance charges).
@@ -868,7 +921,14 @@ Not options, but the exam mixes them into options questions. Per share.
 ### Summary prospectus, ETFs and ETNs
 
 - **Summary prospectus cover:** fund name, share classes, tickers, where to get the full prospectus. **Not** the adviser's name.
-- **ETF** owns a portfolio of securities.
+| | **ETF** | **ETN** |
+| --- | --- | --- |
+| Treated like | **A stock** (trades on an exchange all day) that holds a **fund** inside | **A bond**: unsecured **debt** of a bank |
+| Owns | A **portfolio** of securities | **Nothing**: just the bank's promise to pay the index return |
+| Income | Passes through dividends and interest | **No interest, no dividends** |
+| Maturity | None | **Has a maturity date** |
+| Main extra risk | Tracking error | **Credit risk of the issuing bank**: bank fails → you can lose it all, even if the index is up. Also liquidity, and the issuer may **call** it early |
+| Taxes | Gains when sold; some distributions | Usually only the gain when sold or at maturity (no yearly income) |
 - **ETF facts:** trades all day like a stock (limit and stop orders OK, **can be bought on margin**, can be sold short); **commission, no sales charge**; **different tax treatment** from mutual funds (usually fewer capital gains distributions).
 - **ETN** = a bank's **senior unsecured debt** tracking an index. Trades on an exchange, **pays no interest**, has a **maturity date**, owns no portfolio. Issuer fails → holders can lose.
 
@@ -876,7 +936,7 @@ Not options, but the exam mixes them into options questions. Per share.
 
 | Type | Remember |
 | --- | --- |
-| **Face-amount certificate company** | Investor pays in, gets a fixed amount at maturity. Rare |
+| **Face-amount certificate company** | Sells a **face-amount certificate**: a **debt security** of the company. Investor pays a **lump sum or installments**; the company promises a **fixed amount (the face amount) at a set maturity date**, or a smaller **surrender value** if cashed in early. **Fixed, guaranteed rate** (like a bond or a CD). **Rare today**. One of the **three** 1940 Act investment company types |
 | **Unit investment trust (UIT)** | Fixed, unmanaged portfolio; no board of directors |
 | **Management company** | Actively managed: **open-end** (mutual fund) or **closed-end** |
 
@@ -1083,7 +1143,13 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 
 ### Retirement plans
 
-**Qualified vs nonqualified** (there is no "undefined" plan; the two splits are qualified/nonqualified and defined benefit/defined contribution)
+**There is no "undefined" plan.** Retirement plans are sorted two separate ways:
+1. **Qualified vs nonqualified**: does the plan meet IRS/ERISA rules for pre-tax money?
+2. **Defined benefit vs defined contribution**: what is promised, the **payout** or the **money going in**?
+
+Every employer plan has one answer to each. A 401(k) is **qualified** and **defined contribution**. A traditional pension is **qualified** and **defined benefit**.
+
+**Qualified vs nonqualified**
 
 | | **Qualified** | **Nonqualified** |
 | --- | --- | --- |
@@ -1101,7 +1167,8 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | What is "defined" | The **payout**: a set monthly amount for life, from a formula (salary, years worked) | The **contribution** going in |
 | Payout | Guaranteed, set in advance (often based on final salary) | **No guaranteed benefit**: depends on how the investments do |
 | Who bears the investment risk | **Employer** | **Employee** |
-| Examples | **Traditional pension** | **401(k), 403(b), 457, profit sharing, money purchase** |
+| Examples (each one **is** a plan of that type) | **Traditional pension**, cash balance plan | **401(k), 403(b), 457, profit sharing, money purchase, SEP, SIMPLE** |
+| Why they're that type | The employer promises the monthly check | Each has an account in the employee's name; only the money put in is set |
 
 **Plan types**
 
@@ -1140,7 +1207,7 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | **Corporate** | Need a **corporate resolution** naming who can trade; margin only if the **charter/bylaws** allow |
 | **Investment club** | Need the club agreement. No breakpoints |
 | **Discretionary** | Rep picks the **asset, action or amount** without asking. Needs the customer's **written authorization** before the first discretionary trade and **principal approval**; reviewed often |
-| Time and price only | **Not discretionary**: customer chose the security, buy/sell and amount. Lasts **that day only** (unless written instructions say otherwise) |
+| **Time and price discretion** ("buy 500 XYZ when you think the price is right") | The customer picked **what, buy or sell, and how many**; the rep picks only **when and at what price**. FINRA does **not** count this as discretionary: **no written authorization** needed. Good **for that day only** (unless written instructions say otherwise). Must be noted on the order ticket |
 | **Power of attorney** | **Limited (trading)** = can trade, not withdraw. **Full** = trade and withdraw. **Durable** = stays valid if the customer becomes incapacitated. All POAs **end at death** |
 | **Fee-based / wrap** | One fee (a % of assets) covers advice and trades |
 | **Cash account** | Pay in full by **T+3** (Reg T). Anyone can open one, including IRAs and custodial accounts |
@@ -1149,31 +1216,45 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | **Prime brokerage** | Custody and clearing at one firm; trades executed through others |
 | **DVP / RVP** (delivery vs payment / receipt vs payment) | **Institutional**: payment and securities change hands **at the same time** at a custodian bank |
 | **Numbered account** | Identified by a number for privacy; customer signs a statement that they own it |
-| **Employee of another member firm (FINRA 3210)** | Needs the **employer firm's prior written consent**; employer gets duplicate statements on request |
-| **Hold mail** | Customer **written** request; firm can hold mail for a set period |
 
 ### Opening an account: what's required
 
-| Requirement | Remember |
-| --- | --- |
-| **CIP** (Customer Identification Program, PATRIOT Act) | Verify **4 items**: **name, date of birth, address** (residential or business, not a P.O. box), **ID number** (SSN, or passport for non-U.S.). Check the **OFAC list** |
-| **Trusted contact** | Firm must make a **reasonable effort** to get one (age **18+**). Customer may refuse; account still opens |
-| **Know your customer (FINRA 2090)** | Learn essential facts about every customer at opening |
-| **Suitability (FINRA 2111)** | **Reasonable-basis** (suits some investors), **customer-specific** (suits this one), **quantitative** (not too much trading) |
-| **Reg BI** (retail recommendations) | Act in the customer's **best interest**. Four obligations: **disclosure, care, conflict of interest, compliance** |
-| **Form CRS** (relationship summary) | Given to retail customers at or before the **earliest of**: a recommendation, opening an account, or placing an order |
-| Signatures | Rep and **principal** sign the new account form. Customer signature **not** required (except margin, options agreements) |
-| Missing information | Account can open if the customer **refuses** some info (other than CIP); note it |
-| Institutional customer | **$50 million+** in assets; suitability may be relaxed if it can judge risk on its own |
+| Requirement | Applies to | Remember |
+| --- | --- | --- |
+| **CIP** (Customer Identification Program, PATRIOT Act) | **Every new account** | Verify **4 items**: **name, date of birth, address** (not a P.O. box), **ID number** (SSN; passport for non-U.S.). Check the **OFAC list** |
+| **Know your customer (FINRA 2090)** | **Every account** | Learn the essential facts at opening |
+| **Principal approval** | **Every account** | Before or promptly after the first trade. Rep and principal sign the new account form |
+| **Customer signature** | **Only margin and options agreements** (and discretionary authorization) | A cash account needs **no** customer signature |
+| **Trusted contact person** | **Every non-institutional (retail) account** | Firm must make a **reasonable effort** to get one (age **18+**). Customer may refuse; account still opens |
+| **Missing information** | **Every account** | If the customer **refuses** some financial info (other than CIP), the account can still open; note it |
+| **Suitability (FINRA 2111)** | **Every recommendation** (Reg BI replaces it for retail customers) | **Reasonable-basis**, **customer-specific**, **quantitative** |
+| **Reg BI** | **Retail customers** getting a recommendation | Act in the **best interest**: **disclosure, care, conflict of interest, compliance** |
+| **Form CRS** | **Retail customers** | Given at or before the **earliest of**: a recommendation, opening an account, placing an order |
+| **Account record copy** | **Every account** | Sent within **30 days** of opening, then at least every **36 months** |
+| **Margin disclosure + margin agreement** | **Margin accounts** | Risk disclosure before opening; credit and hypothecation agreements signed |
+| **ODD + options agreement** | **Options accounts** | ODD by approval; signed agreement within **15 days** |
+| **Written discretionary authorization** | **Discretionary accounts** | Signed by the customer before the first discretionary trade; principal approves |
+| **Corporate resolution** | **Corporate accounts** | Names who can trade |
+| **Partnership agreement** | **Partnership accounts** | Names who can trade |
+| **Trust document** | **Trust accounts** | Shows the trustee's powers |
+| **Employer's written consent (FINRA 3210)** | Accounts for **employees of another FINRA firm** (not an account type; a rule) | Needs the **employer firm's prior written consent**; duplicate statements on request |
+| **Institutional customer** | **$50 million+** in assets | Suitability can be relaxed if it can judge risk on its own |
 
 ### Margin accounts
 
 | Rule | Remember |
 | --- | --- |
 | **Margin agreement** | **Credit agreement** (interest terms), **hypothecation agreement** (**required**: lets the firm pledge the securities for the loan), **loan consent** (**optional**: lets the firm lend securities to short sellers) |
-| **Reg T initial** | **50%** of the purchase |
-| **Minimum equity** | **$2,000** (FINRA) to start, or 100% of the cost if less |
-| **Maintenance** | **25%** long, **30%** short (FINRA minimums; firms can require more) |
+| Rule | When it applies | Set by | Amount |
+| --- | --- | --- | --- |
+| **Reg T initial** | **When you buy** (or short) in a margin account: the **first** deposit | **Federal Reserve** | **50%** of the purchase |
+| **FINRA minimum equity** | **To open** / start using a margin account | FINRA | **$2,000** (or 100% of the cost if less) |
+| **Maintenance** | **Every day after**, as prices move | FINRA (firms may set higher) | **25%** long, **30%** short of market value. Below it → **maintenance call** |
+| **Reg T payment date** | Paying for any purchase (cash or margin) | Federal Reserve | **T+3** (settlement + 2 business days) |
+
+| Margin rule | Remember |
+| --- | --- |
+| **Reg T vs maintenance** | **Reg T = at purchase (50%, Fed).** **Maintenance = after, ongoing (25%, FINRA).** Reg T call = buying more; maintenance call = value fell |
 | **Pattern day trader** | 4+ day trades in 5 business days → **$25,000** minimum equity |
 | **Margin disclosure** | Risk statement given **before** opening and **yearly** |
 | Can't be bought on margin | **New issues, including open-end mutual fund shares** (can be used as collateral after 30 days held), options (pay 100%). **IRAs and custodial (UTMA) accounts can't have margin** |
@@ -1188,10 +1269,11 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | **Written complaints** | Must be kept (**4 years**) and reported to FINRA quarterly |
 | **Death of a customer** | Rep **cancels open orders** and **freezes the account**. To transfer: death certificate, letters testamentary, affidavit of domicile, inheritance tax waiver (some states) |
 | JTWROS owner dies | Survivor owns it with a **death certificate** |
+| **Hold mail** | Customer's **written** request; firm may hold mail for a set period (e.g., while traveling) |
 | TIC owner dies | That share goes to the **estate** |
 | **Senior investors (FINRA 2165)** | Firm may **hold disbursements** if it suspects financial exploitation of a person **65+** or an impaired adult: **15 business days**, +**10**, then +**30** more for a total of **55** |
 
-### Accounts, estates and fiduciaries
+### Concepts to remember: accounts
 
 | Topic | Remember |
 | --- | --- |
@@ -1200,7 +1282,6 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | TOD vs joint account | Money for someone only after death, kept from their creditors now = TOD. A joint account gives the co-owner (and their creditors) access today. |
 | Fiduciary | Trustee, custodian (UTMA/UGMA), executor, administrator, guardian, conservator, receiver in bankruptcy. Not a joint owner or a beneficiary. |
 | Before the first trade | **Principal approval** of the new account. The customer does not have to sign (except margin and options agreements); nothing is filed with an SRO |
-| Account records | Copy sent to the customer within 30 days of opening, then at least every 36 months. |
 | Margin in a partnership account | Allowed **unless the partnership agreement restricts it** |
 | Margin in a corporate account | Needs a **new account form, corporate resolution, and credit agreement**. The charter/bylaws must **not prohibit** margin; they do **not** have to specifically allow it |
 | Margin in a trust account | **Only if the trust document says so. Silent = not allowed** (the opposite of a partnership) |
@@ -1471,8 +1552,16 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 
 | Rule | Remember |
 | --- | --- |
-| Outside business activity | **Written notice before any outside paid work** (parking cars, a restaurant job, real estate sales). The firm may **reject or restrict** it; no written approval is required. A passive investment (being a limited partner) needs no notice |
-| Private securities transaction (selling away) | Offering to sell a securities deal outside the firm (an LP interest): written notice, and approval if paid |
+| **Outside business activity (FINRA 3270), paid** | **Written notice before** any outside paid work, or work you **expect** to be paid for (a restaurant job, parking cars, real estate sales, teaching a paid class). The firm may **reject or restrict** it; written approval not required |
+| **Outside position, unpaid** | **Still needs written notice** if you are an **employee, officer, director, partner or independent contractor** of another business, **even with no pay** (e.g., unpaid director of a company) |
+| **Unpaid volunteer work** | **No notice** for ordinary volunteer work that isn't an officer/director role (coaching youth sports, volunteering at a food bank). Some firms still ask |
+| **Passive investment** | **No notice** (owning stock, being a limited partner) |
+| **Private securities transaction (FINRA 3280), unpaid** | Written notice to the firm; firm may require conditions |
+| **Private securities transaction, paid** | **Written approval** first. The firm must then **record and supervise** it as its own trade. Denied → you can't do it |
+| **Political office** | Notify the firm in writing (an outside activity) |
+| **Gifts given to others' employees (FINRA 3220)** | Up to **$300** per person per year; firm keeps records |
+| **Account at another firm (FINRA 3210)** | **Prior written consent** of your employer firm |
+| **Borrowing from / lending to a customer (FINRA 3240)** | Only if the firm's procedures allow it **and** the customer is family, a lender, another registered person, or a personal/business relationship outside the firm |
 | Sharing in profits and losses | **Joint account + prior written approval of the firm.** Share in proportion to money put in, unless immediate family |
 
 | Pair | The one difference |
@@ -1558,13 +1647,40 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 <figcaption>Life, 6, 5, 4, 3. Complaints are the only 4-year record.</figcaption>
 </figure>
 
-| Kept | Records |
-| --- | --- |
-| **Life of the firm** | Articles of incorporation or partnership, minute books, stock certificate books, **Form BD** and its amendments, licenses |
-| **6 years** | **Blotters** (daily record of trades, cash and securities in and out) · **General ledger** (assets, liabilities, net worth) · **Stock record** (every security held and where) · **Customer ledgers** (account statements) · **Customer account records** (new account form, margin agreement): 6 years after the account closes · Designation of principals |
-| **5 years** | **AML:** CTRs, SARs and their backup, customer ID (CIP) records after the account closes, wire transfers of $3,000+ |
-| **4 years** | **Written customer complaints** |
-| **3 years** | **Communications** (retail, correspondence, institutional, advertising) · Confirmations · Order tickets · Trial balances · Ledgers of securities and money borrowed or loaned, dividends and interest received · U4 / U5 and fingerprints, after a person leaves · Office lists · Compensation records · Compliance manuals |
+**Life of the firm**
+- Articles of incorporation or partnership
+- Minute books
+- Stock certificate books
+- **Form BD** and its amendments
+- Licenses
+
+**6 years**
+- **Blotters** (daily record of trades, cash and securities in and out)
+- **General ledger** (assets, liabilities, net worth)
+- **Stock record** (every security held and where)
+- **Customer ledgers** (account statements)
+- **Customer account records** (new account form, margin agreement): **6 years after the account closes**
+- Designation of principals
+
+**5 years**
+- **AML records:** CTRs, SARs and their backup
+- Customer ID (CIP) records: 5 years **after the account closes**
+- Records of wire transfers of **$3,000+**
+
+**4 years**
+- **Written customer complaints**
+
+**3 years**
+- **Communications** (retail, correspondence, institutional, advertising)
+- Confirmations
+- Order tickets
+- Trial balances
+- Ledgers of securities and money borrowed or loaned
+- Records of dividends and interest received
+- U4 / U5 and fingerprints, after the person leaves
+- Office lists
+- Compensation records
+- Compliance manuals
 
 - **Hook: Life, 6, 5, 4, 3.** Founding papers forever. Money and positions 6. AML 5. Complaints 4. Everything else 3.
 - **First 2 years** of 3- and 6-year records must be easily accessible. After that, offsite is fine if retrievable.
@@ -1574,28 +1690,43 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 
 ### Every investment risk
 
+**Systematic risk (market risk): hits the whole market. Diversification does NOT remove it.**
+Causes: falling GDP, recession, war and global security threats, Fed rate moves, inflation.
+
 | Risk | What it is | Hits hardest | Reduce it with |
 | --- | --- | --- | --- |
-| **Systematic (market) risk** | The whole market falls; **cannot be diversified away**. Causes: **falling GDP, recession, war and global security threats, interest rates, inflation** | All stocks | Hedging (buy puts), not diversification |
-| **Unsystematic (nonsystematic) risk** | One company or industry goes wrong; **can be diversified away**. Examples: **falling net sales, bad management, call risk, credit risk of one issuer** | Single stocks, sector funds | Diversification |
-| **Business risk** | The company does badly (poor management, competition) | Stocks, junk bonds | Diversification |
+| **Market risk** | Prices fall across the whole market | All stocks | Hedging (buy puts, index puts) |
 | **Interest rate risk** | Rates rise → fixed-income prices fall | **Long-term bonds, zero-coupon bonds**, preferred stock | Short maturities |
-| **Reinvestment risk** | Rates fall → interest and principal reinvested at lower rates | Callable bonds, MBS, coupon bonds. **Zeros have none** | Zero-coupon bonds |
-| **Call risk** | Bond is called (usually when rates fall) | Callable bonds | Call protection, noncallable bonds |
-| **Prepayment risk** | Homeowners pay mortgages early when rates fall | **Mortgage-backed: GNMA, FNMA, FHLMC pass-throughs, CMOs.** Not Treasuries, corporates or munis | PAC tranches |
-| **Inflation (purchasing power) risk** | Money buys less in the future | **Fixed-income: long bonds, fixed annuities, CDs** | Stocks, TIPS, variable annuities, real estate |
-| **Credit (default) risk** | Issuer can't pay interest or principal | Junk bonds, debentures | Treasuries, high ratings |
-| **Liquidity (marketability) risk** | Can't sell quickly at a fair price | DPPs, non-traded REITs, thinly traded stocks, long-term munis | Listed securities, mutual funds |
-| **Capital risk** | Lose all the money invested | **Options, warrants** (expire worthless) | Investment-grade bonds |
+| **Reinvestment risk** | Rates fall → interest and principal reinvested at lower rates | Callable bonds, mortgage-backed, coupon bonds. **Zeros have none** | Zero-coupon bonds |
+| **Inflation (purchasing power) risk** | Money buys less in the future | **Fixed income: long bonds, fixed annuities, CDs** | Stocks, TIPS, variable annuities, real estate |
 | **Currency (exchange-rate) risk** | Foreign currency falls against the dollar | Foreign stocks, **ADRs**, foreign bonds | Domestic investments, hedging |
-| **Political (sovereign/geopolitical) risk** | A foreign government's actions hurt the investment | Foreign and emerging-market investments | Domestic investments |
-| **Legislative (regulatory) risk** | A **law or tax change** hurts the investment (e.g., dividend tax rate change) | Munis (tax law), any security | Diversification |
-| **Timing risk** | Buying or selling at the wrong time | Any | Dollar-cost averaging |
-| **Opportunity cost** | Return given up by choosing one investment over another | Safe, low-return choices | — |
-| **Concentration risk** | Too much in one holding or sector | Undiversified portfolios | Diversification |
+| **Political (geopolitical) risk** | Wars, unrest, government actions | Foreign and emerging markets | Domestic investments |
+| **Legislative (regulatory) risk** | A **law or tax change** hurts the investment | Munis (tax law), any security | Diversify across sectors |
 
-- **Beta** measures systematic risk: market = 1. Beta above 1 = more volatile than the market.
-- **Diversification reduces unsystematic risk only.** Systematic risk stays.
+**Unsystematic risk (nonsystematic): hits one company or industry. Diversification DOES remove it.**
+Examples: falling net sales, bad management, one issuer's credit.
+
+| Risk | What it is | Hits hardest | Reduce it with |
+| --- | --- | --- | --- |
+| **Business risk** | The company does badly (poor management, falling sales, competition) | Single stocks, junk bonds | Diversification |
+| **Financial risk** | Too much debt for the company to carry | Highly leveraged companies | Diversification |
+| **Credit (default) risk** | Issuer can't pay interest or principal | Junk bonds, debentures, income bonds | Treasuries, high ratings |
+| **Call risk** | Issuer calls the bond (usually when rates fall) | Callable bonds | Call protection, noncallable bonds |
+| **Prepayment risk** | Homeowners pay mortgages early when rates fall | **Mortgage-backed: GNMA, FNMA, FHLMC, CMOs** | PAC tranches |
+| **Liquidity (marketability) risk** | Can't sell quickly at a fair price | DPPs, non-traded REITs, thinly traded stocks, small muni issues | Listed securities, mutual funds |
+| **Concentration risk** | Too much in one holding or sector | Undiversified portfolios, sector funds | Diversification |
+| **Sovereign risk** | One foreign government defaults on its debt | Foreign government bonds | Diversification |
+
+**Other risks to know**
+
+| Risk | What it is | Hits hardest |
+| --- | --- | --- |
+| **Capital risk** | Lose everything invested | **Options, warrants** (expire worthless) |
+| **Timing risk** | Buying or selling at the wrong time | Any. Reduce with **dollar-cost averaging** |
+| **Opportunity cost** | Return given up by choosing a safe, low-return investment | T-bills, CDs |
+
+- **Beta** measures systematic risk: market = 1. Beta above 1 = moves more than the market.
+- **Test:** could owning 30 different stocks protect you from it? Yes → unsystematic. No → systematic.
 
 ### Business cycle and economic measures
 
@@ -1821,7 +1952,7 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | To find | Calculate |
 | --- | --- |
 | Current yield | Annual interest / current market price |
-| Bond quote to dollars | Quote x 10. One point = $10, 1/8 point = $1.25. 98 5/8 = $986.25. |
+| Bond quote to dollars | **Quote is a % of $1,000 par, so multiply by 10** (see the bond quote table in Bonds) |
 | Tax-equivalent yield (municipal to taxable) | Municipal yield / (100% - tax bracket) |
 | After-tax yield (taxable to municipal) | Taxable yield x (100% - tax bracket) |
 | Conversion ratio | Par / conversion price |
@@ -1863,20 +1994,31 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | T+3 | Regulation T deadline to pay for a purchase |
 | Same day | Cash settlement |
 | 7 calendar days | Mutual fund must pay redemption proceeds |
-| 15 days | File a CTR; return a signed options agreement |
+| 15 days | File a CTR |
+| 15 days | Return a signed options agreement |
 | 15, then 10, then 30 business days | Temporary hold for suspected exploitation of a specified adult (55 business days max; the 30 only if reported to a state agency) |
 | 20 days | Minimum cooling-off period |
 | 20 business days | Minimum time a tender offer stays open |
-| 0, 25, 40, 90 days | Prospectus delivery after an offering: listed follow-on, listed IPO, unlisted follow-on, unlisted IPO |
-| 30 days | File a SAR; file a U5; update a U4; wash sale window on each side; firm reports to FINRA |
+| 0 days | Prospectus delivery after a **listed follow-on** offering (company already public) |
+| 25 days | Prospectus delivery after a **listed IPO** (exchange or Nasdaq) |
+| 40 days | Prospectus delivery after an **unlisted (OTC) follow-on** |
+| 90 days | Prospectus delivery after an **unlisted (OTC) IPO** |
+| 30 days | File a SAR |
+| 30 days | File a U5; update a U4 |
+| 30 days | Wash sale window, **each side** of the sale |
 | 60 days | Complete an IRA rollover |
-| 90 days | Frozen account after freeriding; Rule 144 volume window; LOI backdating |
+| 90 days | Frozen account after freeriding |
+| 90 days | Rule 144 sale window |
+| 90 days | Letter of intent can be backdated |
 | 270 days | Longest maturity for exempt commercial paper |
 | 6 months | Rule 144 holding period for restricted stock |
 | 13 months | Letter of intent |
 | 2 quarters and 6 quarters | Recession and depression |
 | 2 years | Registration lapses after leaving the industry |
-| 3, 4, 5, 6 years | Records: most records, complaints, AML records, blotters and account records |
+| 3 years | Most records (communications, confirmations, order tickets) |
+| 4 years | Written customer complaints kept |
+| 5 years | AML records kept |
+| 6 years | Blotters, ledgers, customer account records kept |
 | 4 years | SIE result stays valid |
 | 10 years | Look-back for statutory disqualification |
 | 8:00 am to 9:00 pm | Cold calling hours, in the prospect's time zone |
@@ -1907,10 +2049,13 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | 8.5% | Maximum mutual fund sales charge |
 | 0.25% | Most a no-load fund may charge in 12b-1 fees |
 | 90% | Income a fund or REIT must distribute |
-| 10% | Early withdrawal penalty; ownership that makes someone an insider |
+| 10% | Early withdrawal penalty (before 59½) |
+| 10% | Ownership that makes someone an insider (affiliate) |
 | 20% | Withholding on a plan payout made to the participant |
 | 25% | Penalty on a missed RMD |
 | 6% | Penalty on excess IRA contributions |
 | 15% | Greenshoe size |
 | 1% | Rule 144: greater of 1% of shares outstanding or average weekly volume (last 4 weeks), per 90 days |
-| 59 1/2, 65, 73 | Penalty-free withdrawals; specified adult; RMDs begin |
+| 59½ | Retirement plan/IRA withdrawals: **no 10% penalty** from this age (still taxed as income) |
+| 65 | "Specified adult" for exploitation holds |
+| 73 | RMDs (required minimum distributions) begin |
