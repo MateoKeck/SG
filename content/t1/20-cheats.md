@@ -1034,6 +1034,140 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Qualification** | State-only registration (intrastate issue) |
 | **Notice filing** | For federal covered securities (mutual funds, listed stocks) |
 
+### Prospectus: every document, what's in it, who gets it
+
+<figure class="diagram" data-fig="rv-prosp-time" style="max-width:600px">
+<svg class="dg r" viewBox="0 0 560 330" role="img" aria-label="Prospectus timeline. Pre-filing: no offers and no documents. Filing with the SEC starts the cooling-off period of at least 20 days: preliminary prospectus (red herring), tombstone, free writing prospectus and indications of interest, but no sales. Effective date: final prospectus, sales and confirmations. Aftermarket: dealers keep delivering the final prospectus to secondary-market buyers for 0, 25, 40 or 90 days.">
+<text x="280" y="18" text-anchor="middle" class="b">Which prospectus, when</text>
+<rect class="box" x="40" y="32" width="480" height="56" rx="8" stroke-width="1.5"/>
+<text x="280.0" y="56.5" text-anchor="middle" class="b">1. Pre-filing</text>
+<text x="280.0" y="72.5" text-anchor="middle" class="sm">No offers, no documents, no ads</text>
+<line class="ln-ink" x1="280" y1="88" x2="280.0" y2="94.0" stroke-width="2"/>
+<polygon class="fill-ink" points="280,104 274.5,94.0 285.5,94.0"/>
+<rect class="box-trap" x="40" y="104" width="480" height="56" rx="8" stroke-width="1.5"/>
+<text x="280.0" y="128.5" text-anchor="middle" class="b">2. Cooling-off (20+ days after filing)</text>
+<text x="280.0" y="144.5" text-anchor="middle" class="sm">Red herring, tombstone, FWP, IOIs. NO sales</text>
+<line class="ln-ink" x1="280" y1="160" x2="280.0" y2="166.0" stroke-width="2"/>
+<polygon class="fill-ink" points="280,176 274.5,166.0 285.5,166.0"/>
+<rect class="box-acc" x="40" y="176" width="480" height="56" rx="8" stroke-width="1.5"/>
+<text x="280.0" y="200.5" text-anchor="middle" class="b">3. Effective date</text>
+<text x="280.0" y="216.5" text-anchor="middle" class="sm">Final prospectus. Sales and confirmations</text>
+<line class="ln-ink" x1="280" y1="232" x2="280.0" y2="238.0" stroke-width="2"/>
+<polygon class="fill-ink" points="280,248 274.5,238.0 285.5,238.0"/>
+<rect class="box" x="40" y="248" width="480" height="56" rx="8" stroke-width="1.5"/>
+<text x="280.0" y="272.5" text-anchor="middle" class="b">4. Aftermarket</text>
+<text x="280.0" y="288.5" text-anchor="middle" class="sm">Final prospectus to secondary buyers: 0/25/40/90 days</text>
+</svg>
+<figcaption>Filing starts the clock. Nothing is sold until the effective date; the final prospectus then follows the stock into the secondary market.</figcaption>
+</figure>
+
+| Document | When | What it is |
+| --- | --- | --- |
+| **Registration statement** (S-1) | Filed to start the offer | The full filing with the SEC. The prospectus is **part of it** |
+| **Preliminary prospectus** = **red herring** | **Cooling-off** | Everything **except the final price** (may show a range) and the **effective date**. Red legend: not yet effective, may change. **Cannot sell from it** |
+| **Tombstone** | Cooling-off or after | Short ad: issuer, security, amount, price, underwriters, where to get the prospectus. **Not an offer** to sell |
+| **Free writing prospectus** (FWP) | After filing | Other written offer material (e.g. road show slides); carries a legend; filed with the SEC |
+| **Final prospectus** (statutory, **Section 10(a)**) | **Effective date** on | The complete document. Delivered **no later than with the confirmation** |
+| **Summary prospectus** | Mutual funds | Short key-facts version (objective, **fee table**, risks, performance). **Full prospectus and SAI on request** |
+| **SAI** (statement of additional information) | Mutual funds | Extra detail; **free on request**, not required to be sent |
+
+**In the final prospectus:**
+
+- **Offering price** (public offering price, POP)
+- **Underwriting spread** and who the underwriters are
+- **Use of proceeds** (what the company will do with the money)
+- **Risk factors** (all known material risks)
+- The **business**, its **history**, **management** and **financial statements**
+- The **effective / offering date**
+- The **SEC legend on the cover**: the SEC has **neither approved nor disapproved** the securities nor passed on the accuracy of the prospectus
+
+**Never in it (trap answers):**
+
+- **SEC approval**, endorsement or **verification of accuracy**. The SEC only checks that the required disclosure is there; it **does not verify** it.
+- A **guarantee** of results, or the rep's own projections.
+- Saying the SEC approved it is **illegal** (a misrepresentation).
+
+**Red herring vs final:**
+
+| | Red herring | Final |
+| --- | --- | --- |
+| Final price | **No** (range only) | **Yes** |
+| Effective date | **No** | **Yes** |
+| Can take orders or money | **No** (IOIs only) | **Yes** |
+| Delivery rule | IPO: **48 hours before the confirmation** (15c2-8) | **With or before** the confirmation |
+
+**During cooling-off (20 days minimum):**
+
+- **May:** hand out the red herring, run a tombstone, take **indications of interest** (not binding), road show, **due diligence meeting**, blue-sky the issue.
+- **May not:** sell, take **orders** or **money**, send sales literature, or mark up the red herring (no highlighting or notes on it).
+
+**Aftermarket delivery (buyers in the secondary market DO get the final prospectus):**
+
+<figure class="diagram" data-fig="rv-prosp-days" style="max-width:600px">
+<svg class="dg r" viewBox="0 0 560 290" role="img" aria-label="Aftermarket prospectus days. First ask where the stock trades. Listed on an exchange or Nasdaq: an IPO is 25 days, a follow-on (issuer already reporting) is 0 days. Not listed, trading over the counter: an IPO is 90 days, a follow-on is 40 days.">
+<text x="280" y="18" text-anchor="middle" class="b">Aftermarket prospectus: how many days?</text>
+<rect class="box" x="150" y="30" width="260" height="44" rx="8" stroke-width="1.5"/>
+<text x="280.0" y="56.5" text-anchor="middle" class="b">Where does the stock trade?</text>
+<line class="ln-ink" x1="220" y1="74" x2="149.2" y2="104.1" stroke-width="2"/>
+<polygon class="fill-ink" points="140,108 147.1,99.0 151.4,109.2"/>
+<line class="ln-ink" x1="340" y1="74" x2="410.8" y2="104.1" stroke-width="2"/>
+<polygon class="fill-ink" points="420,108 408.6,109.2 412.9,99.0"/>
+<rect class="box-acc" x="30" y="110" width="220" height="48" rx="8" stroke-width="1.5"/>
+<text x="140.0" y="130.5" text-anchor="middle" class="b">Exchange or Nasdaq</text>
+<text x="140.0" y="146.5" text-anchor="middle" class="sm">(listed)</text>
+<rect class="box-trap" x="310" y="110" width="220" height="48" rx="8" stroke-width="1.5"/>
+<text x="420.0" y="130.5" text-anchor="middle" class="b">OTC / not listed</text>
+<text x="420.0" y="146.5" text-anchor="middle" class="sm">(includes pink sheets)</text>
+<line class="ln-ink" x1="100" y1="158" x2="85.3" y2="181.5" stroke-width="2"/>
+<polygon class="fill-ink" points="80,190 80.6,178.6 90.0,184.4"/>
+<line class="ln-ink" x1="180" y1="158" x2="194.7" y2="181.5" stroke-width="2"/>
+<polygon class="fill-ink" points="200,190 190.0,184.4 199.4,178.6"/>
+<line class="ln-ink" x1="380" y1="158" x2="365.3" y2="181.5" stroke-width="2"/>
+<polygon class="fill-ink" points="360,190 360.6,178.6 370.0,184.4"/>
+<line class="ln-ink" x1="460" y1="158" x2="474.7" y2="181.5" stroke-width="2"/>
+<polygon class="fill-ink" points="480,190 470.0,184.4 479.4,178.6"/>
+<rect class="box" x="20" y="192" width="110" height="56" rx="8" stroke-width="1.5"/>
+<text x="75.0" y="216.5" text-anchor="middle" class="b">IPO</text>
+<text x="75.0" y="232.5" text-anchor="middle" class="b">25 days</text>
+<rect class="box" x="150" y="192" width="110" height="56" rx="8" stroke-width="1.5"/>
+<text x="205.0" y="216.5" text-anchor="middle" class="b">Follow-on</text>
+<text x="205.0" y="232.5" text-anchor="middle" class="b">0 days</text>
+<rect class="box" x="300" y="192" width="110" height="56" rx="8" stroke-width="1.5"/>
+<text x="355.0" y="216.5" text-anchor="middle" class="b">IPO</text>
+<text x="355.0" y="232.5" text-anchor="middle" class="b">90 days</text>
+<rect class="box" x="430" y="192" width="110" height="56" rx="8" stroke-width="1.5"/>
+<text x="485.0" y="216.5" text-anchor="middle" class="b">Follow-on</text>
+<text x="485.0" y="232.5" text-anchor="middle" class="b">40 days</text>
+<text x="280" y="275" text-anchor="middle" class="sm mut">Two questions: listed or OTC? first offering or not? Secondary buyers DO get it.</text>
+</svg>
+<figcaption>Listed = short (25 or 0). OTC = long (90 or 40). An IPO always takes the bigger number on its side.</figcaption>
+</figure>
+
+| Where the stock trades | IPO (first offering) | Follow-on (not the first) |
+| --- | --- | --- |
+| **Exchange or Nasdaq** (listed) | **25 days** | **0 days** (issuer already files SEC reports) |
+| **OTC** (not listed) | **90 days** | **40 days** |
+
+- Days run from the **effective date** (or the first day of the offering, if later).
+- "Plans to list later" does not count: decide by where it trades **now**. A company on its third offering, trading OTC → **40 days**.
+- **Access equals delivery** (Rule 172): posting the final prospectus online counts; buyers get a notice that it's available.
+
+**Other offering documents (the "prospectus" of each):**
+
+| Offering | Document |
+| --- | --- |
+| **Municipal bond** | **Official statement** (by the issuer; no SEC filing) |
+| **Private placement** (Reg D) | **Private placement memorandum (PPM)** |
+| **Reg A** (small offering) | **Offering circular** |
+| **Listed options** | **Options Disclosure Document (ODD)** |
+| **Variable annuity, mutual fund, DPP** | A prospectus (they are registered securities) |
+| **Treasuries, munis** | Exempt from registration: **no prospectus** |
+
+**Liability:**
+
+- **Section 11 (1933 Act):** issuer, directors, signing officers, **underwriters** and experts are liable for misstatements. Underwriters' defense = **due diligence**.
+- **Section 12:** a buyer sold with a misleading prospectus (or no prospectus) can **sue to get their money back** (rescission).
+
 ### Underwriting
 
 | Commitment | Who bears the risk |

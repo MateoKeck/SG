@@ -181,6 +181,7 @@ Quote → dollars (par = $1,000):
 | **Premium** | Above $1,000 | **YTC < YTM < CY < Coupon** |
 
 - Yield (**basis**) **higher** than coupon → **discount**. Lower → **premium**.
+- **Discount trap:** YTC is the **highest**, so YTM is **lower** than YTC and CY is **lower** than YTM. A bond at $935 = discount.
 - **Rates rise** → bond and preferred prices fall; the dollar tends to rise.
 - **Rates fall** → prices rise; callable bonds get called; mortgages prepaid; reinvestment risk.
 - **Duration** ≈ % price change for a 1% rate move. Duration 7 → rates up 1% ≈ price down **7%**. Longer maturity and **lower coupon** = longer duration. Zeros: duration = maturity.
@@ -368,7 +369,7 @@ Debt, **1 year or less**, high quality, liquid; many sold at a **discount**. Nev
 
 ### Muni market rules
 
-- **MSRB**: **Writes** muni rules; can't enforce. **FINRA** enforces for broker-dealers. No power over **issuers**
+- **MSRB**: **Writes** muni rules; **can't enforce**. **FINRA** enforces them for broker-dealers (incl. **pay-to-play**). Trap: the MSRB is **never** the enforcer. No power over **issuers**
 - **Pay-to-play (G-37)**: Up to **$250 per election**, only to a candidate you **can vote for**. Over → **2-year** ban
 - **G-23**: A firm acting as **municipal advisor** on an issue may **not** underwrite it
 - **Competitive sale**: Underwriters bid; **lowest interest cost** (NIC or TIC) wins. Notice of sale in The Bond Buyer
@@ -514,7 +515,7 @@ How long an order lasts:
 - **Noncumulative**: Missed dividends lost
 - **Participating**: **Extra** dividends above the fixed rate
 - **Convertible preferred**: Swappable for common; lower dividend; converting **dilutes** EPS
-- **Callable preferred**: Higher dividend. Once called, **dividends stop**
+- **Callable preferred**: Higher dividend. **Issuer** may buy it back at the **call price (par or a bit above)**; once called, **dividends stop**. Puttable = the **holder's** choice to sell back
 - **Adjustable-rate**: Dividend resets; **most stable price**
 - **ADR = ADS**: U.S. bank receipt for **foreign shares**; dollars; **currency risk** remains. **Sponsored** (company involved, can list) vs **unsponsored** (bank alone, OTC)
 - **Rights**: **Short-term** (about 30 to 45 days), **below market**, tradable. Not taxable when received
@@ -601,19 +602,140 @@ How long an order lasts:
 6. **Aftermarket**: Prospectus delivery continues (below)
 
 - Effective **20 days after filing** unless accelerated or stopped; an amendment restarts the 20 days.
-- **Cooling-off: may** take **indications of interest** (not binding), hand out the **preliminary prospectus (red herring)**, run a **tombstone**. **May not** sell, take orders or money, or use sales literature.
-- **Red herring** = everything but the **final price** and effective date. IPO: sent **48 hours before the confirmation** (15c2-8).
-- **Final prospectus:** no later than **with the confirmation**.
-- **Tombstone shows** issuer, security, amount, price, underwriters, where to get the prospectus. **Not** use of proceeds.
-- **The SEC never approves** a security; saying so is illegal.
-- **Section 11:** issuers, directors, underwriters, experts liable for misstatements; underwriters' defense = **due diligence**.
 
-Prospectus delivery after the offering:
+### Prospectus: every document, what's in it, who gets it
 
-- **Listed follow-on**: **0 days**
-- **Listed IPO**: **25 days**
-- **Unlisted (OTC) follow-on**: **40 days**
-- **Unlisted (OTC) IPO**: **90 days**
+<figure class="diagram" data-fig="rv-prosp-time" style="max-width:600px">
+<svg class="dg r" viewBox="0 0 560 330" role="img" aria-label="Prospectus timeline. Pre-filing: no offers and no documents. Filing with the SEC starts the cooling-off period of at least 20 days: preliminary prospectus (red herring), tombstone, free writing prospectus and indications of interest, but no sales. Effective date: final prospectus, sales and confirmations. Aftermarket: dealers keep delivering the final prospectus to secondary-market buyers for 0, 25, 40 or 90 days.">
+<text x="280" y="18" text-anchor="middle" class="b">Which prospectus, when</text>
+<rect class="box" x="40" y="32" width="480" height="56" rx="8" stroke-width="1.5"/>
+<text x="280.0" y="56.5" text-anchor="middle" class="b">1. Pre-filing</text>
+<text x="280.0" y="72.5" text-anchor="middle" class="sm">No offers, no documents, no ads</text>
+<line class="ln-ink" x1="280" y1="88" x2="280.0" y2="94.0" stroke-width="2"/>
+<polygon class="fill-ink" points="280,104 274.5,94.0 285.5,94.0"/>
+<rect class="box-trap" x="40" y="104" width="480" height="56" rx="8" stroke-width="1.5"/>
+<text x="280.0" y="128.5" text-anchor="middle" class="b">2. Cooling-off (20+ days after filing)</text>
+<text x="280.0" y="144.5" text-anchor="middle" class="sm">Red herring, tombstone, FWP, IOIs. NO sales</text>
+<line class="ln-ink" x1="280" y1="160" x2="280.0" y2="166.0" stroke-width="2"/>
+<polygon class="fill-ink" points="280,176 274.5,166.0 285.5,166.0"/>
+<rect class="box-acc" x="40" y="176" width="480" height="56" rx="8" stroke-width="1.5"/>
+<text x="280.0" y="200.5" text-anchor="middle" class="b">3. Effective date</text>
+<text x="280.0" y="216.5" text-anchor="middle" class="sm">Final prospectus. Sales and confirmations</text>
+<line class="ln-ink" x1="280" y1="232" x2="280.0" y2="238.0" stroke-width="2"/>
+<polygon class="fill-ink" points="280,248 274.5,238.0 285.5,238.0"/>
+<rect class="box" x="40" y="248" width="480" height="56" rx="8" stroke-width="1.5"/>
+<text x="280.0" y="272.5" text-anchor="middle" class="b">4. Aftermarket</text>
+<text x="280.0" y="288.5" text-anchor="middle" class="sm">Final prospectus to secondary buyers: 0/25/40/90 days</text>
+</svg>
+<figcaption>Filing starts the clock. Nothing is sold until the effective date; the final prospectus then follows the stock into the secondary market.</figcaption>
+</figure>
+
+| Document | When | What it is |
+| --- | --- | --- |
+| **Registration statement** (S-1) | Filed to start the offer | The full filing with the SEC. The prospectus is **part of it** |
+| **Preliminary prospectus** = **red herring** | **Cooling-off** | Everything **except the final price** (may show a range) and the **effective date**. Red legend: not yet effective, may change. **Cannot sell from it** |
+| **Tombstone** | Cooling-off or after | Short ad: issuer, security, amount, price, underwriters, where to get the prospectus. **Not an offer** to sell |
+| **Free writing prospectus** (FWP) | After filing | Other written offer material (e.g. road show slides); carries a legend; filed with the SEC |
+| **Final prospectus** (statutory, **Section 10(a)**) | **Effective date** on | The complete document. Delivered **no later than with the confirmation** |
+| **Summary prospectus** | Mutual funds | Short key-facts version (objective, **fee table**, risks, performance). **Full prospectus and SAI on request** |
+| **SAI** (statement of additional information) | Mutual funds | Extra detail; **free on request**, not required to be sent |
+
+**In the final prospectus:**
+
+- **Offering price** (public offering price, POP)
+- **Underwriting spread** and who the underwriters are
+- **Use of proceeds** (what the company will do with the money)
+- **Risk factors** (all known material risks)
+- The **business**, its **history**, **management** and **financial statements**
+- The **effective / offering date**
+- The **SEC legend on the cover**: the SEC has **neither approved nor disapproved** the securities nor passed on the accuracy of the prospectus
+
+**Never in it (trap answers):**
+
+- **SEC approval**, endorsement or **verification of accuracy**. The SEC only checks that the required disclosure is there; it **does not verify** it.
+- A **guarantee** of results, or the rep's own projections.
+- Saying the SEC approved it is **illegal** (a misrepresentation).
+
+**Red herring vs final:**
+
+| | Red herring | Final |
+| --- | --- | --- |
+| Final price | **No** (range only) | **Yes** |
+| Effective date | **No** | **Yes** |
+| Can take orders or money | **No** (IOIs only) | **Yes** |
+| Delivery rule | IPO: **48 hours before the confirmation** (15c2-8) | **With or before** the confirmation |
+
+**During cooling-off (20 days minimum):**
+
+- **May:** hand out the red herring, run a tombstone, take **indications of interest** (not binding), road show, **due diligence meeting**, blue-sky the issue.
+- **May not:** sell, take **orders** or **money**, send sales literature, or mark up the red herring (no highlighting or notes on it).
+
+**Aftermarket delivery (buyers in the secondary market DO get the final prospectus):**
+
+<figure class="diagram" data-fig="rv-prosp-days" style="max-width:600px">
+<svg class="dg r" viewBox="0 0 560 290" role="img" aria-label="Aftermarket prospectus days. First ask where the stock trades. Listed on an exchange or Nasdaq: an IPO is 25 days, a follow-on (issuer already reporting) is 0 days. Not listed, trading over the counter: an IPO is 90 days, a follow-on is 40 days.">
+<text x="280" y="18" text-anchor="middle" class="b">Aftermarket prospectus: how many days?</text>
+<rect class="box" x="150" y="30" width="260" height="44" rx="8" stroke-width="1.5"/>
+<text x="280.0" y="56.5" text-anchor="middle" class="b">Where does the stock trade?</text>
+<line class="ln-ink" x1="220" y1="74" x2="149.2" y2="104.1" stroke-width="2"/>
+<polygon class="fill-ink" points="140,108 147.1,99.0 151.4,109.2"/>
+<line class="ln-ink" x1="340" y1="74" x2="410.8" y2="104.1" stroke-width="2"/>
+<polygon class="fill-ink" points="420,108 408.6,109.2 412.9,99.0"/>
+<rect class="box-acc" x="30" y="110" width="220" height="48" rx="8" stroke-width="1.5"/>
+<text x="140.0" y="130.5" text-anchor="middle" class="b">Exchange or Nasdaq</text>
+<text x="140.0" y="146.5" text-anchor="middle" class="sm">(listed)</text>
+<rect class="box-trap" x="310" y="110" width="220" height="48" rx="8" stroke-width="1.5"/>
+<text x="420.0" y="130.5" text-anchor="middle" class="b">OTC / not listed</text>
+<text x="420.0" y="146.5" text-anchor="middle" class="sm">(includes pink sheets)</text>
+<line class="ln-ink" x1="100" y1="158" x2="85.3" y2="181.5" stroke-width="2"/>
+<polygon class="fill-ink" points="80,190 80.6,178.6 90.0,184.4"/>
+<line class="ln-ink" x1="180" y1="158" x2="194.7" y2="181.5" stroke-width="2"/>
+<polygon class="fill-ink" points="200,190 190.0,184.4 199.4,178.6"/>
+<line class="ln-ink" x1="380" y1="158" x2="365.3" y2="181.5" stroke-width="2"/>
+<polygon class="fill-ink" points="360,190 360.6,178.6 370.0,184.4"/>
+<line class="ln-ink" x1="460" y1="158" x2="474.7" y2="181.5" stroke-width="2"/>
+<polygon class="fill-ink" points="480,190 470.0,184.4 479.4,178.6"/>
+<rect class="box" x="20" y="192" width="110" height="56" rx="8" stroke-width="1.5"/>
+<text x="75.0" y="216.5" text-anchor="middle" class="b">IPO</text>
+<text x="75.0" y="232.5" text-anchor="middle" class="b">25 days</text>
+<rect class="box" x="150" y="192" width="110" height="56" rx="8" stroke-width="1.5"/>
+<text x="205.0" y="216.5" text-anchor="middle" class="b">Follow-on</text>
+<text x="205.0" y="232.5" text-anchor="middle" class="b">0 days</text>
+<rect class="box" x="300" y="192" width="110" height="56" rx="8" stroke-width="1.5"/>
+<text x="355.0" y="216.5" text-anchor="middle" class="b">IPO</text>
+<text x="355.0" y="232.5" text-anchor="middle" class="b">90 days</text>
+<rect class="box" x="430" y="192" width="110" height="56" rx="8" stroke-width="1.5"/>
+<text x="485.0" y="216.5" text-anchor="middle" class="b">Follow-on</text>
+<text x="485.0" y="232.5" text-anchor="middle" class="b">40 days</text>
+<text x="280" y="275" text-anchor="middle" class="sm mut">Two questions: listed or OTC? first offering or not? Secondary buyers DO get it.</text>
+</svg>
+<figcaption>Listed = short (25 or 0). OTC = long (90 or 40). An IPO always takes the bigger number on its side.</figcaption>
+</figure>
+
+| Where the stock trades | IPO (first offering) | Follow-on (not the first) |
+| --- | --- | --- |
+| **Exchange or Nasdaq** (listed) | **25 days** | **0 days** (issuer already files SEC reports) |
+| **OTC** (not listed) | **90 days** | **40 days** |
+
+- Days run from the **effective date** (or the first day of the offering, if later).
+- "Plans to list later" does not count: decide by where it trades **now**. A company on its third offering, trading OTC → **40 days**.
+- **Access equals delivery** (Rule 172): posting the final prospectus online counts; buyers get a notice that it's available.
+
+**Other offering documents (the "prospectus" of each):**
+
+| Offering | Document |
+| --- | --- |
+| **Municipal bond** | **Official statement** (by the issuer; no SEC filing) |
+| **Private placement** (Reg D) | **Private placement memorandum (PPM)** |
+| **Reg A** (small offering) | **Offering circular** |
+| **Listed options** | **Options Disclosure Document (ODD)** |
+| **Variable annuity, mutual fund, DPP** | A prospectus (they are registered securities) |
+| **Treasuries, munis** | Exempt from registration: **no prospectus** |
+
+**Liability:**
+
+- **Section 11 (1933 Act):** issuer, directors, signing officers, **underwriters** and experts are liable for misstatements. Underwriters' defense = **due diligence**.
+- **Section 12:** a buyer sold with a misleading prospectus (or no prospectus) can **sue to get their money back** (rescission).
 
 State (blue-sky) registration:
 
@@ -733,9 +855,11 @@ Agreements:
 | Shares | Sold **continuously** | Fixed after the IPO | Sold once |
 | Buy | From the fund at **POP** | On an exchange at **market price** | From the sponsor |
 | Get out | **Redeem** at NAV | **Sell** on the exchange | Redeem |
+| Secondary market? | **No**: only bought from and redeemed with the fund | **Yes** | Usually redeemed with the trust |
 | Price | NAV-based | **Premium or discount** to NAV | NAV-based |
 
 - **Forward pricing:** buys and redemptions use the **next** NAV.
+- **Fractional shares:** **mutual funds** sell full **and fractional** shares (you invest a dollar amount). Stocks and closed-end funds trade in whole shares.
 - **Closed-end profit:** buy at a **discount**, sell when it **narrows**. Listed closed-end funds are **marginable**; open-end funds are not.
 - **Interval fund:** closed-end; buys back **5–25%** at NAV at fixed intervals.
 - **BDC:** closed-end fund investing in small private companies.
@@ -796,7 +920,7 @@ Agreements:
 | Owns | A portfolio | **Nothing** |
 | Income | Passes through | **None** |
 | Maturity | None | **Yes** |
-| Extra risk | Tracking error | **Issuer credit risk**; may be called |
+| Extra risk | Tracking error | **Main risk = default (credit) risk** of the issuing bank; may be called |
 
 - **ETF:** trades all day; limit and stop orders; **margin**; can short; **commission, no sales charge**; tax-efficient; usually cheapest.
 - **Creation/redemption:** **authorized participants** swap baskets for **creation units**; keeps price near NAV.
@@ -811,7 +935,7 @@ Agreements:
 - **Fixed annuity**: **Not a security**; **insurer** bears investment and mortality risk
 - **Fixed indexed annuity**: Floor (often 0%) and a **cap**; insurance, **not a security**
 - **RILA**: Can lose money (buffer); **is a security**
-- **Separate account**: Holds the VA investments. **Managed** → open-end company; **not managed** → UIT
+- **Separate account**: Holds the VA investments. **Managed directly by the insurer's own adviser** → **open-end management company**; invests in outside funds (not managed) → **UIT**
 - **Accumulation units** while paying in; **annuity units** (fixed **number**, varying value) once paid out
 - **Parties**: **owner** (controls the contract, pays), **annuitant** (life the payments are based on), **beneficiary** (gets the death benefit).
 - **Mortality and expense (M&E) charge**: pays the insurer for the **death benefit and lifetime-income guarantees** and its expense risk.
@@ -890,6 +1014,8 @@ Payout options:
 | **Gift** | **Donor's basis** (for a gain). For a **loss**: the **lower** of the donor's basis or the value on the gift date | **Carries over** |
 | **Inheritance** | **Stepped up** to value at **date of death** | **Always long-term** |
 | Reinvested dividends | **Add** to basis | |
+
+- **On a sale, the cost basis comes back as a return of capital: not taxed.** Only the amount **above** basis is a capital gain (sale price − basis).
 
 - Holding period starts the **day after the trade date**. Sold **exactly** 1 year later = **short-term**.
 
@@ -1007,6 +1133,7 @@ Payout options:
 - **Estate**: Executor/administrator; **letters testamentary**
 - **Fee-based / wrap**: One fee; suits **active traders** (buy-and-hold → reverse churning)
 - **DVP / RVP**: **Institutional**: payment and securities swap at a custodian bank
+- **Prime brokerage**: the **prime broker** gives **custody, clearing and margin loans**; trades may be executed by other (executing) brokers. Used by hedge funds and big traders
 - **TOD**: Passes only at death; kept from the heir's creditors now (a joint owner has access today)
 - **Irrevocable trust**: Changed only with the **beneficiary's consent**
 - **UTMA vs UGMA**: UGMA holds only **securities, cash, insurance**; UTMA can also hold **real estate** and other property. Both: one custodian, one minor, gift irrevocable.
@@ -1062,7 +1189,10 @@ Payout options:
 | | **Defined benefit** | **Defined contribution** |
 | --- | --- | --- |
 | Defined | The **payout** (salary, years) | The **contribution** |
-| Risk | **Employer** | **Employee** |
+| Risk | **Employer** | **Employee** (benefit depends on **investment performance**) |
+| Guaranteed amount? | **Yes**, a set pension | **No** |
+| Investment choices? | No | **Yes**, the employee picks |
+| Favors | **Older** employees near retirement | **Younger** employees (more years to grow) |
 | Examples | **Traditional pension** | 401(k), 403(b), 457, profit sharing, money purchase, SEP, SIMPLE |
 
 - **401(k)**: Deferral **$24,500** (2026) + **$8,000** catch-up at 50+ (**$11,250** at 60–63)
@@ -1420,7 +1550,12 @@ Exams:
 
 ### Privacy and telemarketing
 
-- **Reg S-P:** privacy notice at opening and **yearly**; **opt out** of sharing with **nonaffiliated** parties. **Customer** = ongoing; **consumer** = one-time. Breach notice within **30 days**.
+- **Reg S-P:** **opt out** of sharing with **nonaffiliated** parties. Breach notice within **30 days**.
+
+| Reg S-P | Customer | Consumer |
+| --- | --- | --- |
+| Relationship | **Ongoing** (has an account) | **One-time** transaction |
+| Privacy notice | At opening **and every year** | Initial notice only (before sharing their info) |
 - **Reg S-ID:** written **red flags** identity theft program.
 - **Cold calls:** **8 am to 9 pm** local time of the person called. Give name, firm, phone or address, and that it's a sales call. Caller ID required.
 - **Firm do-not-call list:** honor within **30 days**; keep **5 years**.
