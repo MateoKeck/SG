@@ -505,6 +505,7 @@ Not options, but the exam mixes them into options questions. Per share.
 |  | Open-end (mutual fund) | Closed-end | UIT |
 | --- | --- | --- | --- |
 | Managed? | Yes, by an adviser | Yes, by an adviser | **No**, fixed portfolio |
+| **Securities it can issue** | **Common shares only** (classes A, B, C are all common). No preferred, no bonds; may only borrow from a bank | **Common, preferred and bonds** (can use leverage) | **Redeemable units** (shares of beneficial interest) |
 | Shares | New shares sold all the time | Fixed number after the IPO | Units sold once |
 | How you buy | From the fund at **POP** (NAV + sales charge) | On an exchange at **market price** | From the sponsor |
 | How you get out | **Redeem** with the fund at NAV | **Sell** on the exchange | Redeem with the trust |
