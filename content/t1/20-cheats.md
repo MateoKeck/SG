@@ -668,6 +668,48 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | **ABLE account** | Disability that began **before age 46** (since 2026; was 26). **Anyone can contribute**, including the beneficiary. Contributions **not federally deductible**. Earnings tax-free for qualified disability expenses |
 | **Roth IRA for an older worker** | Needs earned income, no age limit, **no required distributions for the owner**, heirs get it tax-free → best to grow money for grandchildren |
 
+### Retirement plans
+
+**Qualified vs nonqualified** (there is no "undefined" plan; the two splits are qualified/nonqualified and defined benefit/defined contribution)
+
+| | **Qualified** | **Nonqualified** |
+| --- | --- | --- |
+| Contributions | **Pre-tax** (deductible) | **After-tax** (not deductible) |
+| Growth | Tax-deferred | Tax-deferred |
+| Withdrawals | **All taxed** as income | Only the **earnings** taxed (cost basis comes back tax-free) |
+| Who can join | Must cover employees fairly; **cannot favor executives** | **Can be offered to executives only** |
+| IRS approval / ERISA | Yes | No |
+| Examples | 401(k), 403(b), pension, profit sharing, money purchase, Keogh | Deferred compensation, payroll deduction plans |
+
+**Defined benefit vs defined contribution**
+
+| | **Defined benefit (DB)** | **Defined contribution (DC)** |
+| --- | --- | --- |
+| What is "defined" | The **payout**: a set monthly amount for life, from a formula (salary, years worked) | The **contribution** going in |
+| Payout | Guaranteed, set in advance | Depends on how the investments do |
+| Who bears the investment risk | **Employer** | **Employee** |
+| Examples | **Traditional pension** | **401(k), 403(b), 457, profit sharing, money purchase** |
+
+**Plan types**
+
+| Plan | For | Key fact |
+| --- | --- | --- |
+| **401(k)** | Corporate employees | Salary deferral, often with an employer match. Roth 401(k) version: after-tax in, tax-free out |
+| **403(b)** (TSA) | Public schools, nonprofits (501(c)(3)), some churches | Tax-sheltered annuity |
+| **457** | State and local government workers | **No 10% early penalty** once you leave the job |
+| **Profit sharing** | Any employer | Employer contributes from profits; **can skip years** |
+| **Money purchase** | Any employer | Employer must contribute a **fixed % every year** |
+| **SEP-IRA** | Self-employed, small businesses | **Employer contributes only** |
+| **SIMPLE IRA** | Employers with **100 or fewer** employees | Employee and employer both contribute |
+| **Keogh (HR-10)** | Self-employed, unincorporated | Qualified plan for sole proprietors and partnerships |
+
+**Rules for all of them**
+
+- **ERISA** protects **private-sector employer plans**. It does **not** cover government plans, church plans or IRAs.
+- **Before 59½:** 10% penalty plus income tax on taxable withdrawals (exceptions exist; 457 has none after leaving the job).
+- **RMDs start at 73.** Not for a Roth IRA owner, and not for Roth 401(k)s since 2024.
+- **IRA limit:** $7,500 a year plus $1,100 catch-up at 50+ (2026 and 2027), and you need earned income.
+
 ### Accounts, estates and fiduciaries
 
 | Topic | Remember |
