@@ -1,7 +1,7 @@
 ---
 id: cheats
-title: Cheat sheets
-nav: Cheat sheets
+title: Cheat sheet (full reference)
+nav: Cheat sheet (full reference)
 kind: cheats
 level: 0
 ---
