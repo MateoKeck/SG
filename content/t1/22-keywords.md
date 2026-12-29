@@ -348,7 +348,7 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Premium, bond
 - Basis point
 - Accrued interest
-= Bond quote to dollars: Quote x 10. One point = $10 and 1/8 point = $1.25.
+= Bond quote to dollars: Quote x 10. One point = $10.
 ~ The yields
 
 ## The yields

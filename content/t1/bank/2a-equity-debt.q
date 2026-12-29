@@ -144,12 +144,12 @@ Q A penny stock is an unlisted stock priced:
 ! Penny stock rules apply to unlisted equities under $5. They carry extra disclosure and suitability steps because of their risk.
 
 @ 2-2 | Bond basics
-Q A corporate bond is quoted at 98 1/2. Its price is:
-+ $985.00
-- $98.50
-- $980.50
-- $9,850.00
-! Bond quotes are a percentage of the $1,000 par. 98 1/2% of $1,000 is $985.
+Q A corporate bond is quoted at 98. Its price is:
++ $980
+- $98
+- $9.80
+- $9,800
+! Bond quotes are a percentage of the $1,000 par. 98% of $1,000 is $980.
 
 Q A bond with a 5% coupon pays how much interest every six months for each $1,000 of face value?
 + $25

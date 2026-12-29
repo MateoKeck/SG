@@ -142,12 +142,11 @@ Quote → dollars (par = $1,000):
 
 - **100**: **$1,000**
 - **1 point**: **$10**
-- **1/8 point**: **$1.25**
-- **98 5/8**: **$986.25**
-- **102 1/2**: **$1,025**
+- **98**: **$980**
+- **102**: **$1,020**
 - **1 basis point**: **0.01%** (yields)
 
-- Corporate and muni quotes: **move the decimal one place right** (98.625 → $986.25).
+- Corporate and muni quotes: **move the decimal one place right** (98 → $980).
 - **Treasury notes and bonds use 32nds:** 99-16 = 99 16/32 = **$995**. 1/32 = **$0.3125**.
 - **T-bills** are quoted on a **discount yield** basis.
 - **Coupon = % of $1,000 par**, never of the price. 5% bond = $50 a year; at $900 → CY **5.6%**.

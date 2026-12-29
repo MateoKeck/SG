@@ -320,12 +320,10 @@ Not options, but the exam mixes them into options questions. Per share.
 | 100 | 100% of par | **$1,000** |
 | 98 | 98% of $1,000 | **$980** |
 | 1 point | 1% of $1,000 | **$10** |
-| 1/8 point | 1/8 of $10 | **$1.25** |
-| 98 5/8 | $980 + 5 × $1.25 | **$986.25** |
-| 102 1/2 | $1,020 + $5 | **$1,025** |
+| 102 | 102% of $1,000 | **$1,020** |
 | 1 basis point | 1/100 of 1% (yields) | 0.01% |
 
-- Shortcut (corporate and muni quotes in decimals or eighths): **move the decimal one place right**. 98.625 → $986.25.
+- Shortcut (corporate and muni quotes): **multiply by 10**. 98 → $980.
 - **Treasury notes and bonds use 32nds, not decimals:** 99-16 means 99 **16/32** = 99.5 → **$995** (not $991.60).
 
 <figure class="diagram" data-fig="rv-seesaw" style="max-width:600px">
@@ -610,7 +608,7 @@ Not options, but the exam mixes them into options questions. Per share.
 
 | Topic | Remember |
 | --- | --- |
-| **Treasury notes and bonds are quoted in 32nds** | **99-16** = 99 16/32 = **99.5% of par = $995**. 1/32 = $0.3125 per $1,000 bond. (Corporates and munis use eighths/decimals) |
+| **Treasury notes and bonds are quoted in 32nds** | **99-16** = 99 16/32 = **99.5% of par = $995**. 1/32 = $0.3125 per $1,000 bond. (Corporates and munis are quoted in points) |
 | **T-bills** | Quoted on a **discount yield** basis (bid higher than ask in yield terms) |
 | **Conversion price** | The **per-share price** at which the bond converts into stock (set at issue) |
 | **Conversion ratio** | Par ÷ conversion price = **number of shares**, not a price. $1,000 ÷ $40 = **25 shares** |
