@@ -315,6 +315,13 @@ Not options, but the exam mixes them into options questions. Per share.
 
 - **Same side of the market:** bullish = long calls + short puts. Bearish = long puts + short calls.
 
+### More to know: the rest of the FINRA outline
+
+- **Exercise cut-off**: An expiring equity option can be exercised until **5:30 p.m. ET** on its expiration day (a firm may set an earlier cut-off but can't take instructions after 5:30).
+- **Options approval levels**: When the ROP approves an options account, the approval states **which strategies** the customer may use (for example, covered calls only, or spreads, or uncovered writing). Uncovered writing needs the strictest approval and usually a minimum account equity.
+- **Index vs equity option exercise**: Exercising an equity option delivers shares (T+1). Exercising an index option pays the **intrinsic value in cash**, based on the index's closing value on the exercise day.
+- **Hedging vs speculation**: Buying options to protect a position you hold is hedging. Buying or writing options with no position in the stock (a naked call, a long call for leverage) is speculation.
+
 ## Bonds
 
 ### Price and yield
@@ -645,6 +652,19 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Treasury auction: noncompetitive bid** | **Accepts whatever yield** the auction sets; **always filled**; limit **$10 million** per auction |
 | **Muni syndicate order priority** | **Presale → group net → designated → member** orders (hook: **Please Give Dad Money**) |
 
+### More bonds: dollar bonds, savings bonds, housing bonds, CDs
+
+| Topic | Remember |
+| --- | --- |
+| **Dollar bonds** | Munis (usually **term** bonds) quoted in **dollar price** (% of par), not yield. **Serial** munis are quoted on a **yield (basis)** |
+| **T-bill discount yield** | (Par − price) ÷ par × **360 ÷ days**. T-bills are quoted on this basis |
+| **EE savings bonds** | **Nonmarketable** (bought from and redeemed with the Treasury, never traded). Bought electronically at face value; Treasury guarantees they **double in 20 years**. Interest is **deferred** until cashed; **state-exempt**; may be federally tax-free for qualified **education** |
+| **I bonds** | Nonmarketable; rate = fixed rate + inflation rate |
+| **NHA / PHA bonds** (New Housing Authority / Public Housing Authority) | Local housing bonds **backed by the U.S. government**: considered the **safest munis** |
+| **Brokered CDs** | Bank CDs sold through a broker-dealer. **FDIC-insured** up to limits; can be sold before maturity in a secondary market, but the **price can fall** if rates rise |
+| **Price compression** | A callable bond's price **barely rises above the call price** when rates fall, because it will likely be called |
+| **High-yield spreads** | The extra yield of junk bonds over Treasuries **widens in a recession** (more default fear) and narrows in expansions |
+
 ### Look-alike pairs (do not confuse)
 
 | Pair | The one difference |
@@ -658,6 +678,21 @@ Not options, but the exam mixes them into options questions. Per share.
 | Capital market and money market | Stocks and long-term bonds versus debt with a year or less to maturity |
 
 - **Capital markets** are used by governments too (Treasuries, munis), not only companies.
+
+### More to know: the rest of the FINRA outline
+
+- **Taxable municipal bonds**: Some munis pay **federally taxable** interest, because the project has too much private use to qualify for exemption (for example, a sports stadium) or because the program was designed that way (Build America Bonds, 2009–2010). They pay higher yields than tax-exempt munis.
+- **Bond registration forms**: **Bearer (coupon)** bonds have no owner on record; whoever holds them is paid (no new ones since 1983). **Registered as to principal only**: the owner is recorded for principal, but interest coupons are clipped. **Fully registered**: the owner of principal and interest is recorded. **Book entry**: no certificate at all, the most common form today.
+- **Insured municipal bonds**: A bond insurer guarantees payment of interest and principal if the issuer defaults, so the bond usually carries the **insurer's rating** and a lower yield.
+- **Rating agencies (NRSROs)**: Credit ratings come from **nationally recognized statistical rating organizations** registered with the SEC, chiefly Moody's, S&P and Fitch. A rating measures **credit (default) risk only**, not market or interest-rate risk.
+- **Muni spread terms**: In a muni syndicate, the **total takedown** = additional takedown + concession. The **concession** goes to a dealer outside the syndicate who sells the bonds; a syndicate member that sells keeps the total takedown.
+- **NIC vs TIC**: In a competitive sale, bids are compared by **net interest cost** (simple: total interest minus premium, or plus discount) or **true interest cost** (counts the time value of money). The issuer awards the bonds to the **lowest** cost bid.
+- **CUSIP numbers (MSRB G-34)**: Every new muni issue gets a **CUSIP number**, a 9-character ID for each maturity; the underwriter must apply for it. Also used for stocks and corporate bonds.
+- **Muni confirmations (MSRB G-15)**: A muni confirmation shows the **yield and dollar price**. If the price was figured to a call date, it shows that the yield is to call and gives the call date and price.
+- **Time-of-trade disclosure (MSRB G-47)**: A dealer must tell a muni customer, **at or before the trade**, every material fact about the bond that it knows or that is available from established sources (such as EMMA).
+- **Fair dealing (MSRB G-17)**: Muni dealers and municipal advisors must **deal fairly** with everyone and may not use deceptive, dishonest or unfair practices. It is the MSRB's core conduct rule (like FINRA 2010).
+- **Muni quotations and best execution (G-13, G-18)**: Muni quotes must be **bona fide** (a real price the dealer is ready to trade at). Dealers must use reasonable diligence to get the most favorable price for muni customer trades (**best execution**).
+- **Continuing disclosure details (Rule 15c2-12)**: Issuers must post annual financial information and notices of listed events (defaults, rating changes, calls, defeasance and others) to **EMMA**; event notices are due within **10 business days**. Issues under **$1 million** are exempt.
 
 ## Stocks and trading
 
@@ -698,7 +733,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Dealer** = principal = principal capacity; **market maker** when it quotes both sides all the time | Trades from its own inventory; paid a **markup or markdown** |
 
 - **From the firm's own inventory = dealer.** From another firm for the customer = broker.
-- **Confirmation:** commission (broker) always shown; markup (dealer) usually hidden in one net price.
+- **Confirmation:** commission (broker) always shown. A dealer's markup is usually built into one net price, **except**: riskless principal trades and same-day retail corporate/agency bond trades (FINRA 2232) must **show the markup**.
 
 ### Markets and who is on the floor
 
@@ -908,6 +943,26 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Initial short deposit** | **50%** of the short sale, but at least **$2,000** (even if that's more than 50%) |
 | **Not marginable** | **Penny stocks**, **OTC stocks not on the Fed's marginable list**, open-end mutual funds (first 30 days), new issues for 30 days, options (pay 100%), IRAs/custodial accounts |
 
+### Settlement problems, corporate actions and dealer pricing
+
+| Topic | Remember |
+| --- | --- |
+| **Ex-date for big stock dividends (25%+) and splits** | Set as the **business day after the payable date** (not the usual ex-date before the record date) |
+| **Due bill** | Paper telling the seller to hand over a dividend or interest payment to the buyer who was entitled to it (trade settled late, after the record date) |
+| **Buy-in** | If a seller fails to deliver, the buyer may **buy the securities elsewhere** and charge the seller any extra cost. Opposite: **sell-out** when a buyer fails to pay |
+| **Spin-off cost basis** | Original basis is **split** between the parent and new company shares **by their market values** right after the spin-off |
+| **Riskless principal trade** | Firm buys (or sells) for its own account only to fill a customer order it already has. Treated like an agency trade: the **markup must be disclosed** on the confirmation |
+| **Markup disclosure (FINRA 2232)** | Retail confirmations for **corporate and agency bonds** must show the **markup** when the firm bought and sold the bond the same day. (Otherwise a dealer's markup is built into the net price) |
+| **Payment for order flow disclosure** | At **account opening**, **every year**, and on **each confirmation** (whether it was received) |
+| **Reg NMS Rule 611 (order protection / trade-through rule)** | A trade may not execute at a **worse price** than a protected quote displayed on another market |
+| **Section 16(b) short-swing profits** | Insiders (officers, directors, 10%+ owners) must **give back profits** from a buy and sell (or sell and buy) within **6 months** |
+| **Schedule 13D** | Anyone acquiring **more than 5%** of a company's stock files within **5 business days** (was 10). Passive investors may file the shorter 13G |
+| **Book value per share** | (Assets − liabilities − preferred stock par) ÷ common shares |
+| **P/E ratio** | Price ÷ EPS. High P/E = growth stock |
+| **Dividend payout ratio** | Annual dividends ÷ EPS |
+| **Dividend (current) yield** | Annual dividend ÷ price |
+| **Earnings yield** | EPS ÷ price (the inverse of P/E) |
+
 ### Look-alike pairs (do not confuse)
 
 | Pair | The one difference |
@@ -921,6 +976,29 @@ Not options, but the exam mixes them into options questions. Per share.
 | Statutory and cumulative voting | Votes per seat versus votes pooled |
 | Issued and outstanding | Includes treasury stock versus excludes it |
 | Ex-dividend date and record date | Ex-date: buy on or after it → **no dividend** (set by FINRA or the exchange). Record date: must be on the books that day (set by the board). **Under T+1 they are the same day** for stocks. Mutual funds: ex-date is the business day after the record date, set by the fund's board. |
+
+### More to know: the rest of the FINRA outline
+
+- **Equity security definition (Rule 3a11-1)**: "Equity security" includes **stock**, **rights**, **warrants**, **convertible** securities and **limited partnership interests**.
+- **Sponsored vs unsponsored ADRs**: A **sponsored** ADR is set up with the foreign company, which pays the bank and gives holders reports and voting rights; it can list on an exchange. An **unsponsored** ADR is created by a bank without the company and trades OTC.
+- **Authorized, issued, outstanding**: **Authorized** = the most shares the charter allows. **Issued** = shares ever sold. **Outstanding** = issued minus treasury. Raising the authorized number needs a **shareholder vote**.
+- **Reverse split**: Fewer shares at a higher price per share (1-for-10: 1,000 shares at $1 → 100 shares at $10). Total value and total cost basis stay the same. Companies often do it to stay above an exchange's minimum price.
+- **Exchange offer**: The company (or a buyer) offers to swap its **own securities** (for example, new bonds or stock) for holders' existing securities. Like a tender offer, each holder decides; the offer must stay open at least 20 business days.
+- **Mergers and acquisitions**: In a merger, target holders get cash, the buyer's stock or both, as approved by a **shareholder vote**. A cash merger is a taxable sale; a stock-for-stock merger is usually tax-deferred.
+- **Notice of dividends and splits (Rule 10b-17)**: An issuer must notify FINRA (or its exchange) **at least 10 days before the record date** of a cash or stock dividend, a stock split or reverse split, or a rights offering.
+- **Broker voting of proxies**: If a street-name customer doesn't send voting instructions, the firm may vote only on **routine** matters (such as ratifying auditors) and only under exchange rules (NYSE Rule 452: no instructions by **10 days** before the meeting). It may **not** vote uninstructed shares on **director elections**, executive pay or mergers.
+- **Issuer buybacks (Rule 10b-18 safe harbor)**: A company buying back its own stock is protected from manipulation charges if it uses **one broker a day**, doesn't buy the **opening trade** or in the **last 10 minutes** (last 30 for less-active stocks), pays no more than the **highest independent bid or last independent trade**, and buys no more than **25% of average daily volume** (one block a week allowed).
+- **Trading ahead of customer orders (FINRA 5320)**: A firm holding a customer's order may not trade the same stock for its own account at a price that would fill the customer's order, unless it **immediately fills the customer's order** at the same or better price (exceptions: institutional or large orders with disclosure, riskless principal, no-knowledge desks).
+- **Front running a block (FINRA 5270)**: Trading a stock, **or options or futures on it**, while knowing of an imminent **block** customer order (generally 10,000+ shares) that hasn't been made public is prohibited.
+- **Order splitting (FINRA 5290)**: A firm may not **split an order** (or its executions) into smaller pieces to **earn more** commissions, credits or rebates.
+- **Bona fide quotes and trades (FINRA 5210)**: A firm may not publish or circulate a trade report or quote unless it believes it is **genuine**; fictitious quotes and wash-trade prints are prohibited.
+- **Paid touting (FINRA 5230)**: A firm may not pay anyone to **publish material meant to move a stock's price** unless it is clearly labeled paid advertising (or a research report under 2241).
+- **Anti-intimidation (FINRA 5240)**: Firms may not **coordinate** quotes, prices or trade reports with competitors, ask another firm to change its quote, or **threaten** anyone to influence trading. Setting your own quote independently is fine.
+- **Same quote everywhere (FINRA 6438)**: A firm showing real-time quotes for an **OTC equity** in two or more quotation systems must show the **same price** in each.
+- **Alternative trading systems (ATS)**: **ECNs** and **dark pools** are alternative trading systems: they match orders like an exchange but are regulated as **broker-dealers** under **Regulation ATS** (file Form ATS with the SEC). Dark pools don't display quotes to the public.
+- **Clearing agencies (DTCC)**: DTCC owns **DTC** (the depository: holds securities in custody and moves ownership by **book entry**), **NSCC** (clears and nets stock, corporate and muni bond trades and guarantees settlement as central counterparty) and **FICC** (clears government and mortgage-backed securities).
+- **Extending credit on new issues (Section 11(d)(1))**: A broker-dealer in the selling syndicate may **not extend margin credit** on a new issue it is distributing, during the offering and for **30 days** after.
+- **Reg T payment details**: If a customer can't pay by the Reg T deadline, the firm may ask its examining authority (FINRA) for an **extension** for exceptional circumstances; otherwise it must **sell out** the position and **freeze** the account 90 days. A firm may ignore a shortfall of **$1,000 or less**.
 
 ## New issues and offerings
 
@@ -1055,6 +1133,15 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Rule 174 aftermarket prospectus delivery** | 0 / 25 / 40 / 90 days (see Numbers) |
 | **ETF creation and redemption** | Large firms called **authorized participants** give the fund a basket of securities for a big block of new ETF shares (**creation unit**), or return shares for securities (**redemption**). Keeps the ETF price close to NAV; retail investors just trade on the exchange |
 
+### Lock-ups, penalty bids and offering terms
+
+| Topic | Remember |
+| --- | --- |
+| **Lock-up agreement** | Insiders agree not to sell their shares for a period after the IPO, usually **180 days** |
+| **Penalty bid** | The managing underwriter **takes back the selling concession** from syndicate members whose customers **flip** (quickly resell) IPO shares |
+| **Statement of Additional Information (SAI)** | More detail than a fund prospectus (e.g., directors, financial statements); **free on request**, not delivered automatically |
+| **1975 Securities Acts Amendments** | Created the **MSRB** and brought munis dealers under regulation |
+
 ### Who cannot buy an equity IPO
 
 | Rule | Remember |
@@ -1074,6 +1161,23 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Legal opinion** | Bond counsel confirms the issue is legal and **tax-exempt**. **Unqualified** = no doubts. **Qualified** = some doubt |
 | **EMMA** | MSRB's free website for muni documents and trade prices |
 | **Rule 15c2-12** | Issuers must provide **continuing disclosure** (yearly financials, material events) |
+
+### More to know: the rest of the FINRA outline
+
+- **Registration statement contents (Sections 7, 10; Schedule A)**: The registration statement (usually **Form S-1**) and its prospectus describe the business, **risk factors**, **use of proceeds**, management and pay, the securities offered, the underwriting, and audited **financial statements**.
+- **Effectiveness (Section 8)**: A registration statement becomes effective **20 days after filing** unless the SEC **accelerates** it or delays it with a deficiency letter or **stop order**. An amendment restarts the 20 days.
+- **Free writing prospectus (Rules 164, 433)**: After filing, an issuer or underwriter may use other written offering material (an **FWP**, such as a term sheet or road-show deck) if it carries a **legend** pointing to the registration statement and is **filed with the SEC** by first use; for an IPO issuer the statutory prospectus with a price range must come first or with it.
+- **Summary prospectus (Rule 431)**: Certain issuers may use a **summary prospectus** that condenses the registration statement; it is a legal prospectus but must say a full one is available. (Funds' summary prospectus is under Rule 498 and already in the guide.)
+- **Unlawful representations (Section 23)**: It is illegal to say or imply that the SEC **approved** a security or passed on its merits because it is registered or exempt.
+- **Rule 504**: Exempts offerings up to **$10 million** in 12 months.
+- **Form D**: Issuers relying on Regulation D file a **Form D notice** with the SEC within **15 days after the first sale**.
+- **Rule 147 and 147A details**: Under **Rule 147** the issuer must be organized and have its principal place of business in the state, and offer and sell only to residents. **Rule 147A** allows an out-of-state-organized issuer and offers seen out of state (internet), but **sales** only to residents. Buyers may resell only to in-state residents for **6 months**. No dollar limit.
+- **Reg A Tier 2 investor limit**: In a Tier 2 Reg A offering that isn't listed, a **non-accredited** investor may buy no more than **10% of the greater of annual income or net worth**.
+- **Who must report (Exchange Act Section 12)**: A company must register with the SEC under the 1934 Act if it lists on an exchange (12(b)) or has **over $10 million in assets** and a class held by **2,000+ holders** or **500+ non-accredited** holders (12(g)). Registered companies file periodic reports.
+- **Periodic and current reports**: **10-K** = annual report (audited); **10-Q** = quarterly (unaudited); **8-K** = current report on major events, generally within **4 business days**. CEO and CFO certify the 10-K and 10-Q.
+- **Insider ownership reports (Section 16)**: Officers, directors and **10%+ holders** file **Form 3** within **10 days** of becoming an insider, **Form 4** within **2 business days** of a trade, and **Form 5** within **45 days** after fiscal year-end for unreported items.
+- **Regulation FD (fair disclosure)**: When an issuer tells material nonpublic information to analysts, institutional holders or other market professionals, it must make it **public** at the same time (if intentional) or **promptly** (if not).
+- **Program disclosure document**: The offering document for a **529 plan** (a municipal fund security) is its **program disclosure document** (the plan's official statement); it must be delivered to purchasers **by settlement** (MSRB G-32).
 
 ## Funds and packaged products
 
@@ -1169,7 +1273,7 @@ Not options, but the exam mixes them into options questions. Per share.
 
 | Fund role | Job |
 | --- | --- |
-| **Board of directors** | Oversees the fund for shareholders; hires the adviser; **majority must be independent** |
+| **Board of directors** | Oversees the fund for shareholders; hires the adviser. The 1940 Act requires **at least 40% independent** directors |
 | **Investment adviser** | Picks the investments; paid the **management fee** (biggest expense) |
 | **Custodian** (usually a bank) | **Holds** the fund's cash and securities |
 | **Transfer agent** | Issues and redeems shares, keeps **shareholder records**, sends distributions |
@@ -1255,6 +1359,23 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Non-traded REITs** | **High up-front fees** (often around 10% of the investment), **illiquid** (redemptions limited), value hard to see. Traded REITs avoid these |
 | **Oil and gas: intangible drilling costs (IDCs)** | Labor, fuel and other drilling costs, usually **deducted right away (in year one)**: the biggest early tax benefit of exploratory/developmental programs |
 
+### More fund, annuity and partnership details
+
+| Topic | Remember |
+| --- | --- |
+| **Fund board independence** | The 1940 Act requires **at least 40%** of directors to be independent (no more than 60% "interested"). Many funds go further, to a majority |
+| **Interval funds** | Closed-end funds that **buy back a set % of shares** (5–25%) at NAV at fixed intervals (quarterly, semiannually or yearly). Not listed; limited liquidity |
+| **Target-date funds** | Asset mix gets **more conservative** as the target year nears (the **glide path**). No guarantee |
+| **Money market funds** | Aim for a **$1.00 NAV**. **Government and retail** money funds may keep a **stable $1.00**; **institutional prime and muni** funds must use a **floating NAV**. Can charge liquidity fees; not FDIC-insured |
+| **Bonus annuities** | Insurer adds a bonus credit to deposits, but with **higher surrender charges** and longer surrender periods |
+| **Annuity payout taxes (exclusion ratio)** | Each annuitized payment is part **tax-free return of cost basis** and part **taxable earnings**, using an exclusion ratio (cost basis ÷ expected total payments) |
+| **Hedge fund high-water mark** | Performance fee is paid only on gains **above the fund's previous peak** value |
+| **Funds of hedge funds** | Lower minimums, diversification, but **two layers of fees** |
+| **Blind pool** | A DPP that **doesn't identify** the specific properties/assets it will buy |
+| **DPP crossover point** | When the partnership's **income exceeds its deductions**: investors start owing tax (possibly more than the cash they receive) |
+
+| **Variable life insurance** | Death benefit has a **guaranteed minimum**; cash value and any extra death benefit **vary** with the separate account. Cash value isn't guaranteed. Sold with a prospectus (security + insurance) |
+
 ### Look-alike pairs (do not confuse)
 
 | Pair | The one difference |
@@ -1264,6 +1385,32 @@ Not options, but the exam mixes them into options questions. Per share.
 | Fixed and variable annuity | Insurer bears the risk versus investor bears it |
 | REIT and DPP | Passes income only versus passes income and losses |
 | Limited partnership and corporation | **Ends on a set date** (or earlier by vote) versus exists forever |
+
+### More to know: the rest of the FINRA outline
+
+- **12b-1 cap**: FINRA caps 12b-1 fees at **0.75%** a year for distribution (asset-based sales charge) plus **0.25%** for service fees = **1.00%** maximum. A fund charging over 0.25% can't call itself no-load. The board approves the plan and renews it **yearly**.
+- **Investment company definition (ICA Section 3(a))**: A company is an investment company if it is **primarily in the business of investing** in securities, or owns investment securities worth **over 40%** of its assets.
+- **Starting a fund (ICA Section 14(a))**: A registered investment company needs at least **$100,000 of net worth** before it can make a public offering.
+- **Reinvested distributions**: Most funds reinvest dividends and capital gains at **NAV** (no sales charge on reinvestment); the distributions are still **taxable** that year.
+- **Deferred variable annuities (FINRA 2330)**: For a recommended **purchase or exchange** of a deferred VA, the rep must tell the customer about **surrender charges**, the **10% tax penalty before 59½**, M&E and rider fees and market risk; for an exchange, the firm checks whether the customer did another VA exchange in the **prior 36 months**. A **principal** must approve within **7 business days** of receiving the complete application, before it goes to the insurer.
+- **Free-look period**: Annuity and insurance buyers get a state-set **free-look** period (usually at least **10 days**) to cancel for a refund.
+- **529 owner vs beneficiary**: The **account owner** (not the student) controls the account: chooses investments, makes withdrawals and can **change the beneficiary** to another member of the beneficiary's family without tax. Investment choices can be changed only **twice a year** (or when the beneficiary changes).
+- **529 restricted use**: A withdrawal **not** used for qualified education costs is a nonqualified withdrawal: the **earnings** are taxed as income **plus a 10% penalty**. Contributions come back tax-free.
+- **529 front-loading**: A donor may put in up to **5 years of annual gift exclusions at once** (5 × $19,000 = **$95,000** in 2026; double for a married couple) and elect to spread it over 5 years for gift tax.
+- **Any state's 529**: Most 529 savings plans accept **residents of any state**; the state income tax deduction (where offered) usually requires using **your own state's** plan. Prepaid tuition plans usually have residency rules.
+- **Direct-sold vs adviser-sold 529s**: **Direct-sold** plans are bought straight from the state plan, with **no sales charge**. **Adviser-sold (broker-sold)** plans are bought through a broker-dealer and carry **sales loads and 12b-1-type fees**, often in A and C share classes.
+- **Municipal fund security (MSRB D-12)**: A municipal security issued by a state or local government entity that would be an **investment company** except that government issuers are exempt from the 1940 Act. Includes 529 plans, ABLE programs and LGIPs; sold under MSRB rules with a program disclosure document, not a prospectus.
+- **LGIP**: A **local government investment pool** is a trust set up by a state or local government in which **other governments** (cities, school districts) pool cash for short-term investment, much like a money market fund. Individuals can't invest.
+- **529 reporting (MSRB G-45)**: The underwriter (primary distributor) of a 529 savings plan must report plan information (assets, contributions, fees, performance) to the MSRB on a regular schedule.
+- **ABLE limits**: Total contributions from everyone are capped at **$20,000 for 2026**; a working beneficiary without an employer plan may add more (up to about **$15,650**). Only **one ABLE account** per person. For SSI, the first **$100,000** is ignored.
+- **Tenants-in-common (TIC) programs**: A real estate DPP in which each investor owns an **undivided fractional interest** in a property directly (not LP units). Often used for **1031 like-kind exchanges**. Illiquid; sold as private placements.
+- **DPP suitability (FINRA 2310)**: Before recommending a DPP, a firm must believe the customer can **bear the risk**, can **benefit from its tax features** and that the program can carry out its business plan; it must also have the **partnership's financial ability** and the **illiquidity** disclosed.
+- **DPP and non-listed REIT values on statements (FINRA 2231)**: Account statements must show a **per-share estimated value** for DPPs and **non-listed REITs**, plus a warning that they are **illiquid** and may sell for less.
+- **Three kinds of REIT**: **Listed** (exchange-traded, liquid), **registered non-listed** (SEC-registered, sold by prospectus, illiquid, high fees) and **private** (unregistered, sold by private placement to accredited investors).
+- **Hedge fund structure**: Most hedge funds are **limited partnerships** (or LLCs): the manager is the general partner, investors are limited partners. They are private placements to accredited investors or qualified purchasers, usually with **high minimums** (often $1 million+).
+- **Private equity funds**: Pooled funds (usually LPs) that buy **private companies** or controlling stakes (buyouts) or invest in startups (**venture capital**). Investors commit capital that the fund **calls** over time; the money is locked up for about **10 years or more**; very illiquid; accredited investors and institutions only.
+- **Active vs passive ETFs**: Most ETFs are **passive** (track an index); **actively managed ETFs** have a manager picking securities and charge more. ETFs are an **alternative to mutual funds**: traded all day at market price, usually lower expenses and more tax-efficient.
+- **Affiliated fund cross trades (ICA Rule 17a-7)**: Funds with the same adviser may trade securities directly with each other only at the **current market price**, with **no brokerage commission**, under board-approved procedures.
 
 ## Taxes and returns
 
@@ -1366,6 +1513,21 @@ Not options, but the exam mixes them into options questions. Per share.
 | 4 | A net capital loss offsets up to **$3,000** of other income a year; the rest carries forward |
 
 - Example: ST gain $4,000, ST loss $1,000 → ST +$3,000. LT loss $8,000 → net **−$5,000**: deduct $3,000 this year, carry **$2,000** forward (it stays long-term).
+
+### Special tax rules
+
+| Topic | Remember |
+| --- | --- |
+| **Short sale gains** | Generally **short-term**, no matter how long the short was open |
+| **IRA-to-IRA indirect rollover** | Only **one per 12 months** (trustee-to-trustee transfers are unlimited) |
+| **Indirect rollover from a 401(k)** | Plan withholds **20%**. To avoid tax and penalty, deposit the **full amount** (including the withheld 20%, from other money) in the new IRA within **60 days** |
+| **Annuity payouts** | Exclusion ratio: part tax-free return of basis, part taxed as ordinary income |
+
+### More to know: the rest of the FINRA outline
+
+- **Stock dividends and splits are not taxed**: Receiving a stock dividend or split is **not income**; the cost basis is spread over the new share count. Cash dividends are taxed in the year paid, even if reinvested.
+- **Net investment income tax**: High-income taxpayers (MAGI over **$200,000** single, **$250,000** married filing jointly) pay an extra **3.8%** on interest, dividends and capital gains. Muni interest is exempt from it.
+- **Spin-off and M&A basis reminder**: In a tax-free stock-for-stock merger, the old shares' basis carries over to the new shares; in a cash merger, gain or loss = cash received − basis.
 
 ## Customers, accounts and suitability
 
@@ -1478,7 +1640,7 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | **Partnership** | Need the **partnership agreement** naming who can trade |
 | **Corporate** | Need a **corporate resolution** naming who can trade; margin only if the **charter/bylaws** allow |
 | **Investment club** | Need the club agreement. No breakpoints |
-| **Discretionary** | Rep picks the **asset, action or amount** without asking. Needs the customer's **written authorization** before the first discretionary trade and **principal approval**; reviewed often |
+| **Discretionary** | Rep picks the **asset, action or amount** without asking. Needs the customer's **written authorization** before the first discretionary trade and **principal approval** of the account; a principal **approves each discretionary order promptly** in writing; reviewed often |
 | **Time and price discretion** ("buy 500 XYZ when you think the price is right") | The customer picked **what, buy or sell, and how many**; the rep picks only **when and at what price**. FINRA does **not** count this as discretionary: **no written authorization** needed. Good **for that day only** (unless written instructions say otherwise). Must be noted on the order ticket |
 | **Power of attorney** | **Limited (trading)** = can trade, not withdraw. **Full** = trade and withdraw. **Durable** = stays valid if the customer becomes incapacitated. All POAs **end at death** |
 | **Fee-based / wrap** | One fee (a % of assets) covers advice and trades |
@@ -1494,13 +1656,13 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | Requirement | Applies to | Remember |
 | --- | --- | --- |
 | **CIP** (Customer Identification Program, PATRIOT Act) | **Every new account** | Verify **4 items**: **name, date of birth, address** (not a P.O. box), **ID number** (SSN; passport for non-U.S.). Check the **OFAC list** |
-| **Know your customer (FINRA 2090)** | **Every account** | Learn the essential facts at opening |
+| **Know your customer (FINRA 2090)** | **Every account** | Learn the essential facts **at opening and throughout the relationship** (keep them current) |
 | **Principal approval** | **Every account** | Before or promptly after the first trade. Rep and principal sign the new account form |
 | **Customer signature** | **Only margin and options agreements** (and discretionary authorization) | A cash account needs **no** customer signature |
 | **Trusted contact person** | **Every non-institutional (retail) account** | Firm must make a **reasonable effort** to get one (age **18+**). Customer may refuse; account still opens |
 | **Missing information** | **Every account** | If the customer **refuses** some financial info (other than CIP), the account can still open; note it |
 | **Suitability (FINRA 2111)** / Reg BI care obligation | **Every recommendation** (Reg BI replaces it for retail customers) | **Reasonable-basis**: the product is suitable for **at least some** investors (rep did the research). **Customer-specific**: suitable for **this** customer's profile. **Quantitative**: the **amount/frequency** of trading isn't excessive (no churning), even if each trade is fine |
-| **Reg BI** | **Retail customers** getting a recommendation | Act in the **best interest**: **disclosure, care, conflict of interest, compliance**. Care includes weighing the product's **costs** and **reasonably available alternatives** |
+| **Reg BI** | **Retail customers** getting a recommendation | Act in the **best interest**: **disclosure, care, conflict of interest, compliance**. Care includes weighing the product's **costs** and **reasonably available alternatives**. **Conflict of interest**: identify and disclose conflicts; **eliminate** sales contests, quotas and bonuses tied to selling specific products in a limited time |
 | **Form CRS** | **Retail customers** | Given at or before the **earliest of**: a recommendation, opening an account, placing an order |
 | **Account record copy** | **Every account** | Sent within **30 days** of opening, then at least every **36 months** |
 | **Margin disclosure + margin agreement** | **Margin accounts** | Risk disclosure before opening; credit and hypothecation agreements signed |
@@ -1529,7 +1691,7 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | **Maintenance call trigger (long)** | Market value at which a call comes = **debit balance ÷ 0.75**. Debit $15,000 → call below **$20,000** |
 | **Equity** | Equity = market value − debit balance (long) |
 | **Reg T vs maintenance** | **Reg T = at purchase (50%, Fed).** **Maintenance = after, ongoing (25%, FINRA).** Reg T call = buying more; maintenance call = value fell |
-| **Pattern day trader** | 4+ day trades in 5 business days → **$25,000** minimum equity |
+| **Day trading (rule changed in 2026)** | The old **pattern day trader** rule (4+ day trades in 5 business days → **$25,000** minimum equity) was **replaced** by FINRA's **intraday margin standards**, effective **June 4, 2026** (firms may phase in until Oct 20, 2027). Firms now must make sure margin is adequate **during** the trading day. If a question asks about the old rule: 4 day trades in 5 days, $25,000 |
 | **Margin disclosure** | Risk statement given **before** opening and **yearly** |
 | Can't be bought on margin | **New issues, including open-end mutual fund shares** (can be used as collateral after 30 days held), options (pay 100%). **IRAs and custodial (UTMA) accounts can't have margin** |
 
@@ -1573,7 +1735,7 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | **Joint account** | Owners must be **adults**: a parent and a 15-year-old can't open one (use UTMA) |
 | **UTMA tax ID** | The **minor's** SSN |
 | **Corporate account authority** | A **resolution of the board** names who can trade |
-| **Discretion until revoked** | Customer signs a **power of attorney** (trading authorization). Rep **can't withdraw** funds; principal approves before the first discretionary trade, then reviews often (churning risk) |
+| **Discretion until revoked** | Customer signs a **power of attorney** (trading authorization). Rep **can't withdraw** funds; a principal approves the account before the first discretionary trade, **approves each discretionary order promptly in writing**, and reviews the account often (churning risk) |
 | **Customer won't give financial info** | Account can still open; the firm should limit it to **unsolicited** trades (no recommendations without enough info) |
 | **Investment club** | Group pooling money for joint investing |
 | **Irrevocable trust** | Changed only **with the beneficiary's consent** |
@@ -1611,6 +1773,30 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | Pair | The one difference |
 | --- | --- |
 | JTWROS and TIC | Survivor takes all versus share goes to the estate |
+
+### More to know: the rest of the FINRA outline
+
+- **Retail customer (Reg BI)**: A **natural person** (or a non-professional legal representative) who gets a recommendation and uses it **primarily for personal, family or household purposes**. Business accounts aren't retail customers.
+- **Reg BI scope**: Reg BI applies **only when there is a recommendation**; recommending an **account type** or a **rollover/transfer** (for example, 401(k) to IRA) counts. If the firm agreed to monitor an account, each periodic review is an implied **hold** recommendation. The conflict and compliance obligations apply to the **firm**, not the individual rep.
+- **What is a recommendation**: A communication is a recommendation if it could reasonably be seen as a **call to action** (suggesting the customer buy, sell or hold). An **explicit hold** recommendation counts; silence does not. **General educational material** and **asset allocation models** based on accepted theory that don't name specific securities are **not** recommendations.
+- **Discretionary orders (FINRA 3260)**: A principal must **approve each discretionary order promptly in writing** (not only the account) and review discretionary accounts **often** for excessive trading. Discretion must be given in writing to a **named** person.
+- **Account names (FINRA 3250)**: A firm may carry an account **only in the customer's name**. The exception is a **number or symbol**, if the customer signs a written statement that he or she owns the account.
+- **Drafts on customer accounts (FINRA 4514)**: A firm may not create or submit a check or draft on a customer's bank account without the customer's **express written authorization** (the customer's signature on the check counts); a separate authorization is kept **3 years** after it expires.
+- **Customer protection rule (SEA 15c3-3)**: A firm must keep **possession or control** of customers' **fully paid and excess margin** securities and keep a **special reserve bank account** for customers' net cash owed, so customer assets are kept apart from the firm's.
+- **Net capital rule (SEA 15c3-1)**: Every broker-dealer must keep a minimum of **liquid net capital** at all times so it can meet its obligations; a firm below the minimum must stop doing business.
+- **Free credit balances (SEA 15c3-2)**: A firm holding customers' **free credit balances** (uninvested cash) must tell them at least **quarterly** the amount and that it is **payable on demand**.
+- **Borrowing customer securities (FINRA 4330)**: Before borrowing a customer's **fully paid or excess margin** securities, the firm must decide it is appropriate for the customer and give written disclosures, including that **SIPC may not protect** the loan and the customer **loses voting rights** on the loaned shares.
+- **Statement content (FINRA 2231)**: Statements go out at least **quarterly** if there was a position, balance or activity, and must tell customers to **report errors promptly** and to **confirm in writing** any oral communications.
+- **SIPC information (FINRA 2266)**: Firms must tell customers in writing **at account opening and at least once a year** that they can get SIPC information and the SIPC brochure, with SIPC's **website and phone number**.
+- **BrokerCheck information (FINRA 2267)**: **Once every calendar year**, firms must give customers in writing the **BrokerCheck hotline number**, **FINRA's website** and a statement that a BrokerCheck brochure is available.
+- **Firm's financial condition (FINRA 2261)**: On request, a firm must let a bona fide customer **inspect its latest balance sheet** (or send a copy).
+- **Control relationship (FINRA 2262)**: If a firm **controls, is controlled by or under common control with** the issuer (for example, selling its parent's stock), it must tell the customer **before** the trade; if that was oral, written disclosure must follow **at or before completion** of the trade.
+- **SIPC separate capacity**: SIPC limits ($500,000 / $250,000 cash) apply **per separate capacity**: individual, joint, corporate, trust, traditional IRA, Roth IRA, estate and guardian accounts are each covered separately. Two **individual** accounts at the same firm are **combined**.
+- **Reg S-P safeguards and disposal**: Firms must have written policies to **safeguard** customer records (administrative, technical and physical), oversee **service providers**, and **dispose** of consumer information properly (shred, wipe).
+- **Telemarketing extras (FINRA 3230, FTC Telemarketing Sales Rule, MSRB G-39)**: Callers must transmit **caller ID** (no blocking) and may not use prerecorded sales messages without the person's **prior written consent**. MSRB G-39 applies the same rules to muni dealers.
+- **Inherited IRAs (10-year rule)**: Most non-spouse beneficiaries must empty an inherited IRA by the end of the **10th year** after the owner's death. A **spouse** can treat it as their own; minor children, disabled or chronically ill heirs and heirs not more than 10 years younger get longer.
+- **Spousal IRA and deadline**: A working spouse's income can fund an IRA for a **non-working spouse** (married filing jointly), up to the normal limit. IRA contributions for a year can be made until the **tax-filing deadline (April 15)** of the next year, without extensions.
+- **SEP contribution size**: Employer contributions to a SEP-IRA can be up to **25% of each employee's pay** (subject to a yearly dollar cap) and must be the **same percentage** for all eligible employees.
 
 ## Rules, regulators and registration
 
@@ -1947,6 +2133,43 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | **Social media / forums** | **Static** content (profile, posted ad) = retail communication → **preapproval**. **Interactive** posts in real time (chat, forum replies) → no preapproval, but supervised like correspondence |
 | **Research reports** | Approved by a principal (supervisory analyst) |
 
+### Investigations, supervision and firm-level rules
+
+| Topic | Remember |
+| --- | --- |
+| **FINRA Rule 8210** | FINRA can demand documents and testimony from firms and associated persons. **Refusing = a bar** from the industry |
+| **Hiring a disqualified person** | Firm files **Form MC-400** (eligibility proceeding) to ask FINRA to allow it |
+| **Permissive registration** | Firms may register people who don't need to be registered (e.g., back-office staff) so they keep their exams current |
+| **Annual CEO certification (FINRA 3130)** | CEO certifies each year that the firm has processes to keep its compliance policies working |
+| **Supervisory controls testing (FINRA 3120)** | Firm tests its supervisory procedures and gives senior management a **report every year** |
+| **Annual compliance meeting (FINRA 3110)** | Every registered rep must attend a compliance meeting **at least once a year** |
+| **Fingerprinting (SEC Rule 17f-2)** | Staff who handle **cash or securities** or sell must be fingerprinted |
+| **Electronic records (SEC 17a-4)** | Kept in non-rewritable, non-erasable format (**WORM**) or a system with a complete audit trail |
+| **Form ADV Part 2** | An investment adviser's plain-English **brochure** for clients: services, fees, conflicts. Given at or before signing |
+| **BrokerCheck** | FINRA's free tool showing a rep's or firm's registration history, exams and **disclosures**. Firms must **link to BrokerCheck** on their website (and social media profiles) |
+| **Arbitration panel size** | Up to **$50,000**: one arbitrator, simplified (papers). **$50,000–$100,000**: one arbitrator unless both agree to three. **Over $100,000**: **three** arbitrators |
+| **Churning benchmarks** | A yearly **turnover rate above 6** or a **cost-to-equity ratio above 20%** suggests excessive trading |
+| **Foreign shell banks** | Firms may **not** keep correspondent accounts for foreign banks with no physical presence |
+| **Senior foreign political figures** | Need **enhanced due diligence** on their private banking accounts |
+| **PATRIOT Act 314(b)** | **Voluntary** sharing of AML information between financial institutions (314(a) = mandatory response to FinCEN) |
+
+### More communications rules
+
+| Topic | Remember |
+| --- | --- |
+| **Public appearances and seminars** | **Unscripted** talks aren't retail communications but must follow the content standards. **Scripts, slides and handouts** given to the public are **retail communications** (preapproval) |
+| **Third-party posts on social media** | Not the firm's communication **unless** the firm **adopts** them (likes, shares, endorses) or **entangles** itself (helped write them) |
+| **Investment analysis tools (FINRA 2214)** | Allowed (show probabilities of outcomes); firm must **file the tool** with FINRA within **10 business days** of first use and disclose its limits |
+| **Research report disclosures** | Analyst and firm **holdings** (1%+), **investment banking** relationships and pay, the **ratings distribution**, price targets basis |
+| **Non-cash compensation: training meetings** | Allowed if attendance isn't **conditioned on sales**, a principal approves, the location is appropriate, and the sponsor doesn't pay for **guests** |
+
+### Economy measures
+
+| Topic | Remember |
+| --- | --- |
+| **GDP components** | **Consumer spending + business investment + government spending + net exports** (C + I + G + X−M). Consumer spending is the largest |
+| **PPI** (producer price index) | Prices **producers/wholesalers** get; often an early signal for CPI |
+
 ### A rep's outside work, shared accounts and prohibited acts
 
 | Rule | Remember |
@@ -2003,7 +2226,7 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | **TCPA cold-calling** | Calls only **8 am to 9 pm local time** of the person called. Give name, firm, phone or address, and that it's a sales call |
 | Firm do-not-call list | Honor a request within **30 days**; keep the name **5 years** |
 | National Do Not Call list (FTC) | Can't call numbers on it |
-| Exempt from the do-not-call rules | **Existing customers** (business relationship), people who gave **written consent**, **personal** relationships, **nonprofit** callers |
+| Exempt from the do-not-call rules | **Established business relationship**: a customer who traded in the last **18 months**, or someone who **inquired** in the last **3 months**; people who gave **written consent**, **personal** relationships, **nonprofit** callers |
 
 ### Discipline and arbitration
 
@@ -2024,6 +2247,33 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | Time limit | Claim filed within **6 years** of the event |
 | **Mediation** | Neutral mediator helps settle; **not binding**; voluntary |
 | Not arbitrated | Class actions, discrimination and sexual harassment claims (unless agreed) |
+
+### More to know: the rest of the FINRA outline
+
+- **SEC basics**: The SEC is a **federal agency** created by the 1934 Act, run by **five commissioners** appointed by the President. It writes rules, registers securities and firms, oversees the SROs, and brings **civil** cases; it refers criminal cases to the **DOJ**.
+- **Cboe and the exchanges as SROs**: Exchanges such as **Cboe** (the largest U.S. options exchange) and the NYSE are SROs that write and enforce rules for **their own members and markets**. FINRA is the SRO for all broker-dealers and the OTC market.
+- **NASAA**: The **North American Securities Administrators Association** is the association of **state securities regulators**. It writes model rules and exams (Series 63, 65, 66); it is **not** a regulator itself.
+- **State registration of agents**: Under state (blue-sky) law, a rep must register as an **agent** in **each state** where he or she does business (usually after the **Series 63**); the firm registers as a broker-dealer in the state. Investment adviser reps take the **Series 65** (or 66).
+- **Registration categories**: **Series 7** general securities rep; **6** investment company and variable products rep; **22** DPP rep; **52** municipal securities rep; **57** securities trader; **79** investment banking rep; **82** private securities offerings rep; **99** operations professional. Principals: **24** general securities, **9/10** sales supervisor, **4** options (ROP), **53** municipal, **27/28** FINOP. The SIE is a co-requisite for the rep exams.
+- **CRD**: The **Central Registration Depository** is FINRA's database of firm and rep registrations (U4, U5, disclosures, exams); BrokerCheck shows the public part of it. Every rep gets a **CRD number**.
+- **Background checks (FINRA 3110(e))**: The hiring firm must **verify** the applicant's Form U4, including a national **public records search** (criminal, bankruptcy, judgments, liens), no later than **30 calendar days** after filing the U4.
+- **Misleading registration information (FINRA 1122)**: Filing incomplete or inaccurate information on a U4 or other membership or registration form is a violation; a **willful** false statement can make the person **statutorily disqualified** and lead to a bar.
+- **Arbitration disclosure on U4 (FINRA 2263)**: When a person signs a U4, the firm must give a written statement that the U4 contains a **predispute arbitration clause**: the person gives up the right to sue in court; statutory **employment discrimination** and certain **whistleblower** claims need not be arbitrated; **sexual assault or harassment** claims may be taken to court.
+- **Paying unregistered persons (FINRA 2040)**: A firm may not pay commissions or other transaction-based pay to an **unregistered** person. Exception: a **retiring rep** may keep receiving **continuing commissions** on existing accounts under a written contract made while registered, if he or she doesn't solicit or service them.
+- **Fiduciary information (FINRA 2060)**: A firm acting as **transfer agent, paying agent or trustee** may not use what it learns about who owns securities to **solicit** trades, unless the issuer asks it to.
+- **Standards of commercial honor (FINRA 2010)**: The catch-all rule: members and reps must observe **high standards of commercial honor** and just and equitable principles of trade. Conduct not named in any other rule (forgery, misusing customer funds, lying to the firm) is charged under 2010.
+- **Signatures of convenience**: Having a customer **sign blank forms**, using **pre-signed** forms, or copying or **forging** a customer's signature (even with permission) is falsifying records and is prohibited.
+- **Guarantees and sharing in munis (MSRB G-25)**: Muni dealers may not **guarantee** customers against loss or **share** in an account's profits or losses (except as permitted), and may not misuse customer assets.
+- **Insider trading: who is liable**: Besides officers, directors and 10% holders, **temporary insiders** (lawyers, accountants, bankers working for the company), **tippers** and **tippees** are liable. Under **Rule 10b5-2**, a duty of trust exists when you **agreed to keep information confidential**, have a **history of sharing confidences**, or got it from a **spouse, parent, child or sibling**.
+- **Rule 10b5-1 trading plans**: An insider may trade under a **pre-arranged written plan** adopted while not aware of MNPI. Officers and directors must wait a **cooling-off period** (the later of 90 days, or 2 business days after the quarter's results, max 120 days) before the first trade; others wait **30 days**.
+- **Contemporaneous traders (Section 20A)**: Investors who traded the **same security at the same time** as an insider trader can sue him or her; damages are capped at the **profit gained or loss avoided**; suit within **5 years**.
+- **Anti-fraud rules for broker-dealers**: **10b-5** bars any fraud or misleading statement in the purchase or sale of any security; **10b-3** and **15c1-2** bar manipulative and deceptive acts by broker-dealers; **15c1-3** bars saying the firm's SEC **registration** means the SEC approved it.
+- **Investment-adviser pay-to-play (FINRA 2030, SEC 206(4)-5)**: A firm soliciting government entities for an investment adviser is barred for **2 years** from paid solicitation with that government after a political contribution by a covered person, except contributions up to **$350** per election to an official **you can vote for** and **$150** otherwise.
+- **MSRB gift limit (G-20)**: MSRB raised its gift limit from $100 to **$300** per person per year, effective **June 1, 2026** for FINRA-member dealers (Dec. 1, 2026 for bank dealers and municipal advisors), matching FINRA 3220.
+- **Business entertainment**: Meals, sporting events and shows are **entertainment**, not gifts, when the rep (or firm) **hosts and attends**; they must not be so frequent or lavish as to be improper. If the rep just hands over tickets and doesn't go, it counts as a **gift** (under the $300 limit).
+- **Non-cash compensation rules**: A sponsor may give reps gifts up to **$300** a year and occasional meals or tickets (not tied to sales), and pay for training meetings that meet the conditions. **Internal** sales contests are allowed only if based on **total production** with **equal weighting** of the products.
+- **Complaint statistics deadline (FINRA 4530)**: Quarterly statistics on written customer complaints are due by the **15th day of the month after each quarter**.
+- **AML red flags**: Typical red flags: customer **reluctant to give ID** or business information, **structuring** cash under $10,000, wiring money to or from **high-risk or sanctioned jurisdictions** with no business reason, **rapid in-and-out** movement of funds with little trading, activity inconsistent with the customer's profile, and third-party payments.
 
 ## Records: how long firms keep them
 
@@ -2245,11 +2495,18 @@ Examples: falling net sales, bad management, one issuer's credit.
 | --- | --- |
 | **Exports**, foreign investment in the U.S., foreign spending (tourists) in the U.S. | **Imports**, U.S. investment abroad, U.S. spending abroad |
 
+- **Real interest rate = nominal rate − inflation.**
 - **Weak dollar → exports rise** (U.S. goods are cheaper abroad). Strong dollar → imports rise.
 - **Start of an inflationary period:** low interest rates and too much money. **Depression:** falling prices (deflation), bank failures, financial crisis, **not** high inflation.
 - **Deflation:** existing (outstanding) bonds with fixed coupons gain value.
 - **Raising the reserve requirement** takes money out of the money supply. **Fed buying bonds** puts money in and lowers rates.
 - **Nonfarm payroll (employment)** = coincident. **Unemployment rate / duration** = lagging. **Money supply** = leading.
+
+### More to know: the rest of the FINRA outline
+
+- **GDP vs GNP**: **GDP** = value of goods and services produced **inside the U.S.**, by anyone. **GNP** = value produced by **U.S. residents and companies**, anywhere in the world.
+- **Portfolio rebalancing**: Periodically selling what has grown and buying what has shrunk to return to the **target asset mix**; it controls risk as markets move (it doesn't remove systematic risk).
+- **Strategic vs tactical asset allocation**: **Strategic** = a long-term target mix set by goals and risk tolerance, kept by rebalancing. **Tactical** = short-term shifts away from the target to take advantage of market conditions.
 
 ## Names: same thing, different names
 
