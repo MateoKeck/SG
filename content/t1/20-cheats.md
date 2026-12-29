@@ -241,6 +241,28 @@ Not options, but the exam mixes them into options questions. Per share.
 
 - **Straddle example:** buy 1 XYZ 50 call at 3 and 1 XYZ 50 put at 2 → premiums = 5 → breakevens **55 and 45**; max loss **$500**.
 
+### Spread math, exercise by exception and contract adjustments
+
+| Spread | Breakeven | Max gain | Max loss |
+| --- | --- | --- | --- |
+| **Call debit spread** (bull: buy lower strike, sell higher) | **Lower strike + net debit** | Difference in strikes − net debit | **Net debit** |
+| **Put debit spread** (bear: buy higher strike, sell lower) | **Higher strike − net debit** | Difference in strikes − net debit | **Net debit** |
+| **Call credit spread** (bear: sell lower, buy higher) | **Lower strike + net credit** | **Net credit** | Difference in strikes − net credit |
+| **Put credit spread** (bull: sell higher, buy lower) | **Higher strike − net credit** | **Net credit** | Difference in strikes − net credit |
+
+- **Example:** buy 50 call at 5, sell 60 call at 2 → net debit 3. Breakeven **53**; max gain (10 − 3) × 100 = **$700**; max loss **$300**.
+- **Hook:** calls → add to the **lower** strike; puts → subtract from the **higher** strike.
+
+| Topic | Remember |
+| --- | --- |
+| **Exercise by exception** | At expiration, OCC **automatically exercises** stock options that are in the money by **$0.01 or more**, unless the owner says not to |
+| **Even stock split** (2-for-1) | More contracts, lower strike: 1 XYZ 60 call → **2 XYZ 30 calls**, 100 shares each |
+| **Uneven split or stock dividend** (3-for-2) | Same number of contracts, **more shares per contract**, lower strike: 1 XYZ 60 call → 1 call for **150 shares** at **40** |
+| Total value check | Contracts × shares × strike stays the same ($6,000 before and after) |
+| **Cash dividends** | Options are **not** adjusted |
+| **Index options** (SPX, OEX) | **Cash-settled**; contract = **$100 × the index**. SPX is **European style** |
+| **Position and exercise limits** | Count contracts on the **same side of the market** |
+
 ### Look-alike pairs (do not confuse)
 
 | Same thing | Notes |
@@ -611,6 +633,18 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Revenue bond analysis** | **Feasibility study** before issue; **debt service coverage ratio** (net revenues ÷ annual interest and principal) is the key credit test; also **rate covenants**, **competing facilities** |
 | **GO bond analysis** | **Tax base**, **debt per capita** (per person), debt to assessed property value, **tax collection rate**, the issuer's debt limits |
 
+### Bond yield math, duration and Treasury auctions
+
+| Topic | Remember |
+| --- | --- |
+| **Approximate yield to maturity** | (Annual interest ± yearly discount or premium) ÷ average of price and par. Discount: **add**; premium: **subtract**. Example: 6% bond at $900, 10 years → ($60 + $10) ÷ $950 = **7.37%** |
+| **Duration** | Roughly the **% price change for a 1% rate move**. Duration 7 → rates up 1% ≈ price down **7%**. Longer maturity and **lower coupon** = longer duration |
+| **Yield to worst** | The **lower of YTM and YTC**. A **confirmation** for a callable bond bought at a **premium** shows the yield to call (the worst) |
+| **Accrued interest** | Counts from the **last payment date up to, but not including, the settlement date**. Buyer pays it to the seller |
+| **Treasury auction: competitive bid** | Bidder names a **yield**; may not be filled |
+| **Treasury auction: noncompetitive bid** | **Accepts whatever yield** the auction sets; **always filled**; limit **$10 million** per auction |
+| **Muni syndicate order priority** | **Presale → group net → designated → member** orders (hook: **Please Give Dad Money**) |
+
 ### Look-alike pairs (do not confuse)
 
 | Pair | The one difference |
@@ -791,14 +825,14 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Street name** | Default today: registered in the **broker-dealer's name** (nominal owner); customer is the beneficial owner |
 | **DRS** (direct registration) | Registered in the owner's name on the transfer agent's books, no paper certificate |
 | **Book entry** | No certificates at all (Treasuries) |
-| **Proxy** | Gives someone else your **vote** |
+| **Proxy** | Gives someone else your **vote**. For **street-name** shares, the **broker-dealer forwards** proxy material to the beneficial owners; the **issuer pays** the cost |
 | **Transfer agent** | Keeps the **list of owners**, issues/cancels certificates, sends dividends and proxies to owners of record |
 | **Registrar** | Makes sure shares outstanding **never exceed** shares authorized; audits the transfer agent |
 | **Dividend forms** | **Cash, stock, stock of a subsidiary, or property (company products)**. Usually **quarterly**. Amount set by the **board** |
 | **Mutual fund dividend** | NAV **drops by the dividend** paid |
 | **Options and dividends** | Option holders get **no dividend** unless they **exercise before the ex-date** |
 | **Orders on the ex-date** | Open **buy limits and sell stops** (orders below the market) are **reduced** by the dividend, unless marked **DNR** (do not reduce) |
-| **Tender offer** | Buyer offers a **premium** to market. **Each shareholder** decides. Tender only your **net long** position (long 2,000, short 800 → **1,200**). Stays open at least **20 business days**. If fewer shares are tendered than wanted, all are bought |
+| **Tender offer** | Buyer offers a **premium** to market. **Each shareholder** decides. Tender only your **net long** position (long 2,000, short 800 → **1,200**). Stays open at least **20 business days**; if the price or amount sought changes, it must stay open **10 more business days**. If fewer shares are tendered than wanted, all are bought |
 
 ### Market structure, quotes and reporting
 
@@ -812,7 +846,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | **OTC Pink (pink sheets)** | Least liquid; may be **penny stocks**; little required disclosure |
 | **Fourth market** | Institutions trading directly on **ECNs** (machines): cheapest, most private |
 | **Third market** | Listed stock traded OTC, e.g., a firm filling an **NYSE stock order as principal from inventory** |
-| **Clearing vs introducing firm** | **Clearing firm holds customer cash and securities** (possession and control). Introducing firm passes orders to the clearing firm |
+| **Clearing vs introducing firm** | **Clearing firm holds customer cash and securities** (possession and control), **sends statements and confirmations**, **extends margin credit**. Introducing firm deals with the customer, **makes recommendations** and passes orders to the clearing firm |
 | **Payment for order flow** | Market makers **may pay** other firms to route orders to them; must be **disclosed** |
 | **Market maker and issuers** | A market maker may **not** accept payment from an issuer for quoting its stock (FINRA 5250), except for investment banking services |
 | **Order ticket** | Account number (not the name), terms, time received, solicited/unsolicited, discretion. **Not** fees |
@@ -846,6 +880,33 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Rights** | Short-term (weeks), price **below** market, **trade** on exchanges, issued to existing holders |
 | **Warrants** | Long-term (years), price **above** market when issued, **also trade** on exchanges, often a sweetener |
 | **Rights and warrants in common** | A **fixed price** to buy the issuer's common stock, and both are **tradable** |
+
+### Rights math, par value and Rule 144 details
+
+| Topic | Remember |
+| --- | --- |
+| **Value of a right, cum-rights** (before the ex-date) | (Market price − subscription price) ÷ (rights needed + 1) |
+| **Value of a right, ex-rights** | (Market price − subscription price) ÷ rights needed |
+| Example | Stock $40, subscription $34, 5 rights per share: cum-rights = 6 ÷ 6 = **$1.00** |
+| **Stock split and par value** | 2-for-1 split: **twice the shares**, **half the par value** and half the price. Total par and total value unchanged |
+| **Rule 144: affiliates (control persons)** | Volume limit every 90 days, Form 144 when selling over **5,000 shares or $50,000** in 90 days |
+| **Rule 144: non-affiliates** | After the holding period (6 months reporting company / 1 year non-reporting) sell **without volume limits** |
+| **Rule 144 volume, OTC-only stock** | Only **1% of shares outstanding** (the weekly-volume test applies only to **listed** stocks) |
+| **Parking** (prohibited) | Hiding who really owns securities by holding them in another's name (e.g., to dodge net capital or reporting rules) |
+| **Consolidated Audit Trail (CAT)** | SEC-mandated database tracking **every order, cancel, change and trade** across U.S. stocks and options, from receipt to execution |
+
+### Margin: restricted accounts, SMA and short calls
+
+| Topic | Remember |
+| --- | --- |
+| **Restricted account** | Long account whose equity is **below 50% (Reg T)** but **above 25% maintenance**. No call; customer can still trade, but new buys need **50%** deposited |
+| **SMA** (special memorandum account) | **SMA = equity − 50% of market value** (excess equity). A credit line from it. It rises when the stock rises; **it doesn't fall** when the stock falls. Used to buy more or withdraw cash |
+| **Buying power** | **SMA × 2** (for marginable stock) |
+| **Short sale proceeds** | Stay in the account as a **credit balance**: credit = sale proceeds + the customer's deposit |
+| **Short account equity** | Equity = **credit balance − current market value** of the short stock |
+| **Short maintenance call trigger** | Credit balance ÷ **1.30**. Short $10,000 (credit $15,000) → call above **$11,538** |
+| **Initial short deposit** | **50%** of the short sale, but at least **$2,000** (even if that's more than 50%) |
+| **Not marginable** | **Penny stocks**, **OTC stocks not on the Fed's marginable list**, open-end mutual funds (first 30 days), new issues for 30 days, options (pay 100%), IRAs/custodial accounts |
 
 ### Look-alike pairs (do not confuse)
 
@@ -919,7 +980,8 @@ Not options, but the exam mixes them into options questions. Per share.
 | Rule 144 (restricted and control stock) | Remember |
 | --- | --- |
 | Holding period (restricted) | 6 months (reporting company) |
-| Most that can be sold per 90 days | **Greater of** 1% of shares outstanding **or** average weekly volume over the last **4 weeks** |
+| Who has volume limits | **Affiliates (control persons) only.** Non-affiliates sell freely after the holding period |
+| Most that can be sold per 90 days | **Greater of** 1% of shares outstanding **or** average weekly volume over the last **4 weeks** (listed stocks). **OTC-only stock: 1% only** |
 | How often | File Form 144 → sell every 90 days = up to **4 times a year** |
 
 - **Company issues new stock or bonds to raise money = primary offering.** Existing holders selling = secondary.
@@ -984,11 +1046,20 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Stabilizing** | **Legal** (not manipulation): bid at or below the offering price, disclosed |
 | **Private placement targets** | Accredited investors: officers/directors, institutions, trusts with $5M+. Ordinary **employees** usually aren't accredited |
 
+### Regulation M, research quiet periods and ETF creation
+
+| Topic | Remember |
+| --- | --- |
+| **Reg M Rule 101 restricted period** (distribution participants can't bid for or buy the security) | **1 business day** before pricing for stocks with ADTV ≥ $100,000 and public float ≥ $25 million; **5 business days** for all others. **Actively traded** securities (ADTV ≥ $1 million and float ≥ $150 million) are **exempt** |
+| **Research quiet period (FINRA 2241)** | **IPO: 10 calendar days** after the offering for every underwriter or dealer in it. **Secondary offering: 3 calendar days** for managers and co-managers only |
+| **Rule 174 aftermarket prospectus delivery** | 0 / 25 / 40 / 90 days (see Numbers) |
+| **ETF creation and redemption** | Large firms called **authorized participants** give the fund a basket of securities for a big block of new ETF shares (**creation unit**), or return shares for securities (**redemption**). Keeps the ETF price close to NAV; retail investors just trade on the exchange |
+
 ### Who cannot buy an equity IPO
 
 | Rule | Remember |
 | --- | --- |
-| **FINRA 5130 (restricted persons)** | Cannot buy **new equity IPOs**: broker-dealer employees and their **immediate family** they support, **portfolio managers** buying for themselves, finders and fiduciaries of the deal, owners of broker-dealers (10%+). **De minimis:** restricted persons may hold up to **10%** of an account's interest |
+| **FINRA 5130 (restricted persons)** | Cannot buy **new equity IPOs**: broker-dealer employees and their **immediate family** who **live in the same household or are materially supported** by them (either way), **portfolio managers** buying for themselves, finders and fiduciaries of the deal, owners of broker-dealers (10%+). **De minimis:** restricted persons may hold up to **10%** of an account's interest |
 | Not restricted | Bond offerings, follow-on offerings of already-public stock, investment companies |
 | **FINRA 5131 (spinning)** | Can't give IPO shares to an executive of a company **in return for investment banking business** |
 | **Hot issue** | Trades above its offering price right away; restricted persons can't buy it either |
@@ -1163,7 +1234,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Structured products** | Offer yield, some downside protection, lower volatility. **Not** unlimited upside |
 | **ETN** | Debt (a **bond**) with returns tied to an index through a derivative. **Credit risk of the issuer**: hurt by a downgrade. Pays no interest |
 | **Closed-end fund profit** | Buy at a **discount** to NAV, sell when the discount **narrows** |
-| **Hedge funds** | **Accredited investors / qualified purchasers** only. Fees about **1–2% of assets plus ~20% of profits**. Investors can add or withdraw **monthly or quarterly**, after a **lockup**. Frequent trading → more **short-term capital gains**. **Not** for money needed soon |
+| **Hedge funds** | Private funds, **not registered** under the 1940 Act (rely on exemptions). **Accredited investors / qualified purchasers** only. Fees about **1–2% of assets plus ~20% of profits**. Investors can add or withdraw **monthly or quarterly**, after a **lockup**. Frequent trading → more **short-term capital gains**. **Not** for money needed soon |
 | **MLP** (master limited partnership) | A partnership that **trades on an exchange** (easily transferable). Mostly energy pipelines |
 | **DPP general partner** | Makes **all business decisions**. Can't borrow from or **compete against** the partnership |
 | **DPP benefits** | Flow-through income and losses, **non-correlated assets**. Main risk: **liquidity** |
@@ -1172,6 +1243,17 @@ Not options, but the exam mixes them into options questions. Per share.
 | **REIT types** | **Equity** (rents and gains on property sales), **mortgage** (interest on commercial and residential mortgages), **hybrid** (both equity and mortgage). Tax break = **pass-through** of income |
 | **REIT vs mutual fund** | Both: prospectus, board of directors, professional management. Only some REITs (listed) trade on an exchange; mutual funds never do |
 | **Fully paid face-amount certificate** | Lump sum paid in, **guaranteed fixed sum** paid later |
+
+### Annuity and fund details
+
+| Topic | Remember |
+| --- | --- |
+| **Fixed indexed annuity** | Return tied to an **index** with a **floor** (no loss, often 0%) and a **cap** on gains. Generally treated as **insurance, not a security** |
+| **Registered index-linked annuity (RILA)** | Like an indexed annuity but you can lose money (a buffer or floor). It **is a security** |
+
+| **1035 exchange** | Tax-free swaps allowed: **life → life, life → annuity, annuity → annuity**. **Not allowed: annuity → life insurance** |
+| **Non-traded REITs** | **High up-front fees** (often around 10% of the investment), **illiquid** (redemptions limited), value hard to see. Traded REITs avoid these |
+| **Oil and gas: intangible drilling costs (IDCs)** | Labor, fuel and other drilling costs, usually **deducted right away (in year one)**: the biggest early tax benefit of exploratory/developmental programs |
 
 ### Look-alike pairs (do not confuse)
 
@@ -1241,6 +1323,7 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Average cost** | Allowed for mutual fund shares | |
 | **Gift** | **Donor's cost basis** carries over (for a gain) | **Carries over** from the donor |
 | **Inheritance** | **Stepped up** to the value on the **date of death** | **Always long-term** |
+| **Holding period** | Starts the **day after the trade date**; long-term = **more than 1 year** | |
 | Reinvested dividends and capital gains | **Add to cost basis** (they were already taxed) | |
 
 ### Gift and estate tax
@@ -1272,6 +1355,17 @@ Not options, but the exam mixes them into options questions. Per share.
 | **Progressive tax** | Rate rises with income (income tax). **Regressive** = same rate for all (sales, gas, property taxes): hits lower incomes harder |
 | Return of capital | **Not taxed** when received; **lowers cost basis** |
 | **1099-DIV, 1099-INT, 1099-B** | Dividends, interest, and sale proceeds reported to customer and IRS |
+
+### Netting gains and losses
+
+| Step | What happens |
+| --- | --- |
+| 1 | Net **short-term gains against short-term losses** |
+| 2 | Net **long-term gains against long-term losses** |
+| 3 | If one is a gain and the other a loss, net them against each other |
+| 4 | A net capital loss offsets up to **$3,000** of other income a year; the rest carries forward |
+
+- Example: ST gain $4,000, ST loss $1,000 → ST +$3,000. LT loss $8,000 → net **−$5,000**: deduct $3,000 this year, carry **$2,000** forward (it stays long-term).
 
 ## Customers, accounts and suitability
 
@@ -1358,7 +1452,7 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | **Profit sharing** | Any employer | Employer contributes from profits; **can skip years** |
 | **Money purchase** | Any employer | Employer must contribute a **fixed % every year** |
 | **SEP-IRA** | Self-employed, small businesses | **Employer contributes only** |
-| **SIMPLE IRA** | Employers with **100 or fewer** employees | Employee and employer both contribute |
+| **SIMPLE IRA** | Employers with **100 or fewer** employees | Employee and employer both contribute. Early withdrawal in the **first 2 years: 25% penalty** |
 | **Keogh (HR-10)** | Self-employed, unincorporated | Qualified plan for sole proprietors and partnerships |
 
 **Rules for all of them**
@@ -1406,7 +1500,7 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | **Trusted contact person** | **Every non-institutional (retail) account** | Firm must make a **reasonable effort** to get one (age **18+**). Customer may refuse; account still opens |
 | **Missing information** | **Every account** | If the customer **refuses** some financial info (other than CIP), the account can still open; note it |
 | **Suitability (FINRA 2111)** / Reg BI care obligation | **Every recommendation** (Reg BI replaces it for retail customers) | **Reasonable-basis**: the product is suitable for **at least some** investors (rep did the research). **Customer-specific**: suitable for **this** customer's profile. **Quantitative**: the **amount/frequency** of trading isn't excessive (no churning), even if each trade is fine |
-| **Reg BI** | **Retail customers** getting a recommendation | Act in the **best interest**: **disclosure, care, conflict of interest, compliance** |
+| **Reg BI** | **Retail customers** getting a recommendation | Act in the **best interest**: **disclosure, care, conflict of interest, compliance**. Care includes weighing the product's **costs** and **reasonably available alternatives** |
 | **Form CRS** | **Retail customers** | Given at or before the **earliest of**: a recommendation, opening an account, placing an order |
 | **Account record copy** | **Every account** | Sent within **30 days** of opening, then at least every **36 months** |
 | **Margin disclosure + margin agreement** | **Margin accounts** | Risk disclosure before opening; credit and hypothecation agreements signed |
@@ -1485,7 +1579,19 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | **Irrevocable trust** | Changed only **with the beneficiary's consent** |
 | **Holding mail (FINRA 3150)** | Needs **written instructions** with the time period. Over **3 months** needs a reason beyond convenience (e.g., safety) |
 | **Account statements** | **Monthly if there was activity**, at least **quarterly** (even with no trades) |
-| **Trusted contact** | Not notified of a hold if he or she is the **suspected exploiter** |
+| **Trusted contact** | **No trading authority**; the firm may contact them about suspected exploitation, the customer's **health status**, or to confirm contact info or a POA/guardian. Firm notifies them of a hold within **2 business days** (not if they're the **suspected exploiter**) |
+
+### More retirement and education rules
+
+| Topic | Remember |
+| --- | --- |
+| **401(k)/403(b)/457 deferral limit (2026)** | **$24,500**, plus **$8,000** catch-up at 50+ ($11,250 at ages 60–63) |
+| **SIMPLE IRA** | Deferral **$17,000** (2026). Withdrawing in the **first 2 years** of participation → **25% penalty** (instead of 10%) |
+| **Traditional IRA deduction** | Fully deductible if you're **not in a workplace plan**. If you **are**, the deduction **phases out** at higher incomes (you can still contribute) |
+| **Roth IRA income limit** | Above certain income you can't contribute to a Roth directly |
+| **Roth conversion** | Moving traditional IRA money to a Roth: converted pre-tax amount is **taxed as income, but no 10% penalty** |
+| **529 → Roth IRA rollover** | Unused 529 money can go to the **beneficiary's** Roth: lifetime max **$35,000**; the 529 must be open **15+ years**; subject to the yearly IRA limit |
+| **529 for K–12** | Up to **$20,000 a year** per student (from 2026; was $10,000) for K–12 tuition and some other school costs. **Coverdell ESAs also cover K–12** |
 
 ### Concepts to remember: accounts
 
@@ -1789,7 +1895,7 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | **Chief compliance officer (CCO)** | Principal who monitors the firm's compliance with SRO, state and federal rules |
 | **Unregistered associated persons** | May do clerical work and hand out **account forms**; may not take orders or recommend |
 | **Requalify** | Must retake exams if **not registered for 2 years** |
-| **SIE valid** | **4 years** without a sponsoring firm |
+| **SIE** | **No firm sponsor needed**; anyone 18+ can take it. Passing alone **doesn't let you register**: it's a co-requisite with a rep exam (Series 7, 6, etc.). Valid **4 years** |
 | **Retake waiting periods** | **30 days** after the 1st and 2nd failures; **180 days** after the 3rd and each one after. (From **Jan 19, 2027**: 15 and 60 days) |
 | **Statutory disqualification** | **Any felony** in the last 10 years (even a felony DUI), a **securities-related or dishonesty misdemeanor** in 10 years, SRO expulsion/bar. **Not** any misdemeanor |
 | **U4 doesn't include** | The rep's **investment assets** |
@@ -1808,10 +1914,38 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | --- | --- |
 | **SEC's mission** | Protect investors; keep markets **fair, orderly and efficient**; help capital formation |
 | **Investment adviser registration** | **$110 million+** assets under management → registers with the **SEC**. **Under $100 million** → registers with the **state(s)**. ($100M–$110M: may choose.) Advisers to mutual funds always SEC |
-| **Continuing education: Regulatory Element** | **Every year**, finished by **December 31** |
+| **Continuing education: Regulatory Element** | **Every year**, finished by **December 31** (from 2027 FINRA adds a **30-day grace period** before CE-inactive status) |
 | **Continuing education: Firm Element** | Yearly training plan set by the firm |
 | **Accredited investor** | Income over **$200,000** (or **$300,000** with spouse) in **each of the last 2 years**, expecting the same this year; **or** net worth over **$1 million** without the home; or holding a Series 7, 65 or 82 license |
 | **Limited partners' rights** | **Vote** on major issues, **inspect the books**, **sue the general partner**, get their share of income and losses. They **can't manage** the business |
+
+### Reporting, inspections and records rules
+
+| Topic | Remember |
+| --- | --- |
+| **SAR timing** | **30 days** after detecting it; if **no suspect** is identified, up to **30 more days** (never more than **60 days** total). SAR records kept **5 years** |
+| **FinCEN 314(a) request** | Firm searches its records and reports matches within **14 days** |
+| **Customer Due Diligence (CDD) rule** | For legal-entity customers, identify **beneficial owners with 25%+ ownership** and **one person with control** |
+| **Cash purchase of money orders, cashier's checks, traveler's checks** | **$3,000 to $10,000** in cash → firm records the buyer's identity |
+| **U4 amendments** | Within **30 days** of the event; **10 days** if it involves a **statutory disqualification** |
+| **FINRA 4530 reporting** | Firm reports specified events (customer complaints alleging theft or fraud, being charged with a felony, regulatory actions, internal discipline, the firm concluding it violated securities rules) within **30 days**; **quarterly** statistics on all written complaints. A rep's leave of absence is **not** reportable |
+| **FINRA 3241** | A rep may not be named a **beneficiary**, executor or trustee for a (non-family) customer without telling the firm and getting **approval** |
+| **Branch inspections (FINRA 3110)** | **OSJ** (supervisory office): **every year**. Branch that supervises no one: **every 3 years**. Non-branch locations: periodically |
+| **FINRA 4512 account record** | Customer's **name, residence, whether of legal age**, the rep's name, and the **principal's signature** approving the account (plus trusted contact attempt) |
+| **Form CRS updates** | Deliver within **30 days** of a request. When it changes, file within 30 days and tell existing retail customers within **60 days** |
+| **Reg S-P breach notice (2024 amendments)** | Notify affected customers within **30 days** after learning of a breach of sensitive information |
+| **BCP** | Reviewed **every year**; firm gives FINRA **two emergency contact persons** (at least one a principal). **Not filed** with the SEC |
+| **Maintaining Qualifications Program (MQP)** | Someone who leaves the industry can keep exams valid up to **5 years** by doing **annual CE** (otherwise registration lapses after 2) |
+
+### Communications: filing and special cases
+
+| Topic | Remember |
+| --- | --- |
+| **New member firm** | For its **first year**, files **retail communications** with FINRA **10 days before first use** |
+| **Investment company retail communications** (mutual funds, VAs, ETFs) | Filed **within 10 business days after** first use |
+| **Testimonials** | If the person was **paid more than $100**, the communication must say it's a **paid testimonial** |
+| **Social media / forums** | **Static** content (profile, posted ad) = retail communication → **preapproval**. **Interactive** posts in real time (chat, forum replies) → no preapproval, but supervised like correspondence |
+| **Research reports** | Approved by a principal (supervisory analyst) |
 
 ### A rep's outside work, shared accounts and prohibited acts
 
@@ -1855,7 +1989,7 @@ Every employer plan has one answer to each. A 401(k) is **qualified** and **defi
 | --- | --- |
 | **AML program** | Written, **approved by senior management**, has an **AML compliance officer**, **independent testing** (yearly for most firms), and **ongoing training** |
 | **CTR** | Cash over **$10,000** in a day → filed with FinCEN in **15 days** |
-| **SAR** | Suspicious activity **$5,000+** → filed in **30 days**. **Never tell the customer** |
+| **SAR** | Suspicious activity **$5,000+** → filed in **30 days** (**up to 60** if no suspect is identified). **Never tell the customer** |
 | **OFAC** | Match on the SDN list → **block** the assets and report within **10 business days** |
 | Records | AML records kept **5 years** |
 
@@ -2003,7 +2137,7 @@ Examples: falling net sales, bad management, one issuer's credit.
 | Business cycle | **Expansion → peak → contraction → trough**, then expansion again |
 | **Recession** | GDP falls for **2 quarters (6 months) in a row** |
 | **Depression** | GDP falls for **6 quarters in a row** |
-| GDP | Total value of goods and services produced. **Real GDP** is adjusted for inflation |
+| GDP | Total value of goods and services produced. **Real GDP** is adjusted for inflation: real growth ≈ **nominal growth − inflation** |
 | **CPI** | Consumer price index: the main measure of **inflation** (prices consumers pay) |
 | Inflation / deflation / disinflation | Prices rising / prices falling / prices still rising, but more slowly |
 | **Stagflation** | Rising prices + high unemployment + slow growth |
@@ -2318,8 +2452,8 @@ Examples: falling net sales, bad management, one issuer's credit.
 | 25 days | Prospectus delivery after a **listed IPO** (exchange or Nasdaq) |
 | 40 days | Prospectus delivery after an **unlisted (OTC) follow-on** |
 | 90 days | Prospectus delivery after an **unlisted (OTC) IPO** |
-| 30 days | File a SAR |
-| 30 days | File a U5; update a U4 |
+| 30 days | File a SAR (60 days max if no suspect identified) |
+| 30 days | File a U5; update a U4 (**10 days** for a statutory disqualification event) |
 | 30 days | Wash sale window, **each side** of the sale |
 | 60 days | Complete an IRA rollover |
 | 90 days | Frozen account after freeriding |
