@@ -262,6 +262,23 @@ Not options, but the exam mixes them into options questions. Per share.
 
 - The signed agreement comes **last**. No agreement within 15 days → **closing trades only**: if long (bought a put or call), a **closing sale**; if short, a **closing purchase**. No new positions.
 
+### Contract basics: size, style, expiration, settlement
+
+| Feature | Remember |
+| --- | --- |
+| Contract size | **1 contract = 100 shares**. Premium of 3 = $300 |
+| **American style** | Exercise **any time** up to expiration (most stock options) |
+| **European style** | Exercise **only at expiration** (most index options) |
+| Expiration | Standard options expire the **third Friday** of the month. **LEAPS** = long-term options, up to about **3 years** |
+| Trade settlement | Buying or selling an option settles **T+1** |
+| Exercise of a stock option | Shares delivered **T+1** after exercise |
+| **Index options** | **Cash-settled**: the writer pays the intrinsic value in cash, no shares change hands |
+| Premium | **Intrinsic value + time value** |
+| Position and exercise limits | Cap how many contracts one person can hold on the **same side of the market** (long calls + short puts are the same side: bullish) |
+| Options are not marginable | Pay **100%** for a long option, by T+1 |
+
+- **Same side of the market:** bullish = long calls + short puts. Bearish = long puts + short calls.
+
 ## Bonds
 
 ### Price and yield
@@ -369,6 +386,118 @@ Not options, but the exam mixes them into options questions. Per share.
 
 - **Treasuries: federal tax yes, state tax no.** Munis: the reverse.
 
+### Every bond type
+
+**U.S. government (Treasury): backed by the full faith and credit of the U.S.**
+
+| Type | Maturity | How it pays |
+| --- | --- | --- |
+| **T-bills** | 1 year or less (4 to 52 weeks) | Sold at a **discount**, get par at maturity. No coupon |
+| **T-notes** | 2 to 10 years | Interest every 6 months |
+| **T-bonds** | 20 and 30 years | Interest every 6 months |
+| **TIPS** | 5, 10, 30 years | Principal **adjusts with inflation (CPI)**; the adjustment is taxed yearly (phantom income) |
+| **STRIPS** | Various | Zero-coupon: interest and principal sold separately |
+| Savings bonds (EE, I) | — | **Nonmarketable**: can't be traded |
+
+**Agency and mortgage-backed**
+
+| Type | Remember |
+| --- | --- |
+| **GNMA (Ginnie Mae)** | **Only agency backed by full faith and credit.** Mortgage pass-throughs; pays monthly; minimum $25,000 |
+| **FNMA (Fannie Mae), FHLMC (Freddie Mac)** | Government-sponsored enterprises (public companies). **Not** full faith and credit |
+| Federal Home Loan Banks, Farm Credit System | GSEs. Interest is federally taxed; usually **state-exempt** |
+| **CMO** (collateralized mortgage obligation) | Mortgage pools split into **tranches** by when they're paid. Usually AAA. Monthly payments. Biggest risk: **prepayment** (rates fall) and **extension** (rates rise) |
+
+| CMO tranche | Risk |
+| --- | --- |
+| **PAC** (planned amortization class) | **Least prepayment and extension risk**: the companion absorbs it |
+| **TAC** (targeted amortization class) | Protected from prepayment only, not extension |
+| **Companion (support)** | **Most risk**, highest yield: absorbs the PAC's changes |
+| **Z-tranche (accrual)** | Paid **last**, gets no cash until earlier tranches retire (acts like a zero) |
+
+**Corporate**
+
+| Type | Backed by |
+| --- | --- |
+| **Mortgage bond** | Real estate (secured) |
+| **Equipment trust certificate** | Equipment (airplanes, rail cars); secured |
+| **Collateral trust bond** | Securities the company owns; secured |
+| **Debenture** | Only the company's promise (**unsecured**) |
+| **Subordinated debenture** | Unsecured, paid after other debt |
+| **Income (adjustment) bond** | Pays interest **only if the company earns enough**; issued in reorganizations. Highest risk |
+| **Convertible bond** | Can be swapped for common stock; lower coupon in return |
+| **Guaranteed bond** | Backed by another company (often a parent) |
+
+**Municipal**
+
+| Type | Backed by |
+| --- | --- |
+| **General obligation (GO)** | **Taxing power** (property taxes for local, income and sales taxes for states). Usually needs **voter approval**. Subject to **debt limits** |
+| **Limited tax GO** | Only a specific tax, capped |
+| **Double-barreled** | Project revenue **and** the issuer's taxing power. Treated as a GO |
+| **Revenue bond** | Income from the project it built (tolls, water, airport). **No vote, no debt limit**. Feasibility study needed |
+| **Industrial development revenue bond (IDR)** | A **corporation's lease payments**. Riskiest muni; often a **private-activity bond (subject to AMT)** |
+| **Moral obligation bond** | Revenue bond; the **state legislature may (not must)** step in if revenue falls short |
+| **Special tax** | A specific tax (gas, tobacco, hotel tax) |
+| **Special assessment** | Charges on the **properties that benefit** (sidewalks, sewers) |
+| **Lease rental** | Lease payments from another government user |
+
+| Muni short-term note | Paid back from |
+| --- | --- |
+| **TAN** | Future **taxes** |
+| **RAN** | Future **revenues** (state aid) |
+| **TRAN** | Taxes and revenues |
+| **BAN** | A future **bond** sale |
+| **GAN** | **Grants** (federal) |
+| **CLN** | Construction loan, paid from permanent financing |
+
+**Foreign-linked**
+
+| Type | Remember |
+| --- | --- |
+| **Eurodollar bond** | U.S.-dollar bond issued **outside the U.S.** by a foreign issuer. Not SEC-registered |
+| **Yankee bond** | U.S.-dollar bond issued **in the U.S.** by a foreign issuer. SEC-registered |
+
+### Ratings and bond features
+
+| | S&P and Fitch | Moody's |
+| --- | --- | --- |
+| **Investment grade** | AAA, AA, A, **BBB** | Aaa, Aa, A, **Baa** |
+| **Below investment grade (junk, high-yield)** | **BB** and lower | **Ba** and lower |
+
+| Feature | Who benefits | Effect |
+| --- | --- | --- |
+| **Callable** | Issuer: calls when rates **fall** | Higher coupon to compensate; call risk |
+| **Call protection** | Investor | Years the bond can't be called |
+| **Putable** | Investor: puts back when rates **rise** | Lower coupon |
+| **Sinking fund** | Investor (safety) | Issuer sets money aside to retire bonds; raises credit quality |
+| **Convertible** | Investor | Lower coupon; price follows the stock |
+| **Accrued interest** | Seller | **Buyer pays the seller** interest since the last payment, up to (not including) settlement. Corporates and munis: 30-day months/360. Treasuries: actual days/actual |
+
+### Yield order: discount vs premium
+
+| Bond trades at | Order (low → high) |
+| --- | --- |
+| **Discount** (below par) | **Nominal < current yield < YTM < YTC** |
+| **Premium** (above par) | **YTC < YTM < current yield < nominal** |
+| Par | All yields equal |
+
+- **Nominal = coupon** and never changes. Yield to call is the most extreme of the yields.
+- **Basis** = YTM. **Yield to worst** = the lower of YTM and YTC (for a premium bond, YTC).
+
+### Money market instruments (1 year or less)
+
+| Instrument | Remember |
+| --- | --- |
+| **T-bills** | Safest; sold at a discount |
+| **Commercial paper** | Unsecured corporate note, **270 days or less**, exempt from registration, sold at a discount |
+| **Banker's acceptance (BA)** | Bank-guaranteed time draft for **international trade** |
+| **Negotiable (jumbo) CDs** | **$100,000+**, issued by banks, tradable. Over $250,000 not FDIC-insured |
+| **Repurchase agreement (repo)** | Sell securities and agree to **buy them back** later at a higher price (a short-term loan). Reverse repo = buy now, sell back later |
+| **Federal funds** | Bank-to-bank overnight loans of reserves |
+| **Eurodollars** | U.S. dollars on deposit in banks **outside the U.S.** |
+| Short-term muni notes | TAN, RAN, BAN and others (see above) |
+
 ### Look-alike pairs (do not confuse)
 
 | Pair | The one difference |
@@ -471,6 +600,77 @@ Not options, but the exam mixes them into options questions. Per share.
 - **Risk disclosure document** before the first trade; **monthly statements**.
 - **Exempt:** established customers, unsolicited trades, institutional accredited investors.
 
+### Types of equity
+
+| Type | Remember |
+| --- | --- |
+| **Common stock** | Ownership. Rights: **vote** (directors, splits, mergers; not dividends), **preemptive rights**, dividends **if declared**, inspect certain books, **limited liability**, **residual claim** (paid last) |
+| **Preferred stock** | Fixed dividend, paid before common, usually **no vote**. Price moves with **interest rates** |
+| Cumulative preferred | Missed dividends (arrears) must be paid before common gets any |
+| Noncumulative preferred | Missed dividends are lost |
+| Participating preferred | Can get **extra** dividends beyond the fixed rate |
+| Convertible preferred | Can be swapped for common; lower dividend; price follows the stock |
+| Callable preferred | Issuer can buy it back; higher dividend |
+| Adjustable-rate preferred | Dividend resets with a benchmark rate; **most stable price** |
+| **ADR** (American depositary receipt) | A U.S. bank's receipt for **foreign shares**. Trades in dollars, pays dividends in dollars. **Currency risk** remains. Holder can ask for the actual foreign shares |
+| **Rights** | Let current holders buy new shares **below market**, short life (about 30 to 45 days). Can be sold |
+| **Warrants** | Long-term (years), exercise price **above market** when issued, often attached to bonds or preferred as a **sweetener** |
+
+- **Voting:** statutory = votes per seat (helps the majority). Cumulative = pool votes on one candidate (**helps small holders**).
+- **Stock splits and stock dividends:** no vote needed for a dividend; owner's total value unchanged.
+
+### Dividend dates in order
+
+| Date | Set by | What it means |
+| --- | --- | --- |
+| 1. **Declaration date** | Board | Dividend announced |
+| 2. **Ex-dividend date** | FINRA (OTC) or exchange | Buy on or after → **no dividend**. Under T+1 it is the **same day** as the record date. Price drops by the dividend that morning |
+| 3. **Record date** | Board | Must be on the books as owner |
+| 4. **Payable date** | Board | Dividend paid |
+
+- Mnemonic: **D-E-R-P** (declaration, ex, record, payable).
+- Cash dividends sold before the ex-date with a promise to get the dividend = **selling dividends** (prohibited).
+
+### Every order type
+
+| Order | What it does | Guarantees |
+| --- | --- | --- |
+| **Market** | Fill now at the best price | **Execution**, not price |
+| **Limit** | Fill only at the limit price **or better** | Price, not execution |
+| **Stop (stop-loss)** | Becomes a **market** order once the stop price is reached or passed | Nothing after triggering |
+| **Stop-limit** | Becomes a **limit** order once triggered | Price, not execution |
+| **Buy stop** | Placed **above** the market. Protects a **short** position or catches a breakout | |
+| **Sell stop** | Placed **below** the market. Protects a **long** position | |
+| **Not held** | Gives the rep **time and price** discretion on that order. Not a discretionary account; lasts **that day** only | |
+| Market-on-close / on-open | Fill at the closing or opening price | |
+| **Day / GTC / FOK / IOC / AON** | How long the order lasts (see above) | |
+
+- **Order tickets** must show: buy or sell, long or short sale, account, quantity, security, price instructions, time, and whether **solicited or unsolicited** and **discretionary**.
+
+### Settlement
+
+| Trade | Settles |
+| --- | --- |
+| **Regular way**: stocks, corporate and municipal bonds, **Treasuries**, options, ETFs | **T+1** (one business day) |
+| **Cash settlement** | **Same day** (T+0) |
+| Mutual fund redemptions | Fund pays within **7 days** |
+| **When-issued** (new issue not yet printed) | On a date set by the issuer/underwriter |
+| **Seller's option** | Seller picks a later date; buyer can pay less |
+| Reg T payment for a purchase | **T+3** (settlement + 2 business days) |
+
+- **Good delivery:** right name, endorsed, signed exactly as registered, no damage. A stock power can transfer a certificate separately.
+
+### Short sales, halts and circuit breakers
+
+| Rule | Remember |
+| --- | --- |
+| **Reg SHO locate** | Before a short sale, the firm must **locate** shares that can be borrowed. Marked "short" on the ticket |
+| **Margin only** | Short sales happen only in a **margin account** |
+| **Alternative uptick rule (Rule 201)** | Stock falls **10%** in a day → short sales only **above the national best bid** for the rest of that day and the next |
+| Short seller's risk | **Unlimited** loss. Short seller **pays the dividends** to the lender |
+| **Market-wide circuit breakers** (S&P 500 drop from prior close) | **7%** (Level 1) and **13%** (Level 2) → 15-minute halt; **20%** (Level 3) → closed for the day |
+| Single-stock limit up / limit down | Pauses one stock that moves too fast |
+
 ### Look-alike pairs (do not confuse)
 
 | Pair | The one difference |
@@ -486,6 +686,49 @@ Not options, but the exam mixes them into options questions. Per share.
 | Ex-dividend date and record date | Ex-date: buy on or after it → **no dividend** (set by FINRA or the exchange). Record date: must be on the books that day (set by the board). **Under T+1 they are the same day** for stocks. Mutual funds: ex-date is the business day after the record date, set by the fund's board. |
 
 ## New issues and offerings
+
+### Offering process: step by step
+
+| Step | What happens |
+| --- | --- |
+| 1. **Pre-filing** | Issuer picks an underwriter, signs a **letter of intent**. No selling or advertising (quiet period) |
+| 2. **Filing** | **Registration statement** filed with the SEC (1933 Act) |
+| 3. **Cooling-off period** | At least **20 days**. Preliminary prospectus (red herring), indications of interest, tombstone. **Due diligence meeting**. **Blue-skying** (state registration) |
+| 4. **Effective date** | SEC releases it. Sales can be confirmed; **final prospectus** delivered |
+| 5. **Stabilization** | Managing underwriter may bid **at or below the public offering price** to support the price. Must be disclosed |
+| 6. **Aftermarket** | Prospectus delivery continues 0/25/40/90 days |
+
+| State registration (blue-sky) | How |
+| --- | --- |
+| **Coordination** | Registered with the SEC and the state **at the same time**; most common |
+| **Qualification** | State-only registration (intrastate issue) |
+| **Notice filing** | For federal covered securities (mutual funds, listed stocks) |
+
+### Underwriting
+
+| Commitment | Who bears the risk |
+| --- | --- |
+| **Firm commitment** | Underwriter **buys the whole issue**: bears the risk of unsold shares |
+| **Best efforts** | Underwriter sells what it can as agent; **issuer** keeps the risk |
+| **All-or-none** | Best efforts; if **all** isn't sold, the deal is canceled and money returned (held in escrow) |
+| **Mini-max** | Best efforts; canceled if the **minimum** isn't sold, can sell up to a maximum |
+| **Standby** | Underwriter buys shares left over from a **rights offering** |
+
+| Group | Role |
+| --- | --- |
+| **Managing underwriter** (syndicate manager) | Negotiates with the issuer, forms the syndicate, keeps the books, stabilizes |
+| **Syndicate** | Underwriters who share the **risk** (liability). **Western (divided)** = each only for its own share. **Eastern (undivided)** = each also for unsold shares of others |
+| **Selling group** | Broker-dealers that sell shares as **agents**, no risk |
+
+| Underwriting spread (POP − price paid to issuer) | Paid to | Size |
+| --- | --- | --- |
+| **Manager's fee** | Managing underwriter, on every share | Smallest |
+| **Underwriting fee** | Syndicate members | Middle |
+| **Selling concession** | Whoever sells the share (syndicate or selling group) | **Largest** |
+
+- **Overallotment (green shoe):** underwriter can sell up to **15% more** shares than offered.
+
+### Registration, prospectus, Rule 144 and exemptions
 
 | Pair | The one difference |
 | --- | --- |
@@ -521,7 +764,9 @@ Not options, but the exam mixes them into options questions. Per share.
 | 1933 Act **exempt transactions** (the offering is exempt, the security is not) | |
 | --- | --- |
 | **Regulation D** | Private placements. **Rule 506(b): unlimited accredited + up to 35 nonaccredited** investors, no general advertising. **Rule 506(c): accredited only**, advertising allowed |
-| **Regulation A** | Small offerings |
+| **Regulation A (Reg A+)** | Smaller public offerings: **Tier 1 up to $20 million**, **Tier 2 up to $75 million** in 12 months. Offering circular instead of a full prospectus |
+| **Regulation CF (crowdfunding)** | Up to **$5 million** in 12 months, through a registered funding portal or broker-dealer |
+| **Rule 144A** | Resales of private placements to **QIBs** (qualified institutional buyers: **$100 million+** in securities) |
 | **Rule 147** | Intrastate (one state only) |
 | **Regulation S** | Sold only outside the U.S. |
 | **Not an exemption:** "access equals delivery" (a rule about delivering a prospectus online) | |
@@ -536,6 +781,26 @@ Not options, but the exam mixes them into options questions. Per share.
 - **Shelf registration (Rule 415):** register once, sell in pieces over up to **3 years**. A prospectus supplement is filed for each sale.
 - **Federal covered** (mutual funds, listed stocks): register with the SEC only; states get a notice filing.
 - **Covered is not exempt.**
+
+### Who cannot buy an equity IPO
+
+| Rule | Remember |
+| --- | --- |
+| **FINRA 5130 (restricted persons)** | Cannot buy **new equity IPOs**: broker-dealer employees and their **immediate family** they support, **portfolio managers** buying for themselves, finders and fiduciaries of the deal, owners of broker-dealers (10%+). **De minimis:** restricted persons may hold up to **10%** of an account's interest |
+| Not restricted | Bond offerings, follow-on offerings of already-public stock, investment companies |
+| **FINRA 5131 (spinning)** | Can't give IPO shares to an executive of a company **in return for investment banking business** |
+| **Hot issue** | Trades above its offering price right away; restricted persons can't buy it either |
+
+### Municipal new issues
+
+| Term | Remember |
+| --- | --- |
+| **Competitive sale** | Underwriters bid; **lowest interest cost** wins. **Notice of sale** published (in The Bond Buyer) |
+| **Negotiated sale** | Issuer picks one underwriter. Common for **revenue bonds** |
+| **Official statement** | The muni "prospectus." Prepared by the issuer, delivered by the underwriter. Not filed with the SEC (munis are exempt) |
+| **Legal opinion** | Bond counsel confirms the issue is legal and **tax-exempt**. **Unqualified** = no doubts. **Qualified** = some doubt |
+| **EMMA** | MSRB's free website for muni documents and trade prices |
+| **Rule 15c2-12** | Issuers must provide **continuing disclosure** (yearly financials, material events) |
 
 ## Funds and packaged products
 
@@ -605,6 +870,70 @@ Not options, but the exam mixes them into options questions. Per share.
 - **ETF facts:** trades all day like a stock (limit and stop orders OK, **can be bought on margin**, can be sold short); **commission, no sales charge**; **different tax treatment** from mutual funds (usually fewer capital gains distributions).
 - **ETN** = a bank's **senior unsecured debt** tracking an index. Trades on an exchange, **pays no interest**, has a **maturity date**, owns no portfolio. Issuer fails → holders can lose.
 
+### Investment company types (Investment Company Act of 1940)
+
+| Type | Remember |
+| --- | --- |
+| **Face-amount certificate company** | Investor pays in, gets a fixed amount at maturity. Rare |
+| **Unit investment trust (UIT)** | Fixed, unmanaged portfolio; no board of directors |
+| **Management company** | Actively managed: **open-end** (mutual fund) or **closed-end** |
+
+| Diversified vs nondiversified | Remember |
+| --- | --- |
+| **Diversified (75-5-10 rule)** | **75%** of assets in securities where **no more than 5%** of the fund is in one issuer and the fund owns **no more than 10%** of any company's voting stock |
+| Nondiversified | Doesn't meet 75-5-10; more risk |
+
+| Fund role | Job |
+| --- | --- |
+| **Board of directors** | Oversees the fund for shareholders; hires the adviser; **majority must be independent** |
+| **Investment adviser** | Picks the investments; paid the **management fee** (biggest expense) |
+| **Custodian** (usually a bank) | **Holds** the fund's cash and securities |
+| **Transfer agent** | Issues and redeems shares, keeps **shareholder records**, sends distributions |
+| **Underwriter (sponsor, distributor)** | **Sells** shares to the public; gets the sales charge |
+
+- **Shareholders vote** on: changing the investment objective, the advisory contract, board members, 12b-1 plans.
+
+### Paying less: breakpoints and discounts
+
+| Discount | Remember |
+| --- | --- |
+| **Breakpoints** | Lower sales charge on bigger purchases (Class A). For a person, spouse, minor children, a trust or corporation. **Not** an investment club |
+| **Letter of intent (LOI)** | Promise to invest enough for a breakpoint within **13 months**; can be **backdated up to 90 days**. Extra shares held in escrow; miss the goal → pay the higher charge |
+| **Rights of accumulation** | Breakpoint based on **total value already held** (plus new money) in the fund family. No time limit |
+| **Exchange (conversion) privilege** | Switch funds **in the same family** at NAV, no new sales charge. **Still a taxable sale** |
+| **Breakpoint sale** (prohibited) | Selling just below a breakpoint, or spreading money over fund families to avoid one |
+
+### Variable annuities
+
+| Term | Remember |
+| --- | --- |
+| Security? | **Yes** (needs a securities and insurance license; prospectus). **Fixed annuity is not a security** |
+| **Separate account** | Holds the investments (subaccounts), kept apart from the insurer's general account. Investor bears the risk |
+| **Accumulation phase** | Paying in; buys **accumulation units** (number changes, value changes) |
+| **Annuitization (payout)** | Units converted to a **fixed number of annuity units**; value of each changes, so payments vary |
+| **AIR** (assumed interest rate) | Subaccount return **above AIR → payment rises**; equal → same; **below → falls** |
+| **Payout options** | **Life only (straight life)**: **highest** payment, nothing for heirs. Life with period certain. Unit refund. **Joint and last survivor**: lowest payment, covers two lives |
+| Death benefit | During accumulation, heirs get at least what was paid in (or the higher value) |
+| Taxes | Paid in with after-tax money (nonqualified): earnings taxed as **ordinary income**, withdrawn **LIFO** (earnings first). **10% penalty before 59½** |
+| **1035 exchange** | Swap annuity → annuity (or life insurance → annuity) **tax-free** |
+| Charges | Mortality and expense fees, surrender charges: **highest expenses** of the packaged products |
+
+### REITs, DPPs, hedge funds and other products
+
+| Product | Remember |
+| --- | --- |
+| **REIT** | Company owning real estate or mortgages. **75%** of assets and income from real estate; pays out **90%** of taxable income → avoids corporate tax. Dividends taxed as **ordinary income** (not qualified). **Equity** REIT (owns property), **mortgage** REIT (loans), **hybrid**. Publicly traded = liquid; **non-traded = illiquid** |
+| **DPP (direct participation program)** | Usually a **limited partnership**. **Flow-through**: income **and losses** pass to investors (passive). Illiquid. **General partner** manages, unlimited liability; **limited partners** invest, liability limited to what they put in, can't manage |
+| DPP documents | **Subscription agreement** (GP signs to accept the investor), **partnership agreement**, certificate of limited partnership |
+| **Oil and gas programs** | **Exploratory (wildcat)**: most risk. **Developmental**: near proven reserves. **Income**: buys producing wells, **least risk**. Tax: **depletion** and intangible drilling costs (IDCs) |
+| **Real estate programs** | Raw land (most speculative, no depreciation), new construction, existing property (income), government-assisted housing (tax credits) |
+| **Equipment leasing** | Income plus depreciation |
+| **Hedge funds** | Private, lightly regulated, use leverage and short selling. Mostly **accredited investors**. **Lockup** periods; illiquid; high fees |
+| **Funds of hedge funds** | Lower minimums, extra fee layer |
+| **Leveraged and inverse ETFs** | Reset **daily**: suited to **one-day** trades, not long-term holding |
+| **Municipal fund securities** | **529 plans, ABLE accounts, LGIPs** (local government investment pools). Under MSRB rules. **Not** municipal bonds |
+| **BDC** (business development company) | Closed-end fund investing in small, private companies |
+
 ### Look-alike pairs (do not confuse)
 
 | Pair | The one difference |
@@ -662,6 +991,47 @@ Not options, but the exam mixes them into options questions. Per share.
 | --- | --- |
 | Traditional and Roth IRA | Contributions may be deductible, withdrawals taxed, versus after-tax contributions, qualified withdrawals tax-free |
 | Rollover and transfer | 60 days through the owner versus custodian to custodian |
+
+### Cost basis: methods, gifts and inheritances
+
+| Situation | Cost basis | Holding period |
+| --- | --- | --- |
+| **Default method** | **FIFO** (first shares bought, first sold) | |
+| **Specific identification** | Choose which shares to sell (pick high-cost shares to cut the gain) | |
+| **Average cost** | Allowed for mutual fund shares | |
+| **Gift** | **Donor's cost basis** carries over (for a gain) | **Carries over** from the donor |
+| **Inheritance** | **Stepped up** to the value on the **date of death** | **Always long-term** |
+| Reinvested dividends and capital gains | **Add to cost basis** (they were already taxed) | |
+
+### Gift and estate tax
+
+| Rule | Remember |
+| --- | --- |
+| **Annual gift exclusion** | **$19,000** per person per recipient (2026); **$20,000** (2027). Spouses can **split gifts** = double |
+| Who pays gift tax | The **donor** (giver), not the recipient |
+| Gifts to a spouse | Unlimited, no tax (U.S.-citizen spouse) |
+| **Lifetime exemption** (gift + estate combined) | **$15 million** (2026); **$15.48 million** (2027) |
+| Estate tax | Paid by the **estate** before heirs receive assets |
+
+### Municipal bond tax details
+
+| Rule | Remember |
+| --- | --- |
+| Interest | Federally tax-exempt. **Capital gains on munis are taxable** |
+| **Private-activity bonds** (e.g., many IDRs) | Interest can be subject to the **AMT** (alternative minimum tax) |
+| Muni bought at a **premium** | Premium **must be amortized**: basis falls to par, so no loss at maturity |
+| Muni bought at a **discount** (original issue) | Discount **accretes** tax-free; secondary-market discount is taxed when sold or redeemed |
+| Bought with borrowed money (margin) | Interest on that loan is **not deductible** |
+
+### Other tax rules
+
+| Rule | Remember |
+| --- | --- |
+| **Backup withholding** | **24%** withheld if the customer doesn't give a valid tax ID (Form W-9) |
+| **Foreign tax credit** | Taxes withheld on foreign dividends (ADRs) can offset U.S. tax |
+| **Progressive tax** | Rate rises with income (income tax). **Regressive** = same rate for all (sales, gas, property taxes): hits lower incomes harder |
+| Return of capital | **Not taxed** when received; **lowers cost basis** |
+| **1099-DIV, 1099-INT, 1099-B** | Dividends, interest, and sale proceeds reported to customer and IRS |
 
 ## Customers, accounts and suitability
 
@@ -750,6 +1120,73 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 - **Before 59½:** 10% penalty plus income tax on taxable withdrawals (exceptions exist; 457 has none after leaving the job).
 - **RMDs start at 73.** Not for a Roth IRA owner, and not for Roth 401(k)s since 2024.
 - **IRA limit:** $7,500 a year plus $1,100 catch-up at 50+ (2026 and 2027), and you need earned income.
+
+### Every account type
+
+| Account | Remember |
+| --- | --- |
+| **Individual** | One owner. A **sole proprietorship** is treated as an individual account |
+| **JTWROS** (joint tenants with right of survivorship) | Equal shares; on death the **survivor gets everything**. Common for spouses |
+| **TIC** (tenants in common) | Shares can be **unequal**; on death the share goes to the **owner's estate** |
+| **Community property** | Some states: spouses own property acquired in marriage **equally** |
+| Joint account rules | Any owner can trade; **checks are made out to all owners**; all sign to transfer out |
+| **UTMA / UGMA (custodial)** | **One custodian, one minor**. Gift is **irrevocable**. Minor's SSN on it; minor pays the tax. **No margin, no short sales, no uncovered options**. Minor gets control at the state's age of majority |
+| **Trust** | Run by the trustee under the trust document. Need the trust agreement |
+| **Estate** | Executor (named in a will) or administrator (no will) needs **letters testamentary / of administration** |
+| **Partnership** | Need the **partnership agreement** naming who can trade |
+| **Corporate** | Need a **corporate resolution** naming who can trade; margin only if the **charter/bylaws** allow |
+| **Investment club** | Need the club agreement. No breakpoints |
+| **Discretionary** | Rep picks the **asset, action or amount** without asking. Needs the customer's **written authorization** before the first discretionary trade and **principal approval**; reviewed often |
+| Time and price only | **Not discretionary**: customer chose the security, buy/sell and amount. Lasts **that day only** (unless written instructions say otherwise) |
+| **Power of attorney** | **Limited (trading)** = can trade, not withdraw. **Full** = trade and withdraw. **Durable** = stays valid if the customer becomes incapacitated. All POAs **end at death** |
+| **Fee-based / wrap** | One fee (a % of assets) covers advice and trades |
+| **Cash account** | Pay in full by **T+3** (Reg T). Anyone can open one, including IRAs and custodial accounts |
+| **Margin account** | Borrow from the firm. Needs signed agreements (see below) |
+| **Options account** | ODD, ROP approval, options agreement within 15 days |
+| **Prime brokerage** | Custody and clearing at one firm; trades executed through others |
+| **DVP / RVP** (delivery vs payment / receipt vs payment) | **Institutional**: payment and securities change hands **at the same time** at a custodian bank |
+| **Numbered account** | Identified by a number for privacy; customer signs a statement that they own it |
+| **Employee of another member firm (FINRA 3210)** | Needs the **employer firm's prior written consent**; employer gets duplicate statements on request |
+| **Hold mail** | Customer **written** request; firm can hold mail for a set period |
+
+### Opening an account: what's required
+
+| Requirement | Remember |
+| --- | --- |
+| **CIP** (Customer Identification Program, PATRIOT Act) | Verify **4 items**: **name, date of birth, address** (residential or business, not a P.O. box), **ID number** (SSN, or passport for non-U.S.). Check the **OFAC list** |
+| **Trusted contact** | Firm must make a **reasonable effort** to get one (age **18+**). Customer may refuse; account still opens |
+| **Know your customer (FINRA 2090)** | Learn essential facts about every customer at opening |
+| **Suitability (FINRA 2111)** | **Reasonable-basis** (suits some investors), **customer-specific** (suits this one), **quantitative** (not too much trading) |
+| **Reg BI** (retail recommendations) | Act in the customer's **best interest**. Four obligations: **disclosure, care, conflict of interest, compliance** |
+| **Form CRS** (relationship summary) | Given to retail customers at or before the **earliest of**: a recommendation, opening an account, or placing an order |
+| Signatures | Rep and **principal** sign the new account form. Customer signature **not** required (except margin, options agreements) |
+| Missing information | Account can open if the customer **refuses** some info (other than CIP); note it |
+| Institutional customer | **$50 million+** in assets; suitability may be relaxed if it can judge risk on its own |
+
+### Margin accounts
+
+| Rule | Remember |
+| --- | --- |
+| **Margin agreement** | **Credit agreement** (interest terms), **hypothecation agreement** (**required**: lets the firm pledge the securities for the loan), **loan consent** (**optional**: lets the firm lend securities to short sellers) |
+| **Reg T initial** | **50%** of the purchase |
+| **Minimum equity** | **$2,000** (FINRA) to start, or 100% of the cost if less |
+| **Maintenance** | **25%** long, **30%** short (FINRA minimums; firms can require more) |
+| **Pattern day trader** | 4+ day trades in 5 business days → **$25,000** minimum equity |
+| **Margin disclosure** | Risk statement given **before** opening and **yearly** |
+| Can't be bought on margin | **New issues, including open-end mutual fund shares** (can be used as collateral after 30 days held), options (pay 100%). **IRAs and custodial (UTMA) accounts can't have margin** |
+
+### Transfers, statements, complaints and death
+
+| Rule | Remember |
+| --- | --- |
+| **ACATS transfer** | Receiving firm starts it. Old firm has **1 business day** to validate, then **3 business days** to complete |
+| **Account statements** | At least **quarterly** (monthly if there was activity, per most firms) |
+| **Confirmations** | At or before settlement, for **every** trade |
+| **Written complaints** | Must be kept (**4 years**) and reported to FINRA quarterly |
+| **Death of a customer** | Rep **cancels open orders** and **freezes the account**. To transfer: death certificate, letters testamentary, affidavit of domicile, inheritance tax waiver (some states) |
+| JTWROS owner dies | Survivor owns it with a **death certificate** |
+| TIC owner dies | That share goes to the **estate** |
+| **Senior investors (FINRA 2165)** | Firm may **hold disbursements** if it suspects financial exploitation of a person **65+** or an impaired adult: **15 business days**, +**10**, then +**30** more for a total of **55** |
 
 ### Accounts, estates and fiduciaries
 
@@ -959,6 +1396,10 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | Continuing education | **Regulatory Element** = FINRA's yearly course. **Firm Element** = the **firm's own yearly training plan** (its products, new rules, supervisory needs) |
 | CE inactive vs suspended | Missed Regulatory Element = automatic CE inactive, ends when done; 2 years inactive = registration ended. Suspended = a penalty after a disciplinary case. |
 | Time limits | SIE valid 4 years. Top-off exam or lapsed registration: 2 years, up to 5 with continuing education while out. U4 and U5 updates: 30 days. |
+| **Statutory disqualification** | Can't register if, within **10 years**: a **felony**, or a securities-related or dishonesty **misdemeanor**; also expulsion/bar by an SRO, or willful violation of securities laws. Must disclose on the U4 |
+| **Form U4** | Filed by the **firm** to register a rep: **5 years** of home addresses, **10 years** of employment history, **fingerprints**, disclosures (liens, bankruptcy, criminal) |
+| **Form U5** | Filed within **30 days** of termination. Copy to the rep. FINRA keeps jurisdiction **2 years** after |
+| Who must register | Anyone who sells securities or supervises. **Unregistered** staff can't take orders or give advice; they can do clerical work and (if allowed) set appointments |
 
 | Pair | The one difference |
 | --- | --- |
@@ -978,6 +1419,51 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | --- | --- |
 | Retail communication and correspondence | More than 25 retail investors versus 25 or fewer |
 
+### Every securities law
+
+| Law | What it does |
+| --- | --- |
+| **Securities Act of 1933** ("paper act," "truth in securities") | **New issues**: registration statement, prospectus, full disclosure, anti-fraud |
+| **Securities Exchange Act of 1934** ("people act") | **Trading**: created the **SEC**; regulates exchanges, broker-dealers, reps; **margin (Reg T)**; insider trading; proxies; short sales; customer protection |
+| **Maloney Act (1938)** | Amended the 1934 Act: allowed **SROs for the OTC market** (today **FINRA**) |
+| **Trust Indenture Act of 1939** | **Corporate bonds** over $50 million (exam number) need a **trust indenture** and a **trustee** to protect bondholders. Not for governments or munis |
+| **Investment Company Act of 1940** | Regulates **mutual funds, closed-end funds, UITs** |
+| **Investment Advisers Act of 1940** | Regulates **investment advisers** |
+| **SIPA (1970)** | Created **SIPC** |
+| **Bank Secrecy Act (1970)** | **Anti-money laundering**: CTRs, SARs, records |
+| **Insider Trading and Securities Fraud Enforcement Act (ITSFEA, 1988)** | Penalties for **insider trading**: civil up to **3x** the profit made or loss avoided; criminal up to **$5 million** and **20 years** (individuals). Firms must have written policies (**information barriers**) |
+| **USA PATRIOT Act (2001)** | **CIP**, AML programs, OFAC checks |
+| **Sarbanes-Oxley (SOX, 2002)** | **Corporate accounting**: CEO/CFO certify financials; created the **PCAOB** |
+| **Dodd-Frank (2010)** | After the 2008 crisis: **Volcker Rule**, whistleblower awards, CFPB, swaps oversight |
+| **JOBS Act (2012)** | Easier capital raising: **crowdfunding (Reg CF)**, Reg A+ tiers, emerging growth companies, Rule 506(c) advertising |
+| **Uniform Securities Act** | **State** (blue-sky) model law; run by **state administrators** |
+| **Telephone Consumer Protection Act (TCPA, 1991)** | Cold-calling rules (see below) |
+
+### Every prohibited practice
+
+| Practice | What it is |
+| --- | --- |
+| **Churning** | Excessive trading to earn commissions |
+| **Unauthorized trading** | Trading without the customer's permission (no discretion) |
+| **Front running** | Trading **ahead of a big customer order** you know about |
+| **Insider trading** | Trading on **material nonpublic information** (or tipping) |
+| **Market manipulation** | Faking price or volume: **pump and dump**, **wash trades** (buy and sell to yourself), **matched orders** (with a partner), **painting the tape**, **marking the close**, **spoofing / layering** (orders you plan to cancel), **cornering** the market, spreading **rumors** |
+| **Commingling** | Mixing customer and firm (or rep) money or securities |
+| **Guaranteeing** | Promising a customer against loss |
+| **Sharing** in profits and losses | Only with a joint account + firm's prior written approval |
+| **Selling away** | Private securities deal without telling the firm |
+| **Backing away** | Market maker won't honor its **firm quote** |
+| **Freeriding** | Buying in a cash account and selling **without paying** → account **frozen 90 days** (must pay in advance) |
+| **Excessive markups** | Unfair prices. FINRA **5% policy** is a **guideline**, not a rule |
+| **Breakpoint sales** | Selling fund shares just below a breakpoint |
+| **Selling dividends** | Urging a buy just to get an upcoming dividend |
+| **Borrowing from / lending to customers** (FINRA 3240) | Prohibited **unless** the firm allows it **and** the customer is: **immediate family**, a **bank/lender**, another **registered person** at the firm, or a close **personal or business** relationship outside the firm |
+| **Late trading / market timing** | Buying funds after 4 pm at today's NAV / rapid in-and-out trading in funds |
+| **Falsifying records**, forgery | Always prohibited |
+| **Misrepresenting SIPC or FDIC coverage** | Prohibited |
+| **Recommending without a reasonable basis** | Suitability violation |
+| **Gifts over $300** a year to someone at another firm (FINRA 3220) | Prohibited; must keep records |
+
 ### A rep's outside work, shared accounts and prohibited acts
 
 | Rule | Remember |
@@ -996,6 +1482,53 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 | Pair | The one difference |
 | --- | --- |
 | CTR and SAR | Cash over $10,000 (filed in 15 days) versus suspicion at $5,000+ (filed in 30 days, kept secret from the customer) |
+
+### Money laundering: stages and program
+
+| Stage | What happens |
+| --- | --- |
+| 1. **Placement** | Dirty cash goes into the financial system (most vulnerable stage). **Structuring** = splitting deposits to stay under $10,000 |
+| 2. **Layering** | Moving the money through many transactions to hide its source |
+| 3. **Integration** | Money comes back looking legitimate (buys assets, businesses) |
+
+| Requirement | Remember |
+| --- | --- |
+| **AML program** | Written, **approved by senior management**, has an **AML compliance officer**, **independent testing** (yearly for most firms), and **ongoing training** |
+| **CTR** | Cash over **$10,000** in a day → filed with FinCEN in **15 days** |
+| **SAR** | Suspicious activity **$5,000+** → filed in **30 days**. **Never tell the customer** |
+| **OFAC** | Match on the SDN list → **block** the assets and report within **10 business days** |
+| Records | AML records kept **5 years** |
+
+### Privacy, identity theft and telemarketing
+
+| Rule | Remember |
+| --- | --- |
+| **Reg S-P** (privacy) | **Privacy notice** at account opening and **yearly** (unless nothing changed). Customer can **opt out** of sharing nonpublic personal info with **nonaffiliated** third parties |
+| **Reg S-ID** (identity theft) | Written **red flags** program to detect identity theft |
+| **TCPA cold-calling** | Calls only **8 am to 9 pm local time** of the person called. Give name, firm, phone or address, and that it's a sales call |
+| Firm do-not-call list | Honor a request within **30 days**; keep the name **5 years** |
+| National Do Not Call list (FTC) | Can't call numbers on it |
+| Exempt from the do-not-call rules | **Existing customers** (business relationship), people who gave **written consent**, **personal** relationships, **nonprofit** callers |
+
+### Discipline and arbitration
+
+| Step | Remember |
+| --- | --- |
+| **FINRA Code of Procedure** | Handles rule violations. Complaint → hearing panel → appeal to the **NAC** (National Adjudicatory Council) → **SEC** → **federal court** |
+| **AWC** (letter of acceptance, waiver and consent) | Settle without admitting or denying; give up the right to a hearing |
+| **Minor rule violation** | Fine up to **$2,500**, no hearing |
+| **Penalties** | **Censure**, **fine**, **suspension**, **expulsion** (firm), **bar** (person), any other fitting sanction |
+| Jail | **Only courts** (DOJ). FINRA can't jail anyone |
+
+| Arbitration (FINRA Code of Arbitration) | Remember |
+| --- | --- |
+| Use | **Money disputes** (customer vs firm, firm vs firm, firm vs rep) |
+| Required? | **Member vs member: always.** Customer: only if they signed a **predispute arbitration agreement** |
+| Decision | **Final and binding**: **no appeal**. Award paid within **30 days** |
+| **Simplified arbitration** | Claims **$50,000 or less**: one arbitrator, usually no hearing (papers only) |
+| Time limit | Claim filed within **6 years** of the event |
+| **Mediation** | Neutral mediator helps settle; **not binding**; voluntary |
+| Not arbitrated | Class actions, discrimination and sexual harassment claims (unless agreed) |
 
 ## Records: how long firms keep them
 
@@ -1035,19 +1568,99 @@ Test: can you put a dollar figure on it? Yes = financial. No = nonfinancial.
 
 ## Economy and risk
 
+### Every investment risk
+
+| Risk | What it is | Hits hardest | Reduce it with |
+| --- | --- | --- | --- |
+| **Systematic (market) risk** | The whole market falls; **cannot be diversified away** | All stocks | Hedging (buy puts), not diversification |
+| **Unsystematic (nonsystematic) risk** | One company or industry goes wrong; **can be diversified away** | Single stocks, sector funds | Diversification |
+| **Business risk** | The company does badly (poor management, competition) | Stocks, junk bonds | Diversification |
+| **Interest rate risk** | Rates rise → fixed-income prices fall | **Long-term bonds, zero-coupon bonds**, preferred stock | Short maturities |
+| **Reinvestment risk** | Rates fall → interest and principal reinvested at lower rates | Callable bonds, MBS, coupon bonds. **Zeros have none** | Zero-coupon bonds |
+| **Call risk** | Bond is called (usually when rates fall) | Callable bonds | Call protection, noncallable bonds |
+| **Prepayment risk** | Homeowners pay mortgages early when rates fall | MBS, CMOs | PAC tranches |
+| **Inflation (purchasing power) risk** | Money buys less in the future | **Fixed-income: long bonds, fixed annuities, CDs** | Stocks, TIPS, variable annuities, real estate |
+| **Credit (default) risk** | Issuer can't pay interest or principal | Junk bonds, debentures | Treasuries, high ratings |
+| **Liquidity (marketability) risk** | Can't sell quickly at a fair price | DPPs, non-traded REITs, thinly traded stocks, long-term munis | Listed securities, mutual funds |
+| **Capital risk** | Lose all the money invested | **Options, warrants** (expire worthless) | Investment-grade bonds |
+| **Currency (exchange-rate) risk** | Foreign currency falls against the dollar | Foreign stocks, **ADRs**, foreign bonds | Domestic investments, hedging |
+| **Political (sovereign/geopolitical) risk** | A foreign government's actions hurt the investment | Foreign and emerging-market investments | Domestic investments |
+| **Legislative (regulatory) risk** | A **law or tax change** hurts the investment (e.g., dividend tax rate change) | Munis (tax law), any security | Diversification |
+| **Timing risk** | Buying or selling at the wrong time | Any | Dollar-cost averaging |
+| **Opportunity cost** | Return given up by choosing one investment over another | Safe, low-return choices | — |
+| **Concentration risk** | Too much in one holding or sector | Undiversified portfolios | Diversification |
+
+- **Beta** measures systematic risk: market = 1. Beta above 1 = more volatile than the market.
+- **Diversification reduces unsystematic risk only.** Systematic risk stays.
+
+### Business cycle and economic measures
+
+| Term | Meaning |
+| --- | --- |
+| Business cycle | **Expansion → peak → contraction → trough**, then expansion again |
+| **Recession** | GDP falls for **2 quarters (6 months) in a row** |
+| **Depression** | GDP falls for **6 quarters in a row** |
+| GDP | Total value of goods and services produced. **Real GDP** is adjusted for inflation |
+| **CPI** | Consumer price index: the main measure of **inflation** (prices consumers pay) |
+| Inflation / deflation / disinflation | Prices rising / prices falling / prices still rising, but more slowly |
+| **Stagflation** | Rising prices + high unemployment + slow growth |
+
 | Leading (move first) | Coincident (move with) | Lagging (move after) |
 | --- | --- | --- |
 | **Stock prices (S&P 500)**, building permits, new orders, average weekly hours, initial jobless claims, money supply, consumer expectations | **GDP**, industrial production, personal income, payroll employment | **Average duration of unemployment**, **corporate profits**, prime rate, consumer debt, inventory-to-sales |
+
+### Fiscal vs monetary policy and the Fed
+
+| | **Fiscal policy** | **Monetary policy** |
+| --- | --- | --- |
+| Who | **Congress and the President** | **The Federal Reserve** (FOMC) |
+| Tools | Government **spending and taxes** | Money supply and interest rates |
+
+| Fed tool | To fight inflation (tighten) | To boost the economy (ease) |
+| --- | --- | --- |
+| **Open market operations** (most used; run by the FOMC) | **Sell** Treasuries → money supply falls, rates rise | **Buy** Treasuries → money supply rises, rates fall |
+| **Discount rate** (Fed lends to member banks) | Raise | Lower |
+| **Reserve requirement** (least used; 0% since 2020) | Raise | Lower |
+| Interest on reserve balances | Raise | Lower |
+
+- **The Fed does not set the prime rate** (banks do) and does not set taxes or spending.
+
+| Interest rate | Who lends to whom |
+| --- | --- |
+| **Fed funds rate** | Banks lend reserves to **each other overnight**. Lowest, most volatile; the Fed sets a target |
+| **Discount rate** | The **Fed** lends to member banks |
+| **Prime rate** | Banks lend to their **best corporate customers** |
+| **Broker call loan rate** | Banks lend to **broker-dealers** for customer margin loans |
+| **SOFR** | Benchmark overnight rate backed by Treasuries; replaced LIBOR |
+
+| Money supply | Includes |
+| --- | --- |
+| **M1** (narrowest) | Cash + checking deposits |
+| **M2** | M1 + savings, small CDs, retail money market funds |
+| **M3** (broadest) | M2 + large CDs (over $100,000), repos. **Includes M1 and M2** |
+
+| Yield curve | Shape | Signals |
+| --- | --- | --- |
+| **Normal (positive)** | Long rates higher than short rates | Normal growth |
+| **Inverted (negative)** | Short rates higher than long rates | Possible **recession** |
+| **Flat** | About the same | Transition |
+
+### Cause and effect
 
 | When this happens | These follow |
 | --- | --- |
 | The Fed buys securities | Money supply rises and rates fall |
 | The Fed sells securities | Money supply falls and rates rise |
-| The Fed tightens (fights inflation) | **Sells** securities, **raises** the discount rate, **raises** reserve requirements. It does **not** set the prime rate (banks do) |
-| Money supply measures | **M1** = cash + checking (narrowest) → **M2** = M1 + savings, small CDs, money market → **M3** = M2 + large CDs (>$100,000), repos (broadest, includes M1 and M2) |
-| Rising prices + high unemployment + slow growth | **Stagflation** |
-| Inflation rises | The Fed tightens. Fixed payments lose value. TIPS and stocks hold up better. |
-| The dollar strengthens | Exports fall, imports rise, and foreign holdings are worth fewer dollars |
+| Inflation rises | The Fed tightens. Fixed payments lose value. TIPS and stocks hold up better |
+| The dollar strengthens | Exports fall, imports rise, foreign holdings are worth fewer dollars |
+| The dollar weakens | Exports rise, imports fall, foreign holdings are worth more dollars |
+
+### Company analysis
+
+| | **Fundamental analysis** | **Technical analysis** |
+| --- | --- | --- |
+| Looks at | The company: earnings, financial statements, industry, the economy | **Price and volume charts**, trends, market sentiment |
+| Answers | **What** to buy | **When** to buy |
 
 - **Assets = liabilities + shareholders' equity**
 - **Working capital = current assets − current liabilities**
