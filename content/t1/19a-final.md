@@ -335,10 +335,12 @@ Credit analysis:
 | Bond | Federal | State | Paid |
 | --- | --- | --- | --- |
 | Corporate | Taxable | Taxable | Every 6 months |
-| T-bills, STRIPS | Taxable | **Exempt** | At maturity |
+| T-bills, STRIPS | Taxable | **Exempt** (state and local) | At maturity |
 | T-notes, T-bonds, TIPS | Taxable | **Exempt** | Every 6 months |
 | **GNMA, FNMA, FHLMC** | Taxable | **Taxable** | Monthly |
 | Municipal | **Exempt** | Exempt only in the **issuing state** | Every 6 months |
+
+- **Munis suit high tax brackets** (the tax-equivalent yield is highest for them). They're a poor fit for **IRAs and other tax-exempt accounts**.
 | **Territory** (Puerto Rico, Guam, USVI) | Exempt | **Exempt in every state** | Every 6 months |
 
 - **Triple tax-free:** territory bonds; in-state muni for a resident of that state and city.
@@ -468,7 +470,7 @@ How long an order lasts:
 
 ### Markets
 
-- **First market** = exchanges (auction). **Second** = OTC (dealer, negotiated). **Third** = listed stock traded OTC. **Fourth** = institutions on **ECNs**.
+- **First market** = exchanges (auction). **Second** = OTC (dealer, negotiated). **Third** = listed stock traded OTC (e.g., institutions trading through non-member broker-dealers). **Fourth** = institutions on **ECNs**.
 - **Nasdaq** is a **registered national securities exchange** (since 2006).
 - **Listed** = on an exchange. **Registered** = filed with the SEC.
 - **ATS** (ECNs, **dark pools**) are regulated as **broker-dealers** under **Regulation ATS**.
@@ -522,7 +524,7 @@ How long an order lasts:
 
 ### Types of equity
 
-- **Common**: **Vote** (directors, splits, mergers; **not dividends**), **preemptive rights**, dividends **if declared**, **limited liability**, **residual claim**
+- **Common**: **Vote** (directors, splits, mergers; **not dividends**), **preemptive rights**, dividends **if declared**, **transfer (sell) shares freely**, **inspect** certain books, **limited liability**, **residual claim**
 - **Preferred**: Fixed dividend, **paid first** (dividends and liquidation). **No vote, no preemptive rights.** Price **falls when rates rise**
 - **Cumulative**: Missed dividends (**arrears**) paid before common
 - **Noncumulative**: Missed dividends lost
@@ -536,7 +538,7 @@ How long an order lasts:
 - **Dual-class**: One class has **more votes**
 
 - Rights and warrants both give a **fixed price** to buy common and are **tradable**.
-- **Cumulative preferred order:** bond interest → preferred arrears → current preferred → common.
+- **Cumulative preferred order:** bond interest → preferred arrears → current preferred → common. Example: $5 preferred, paid $3 two years ago and $2 last year → owed **$2 + $3 arrears + $5 this year = $10** before any common dividend.
 - **Voting:** **statutory** = votes per seat. **Cumulative** = shares × seats, pooled; **helps small holders**.
 - **Authorized** = most the charter allows (raising it needs a **shareholder vote**). **Issued** = ever sold. **Outstanding = issued − treasury.**
 - **Treasury stock:** bought back; no vote, no dividends. Buybacks raise EPS.
@@ -1000,7 +1002,7 @@ Payout options:
 ### Reg BI, suitability, Form CRS
 
 - **Suitability (2111)**: **Reasonable-basis** (suitable for **some** investors), **customer-specific**, **quantitative** (no churning)
-- **Reg BI**: **Retail customers** with a **recommendation**. Four obligations: **disclosure, care, conflict of interest, compliance**
+- **Reg BI**: **Retail customers** with a **recommendation**. Four obligations: **disclosure, care, conflict of interest, compliance**. **Care** = understand the product's **risks, rewards and costs**, weigh **reasonably available alternatives**, and fit the **customer's investment profile**
 - **Disclosure**: **Capacity** (broker or adviser), **material fees and costs**, **type and scope of services**, **conflicts**
 - **Care**: Weighs **costs** and **reasonably available alternatives**
 - **Conflicts**: **Eliminate** sales contests and quotas tied to specific products in a limited time
@@ -1265,7 +1267,7 @@ Payout options:
 
 - **SEC**: Federal agency (1934 Act), **5 commissioners**. Mission: protect investors; **fair, orderly, efficient** markets; capital formation. **Civil** cases only; never **approves** securities
 - **FINRA**: SRO for **all broker-dealers** and the **OTC market**; enforces MSRB rules for BDs
-- **MSRB**: **Writes** muni rules; created by the **1975 Amendments**
+- **MSRB**: **Writes** muni rules for **dealers and municipal advisors**; created by the **1975 Amendments**
 - **NASAA**: Association of state regulators; writes Series 63, 65, 66; **not a regulator**
 
 - **FDIC:** what do you do at a **bank**? **Deposit.** **SIPC:** what do you hold at a **broker**? **Securities.**
@@ -1669,7 +1671,7 @@ Economic theories:
 - Exchange = **auction market** = listed market = **first market**
 - OTC = **dealer market** = negotiated market = **second market**
 - Fourth market = **ECNs** = dark pools
-- DMM = designated market maker = **specialist**
+- DMM = designated market maker = **specialist**: keeps a **fair and orderly market** in its NYSE stocks, buying or selling from its own account when needed
 - Floor broker = **commission house broker**; floor trader = **registered competitive trader**; **two-dollar broker** takes overflow
 - Stop order = **stop-loss order**; GTC order = **open order**
 - Restricted stock = **legend stock** = **letter stock**
