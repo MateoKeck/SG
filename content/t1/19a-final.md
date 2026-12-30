@@ -29,6 +29,7 @@ The high-yield facts from the full cheat sheet, by topic, in one hour of reading
 | **Put** | Out of the money | In the money |
 
 - **Call up, put down.** At the strike = at the money.
+- **Put check:** a put is in the money only when the stock is **below** the strike. Stock 52, put 50 → **out of the money, no intrinsic value**.
 - **Premium = intrinsic value + time value.**
 - **Intrinsic value is never negative** and ignores the premium. 30 call, stock 40 → **$10**.
 - Example: 80 put, premium 7, stock 75 → intrinsic **5**, time value **2**.
@@ -54,6 +55,7 @@ Per share; **× 100 per contract**.
 - **Bearish positions (short stock, long put) never have unlimited gain.**
 - Want to buy a stock **and** collect premium → **write puts**.
 - **Covered call** = conservative **income**; expects little growth. **No stock mentioned = uncovered (naked).**
+- **Own the stock and want income → sell (write) calls.** Selling puts also brings in premium, but it's a bet to buy more stock and does nothing with the shares you own.
 - **Leverage** magnifies % gains **and % losses**; a long option can lose **100%**.
 
 ### Hedging
@@ -113,6 +115,7 @@ Per share; **× 100 per contract**.
 - **FLEX**: Exchange-traded, **custom** strike, expiration and style
 - **Settlement**: trades **T+1**; exercised stock delivered **T+1**
 - **Index options**: **Cash-settled** (intrinsic value, at that day's close). Contract = **$100 × the index**
+- **What gets delivered on exercise:** **equity and ETF options deliver shares**. **Index and currency options settle in cash (U.S. dollars).**
 - **Not marginable**: pay **100%**
 - **Exercise by exception**: OCC auto-exercises options ITM by **$0.01+** at expiration
 - **Exercise cut-off**: **5:30 p.m. ET** on expiration day
@@ -458,6 +461,7 @@ How long an order lasts:
 - **First market** = exchanges (auction). **Second** = OTC (dealer, negotiated). **Third** = listed stock traded OTC (e.g., institutions trading through non-member broker-dealers). **Fourth** = institutions on **ECNs**.
 - **Nasdaq** is a **registered national securities exchange** (since 2006).
 - **Listed** = on an exchange. **Registered** = filed with the SEC.
+- **Market index** (S&P 500, Dow): tracks a **hypothetical basket** of stocks, never a single stock. Used as a **benchmark** for a portfolio and to show **market direction**.
 - **ATS** (ECNs, **dark pools**) are regulated as **broker-dealers** under **Regulation ATS**.
 - **DTCC** owns **DTC** (custody), **NSCC** (clears stocks and bonds), **FICC** (government and mortgage-backed).
 - **Clearing firm:** holds customer cash and securities, sends statements and confirms, extends margin. **Introducing firm:** customer relationship, **recommendations**.
@@ -498,6 +502,7 @@ How long an order lasts:
 ### Settlement
 
 - **Regular way** (stocks, corporate and muni bonds, **Treasuries**, options, ETFs): **T+1**
+- **Ownership changes on the settlement date, not the trade date.** Trade Monday → owner Tuesday.
 - **Cash settlement**: **Same day**
 - **Reg T payment**: **T+3**
 - **Mutual fund redemption**: Within **7 days**
@@ -509,7 +514,7 @@ How long an order lasts:
 
 ### Types of equity
 
-- **Common**: **Vote** (directors, splits, mergers; **not dividends**), **preemptive rights**, dividends **if declared**, **transfer (sell) shares freely**, **inspect** certain books, **limited liability**, **residual claim**
+- **Common** (trap: there is **no right to a dividend**): **Vote** (directors, splits, mergers; **not dividends**), **preemptive rights**, dividends **if declared**, **transfer (sell) shares freely**, **inspect** certain books, **limited liability**, **residual claim**
 - **Preferred**: Fixed dividend, **paid first** (dividends and liquidation). **No vote, no preemptive rights.** Price **falls when rates rise**
 - **Cumulative**: Missed dividends (**arrears**) paid before common
 - **Noncumulative**: Missed dividends lost
@@ -808,6 +813,8 @@ Agreements:
 - **Reg CF**: Up to **$5 million** in 12 months; funding portal or BD
 - **Rule 144A**: Resales to **QIBs** (**$100 million+**; broker-dealers **$10 million**). An **individual is never a QIB**
 - **Rule 147 / 147A**: **Intrastate**; sales only to residents; in-state resale only for **6 months**
+- **Don't mix the numbers:** **Rule 144** = **reselling** restricted or control stock. **Rule 147** = **intrastate** offering. **Reg A** = small public offering. **Reg S** = sold **outside the U.S.**
+- **Private placement:** exempt from SEC registration; **unlimited accredited** investors and **up to** 35 non-accredited. Non-accredited are **allowed, not required**.
 - **Regulation S**: Sold only outside the U.S.
 
 - "Access equals delivery" is **not** an exemption.
@@ -868,6 +875,7 @@ Agreements:
 
 - **Three types**: **Face-amount certificate company**, **UIT**, **management company** (open-end or closed-end)
 - **Face-amount certificate**: Debt; pay lump sum or installments; **fixed amount at maturity**; rare
+- **Which act registers what:** **1940 Act** = **investment companies** (these three types). **1933 Act** = new **securities offerings**. **1934 Act** = **exchanges, broker-dealers, reps**.
 - **Diversified (75-5-10)**: **75%** of assets: no more than **5%** in one issuer, no more than **10%** of a company's voting stock
 - **Board**: At least **40% independent**
 - **Investment adviser**: Picks investments; paid the **management fee** (biggest expense)
@@ -932,6 +940,7 @@ Agreements:
 ### Annuities
 
 - **Variable annuity**: **A security** (securities + insurance license, prospectus). **Investor** bears the risk. Regulated by SEC, FINRA, state insurance
+- **VA features:** growth is **tax-deferred** (**not** tax-free). **Guaranteed lifetime income** once annuitized. **No contribution limit**, but nonqualified money goes in **after tax** (not pretax). **Not liquid** intraday (surrender charges).
 - **Fixed annuity**: **Not a security**; **insurer** bears investment and mortality risk
 - **Fixed indexed annuity**: Floor (often 0%) and a **cap**; insurance, **not a security**
 - **RILA**: Can lose money (buffer); **is a security**
@@ -966,6 +975,7 @@ Payout options:
 - **REIT**: **75%** of assets and income from real estate; pays out **90%** → no corporate tax. Dividends **ordinary income**. **Does not pass through losses**
 - **REIT types**: **Equity** (owns property, rents), **mortgage** (loans; hurt when rates **rise**), **hybrid** (both)
 - **REIT listing**: **Listed** (liquid), **non-traded** (illiquid, ~10% fees), **private**
+- **REITs are not investment companies** (not registered under the 1940 Act). They're companies that qualify for tax pass-through under **Subchapter M** of the tax code. **Listed REITs are liquid.**
 - **DPP**: Usually an LP. **Flow-through** of income **and losses** (passive). **Illiquid**. **K-1**; IRS may disallow deductions
 - **General partner**: Manages; **unlimited liability**; can't compete with or borrow from the partnership
 - **Limited partners**: Liability limited to investment; **vote**, **inspect books**, **sue the GP**; **can't manage**
@@ -1126,7 +1136,7 @@ Payout options:
 - **JTWROS**: Equal shares; **survivor gets all**. **Any adults**
 - **TIC**: Unequal shares allowed; share goes to the **estate**
 - **Joint rules**: Owners must be **adults**. Any owner trades; **checks to all owners**
-- **UTMA / UGMA**: **One custodian, one minor**; in the **custodian's name for the minor**; **irrevocable**; **minor's SSN**; minor pays tax. **No margin, short sales, uncovered options**. Minor dies → **minor's estate**
+- **UTMA / UGMA** (custodian may buy stocks, funds, even **junk bonds**; what's banned is **margin, short sales, uncovered options**): **One custodian, one minor**; in the **custodian's name for the minor**; **irrevocable**; **minor's SSN**; minor pays tax. **No margin, short sales, uncovered options**. Minor dies → **minor's estate**
 - **Trust**: Margin only if the trust document **says so**
 - **Partnership**: Margin allowed **unless the agreement restricts** it
 - **Corporate**: Margin needs a resolution and credit agreement; charter must **not prohibit** it
@@ -1136,12 +1146,14 @@ Payout options:
 - **Prime brokerage**: the **prime broker** gives **custody, clearing and margin loans**; trades may be executed by other (executing) brokers. Used by hedge funds and big traders
 - **TOD**: Passes only at death; kept from the heir's creditors now (a joint owner has access today)
 - **Irrevocable trust**: Changed only with the **beneficiary's consent**
+- **Revocable living trust**: grantor can **add or remove** assets and **pays the tax** while alive. Purpose = **avoid probate**, **not** estate taxes (assets stay in the estate).
 - **UTMA vs UGMA**: UGMA holds only **securities, cash, insurance**; UTMA can also hold **real estate** and other property. Both: one custodian, one minor, gift irrevocable.
 - **Duplicate statements** to a third party need the customer's **written** instruction.
 
 ### Discretion and powers of attorney
 
 - **Discretion** = rep picks **asset, action or amount**. Needs **written authorization** first, **principal approval** of the account, a principal **approves each order promptly in writing**, frequent review.
+- **Discretionary authorization** = the customer's **written** consent (trading POA) **before** the first trade. Not verbal, not another rep's approval, not a notice after each trade.
 - **Time and price only** ("buy 500 XYZ when the price is right") = **not discretionary**; no written authority; **that day only**.
 - **Limited (trading) POA** = trade, not withdraw. **Full** = trade and withdraw. **Durable** = survives incapacity. All POAs **end at death**.
 - **Fiduciaries:** trustee, UTMA custodian, executor, administrator, guardian. **Not** a joint owner or beneficiary.
@@ -1161,7 +1173,7 @@ Payout options:
 
 ### Education and ABLE
 
-- **529**: **Savings** or **prepaid tuition** (locks today's prices). **Municipal fund security**. **No income limit**. Not federally deductible (some states deduct). Qualified withdrawals tax-free
+- **529**: **Savings** or **prepaid tuition** (locks today's prices). **Municipal fund security**. **No income limit**. **Maximum contribution set by each state** (lifetime cap per beneficiary; no IRS annual limit). Beneficiary can be **any age**. Most plans don't require residency. (The under-18 rule is **Coverdell**, not 529.) Not federally deductible (some states deduct). Qualified withdrawals tax-free
 - **529 qualified**:
   - Tuition, fees, books, supplies, computers
   - **Room and board** (half-time+)
@@ -1506,7 +1518,7 @@ Exams:
 ### Investor categories
 
 - **Accredited: income**: Over **$200,000** each of the last **2 years**
-- **Accredited: joint income**: Over **$300,000**
+- **Accredited: joint income** (married couple): Over **$300,000** each of the last **2 years**
 - **Accredited: net worth**: Over **$1 million**, excluding the home
 - **Accredited: license**: Series **7, 65 or 82**
 - **Qualified purchaser**: Individual **$5 million+** in investments
@@ -1585,6 +1597,8 @@ Exams:
 - **AWC**: Settle without admitting or denying
 - **Minor rule violation**: Fine up to **$2,500**
 - **Penalties**: Censure, fine, suspension, **expulsion** (firm), **bar** (person). **Only courts jail**
+- **SEC penalties** (civil): fines, limits on activities, suspend or **revoke registration**. **No jail**: criminal cases go to the **DOJ**.
+- **Which FINRA code:** **Code of Arbitration** = **money disputes** (e.g. a customer disputing charges). **Code of Procedure** = **rule violations** (discipline). **UPC** = how trades settle between firms. **Conduct Rules** = how members must behave.
 
 **Arbitration:**
 
