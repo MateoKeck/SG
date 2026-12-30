@@ -392,9 +392,16 @@ Debt, **1 year or less**, high quality, liquid; many sold at a **discount**. Nev
 
 ### Long or short, opening or closing
 
-- **Opening sale = selling short**: sell shares you don't own (bearish)
-- **Closing purchase = covering**: buy back a short
-- **Closing sale = selling long**: sell shares you own
+| Order | What it does | Position afterward |
+| --- | --- | --- |
+| **Opening purchase** (buy to open) | Buy something you didn't have | **Long**: you **own** it (rights) |
+| **Closing sale** (sell to close) = **selling long** | Sell what you own | Out of the long |
+| **Opening sale** (sell to open, write) = **selling short** | Sell what you don't own (bearish) | **Short**: you **owe** it (obligation) |
+| **Closing purchase** (buy to close) = **covering** | Buy back what you owe | Out of the short |
+
+- **Rule: close with the opposite of what opened it.** Opened with a buy → closing sale. Opened with a sale → closing purchase.
+- Own stock, now bearish → **sell to close** (never "sell to open"). Short 500 shares → **buy to close**.
+- **Long sale vs short sale** depends on whether you **own** the shares, not on the word "sell".
 
 - **Default = long.** Short only if the question says borrowed, sold to open, wrote, or bearish.
 - **Short sales only in a margin account.**
