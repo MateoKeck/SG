@@ -603,17 +603,17 @@ How long an order lasts:
 
 1. **Pre-filing**: Pick an underwriter (**bake-off**), **letter of intent**. No selling or advertising
 2. **Filing**: **Registration statement** (Form S-1) filed with the SEC (**1933 Act**)
-3. **Cooling-off**: Starts at filing; at least **20 days**. Red herring, IOIs, tombstone, **road show**, **due diligence meeting**, **blue-skying**
+3. **Cooling-off**: Starts at filing; at least **20 calendar days** (not business days). Red herring, IOIs, tombstone, **road show**, **due diligence meeting**, **blue-skying**
 4. **Effective date**: Sales confirmed; payment accepted; **final prospectus** delivered
 5. **Stabilization**: Manager bids **at or below the offering price**; legal, disclosed
 6. **Aftermarket**: Prospectus delivery continues (below)
 
-- Effective **20 days after filing** unless accelerated or stopped; an amendment restarts the 20 days.
+- Effective **20 calendar days after filing** (weekends count) unless accelerated or stopped; an amendment restarts the 20 days.
 
 ### Prospectus: every document, what's in it, who gets it
 
 <figure class="diagram" data-fig="rv-prosp-time" style="max-width:600px">
-<svg class="dg r" viewBox="0 0 560 330" role="img" aria-label="Prospectus timeline. Pre-filing: no offers and no documents. Filing with the SEC starts the cooling-off period of at least 20 days: preliminary prospectus (red herring), tombstone, free writing prospectus and indications of interest, but no sales. Effective date: final prospectus, sales and confirmations. Aftermarket: dealers keep delivering the final prospectus to secondary-market buyers for 0, 25, 40 or 90 days.">
+<svg class="dg r" viewBox="0 0 560 330" role="img" aria-label="Prospectus timeline. Pre-filing: no offers and no documents. Filing with the SEC starts the cooling-off period of at least 20 calendar days: preliminary prospectus (red herring), tombstone, free writing prospectus and indications of interest, but no sales. Effective date: final prospectus, sales and confirmations. Aftermarket: dealers keep delivering the final prospectus to secondary-market buyers for 0, 25, 40 or 90 days.">
 <text x="280" y="18" text-anchor="middle" class="b">Which prospectus, when</text>
 <rect class="box" x="40" y="32" width="480" height="56" rx="8" stroke-width="1.5"/>
 <text x="280.0" y="56.5" text-anchor="middle" class="b">1. Pre-filing</text>
@@ -621,7 +621,7 @@ How long an order lasts:
 <line class="ln-ink" x1="280" y1="88" x2="280.0" y2="94.0" stroke-width="2"/>
 <polygon class="fill-ink" points="280,104 274.5,94.0 285.5,94.0"/>
 <rect class="box-trap" x="40" y="104" width="480" height="56" rx="8" stroke-width="1.5"/>
-<text x="280.0" y="128.5" text-anchor="middle" class="b">2. Cooling-off (20+ days after filing)</text>
+<text x="280.0" y="128.5" text-anchor="middle" class="b">2. Cooling-off (20+ calendar days)</text>
 <text x="280.0" y="144.5" text-anchor="middle" class="sm">Red herring, tombstone, FWP, IOIs. NO sales</text>
 <line class="ln-ink" x1="280" y1="160" x2="280.0" y2="166.0" stroke-width="2"/>
 <polygon class="fill-ink" points="280,176 274.5,166.0 285.5,166.0"/>
@@ -672,7 +672,7 @@ How long an order lasts:
 | Can take orders or money | **No** (IOIs only) | **Yes** |
 | Delivery rule | IPO: **48 hours before the confirmation** (15c2-8) | **With or before** the confirmation |
 
-**During cooling-off (20 days minimum):**
+**During cooling-off (20 calendar days minimum, not business days):**
 
 - **May:** hand out the red herring, run a tombstone, take **indications of interest** (not binding), road show, **due diligence meeting**, blue-sky the issue.
 - **May not:** sell, take **orders** or **money**, send sales literature, or mark up the red herring (no highlighting or notes on it).
@@ -1941,7 +1941,7 @@ Economic theories:
 | **7 days** | Fund pays redemptions |
 | **15 days** | File a CTR |
 | **15 days** | Return the options agreement |
-| **20 days** | Cooling-off minimum |
+| **20 calendar days** | Cooling-off minimum (not business days) |
 | **20 business days** | Tender offer open |
 | **30 days** | File a SAR |
 | **60 days** | SAR max, no suspect |
