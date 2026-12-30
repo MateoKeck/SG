@@ -1411,6 +1411,18 @@ Payout options:
 - **Excess SIPC** = private insurance above the limits; still no market losses.
 - **SIPC not required:** firms selling **only mutual funds, variable annuities or insurance**; advisers; mainly foreign firms.
 
+**Who wrote the rule? Read the name:**
+
+| Name looks like | Written by | Examples |
+| --- | --- | --- |
+| **Regulation T or U** | **Federal Reserve** | Reg T (margin), Reg U (bank loans) |
+| **Regulation + other letter or name** | **SEC** | Reg D, A, S, M, BI, S-P, SHO, FD |
+| **Rule tied to an Act** (dash or low number) | **SEC** | 144, 147, 10b-5, 15c3-3, 17a-4 |
+| **Rule + 4 digits** | **FINRA** | 2111, 3110, 3270, 5130 |
+| **Rule G-##** | **MSRB** (FINRA enforces) | G-37, G-17, G-20 |
+
+- **Short version:** "Regulation" = federal (**T and U = Fed**, the rest **SEC**). Dash or low number = **SEC**. Four digits = **FINRA**. **G** = **MSRB**.
+
 ### Securities laws
 
 - **1933 Act** ("paper act," "truth in securities"): **New issues**: registration, prospectus
