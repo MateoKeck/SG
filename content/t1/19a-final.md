@@ -326,10 +326,12 @@ Credit analysis:
 | T-bills, STRIPS | Taxable | **Exempt** (state and local) | At maturity |
 | T-notes, T-bonds, TIPS | Taxable | **Exempt** | Every 6 months |
 | **GNMA, FNMA, FHLMC** | Taxable | **Taxable** | Monthly |
-| Municipal | **Exempt** | Exempt only in the **issuing state** | Every 6 months |
+| **Municipal (GO and revenue)** | **Exempt** | Exempt only in the **issuing state** | Every 6 months |
+| **Territory** (Puerto Rico, Guam, USVI) | Exempt | **Exempt in every state** | Every 6 months |
 
 - **Munis suit high tax brackets** (the tax-equivalent yield is highest for them). They're a poor fit for **IRAs and other tax-exempt accounts**.
-| **Territory** (Puerto Rico, Guam, USVI) | Exempt | **Exempt in every state** | Every 6 months |
+- **Muni exceptions:** **private activity** bonds can trigger the **AMT**; **capital gains** on a muni are taxable (only the interest is exempt).
+- Example: a Utah resident owns a Utah GO bond → no federal tax, no Utah tax. A California GO bond → no federal tax, but **Utah taxes it**.
 
 - **Triple tax-free:** territory bonds; in-state muni for a resident of that state and city.
 
