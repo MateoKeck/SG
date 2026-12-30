@@ -591,6 +591,8 @@ How long an order lasts:
   - **New issues for 30 days** (incl. open-end funds)
   - **Options** (pay 100%)
   - Anything in an **IRA or UTMA**
+- **Exempt from Reg T** (Treasuries like **T-notes**, agencies, **munis**): the **firm** sets the margin. Mutual funds aren't exempt; they're just **not marginable** at purchase.
+- **Broker call loan rate** (bank lends to the firm for margin loans): usually **slightly above** other short-term rates.
 - **Margin agreement:** **credit** agreement, **hypothecation** agreement (**required**), **loan consent** (**optional**: lend to short sellers).
 - **Hypothecation** = customer pledges to the firm; **rehypothecation** = firm pledges to a bank, up to **140%** of the debit balance.
 - **Frozen account** (failed Reg T call or **freeriding**): **90 days**, buys need **cash in advance**.
@@ -919,6 +921,7 @@ Agreements:
 - **Breakpoints**: Class A. Person, spouse, minor children, trust, corporation. **Not** an investment club
 - **Letter of intent**: **13 months**; backdate **90 days**; escrowed shares; not binding (miss → higher charge)
 - **Rights of accumulation**: Total value held in the family; no time limit
+- **Owner of record:** a mutual fund buyer is an owner of record **the day the purchase takes place**.
 - **Exchange privilege**: Same family at NAV; **still a taxable sale**
 - **Breakpoint sale**: Selling just below a breakpoint: **prohibited**
 
@@ -1680,7 +1683,7 @@ Exams:
 **3 years:**
 - **Communications**
 - **Confirmations** and **order tickets**
-- Trial balances, compensation records, compliance manuals
+- Trial balances, **monthly financial reports (FOCUS)**, compensation records, compliance manuals
 - U4/U5 and fingerprints, after the person leaves
 
 ## Economy and risk
