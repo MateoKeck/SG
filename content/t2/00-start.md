@@ -18,9 +18,9 @@ T2 is a state-law exam written by NASAA, the association of state securities reg
 | Time | 75 minutes, about 69 seconds per question |
 | Passing score | 43 of 60 correct (72%) |
 | Fee | $147 |
-| Prerequisites | None. It needs no SIE first and no sponsoring firm. |
+| Prerequisites | None. It needs no T1 first and no sponsoring firm. |
 | Law tested | The Uniform Securities Act of 1956 as amended, plus NASAA's model rules and policy statements |
-| Retake wait | 30 days after a first or second fail. After a third: 180 days, falling to 60 days from January 4, 2027. |
+| Retake wait | 30 days after a first or second fail. After a third: 60 days for enrollments opened from January 4, 2027 (180 days before). |
 
 | Topic | Share | Scored questions |
 | --- | --- | --- |
@@ -49,43 +49,79 @@ Read questions for the words except, not, always and only. T2 questions are shor
 
 ## Chapter map
 
-The guide has eight topic pages that together cover NASAA's eight exam topics, plus a practice exam and two reference pages.
+The guide has eight topic pages that together cover NASAA's eight exam topics, plus practice and review pages.
 
 | Tab | Covers | Exam weight |
 | --- | --- | --- |
 | [1 Key definitions](#t2-1) | Person, security, issuer, offer, sale, the four professionals, excluded versus exempt | The base for every topic |
-| [2 Broker-dealers](#t2-2) | Who is a broker-dealer, registration, duties after registration | 12% |
-| [3 Agents](#t2-3) | Who is an agent, registration, changing firms, commissions | 13% |
-| [4 Advisers and IARs](#t2-4) | Who is an adviser, state or SEC registration, adviser duties, IARs | 10% |
+| [2 Broker-dealers](#t2-2) | Who is a broker-dealer, registration, moving customers, duties after registration, supervision | 12% |
+| [3 Agents](#t2-3) | Who is an agent, registration, U4 and U5, changing firms, outside accounts, commissions | 13% |
+| [4 Advisers and IARs](#t2-4) | Who is an adviser, state or SEC registration, contracts, custody, the 2026 advertising rule, IARs | 10% |
 | [5 Securities and issuers](#t2-5) | Registering securities, federal covered securities, exemptions | 9% |
 | [6 Administrator and remedies](#t2-6) | The Administrator's powers, jurisdiction, penalties, rescission, antifraud | 11% |
-| [7 Communications](#t2-7) | Disclosures, forbidden statements, customer agreements, advertising, social media | 20% |
-| [8 Ethical practices](#t2-8) | Compensation, customer assets, unethical practices, manipulation, vulnerable adults | 25% |
-| [Practice exam](#t2-exam) | 60 questions weighted like the real exam, with answers and reasons |  |
+| [7 Communications](#t2-7) | Disclosures, forbidden statements, customer agreements, advertising, social media, privacy | 20% |
+| [8 Ethical practices](#t2-8) | Standards of care, compensation, customer assets, unethical practices, manipulation, vulnerable adults | 25% |
+| [Final review (1 hour)](#t2-final) | The whole exam in one sitting, for the last days before the test |  |
+| [Key words](#t2-keywords) | Every term and number, grouped by topic |  |
 | [Cheat sheets](#t2-cheats) | Synonyms, who must register, numbers, exemption lists, state versus FINRA rules |  |
 | [Glossary](#t2-glossary) | A to Z terms in plain English |  |
+| [Question bank](#t2-quiz) | About 300 original questions tagged by topic |  |
+| [Practice exam](#t2-exam) | 60 questions weighted like the real exam, with answers and reasons |  |
 
-## Two-week study plan
+For more practice, [Question bank](#t2-quiz) holds about 300 further questions. Build a quiz from any mix of topics and drill the ones you missed. None of them repeat the Practice exam.
 
-T2 is short and dense. Two weeks of about 90 minutes a night is enough if the practice exam is taken seriously.
+## Rules that changed recently
 
-| Days | Focus | pages |
-| --- | --- | --- |
-| 1 to 2 | Vocabulary | [1 Key definitions](#t2-1) |
-| 3 to 5 | Who must register | 2 Broker-dealers, 3 Agents, 4 Advisers and IARs |
-| 6 to 7 | What must register, and enforcement | 5 Securities and issuers, 6 Administrator and remedies |
-| 8 to 10 | Conduct, which is 45% of the exam | 7 Communications, 8 Ethical practices |
-| 11 to 12 | Timed practice exam, then re-read every topic missed | [Practice exam](#t2-exam), [Cheat sheets](#t2-cheats) |
-| 13 to 14 | Second pass on weak pages, then repeat the practice exam |  |
+Older study materials may still show the old versions. Learn the current rule and recognize the old one as a wrong answer.
+
+| Topic | Old rule | Current rule | In force since |
+| --- | --- | --- | --- |
+| Adviser testimonials and endorsements | Banned in NASAA's model rule | Allowed with disclosure and oversight, matching the SEC Marketing Rule. Each state must adopt it. | Tested on T2 from January 11, 2027 |
+| Retake wait after a 3rd failure | 180 days | 60 days | January 4, 2027 |
+| Qualified client for performance fees | $1.1 million managed or $2.2 million net worth | $1.4 million managed or more than $2.7 million net worth | June 29, 2026 |
+| Regulation S-P breach notice | No federal deadline | Notify affected customers within 30 days | June 3, 2026, for all firms |
+
+See [4 Advisers and IARs](#t2-4) for the full advertising rule.
+
+## Study plan to the exam
+
+The exam is around Friday, January 29 to Monday, February 1, 2027. The plan below finishes on Thursday, January 28. Each day is about 90 minutes.
+
+### Before January 18: head start
+
+- Read [1 Key definitions](#t2-1) once.
+- Drill flashcards in short sessions whenever there is time.
+- Nothing here is required. The dated plan below covers everything.
+
+### January 18 to 28
+
+| Date | Plan |
+| --- | --- |
+| Mon, Jan 18 | Vocabulary: [1 Key definitions](#t2-1) |
+| Tue, Jan 19 | Who registers, firms: [2 Broker-dealers](#t2-2) |
+| Wed, Jan 20 | Who registers, individuals: [3 Agents](#t2-3) |
+| Thu, Jan 21 | Advisers, IARs and the 2026 ad rule: [4 Advisers and IARs](#t2-4) |
+| Fri, Jan 22 | What must register: [5 Securities and issuers](#t2-5) |
+| Sat, Jan 23 | Enforcement: [6 Administrator and remedies](#t2-6) |
+| Sun, Jan 24 | 20% of the exam: [7 Communications](#t2-7) |
+| Mon, Jan 25 | 25% of the exam: [8 Ethical practices](#t2-8) |
+| Tue, Jan 26 | Timed [Practice exam](#t2-exam) in 75 minutes, then re-read every topic missed |
+| Wed, Jan 27 | [Question bank](#t2-quiz) on weak topics, then [Cheat sheets](#t2-cheats) |
+| Thu, Jan 28 | [Final review (1 hour)](#t2-final), then [Key words](#t2-keywords) |
+| Jan 29 to Feb 1 | Exam day. Skim the [Final review](#t2-final) that morning if time allows. |
+
+- After each topic page, answer its Check yourself questions and 10 questions from the bank on that topic.
+- On the practice exam, 43 of 60 passes. Aim for 50 or more before exam day.
+- If the exam is on February 1, use the extra days for more bank questions on weak topics.
 
 Product basics such as options, margin and mutual fund charges are explained in [T1](#t1-start). This guide repeats only what T2 itself asks.
 
 ## Sources
 
-Exam facts were checked against these pages on December 11, 2026.
+Exam facts were checked against these pages on December 31, 2026.
 
-- [NASAA Series 63 exam study guide](https://www.nasaa.org/wp-content/uploads/2023/09/NASAA-Series-63-Exam-Study-Guide.pdf) for the eight topics, their weights and the law tested.
-- [FINRA: Series 63 exam page](https://www.finra.org/registration-exams-ce/qualification-exams/series63) for format, fee and retake rules.
+- [NASAA exams page](https://www.nasaa.org/exams/) for the eight topics, their weights and the law tested.
+- [FINRA qualification exams](https://www.finra.org/registration-exams-ce/qualification-exams) for format, fee and retake rules.
 
 ## The other guides
 

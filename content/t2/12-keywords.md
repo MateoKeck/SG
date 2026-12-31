@@ -14,6 +14,7 @@ Every word and number in this guide on one sheet. Words that belong together sit
 - Blue-sky law
 - NASAA
 - NSMIA
+- Self-regulatory organization
 ~ The Administrator's powers
 
 ## Who the Act covers
@@ -62,17 +63,19 @@ Every word and number in this guide on one sheet. Words that belong together sit
 > The same clock runs for broker-dealers, agents, advisers and IARs.
 - Registration effective date
 - Registration expiry
-= Registration takes effect: Noon on the 30th day after filing
-= Registration expires: December 31
-= Withdrawal takes effect: 30 days after filing
-= Administrator's reach after a withdrawal: 1 more year
-= Existing customer moves to a new state: 30 days to register there
+= Reg­is­tra­tion takes effect: Noon on the 30th day after filing
+= Reg­is­tra­tion expires: December 31
+= With­draw­al takes effect: 30 days after filing
+= State's reach after a with­draw­al: 1 more year
+= Moving customer, account age: Open 30 days or more
+= Moving customer, agent files: Within 10 business days
+= Moving customer, agent's bridge: Up to 60 days after filing
 
 ## Duties after registration
 - Broker-dealer records
 - Inspection
 - Failure to supervise
-= Broker-dealer records kept: 3 years
+= Broker-dealer records kept: Most 3 years, some 6
 = Adviser records kept: 5 years
 
 ## Agents
@@ -83,6 +86,7 @@ Every word and number in this guide on one sheet. Words that belong together sit
 - Form U4
 
 ## Rules while registered
+> When an agent moves, the agent and both firms notify. When an IAR moves, the adviser firm does if state-registered, the IAR if federal covered.
 - Agent transfer notice
 - Dual registration
 - Commission sharing
@@ -107,10 +111,13 @@ Every word and number in this guide on one sheet. Words that belong together sit
 - De minimis exemption
 - Exempt reporting adviser
 - Private fund adviser
-= Registers with the state: Under $100 million under management
+= Reg­is­ters with the state: Under $100 million under man­age­ment
 = May choose state or SEC: $100 million to $110 million
-= Registers with the SEC: $110 million or more
-= De minimis exemption: 5 or fewer clients in the state in 12 months, and no office there
+= Reg­is­ters with the SEC: $110 million or more
+= De minimis ex­emp­tion: 5 or fewer clients (not counting in­sti­tu­tions) in 12 months, no office there
+= Leaves the SEC: Below $90 million
+= IAR of an SEC adviser reg­is­ters: Only where the IAR has a place of business
+= Is an IAR of an SEC adviser: More than 5 clients who are natural persons
 
 ## Adviser paperwork
 - Form ADV
@@ -120,7 +127,7 @@ Every word and number in this guide on one sheet. Words that belong together sit
 - Assignment, of an advisory contract
 - Adviser records
 - Business continuity and succession plan
-= Brochure delivery: 48 hours before signing, or 5 days to cancel afterwards
+= Brochure delivery: 48 hours before signing, or 5 business days to cancel
 
 ## Adviser fees
 - Wrap fee
@@ -134,8 +141,8 @@ Every word and number in this guide on one sheet. Words that belong together sit
 - Qualified custodian
 - Surprise audit
 - Oral discretionary authority
-= Custody statements to clients: At least quarterly
-= Adviser's oral discretion: First 10 business days after the first trade
+= Custody state­ments to clients: At least quar­ter­ly
+= Ad­vis­er's oral dis­cre­tion: Written within 10 business days of the first trade
 
 ## Trading with or for a client
 - Agency cross transaction
@@ -145,6 +152,7 @@ Every word and number in this guide on one sheet. Words that belong together sit
 > One of three must be true: the security is registered, it is exempt (or the transaction is), or it is federal covered.
 - Federal covered security
 - Rule 506 offering
+- Accredited investor
 - Merit review
 - Burden of proving an exemption
 
@@ -157,13 +165,13 @@ Every word and number in this guide on one sheet. Words that belong together sit
 - Escrow of promotional shares
 - Impounding proceeds
 - Stop order
-= A security's registration lasts: 1 year from its effective date
+= A se­cu­ri­ty's reg­is­tra­tion lasts: 1 year from its ef­fec­tive date
 
 ## Exempt securities
 > Exempt because of who issued it, and exempt for good.
 - Exempt security
 - Exempt commercial paper
-= Exempt commercial paper: 9 months or less, $50,000 or more, top three ratings
+= Exempt com­mer­cial paper: 9 months or less, $50,000 or more, top three ratings
 
 ## Exempt transactions
 > Exempt because of how one sale is made, one trade at a time.
@@ -178,7 +186,7 @@ Every word and number in this guide on one sheet. Words that belong together sit
 - Offer to existing security holders
 - Pre-organization subscription
 - Revoking an exemption
-= State private placement: 10 or fewer offers in the state in 12 months
+= State private place­ment: 10 or fewer offers in the state in 12 months
 
 ## The Administrator's powers
 > The Administrator can order someone to stop. Only a court can issue an injunction or send anyone to prison.
@@ -189,6 +197,11 @@ Every word and number in this guide on one sheet. Words that belong together sit
 - Contumacy
 - Cease and desist order
 - Injunction
+- Enjoined
+- Vacate
+- Interpretive opinion
+- No-action letter
+- Good-faith defense
 
 ## Jurisdiction
 > A state's law applies if the offer originated in the state, was directed to it, or was accepted in it.
@@ -203,7 +216,9 @@ Every word and number in this guide on one sheet. Words that belong together sit
 - Revocation
 - Cancellation
 - Withdrawal
-= Conviction look-back: 10 years, for any felony or a securities misdemeanor
+- Bar, of a registrant
+- Censure
+= Con­vic­tion look-back: 10 years, for any felony or a se­cu­ri­ties mis­de­meanor
 
 ## Due process
 - Due process
@@ -224,11 +239,13 @@ Every word and number in this guide on one sheet. Words that belong together sit
 - Civil time limit
 - Rescission
 - Waiver of rights
+- SIPC
 = Criminal maximum: $5,000 fine, 3 years in prison, or both
 = Criminal time limit: 5 years from the offense
-= Civil time limit: 3 years from the sale or 2 years from discovery, whichever is first
-= Civil recovery: Price paid + interest + costs and attorney's fees - income received
-= Rescission offer: The buyer has 30 days to accept
+= Civil time limit: 3 years from the sale or 2 years from dis­cov­ery, which­ever is first
+= Civil recovery: Price paid + interest + costs and at­tor­ney's fees - income received
+= Rescis­sion offer: The buyer has 30 days to accept
+= SIPC limit: $500,000, of which $250,000 cash
 
 ## Telling the truth
 > Registered never means approved. Leaving out a material fact is fraud.
@@ -238,6 +255,7 @@ Every word and number in this guide on one sheet. Words that belong together sit
 - Guaranteed security
 - Capacity
 - Control relationship
+- Order ticket
 
 ## Customer agreements
 - New account form
@@ -246,7 +264,33 @@ Every word and number in this guide on one sheet. Words that belong together sit
 - Options agreement
 - Discretion
 - Third-party trading authorization
-= Options agreement returned: Within 15 days
+= Options agree­ment returned: Within 15 days
+- Credit agreement
+- Loan consent
+- Rehypothecation
+- Margin disclosure statement
+- Options disclosure document
+- Options Clearing Corporation
+- Call option
+- Put option
+
+## Identity and cash at account opening
+> CIP proves who the customer is. It is not a suitability tool.
+- Customer Identification Program
+- Currency transaction report
+= CIP collects: Name, birth date, address, ID number
+= CTR trigger: Cash of more than $10,000
+
+## Selling mutual funds
+> No-load means no front-end or deferred charge, and a 12b-1 or service fee of 0.25% or less.
+- Front-end load
+- Contingent deferred sales charge
+- 12b-1 fee
+- No-load
+- Breakpoint
+- Letter of intent
+- Selling dividends
+= Letter of intent window: 13 months
 
 ## Communications and advertising
 > 25 is the line. More than 25 retail investors in 30 days makes it a retail communication.
@@ -255,11 +299,32 @@ Every word and number in this guide on one sheet. Words that belong together sit
 - Institutional communication
 - Sales literature filing
 - Testimonial
+- Retail investor
+- Solicited order
+= Adviser tes­ti­mo­ni­als allowed, on T2: From January 11, 2027
+= Paid promoter, no agree­ment needed: $1,000 or less in 12 months
 
 ## Social media
 - Static content
 - Interactive content
 - Third-party content
+- Adoption
+- Entanglement
+- Ponzi scheme
+- Affinity fraud
+
+## Privacy and identity theft
+> Reg S-P is about privacy notices and safeguards. Reg S-ID is about catching identity theft.
+- Regulation S-P
+- Nonpublic personal information
+- Opt-out
+- Consumer, under Regulation S-P
+- Regulation S-ID
+- Covered account
+- Identity theft
+- Red flag
+= Breach notice: Within 30 days
+= Opt-out window: 30 days after mailing
 
 ## Standards of care
 > Advisers are fiduciaries all the time. Agents owe best interest when they recommend to retail customers.
@@ -272,10 +337,17 @@ Every word and number in this guide on one sheet. Words that belong together sit
 ## Compensation
 - 5% policy
 - Soft dollars
+- Agency transaction
+- Principal transaction
+- Markup
+- Markdown
+- Confirmation
+- Thinly traded
+- Model fee table
 ~ Rules while registered; Adviser fees
 
 ## Mishandling customers and their money
-> A violation is a violation even if the customer made money.
+> A violation is a violation even if the customer made money. NASAA's agent rule lists borrowing from customers with no written exception.
 - Unsuitable recommendation
 - Churning
 - Unauthorized trading
@@ -288,6 +360,10 @@ Every word and number in this guide on one sheet. Words that belong together sit
 - Outside business activity
 - Withholding a new issue
 - Client confidentiality
+- Blanket recommendation
+- Free lunch seminar
+- Free credit balance
+- Customer protection rule
 
 ## Market manipulation
 > Arbitrage and disclosed stabilization are the legal practices in this group.
@@ -300,6 +376,8 @@ Every word and number in this guide on one sheet. Words that belong together sit
 - Fictitious quote
 - Front running
 - Insider trading
+- Block transaction
+- Material nonpublic information
 - Arbitrage
 - Stabilization
 
@@ -308,5 +386,5 @@ Every word and number in this guide on one sheet. Words that belong together sit
 - Adult protective services
 - Disbursement delay
 - Good-faith immunity
-= Delay on a payment: 15 business days, plus 10 more if a regulator asks
+= Delay on a payment: 15 business days, plus 10 more if an agency asks
 = Notice of a delay: Within 2 business days

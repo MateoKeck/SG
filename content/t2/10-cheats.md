@@ -39,68 +39,152 @@ These are the fast-review tables: synonyms, the numbers to memorize, who must re
 | --- | --- | --- | --- |
 | Broker-dealer or agent | Yes | Anyone | Yes |
 | Broker-dealer or agent | No | Only issuers, broker-dealers, institutions | No |
-| Broker-dealer or agent | No | An existing customer who is visiting | No |
+| Broker-dealer or agent | No | Existing customers who live in another state and are visiting | No |
 | Broker-dealer or agent | No | Retail residents | Yes |
+| Agent | No | An existing customer who moved here for good | Yes, with a 60-day bridge (below) |
 | State-registered adviser | Yes | Anyone | Yes |
 | State-registered adviser | No | Only institutions | No |
-| State-registered adviser | No | 5 or fewer clients in 12 months | No |
+| State-registered adviser | No | 5 or fewer non-institutional clients in 12 months | No |
 | Federal covered adviser | Either | Anyone | No: notice filing only |
-| IAR of a state-registered adviser | Yes, or more than 5 clients |  | Yes |
-| IAR of a federal covered adviser | Yes |  | Yes |
-| IAR of a federal covered adviser | No |  | No |
+| IAR of a state-registered adviser | Either | Clients the IAR serves for the adviser | Yes, unless the adviser is exempt there |
+| IAR of a federal covered adviser | Yes | Even one client | Yes |
+| IAR of a federal covered adviser | No | Any number, even 1,000 | No |
+
+### The moving customer (Exchange Act section 15(i))
+
+- The account must have been open for at least 30 days.
+- The firm must already be registered in the new state.
+- The agent files to register there within 10 business days.
+- The agent may keep serving that customer for up to 60 days after filing.
+- The bridge ends sooner if the state denies the application.
+- A visitor, by contrast, can be served with no time limit.
+
+### The "more than 5 clients" test
+
+- It applies only to IARs of SEC-registered (federal covered) advisers, under SEC Rule 203A-3.
+- Such a person is an IAR only with more than 5 clients who are natural persons.
+- More than 10% of the person's clients must also be natural persons.
+- Natural persons who are qualified clients do not count.
+- It has nothing to do with IARs of state-registered advisers.
 
 ## Never a broker-dealer, agent or adviser
 
 | Definition | Excluded from it |
 | --- | --- |
 | Broker-dealer | Agents, issuers, banks, savings institutions, trust companies |
-| Agent | Clerical staff; an issuer's representative selling certain exempt securities, in exempt transactions, or to employees for no commission |
-| Investment adviser | IARs; banks; lawyers, accountants, teachers and engineers giving incidental advice; broker-dealers giving incidental advice for no special pay; general-circulation publishers; federal covered advisers |
+| Agent | Clerical staff; an issuer's representative selling certain exempt securities, in exempt transactions, certain federal covered securities, or to employees for no commission |
+| Investment adviser | IARs; banks, savings institutions and trust companies; lawyers, accountants, teachers and engineers giving incidental advice; broker-dealers giving incidental advice for no special pay; general-circulation publishers; federal covered advisers |
 | IAR | Clerical staff |
 
 ## Numbers to memorize
+
+### Registration
 
 | Number | What it is |
 | --- | --- |
 | Noon on the 30th day | Any registration of a person becomes effective |
 | December 31 | Every registration of a person expires |
-| 1 year | A securities registration lasts; Administrator's jurisdiction after a withdrawal |
-| 30 days | Withdrawal takes effect; time to accept a rescission offer; window to register after a customer moves |
-| 15 days | Hearing after a summary order; options agreement returned |
-| 60 days | Appeal an order to a court |
-| 3 years from sale, 2 from discovery | Civil time limit, whichever is first |
-| 5 years | Criminal time limit; adviser records |
-| 3 years | Maximum prison term; broker-dealer records |
-| $5,000 | Maximum criminal fine |
-| 10 years | Look-back for convictions |
-| 5 clients in 12 months | Adviser de minimis exemption |
+| 30 days | Withdrawal takes effect |
+| 1 year | Administrator's reach after a withdrawal |
+| 1 year | A security's registration lasts |
+| 30 days | U5 filed after an agent leaves |
+| 10 days | U4 amendment for a statutory disqualification |
+| 30 days | Retake wait after a 1st or 2nd failure |
+| 60 days | Retake wait after a 3rd failure, from January 4, 2027 |
+
+### Moving customers
+
+| Number | What it is |
+| --- | --- |
+| 30 days | Account must be open before the move |
+| 10 business days | Agent files in the new state |
+| 60 days | Agent may keep serving after filing |
+
+### Advisers
+
+| Number | What it is |
+| --- | --- |
+| $100 million | Adviser may choose the SEC instead of the state |
+| $110 million | Adviser must register with the SEC |
+| $90 million | SEC adviser must leave once below it |
+| 5 clients in 12 months | Adviser de minimis limit |
+| 48 hours | Brochure delivered before signing |
+| 5 business days | Right to cancel if the brochure came at signing |
+| 10 business days | Adviser may use oral discretion before written authority |
+| $35,000 | Net worth with custody |
+| $10,000 | Net worth with discretion but no custody |
+| 5 years | Most adviser records kept |
+| $1,000 in 12 months | Paid promoter needing no written agreement |
+| January 11, 2027 | New adviser advertising rule tested from |
+
+### Securities and remedies
+
+| Number | What it is |
+| --- | --- |
 | 10 offerees in 12 months | State private placement |
-| 9 months, $50,000, top three ratings | Exempt commercial paper |
+| 9 months | Exempt commercial paper, longest maturity |
+| $50,000 | Exempt commercial paper, smallest unit |
+| Top three ratings | Exempt commercial paper |
+| 15 days | Hearing set after a request following a summary order |
+| 30 days | Stop order on a fact known at effectiveness |
+| 90 days | Action on an old order known before registration |
+| 60 days | Appeal an order to a court |
+| 30 days | Buyer's time to accept a rescission offer |
+| 3 years from sale | Civil time limit |
+| 2 years from discovery | Civil time limit, whichever comes first |
+| 5 years | Criminal time limit |
+| 3 years | Maximum prison term |
+| $5,000 | Maximum criminal fine |
+| 10 years | Look-back for convictions and other regulators' findings |
 | More than two thirds | Out-of-state circulation that keeps a publication from making an offer in the state |
-| 48 hours or 5 days | Adviser brochure: delivered before signing, or right to cancel after |
-| 10 business days | Adviser may use oral discretion before written authority is needed |
-| $100 million and $110 million | State and SEC registration lines for advisers |
-| 15 plus 10 business days | Hold on a vulnerable adult's disbursement |
-| 65 | Age at which the vulnerable adult rules apply |
+
+### Conduct and customers
+
+| Number | What it is |
+| --- | --- |
+| 3 years | Most broker-dealer records kept |
+| 6 years | Some broker-dealer records: blotters, ledgers, account records |
+| 25 retail investors in 30 days | More than this is a retail communication |
+| 15 days | Options agreement returned after approval |
 | 0.25% | Highest 12b-1 fee a no-load fund may charge |
-| 50% and 25% | Regulation T initial margin and minimum maintenance |
-| $500,000 and $250,000 | SIPC limit and its cash limit |
+| 50% | Regulation T initial margin |
+| 25% | Minimum maintenance, long stock |
+| 30 days | Regulation S-P breach notice |
+| 65 | Age at which the vulnerable adult rules apply |
+| 2 business days | Notice of a delayed disbursement |
+| 15 business days | Hold on a vulnerable adult's disbursement |
+| 10 business days | Extension if an agency asks |
+| $500,000 | SIPC limit |
+| $250,000 | SIPC cash limit |
 
 ## Exempt securities and exempt transactions
 
 | Exempt securities: because of the issuer | Exempt transactions: because of the sale |
 | --- | --- |
 | US government and municipal | Isolated non-issuer |
-| Recognized foreign governments | Unsolicited brokerage order |
-| Banks, savings institutions, trust companies | Between issuers and underwriters |
+| Recognized foreign governments, and Canadian provinces and cities | Non-issuer trades in seasoned securities |
+| Banks, savings institutions, trust companies | Unsolicited brokerage order |
+| Savings and loans and credit unions, as qualified | Between issuers and underwriters |
 | Insurance company stock | By executors, sheriffs, receivers, guardians, trustees in bankruptcy |
 | Public utilities and railroads | To institutions |
 | Exchange-listed securities | Private placement: 10 offerees |
 | Nonprofits | Pledgee selling collateral |
 | Top-rated commercial paper | To existing security holders, no commission |
 | Employee benefit plans | Pre-organization subscriptions |
+|  | Whole mortgage notes |
+|  | Offers, not sales, while a registration is pending with the state and the SEC |
 
-The Administrator may revoke any exempt transaction. Among exempt securities, only the nonprofit and employee benefit plan exemptions can be revoked.
+### Which exemptions the Administrator may deny or revoke
+
+| Exemption | May the Administrator take it away |
+| --- | --- |
+| Any exempt transaction | Yes |
+| Nonprofit and employee benefit plan securities | Yes |
+| Exchange-listed securities | Yes in NASAA's amended text, though federal law makes them federal covered |
+| Government, bank, insurance, utility and commercial paper securities | No |
+
+- It acts by order, with notice, a chance for a hearing and written findings.
+- The order cannot reach back to past sales.
 
 ## The Administrator: can and cannot
 
@@ -109,7 +193,7 @@ The Administrator may revoke any exempt transaction. Among exempt securities, on
 | Make rules and issue orders | Change the Act |
 | Investigate in or out of state and subpoena records | Enforce a subpoena without a court |
 | Issue a cease and desist order with no hearing | Issue an injunction |
-| Suspend summarily, then grant a hearing within 15 days | Deny, suspend or revoke finally without notice, a hearing and written findings |
+| Suspend summarily, then set a hearing within 15 days of a written request | Deny, suspend or revoke finally without notice, a hearing and written findings |
 | Deny, suspend, revoke, cancel | Deny for lack of experience alone |
 | Require notice filings from federal covered advisers and funds | Register federal covered advisers or securities |
 | Refer criminal cases to prosecutors | Prosecute or imprison anyone |
@@ -121,12 +205,15 @@ You are studying both sets of rules. These are the places the answers differ by 
 | Topic | State rule (T2) | FINRA or federal rule (T1, T3) |
 | --- | --- | --- |
 | Private placement | 10 offerees in the state in 12 months | Up to 35 non-accredited purchasers under Regulation D |
-| Borrowing from a customer | Only from a lender such as a bank | Also from immediate family and some others, with firm approval |
-| Hold on a vulnerable adult's withdrawal | 15 business days, then 10 more | 15, then 10, then 30 more |
+| Borrowing from a customer | NASAA's agent rule lists it with no written exception. Advisers may borrow from a broker-dealer, an affiliate or a lending institution. | FINRA 3240: immediate family, a bank or other lender, a registered person at the same firm, or an outside relationship, if firm procedures allow |
+| Hold on a vulnerable adult's withdrawal | 15 business days, then 10 more | 15 business days, then 10, then 30 more |
 | Who is protected | 65 or older, or covered by adult protective services law | 65 or older, or 18 and older with an impairment |
-| Records | Broker-dealers 3 years, advisers 5 years | Broker-dealers 3 or 6 years by record type |
+| Records | Advisers 5 years. For broker-dealers, no more than SEC rules: most 3 years, some 6. | For broker-dealers, most 3 years, some 6 |
 | Criminal penalty | $5,000 and 3 years | For insider trading: $5 million and 20 years |
 | Accredited investors | Not used in the state private placement | Central to Regulation D |
+| Adviser testi­mo­nials | NASAA's 2026 model rule allows them with disclosure, once a state adopts it | The SEC Marketing Rule allows them with disclosure |
+
+How to answer a borrowing question: if one choice is a customer that is a bank lending on its normal terms, pick it. That is the one loan FINRA 3240 and NASAA's adviser rule both allow.
 
 ## The pairs most often confused
 
@@ -147,4 +234,7 @@ You are studying both sets of rules. These are the places the answers differ by 
 | Guaranteed security and a guarantee | Third-party backing, versus an agent's unlawful promise |
 | Unauthorized and unsuitable | No approval, versus wrong for the customer |
 | Custody and discretion | Holding assets, versus choosing trades |
-| Agent moving and IAR moving | All three notify, versus the firm or the IAR alone |
+| Agent and IAR discretion | Written before the first trade, versus written within 10 business days |
+| Visiting and moving customer | No time limit, versus a 60-day bridge after filing |
+| De minimis and "more than 5 clients" | A state adviser's exemption, versus the IAR test for SEC advisers |
+| Agent moving and IAR moving | Agent: the agent and both firms notify. IAR: the adviser firms if state-registered, the IAR if federal covered. |

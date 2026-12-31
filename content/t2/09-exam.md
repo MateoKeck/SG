@@ -166,16 +166,16 @@ This is a full-length mock T2: 60 questions in the same proportions as the real 
 
   B. Agents can face a bond requirement but never a net worth requirement.
 
-**15.** An agent registered in State A has a customer who moves permanently to State B. The agent's firm is registered in State B but the agent is not. The agent:
+**15.** An agent registered in State A has a customer whose account has been open for 3 years. The customer moves permanently to State B. The agent's firm is registered in State B but the agent is not. The agent:
 
-- A. May keep serving the customer indefinitely
-- B. Must stop at once
-- C. Has 30 days to register in State B
+- A. May keep serving the customer indefinitely without registering
+- B. Must stop serving the customer at once
+- C. May keep serving the customer for up to 60 days after filing to register in State B
 - D. Need only send State B a letter
 
 * Answer 15
 
-  C. A permanent move starts a 30-day window to register.
+  C. Federal law (Exchange Act section 15(i)) gives a bridge. The account must be at least 30 days old. The agent files in State B within 10 business days. The agent may then keep serving the customer for up to 60 days after filing, or until State B denies the application.
 
 ## Ethical practices (questions 16 to 30)
 
@@ -201,16 +201,16 @@ This is a full-length mock T2: 60 questions in the same proportions as the real 
 
   B. Excessive trading.
 
-**18.** Under NASAA's policy on unethical practices, an agent may borrow money from a customer who is:
+**18.** An agent wants to borrow money from a customer. Which customer is the best answer as a permitted lender?
 
-- A. A close relative
-- B. A bank
-- C. A wealthy long-time client
-- D. A fellow agent
+- A. A wealthy long-time client who offers a low rate
+- B. A customer that is a bank lending on its normal commercial terms
+- C. A retired customer who offers an interest-free loan
+- D. A customer who signs a written consent to the loan
 
 * Answer 18
 
-  B. Only a customer in the business of lending. FINRA's own rule also allows immediate family, but the state policy tested here does not list it.
+  B. NASAA's policy lists an agent's borrowing from a customer as unethical, with no exception written in. A bank lending on its normal terms is the one lender that FINRA 3240 and NASAA's adviser rule both allow, so it is the answer to pick.
 
 **19.** An agent and a customer wish to share the gains and losses of a joint account. This requires:
 
@@ -221,7 +221,7 @@ This is a full-length mock T2: 60 questions in the same proportions as the real 
 
 * Answer 19
 
-  B. Written consent of both, with sharing in proportion to each one's investment.
+  B. NASAA requires written authorization from both the customer and the firm. FINRA 2150 adds that the agent shares only in proportion to the agent's own investment.
 
 **20.** An agent tells a customer: if this stock drops, I will buy it back from you at what you paid. This is:
 
@@ -465,18 +465,18 @@ This is a full-length mock T2: 60 questions in the same proportions as the real 
 
 * Answer 41
 
-  C. Advisers 5 years; broker-dealers 3 years.
+  C. Advisers keep most records 5 years. Broker-dealers keep most records 3 years and some 6.
 
-**42.** An agent may disclose a customer's account information to an outside party:
+**42.** Under NASAA's adviser advertising model rule as amended in 2026, a state-registered adviser wants to quote a paid client's testimonial in an advertisement. Which is true?
 
-- A. Whenever it would help the customer
-- B. With the customer's consent or when the law requires it
-- C. To any family member who asks
-- D. Never, under any circumstances
+- A. Testimonials are banned in every case
+- B. It is allowed if the ad discloses that the person is a client, was paid, and any material conflict, and the adviser oversees it
+- C. It is allowed only with the Administrator's prior written approval
+- D. It is allowed only if the client is an accredited investor
 
 * Answer 42
 
-  B. Consent or legal requirement.
+  B. NASAA adopted the amendments on May 4, 2026 to match the SEC Marketing Rule, and T2 tests them from January 11, 2027. A paid promoter also needs a written agreement unless paid $1,000 or less in 12 months. Each state must still adopt the change.
 
 ## Securities and issuers (questions 43 to 47)
 
@@ -568,7 +568,7 @@ This is a full-length mock T2: 60 questions in the same proportions as the real 
 
 * Answer 50
 
-  A. The de minimis exemption.
+  A. The de minimis exemption. Institutional clients do not count toward the 5.
 
 ## Investment adviser representatives (questions 51 to 53)
 
@@ -592,7 +592,7 @@ This is a full-length mock T2: 60 questions in the same proportions as the real 
 
 * Answer 52
 
-  B. Place of business is the test for IARs of federal covered advisers.
+  B. Place of business is the test for IARs of federal covered advisers. With a place of business in a state, one client is enough. Without one, no number of clients there requires registration.
 
 **53.** An IAR leaves a state-registered adviser. Who notifies the Administrator?
 
@@ -603,7 +603,7 @@ This is a full-length mock T2: 60 questions in the same proportions as the real 
 
 * Answer 53
 
-  B. The firm, when it is state-registered. If the firm were federal covered, the IAR would.
+  B. The firm, when it is state-registered. If the IAR joins another state-registered adviser, that firm notifies too. If the firm were federal covered, the IAR would notify.
 
 ## Remedies and administrative provisions (questions 54 to 60)
 
