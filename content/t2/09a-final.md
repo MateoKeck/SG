@@ -2137,6 +2137,64 @@ SEC Rule **203A-3** (federal covered IARs):
 | **10 business days** | Agency extension |
 | **25 business days** | Total before a court is needed |
 
+## Two answers: prep material vs current rule
+
+Some exam-prep material still teaches an older or simpler answer. Each topic below gives both lines.
+
+- **Exam answer:** what prep material teaches.
+- **Current rule:** what official sources say today.
+- **Test day:** which one to pick.
+
+### Adviser testimonials
+
+- **Exam answer:** A state-registered adviser may never use testimonials.
+- **Current rule:** NASAA's model rule allows testimonials, endorsements and third-party ratings with disclosure and oversight. NASAA adopted it on May 4, 2026. Each state must still adopt it.
+- **Test day:** Questions on this were updated on January 11, 2027. Use the current rule. A misleading testimonial is still fraud under both.
+
+### An agent borrowing from a customer
+
+- **Exam answer:** Allowed only if the customer is a broker-dealer, an affiliate, or a bank or other lender in the lending business.
+- **Current rule:** NASAA's agent rule lists borrowing from or lending to a customer with no exception written in. The exceptions are written into NASAA's adviser rule. FINRA 3240 allows some loans with the firm's written approval.
+- **Test day:** If one choice is a bank lending on its normal terms, pick it. Both lines allow that loan.
+
+### A customer who moves to a new state
+
+- **Exam answer:** The firm has 30 days to keep doing business with the customer.
+- **Current rule:** The account must be open 30 days. The agent files in the new state within 10 business days. The agent may then keep serving the customer for up to 60 days after filing.
+- **Test day:** If "60 days after filing" is a choice, pick it. If the only time limit offered is 30 days, pick that.
+
+### Which exemptions the Administrator can take away
+
+- **Exam answer:** Only 2 exempt securities:
+  - nonprofit securities
+  - investment contracts in employee benefit plans
+- **Current rule:** The 1956 Act's text lists 3. Listed securities are the third. Federal law (NSMIA) now covers most listed securities, so the state cannot reach them.
+- **Test day:** Pick nonprofit and employee benefit plan securities. Any exempt transaction can be denied unless federal law covers it.
+
+### What a rescission offer must pay
+
+- **Exam answer:** The price plus interest, plus attorney's fees and court costs, minus income received.
+- **Current rule:** The 1956 Act's offer is the price plus interest, minus income received. Costs and attorney's fees belong to a lawsuit, not to the offer.
+- **Test day:** A lawsuit recovers fees. An offer avoids the lawsuit. Pick fees for an offer only if no choice without fees fits.
+
+### Electronic records
+
+- **Exam answer:** Electronic records must be WORM (write once, read many).
+- **Current rule:** Since 2022, SEC Rule 17a-4 allows WORM storage or a system with a full audit trail.
+- **Test day:** WORM is never wrong. Pick it if it is offered.
+
+### Retake wait after a third failure
+
+- **Exam answer:** 180 days.
+- **Current rule:** 60 days for enrollments opened from January 4, 2027.
+- **Test day:** This is about your own retakes. It is unlikely to be a question.
+
+### Minors, the dead and the incompetent
+
+- **Exam answer:** None of them is a person.
+- **Current rule:** The Act's text does not list them. It is how the exam treats them.
+- **Test day:** Both lines agree. Not persons. The estate is a person.
+
 ## Traps
 
 ### Definitions

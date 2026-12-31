@@ -238,3 +238,15 @@ How to answer a borrowing question: if one choice is a customer that is a bank l
 | Visiting and moving customer | No time limit, versus a 60-day bridge after filing |
 | De minimis and "more than 5 clients" | A state adviser's exemption, versus the IAR test for SEC advisers |
 | Agent moving and IAR moving | Agent: the agent and both firms notify. IAR: the adviser firms if state-registered, the IAR if federal covered. |
+
+## Two answers: prep material vs current rule
+
+| Topic | Exam answer (prep) | Current rule (official) | Pick on test day |
+| --- | --- | --- | --- |
+| Adviser testimonials | Never allowed | Allowed with disclosure (NASAA, 2026) | Current rule. Questions updated January 11, 2027. |
+| Agent borrowing | Only from a broker-dealer, affiliate or lender | No exception in NASAA's agent text | A bank on normal terms |
+| Moving customer | 30 days | 60-day bridge after filing | 60 days after filing, if offered |
+| Exemptions the Administrator can take | Nonprofit and benefit plan only | Act text adds listed securities | Nonprofit and benefit plan |
+| Rescission offer | Price + interest + fees − income | Price + interest − income | No fees, if offered |
+| Electronic records | WORM | WORM or audit trail | WORM |
+| Retake after 3rd failure | 180 days | 60 days from January 4, 2027 | Not likely tested |
