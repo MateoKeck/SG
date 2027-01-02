@@ -123,7 +123,7 @@ This guide teaches each topic and tests it. Extra question volume still helps mo
 
 ## Sources
 
-- [FINRA: Series 7 exam page and content outline](https://www.finra.org/series7)
+- [FINRA qualification exams](https://www.finra.org/registration-exams-ce/qualification-exams)
 - [FINRA Regulatory Notice 26-10: intraday margin standards](https://www.finra.org/rules-guidance/notices/26-10)
 - [FINRA Regulatory Notice 26-05: gifts](https://www.finra.org/rules-guidance/notices/26-05)
 - [FINRA Regulatory Notice 26-20: Rule 3290](https://www.finra.org/rules-guidance/notices/26-20)
