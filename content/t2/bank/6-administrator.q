@@ -96,7 +96,7 @@ Q Which of these is NOT, by itself, a ground to deny an agent's registration?
 - A felony conviction 8 years ago
 - A false statement on the application
 - An SEC finding against the applicant 3 years ago
-! Lack of experience alone is not enough if training or knowledge qualifies the person. Felonies and other regulators' findings within 10 years are grounds.
+! Lack of experience alone is not enough if training or knowledge qualifies the person. Felonies within 10 years, and another state's or the SEC's order within 5 years, are grounds.
 % 2
 
 Q An agent was convicted of a misdemeanor for shoplifting 4 years ago. Is that a ground to deny registration?
@@ -131,12 +131,12 @@ Q A firm requests withdrawal of its registration while the Administrator is inve
 ! Withdrawal takes effect after 30 days unless a proceeding is pending or begins within that time. The Administrator keeps 1 year to act afterward.
 % 3
 
-Q The Administrator wants to revoke a registration solely because of a court order that was known before the registration became effective. Within what time must the proceeding start?
-+ 90 days
-- 30 days
+Q The Administrator wants to revoke an agent's registration based on a fact the Administrator already knew when the registration became effective. Within what time must the proceeding start?
++ 30 days
+- 90 days
 - 1 year
-- 10 years
-! For an order known before registration, the proceeding must start within 90 days. For a security's stop order on a fact known at effectiveness, the window is 30 days.
+- 5 years
+! Under section 204 of the 1956 Act, a proceeding based on a fact known at effectiveness must start within the next 30 days. The same 30-day window applies to a security's stop order.
 % 3
 
 @ 6 | Due process

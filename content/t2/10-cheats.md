@@ -127,7 +127,7 @@ These are the fast-review tables: synonyms, the numbers to memorize, who must re
 | Top three ratings | Exempt commercial paper |
 | 15 days | Hearing set after a request following a summary order |
 | 30 days | Stop order on a fact known at effectiveness |
-| 90 days | Action on an old order known before registration |
+| 30 days | Action on a fact known when the registration took effect |
 | 60 days | Appeal an order to a court |
 | 30 days | Buyer's time to accept a rescission offer |
 | 3 years from sale | Civil time limit |
@@ -135,7 +135,8 @@ These are the fast-review tables: synonyms, the numbers to memorize, who must re
 | 5 years | Criminal time limit |
 | 3 years | Maximum prison term |
 | $5,000 | Maximum criminal fine |
-| 10 years | Look-back for convictions and other regulators' findings |
+| 10 years | Look-back for convictions |
+| 5 years | Look-back for another state's or the SEC's order (act within 1 year of it) |
 | More than two thirds | Out-of-state circulation that keeps a publication from making an offer in the state |
 
 ### Conduct and customers

@@ -56,6 +56,15 @@ The largest section: about **15** of the 60 scored questions.
 | **Compliance** | Written policies to achieve compliance with the whole rule |
 
 - **Form CRS** (relationship summary) goes to retail customers. It helps with disclosure but is usually **not enough alone**.
+- **Reg BI has no duty to monitor** an account after a recommendation, **unless** the firm **agreed** to monitor it.
+
+| Form CRS | Rule |
+| --- | --- |
+| **Broker-dealer delivers** | Before or at the **earliest** of a recommendation, an order, or opening an account |
+| **Adviser delivers** | Before or when the advisory contract is signed |
+| **Length** | **2 pages**; **4 pages** for a firm that is both a broker-dealer and an adviser |
+| **Update** | Within **30 days** of a material change |
+| **On request** | Deliver within **30 days** |
 - A broker-dealer that is not also a registered adviser is **presumed to violate** Reg BI if it calls itself an "adviser" or "advisor".
 - NASAA's broker-dealer rule now lists **breaking the best-interest standard** as an unethical practice.
 
@@ -94,6 +103,17 @@ Applies to a fiduciary managing money for others, such as a **trustee**.
 | **Sharing commissions** | Only with registered agents of the **same firm** or one under **common control** |
 | **Unregistered persons** | **No** commissions or finder's fees |
 | **Adviser fees** | Reasonable and disclosed. Commissions on top are a conflict to disclose. |
+
+- **The firm's own overhead is not a reason** for a higher markup. "Expense" means the cost of doing **this trade**.
+
+### Churning: the numbers
+
+| Measure | A warning sign |
+| --- | --- |
+| **Turnover rate** (purchases ÷ average equity, a year) | **6** or more |
+| **Cost-to-equity ratio** (costs ÷ average equity) | **20%** or more |
+
+- Churning needs **control** of the account plus **excessive** trading for the firm's benefit.
 
 ### Soft dollars: Exchange Act section 28(e)
 
@@ -302,6 +322,24 @@ Each of these is fraud:
 | **Beyond 25** | **Only a court** |
 | **Immunity** | Good-faith reports and delays are protected |
 
+### FINRA's own hold rule (FINRA 2165)
+
+| Step | Business days |
+| --- | --- |
+| **First hold** | **15** |
+| **Extension by the firm** | **10** more |
+| **Further extension** (firm reported to a state agency or court) | **30** more |
+| **Total before a court is needed** | **55** |
+
+- NASAA's model act stops at **15 + 10**. FINRA's rule can add **30** more.
+- FINRA 2165 covers **seniors (65 and older)** and **specified adults** aged 18 or older with a mental or physical impairment.
+
+### Gifts and information barriers
+
+- **Gift limit (FINRA 3220):** **$300** per person per year, from **March 30, 2026** (was $100). Also in MSRB G-20 from June 1, 2026.
+- **Information barriers:** a broker-dealer must have **written policies** to stop misuse of **material nonpublic information** (Exchange Act 15(g)). Tools: **watch lists**, **restricted lists**, walls between banking and trading.
+- **Adviser agency cross trades:** prior **written, revocable** consent; disclosure on **each confirmation**; an **annual summary** of them.
+
 ### Cybersecurity and identity theft
 
 - Written policies to protect records and respond to a breach.
@@ -399,6 +437,18 @@ Unethical:
 - FINRA does **not** require the **customer** to sign. A principal signs to accept.
 
 - **Trusted contact not required** for **institutional accounts**: banks, insurers, registered funds, registered advisers, or anyone with **$50 million+** in total assets.
+
+### Who can do what in an account
+
+| Account | Rule |
+| --- | --- |
+| **Joint with right of survivorship** | **Any** owner may trade. Checks go to **all** owners. At a death the survivor owns it all. |
+| **Tenants in common** | Any owner may trade. At a death, that share goes to the **estate**. |
+| **Corporate** | A **corporate resolution** names who may trade. Margin needs the **charter or bylaws** to allow it. |
+| **Trusted contact** | May be called about possible **exploitation**, the customer's **health**, **whereabouts**, or a **guardian, executor, trustee or power of attorney**. **May not trade.** |
+| **Margin credit terms (SEC Rule 10b-16)** | Disclose the **interest terms** when the account opens and on **periodic statements** |
+
+- **Order ticket:** account, buy or sell, security, quantity, order type and price, time, **discretion** marked, **solicited or unsolicited**.
 
 ### Customer identification and cash
 
@@ -726,6 +776,26 @@ Retaking a failed state law exam (NASAA policy):
 | New firm **verifies the U4** | Within **30 calendar days** of filing |
 | New firm **reviews the latest U5** | Within **60 days** of filing the U4 |
 
+### What goes on the U4
+
+- **Personal bankruptcy** within the past **10 years**.
+- **Unpaid judgments and liens**.
+- **Written** customer complaints alleging a **sales practice** violation and damages of **$5,000** or more (within **24 months**).
+- **Felony** charges or convictions, and **investment-related** misdemeanors.
+- **Regulatory** actions, terminations for cause.
+
+### Leaving and coming back
+
+- An agent who leaves the business must **requalify by exam** after **2 years**.
+- FINRA's **Maintaining Qualifications Program** can extend that to **5 years** with yearly continuing education.
+- The state law exam result is also good for **2 years** of not being registered.
+
+### Outside work and private securities transactions
+
+- **Outside business activity (FINRA 3270):** **prior written notice** to the firm.
+- **Private securities transaction, with pay (FINRA 3280):** prior written notice; the firm must **approve** and **supervise** it as its own.
+- **Without pay:** prior written notice; the firm **acknowledges** it and may set conditions.
+
 ### Changing firms
 
 | Who moves | Who notifies the Administrator |
@@ -947,6 +1017,18 @@ The state still **registers**, collects **fees** and enforces **antifraud**.
 | **Branch** supervising no one | **Every 3 years** |
 
 - **Hiring:** review the latest **U5** within **60 days**; verify the **U4** within **30 calendar days**.
+- **Heightened supervision** for a hire with a **disciplinary history** (complaints, awards): written, tailored procedures.
+
+| OSJ: an office where any of these happens |
+| --- |
+| **Order execution** or **market making** |
+| **Structuring** public offerings or private placements |
+| **Holding** customer funds or securities |
+| **Final approval** of retail communications or of **new accounts** |
+| **Review** of customer orders |
+| **Supervising** other branches |
+
+- **Form BD:** amend **promptly** when information becomes inaccurate.
 
 ### Successor, cancellation, withdrawal
 
@@ -1090,7 +1172,8 @@ Deny, suspend or revoke needs the **public interest** **plus** a ground:
 - **Willful violation** of securities law.
 - **Felony**, or **securities misdemeanor**, conviction within **10 years**.
 - A securities **injunction**.
-- Another regulator's or SRO's finding within **10 years**.
+- Another state's Administrator or the **SEC** issued an order against the person within the past **5 years**. The Administrator must act within **1 year** of that order.
+- An **SRO** (FINRA, an exchange) suspended or expelled the person.
 - **Dishonest or unethical** practices.
 - **Insolvency** (firms).
 - **Lack of qualification**. **Experience alone is not enough** to deny.
@@ -1105,7 +1188,8 @@ Deny, suspend or revoke needs the **public interest** **plus** a ground:
 - Withdrawal takes effect **30 days** after the request, or sooner if allowed.
 - Withdrawal **blocked** if a revocation or suspension proceeding is pending or starts within those 30 days.
 - The Administrator keeps power for **1 year** after withdrawal.
-- **Old news:** may not suspend or revoke **solely** on an order known before effectiveness unless the proceeding starts within **90 days**.
+- **Old news:** a fact or transaction the Administrator **knew when the registration took effect** can be the basis for a suspension or revocation only if the proceeding starts within **30 days**. The same 30-day window applies to a security's stop order.
+- **A violator who never filed a consent** to service of process: the conduct itself counts as **appointing the Administrator** to receive legal papers.
 - For a **security's** stop order, the window for a fact known at effectiveness is **30 days**.
 
 ### Due process
@@ -1335,7 +1419,7 @@ A **stop order** denies, suspends or revokes a **security's** registration. Need
 | Exempt security | Note |
 | --- | --- |
 | **US government, state and municipal** | |
-| **Foreign governments** with US relations | Canada and its provinces and cities |
+| **Foreign governments** with US diplomatic relations | **National** governments only. Canada's **provinces and their cities** are the only subdivisions named. A Mexican state is **not** exempt. |
 | **Banks, savings institutions, trust companies** | **Not** bank holding companies |
 | **Savings and loans** | Federal, or authorized here |
 | **Credit unions** | Federal, or organized under **this** state's law |
@@ -1365,7 +1449,7 @@ A **stop order** denies, suspends or revokes a **security's** registration. Need
 | **Institutions** | Banks, insurers, funds, pension trusts, broker-dealers. **No minimum size.** |
 | **Private placement** | Below |
 | **Pre-organization** | **10 subscribers**, no commission, **no one pays** yet |
-| **Existing holders** | **No commission** for soliciting |
+| **Existing holders** | **No commission** for soliciting, **except a standby commission** |
 
 ### State private placement
 
@@ -1866,7 +1950,7 @@ SEC Rule **203A-3** (federal covered IARs):
 | --- | --- |
 | **Issuer transaction** | Proceeds go to the **issuer** |
 | **Non-issuer transaction** | Proceeds go to **someone else** |
-| **Fractional oil, gas, mining interest** | **No issuer** |
+| **Certificate of interest in oil, gas or mining titles or leases** | **No issuer** (the 1956 Act says so) |
 | **Offer** | An **attempt** to sell |
 | **Sale** | A **contract** to sell for value |
 
@@ -2027,8 +2111,10 @@ SEC Rule **203A-3** (federal covered IARs):
 | **December 31** | Every person's registration expires |
 | **30 days** | Withdrawal takes effect |
 | **1 year** | Administrator can still act after withdrawal |
-| **90 days** | Act on an old order known before registration |
-| **10 years** | Look-back for convictions and other regulators' findings |
+| **30 days** | Act on a fact known when the registration took effect |
+| **10 years** | Look-back for convictions |
+| **5 years** | Look-back for another state's or the SEC's order |
+| **1 year** | Act on another state's or the SEC's order |
 | **30 days** | U4 amendment |
 | **10 days** | U4 amendment for statutory disqualification |
 | **30 days** | File U5 |
