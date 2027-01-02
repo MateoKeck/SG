@@ -533,6 +533,9 @@ Worked example, currency. Buy 1 euro 110 call at 1.50. The euro ends at $1.14.
 | Margin, more than 9 months left | **75%** of the premium |
 | Tax | Held more than 12 months: **long-term** |
 
+- **Settlement by product:** equity and **ETF options** settle by **delivering shares**. **Index options** (such as SPX) settle in **cash**.
+- **Synthetic long stock:** **long call + short put**, same strike and expiration. Synthetic short: long put + short call.
+
 ### Exercise and assignment
 
 <figure class="diagram" data-fig="fr3-expiration-day" style="max-width:600px">
@@ -971,6 +974,8 @@ Worked example. A 6% corporate bond, 32% bracket.
 - The higher the bracket, the more a municipal bond is worth.
 - **Never** put municipal bonds in an IRA.
 
+- **Insured municipal bonds** carry the **insurer's** rating (or the issuer's own, if higher).
+
 ### Municipal tax treatment
 
 | Item | Federal result |
@@ -1030,6 +1035,8 @@ Other tax points:
 
 - **Bond swap (tax swap):** sell at a loss, buy a bond that is **not substantially identical** (different issuer, or materially different coupon and maturity).
 - **Bank-qualified bond:** issuer sells **$10 million** or less a year. A bank deducts **80%** of its carrying cost.
+
+- **G-17 underwriter disclosures to the issuer:** its role (arm's-length, not a fiduciary), how it is paid, and material conflicts and risks of the deal.
 
 ### MSRB rules
 
@@ -1656,6 +1663,8 @@ Worked example, DCA. $300 invested three times at $10, $15 and $6.
 | Fixed shares | Shares redeemed | Payment |
 | Fixed time | End date | Payment |
 
+- **Closed-end fund IPOs** often fall to a **discount** to NAV after the offering (the sales load comes out of the proceeds).
+
 ### Kinds of funds
 
 | Fund | Suits |
@@ -1722,6 +1731,8 @@ Worked example, daily reset. An index rises 10% then falls 10%.
 - 2x ETF: 100, 120, **96**: down **4%**.
 - Leveraged and inverse ETFs are typically unsuitable for retail customers holding **longer than one trading session** (Regulatory Notice 09-31).
 - Volatility-linked products are **not buy-and-hold** (Regulatory Notice 17-32).
+
+- **ETFs are tax-efficient** because they redeem **in kind** with big investors, so the fund rarely sells and realizes gains.
 
 ### Annuities
 
@@ -1865,6 +1876,8 @@ FINRA Rule 2330 (deferred variable annuities):
 - Another exchange in the past **36 months** is a warning sign.
 - Principal approves within **7 business days** after the office receives it in good order.
 
+- A variable annuity's **separate account** is itself a **registered investment company** (a UIT or open-end fund).
+
 ### Variable life insurance
 
 |  | Variable life | Variable universal life |
@@ -1965,6 +1978,9 @@ FINRA Rule 2310:
 - Statements show a per-unit estimated value.
 - Discretionary purchase needs **prior written approval**.
 
+- **Mortgage REITs** are the most **interest-rate-sensitive** REITs.
+- **Limited partners' rights:** vote on major matters, **inspect the books**, get their share of income, **sue** the general partner. They **may not manage**; doing so risks limited liability.
+
 ### Private funds, placements and structured products
 
 | Product | Key facts |
@@ -2002,6 +2018,8 @@ Fee-based accounts:
 
 - **Reverse churning:** a fee account for a customer who rarely trades.
 - A **loaded fund inside a fee account** charges twice.
+
+- **Funds of hedge funds** charge **two layers** of fees: their own plus the underlying funds'.
 
 ### 529 plans and ABLE accounts
 
@@ -2233,6 +2251,9 @@ Worked example, split. 100 shares, basis $6,000. After a 3-for-2 split:
 | **LIFO** | Newest first, by specific identification |
 | **Average cost** | Mutual funds and DRIPs |
 
+- **Jointly held by spouses:** at the first death, **half** the asset gets a step-up (**full** step-up in community property states).
+- **Gift appreciated stock to charity:** deduct fair market value; no capital gain is recognized.
+
 ### Wash sales
 
 <figure class="diagram" data-fig="fr3-wash-sale-window" style="max-width:600px">
@@ -2281,6 +2302,8 @@ Worked example. Bought 100 at $50. Sold March 1 at $40 ($1,000 loss). Bought bac
 | **Ordinary dividend** | Ordinary rates: most REIT and money market dividends |
 | Any distribution | Taxable **when paid, even if reinvested** |
 | **Dividends received deduction** | A corporation owning under **20%** excludes **50%** |
+
+- **Payments in lieu of dividends** (received while your shares are lent out, e.g. in a margin account) are taxed as **ordinary income**, not qualified dividends.
 
 ### Bond interest
 
@@ -2683,6 +2706,16 @@ When a customer dies: **cancel open orders, freeze the account**, wait for legal
 - **Fiduciary accounts:** prudent investor rule. Margin and options only if the document allows.
 - FINRA Rule 4515: a change of account name after an order needs a **principal's** approval.
 
+| Protection | Limit |
+| --- | --- |
+| **SIPC**, per customer per capacity | **$500,000** |
+| of which **cash** | **$250,000** |
+| Not covered | Commodity futures, fixed annuities, currency, market losses |
+
+- **Prime brokerage:** one firm **clears and holds** the assets while the customer (often a hedge fund) trades through **many executing brokers**.
+- **Fully paid lending:** the firm borrows a customer's fully paid shares under a written agreement; lent shares lose SIPC coverage and the customer gets cash **in lieu of dividends**.
+- **ACATS, assets the new firm can't hold** (for example a proprietary fund): the customer may **liquidate**, **leave them** at the old firm, or have them **registered and shipped** to the customer.
+
 ### Trading authority
 
 <figure class="diagram" data-fig="fr3-authority-ladder" style="max-width:600px">
@@ -2912,6 +2945,9 @@ FINRA Rule 3240 (amended **April 28, 2025**): no borrowing from or lending to cu
 | Coverdell ESA | $2,000 | $2,000 |
 
 - Catch-ups must be **Roth** for workers whose prior-year wages topped **$150,000** (for 2026) or **$155,000** (for 2027).
+
+- **Roth 5-year clock** starts **January 1 of the tax year** of the **first** Roth IRA contribution.
+- **RMD formula:** prior **December 31** balance **÷** the IRS life-expectancy factor (Uniform Lifetime Table).
 
 ### Taking money out
 
@@ -4239,6 +4275,8 @@ Worked example, Sharpe. Fund A 10% with standard deviation 14%. Fund B 8% with 1
 
 ## Communications with the public
 
+- **Open market operations** (the Fed's main tool): **buying** Treasuries adds reserves and **lowers** rates (easing); **selling** drains reserves and **raises** rates (tightening).
+
 ### Three kinds of communication
 
 <figure class="diagram" data-fig="fr3-comm-classes" style="max-width:600px">
@@ -4472,6 +4510,9 @@ Projections:
 - **WKSI:** **$700 million** public float or **$1 billion** of debt. Automatic shelf.
 - Blue-sky methods: **coordination**, **notice filing**, **qualification**.
 
+- **Free writing prospectus:** must carry a **legend** saying a registration statement is on file and where to get the prospectus; filed with the SEC (Rule 433).
+- **Due diligence meeting:** near the end of the cooling-off period, the underwriters and issuer **verify the registration statement** before pricing.
+
 ### Underwriting
 
 | Type | Underwriter is | Unsold shares |
@@ -4662,6 +4703,9 @@ Exempt securities: US government and agency, municipal, **banks** (not holding c
 
 ## Disclosures, statements and records
 
+- **Regulation S:** offerings made **outside the US**; no selling efforts **directed at the US**.
+- **Rule 147A:** intrastate offering that may be **advertised** anywhere (including online) but **sold only to residents** of the state; the issuer may be incorporated out of state if its **principal place of business** is in the state.
+
 ### Investment risks
 
 <figure class="diagram" data-fig="fr3-rate-risks" style="max-width:600px">
@@ -4703,6 +4747,8 @@ Exempt securities: US government and agency, municipal, **banks** (not holding c
 | **Political** | Emerging markets |
 | **Legislative** | Municipals, partnerships |
 | **Opportunity cost** | Money left in low yields |
+
+- **Political risk:** a foreign government's action (expropriation, instability, capital controls) hurting an investment.
 
 ### Account value and profit
 
