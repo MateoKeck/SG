@@ -70,6 +70,10 @@ The largest section: about **15** of the 60 scored questions.
 
 - **Care and cost:** cost is one factor the firm must weigh. Reg BI does **not** require recommending the **cheapest** product.
 
+- **Retail customer** under Reg BI includes a **non-professional legal representative** of a natural person (for example, a family trustee).
+- An **explicit recommendation to hold** is a recommendation.
+- Form CRS: a **yes/no** on disciplinary history, and a pointer to **Investor.gov/CRS**.
+
 ### FINRA 2111 suitability
 
 FINRA 2111 does **not** apply where Reg BI applies.
@@ -81,6 +85,9 @@ FINRA 2111 does **not** apply where Reg BI applies.
 | **Quantitative** | Is the number and size of trades, taken together, **not excessive**? |
 
 - Customer refuses to give financial details: the agent may still accept **unsolicited orders**, but has little basis to recommend anything.
+
+- **Institutional exemption:** for an institution with **$50 million** or more that confirms it is exercising **independent judgment**, the customer-specific part is met.
+- **Leveraged and inverse ETFs** reset **daily**. Usually unsuitable to hold longer.
 
 ### Prudent investor standard (Uniform Prudent Investor Act)
 
@@ -114,6 +121,10 @@ Applies to a fiduciary managing money for others, such as a **trustee**.
 | **Cost-to-equity ratio** (costs ÷ average equity) | **20%** or more |
 
 - Churning needs **control** of the account plus **excessive** trading for the firm's benefit.
+
+- The **5% policy does not apply** to offerings sold at a **prospectus** price.
+- Markup base: the **prevailing market price**, not the firm's old cost.
+- **Proceeds transaction:** sell and buy with the proceeds; figure the charge **as one trade**.
 
 ### Soft dollars: Exchange Act section 28(e)
 
@@ -247,6 +258,15 @@ Each of these is fraud:
 | **Backdating** | **Unethical**, even for a tax benefit |
 | **Free lunch seminars** | Billing a sales pitch as "education only" is **misleading** |
 
+### Adviser practices
+
+- **Trade errors:** the **adviser** pays, not the client.
+- **Best execution:** not just the lowest commission; review it periodically.
+- **Proxy voting:** in the **client's** interest.
+- **Fair allocation** of block trades. **Cherry-picking** winners for favored accounts is fraud.
+- **Scalping:** recommending a stock to sell into the rise. Fraud.
+- **Death of the client ends discretion.** Cancel open orders and take instructions only from the **executor**.
+
 ### Market manipulation
 
 | Scheme | What it is |
@@ -266,6 +286,10 @@ Each of these is fraud:
 - Elements: **material**, **nonpublic**, a **duty breached**, and **trading or tipping**.
 - A **tippee** is liable if the tippee knew or should have known of the breach.
 - SEC civil penalty: up to **3 times** profit made or loss avoided.
+
+- **Temporary insiders:** outside lawyers, accountants, consultants. **Misappropriation theory:** trading on information stolen from a source owed a duty.
+- A **tipper** who gives a tip as a gift is liable even without trading.
+- **Controlling person** penalty: the greater of about **$1 million** (inflation-adjusted) or **3 times** the profit gained or loss avoided.
 
 ### Conflicts of interest
 
@@ -339,6 +363,10 @@ Each of these is fraud:
 - **Gift limit (FINRA 3220):** **$300** per person per year, from **March 30, 2026** (was $100). Also in MSRB G-20 from June 1, 2026.
 - **Information barriers:** a broker-dealer must have **written policies** to stop misuse of **material nonpublic information** (Exchange Act 15(g)). Tools: **watch lists**, **restricted lists**, walls between banking and trading.
 - **Adviser agency cross trades:** prior **written, revocable** consent; disclosure on **each confirmation**; an **annual summary** of them.
+
+- Firms must give **adult protective services** and **law enforcement** access to relevant records.
+- FINRA 2165: notify authorized parties and the **trusted contact** within **2 business days** of placing a hold.
+- FINRA 3210 exemptions also cover **UITs** and **municipal fund securities** (529 plans).
 
 ### Cybersecurity and identity theft
 
@@ -487,6 +515,21 @@ Unethical:
 - **Hypothecation agreement:** pledges securities. Required.
 - **Loan consent:** lets the firm lend them out. **Optional.**
 - **Margin disclosure statement** at opening and **yearly**: you can lose **more than you deposit**, and the firm can sell **without contacting you**.
+
+### Authority and trading rules
+
+| Item | Rule |
+| --- | --- |
+| **Limited power of attorney** | Trading only |
+| **Full power of attorney** | Trading **and** withdrawals |
+| **Freeriding** in a cash account | Account **frozen 90 days** |
+| **Short sales** | Only in a **margin** account |
+| **Uncovered option writing** | A **special risk statement** and firm criteria |
+| **Day trading** | FINRA's **intraday margin** standard replaced the pattern day trader rule and its $25,000 minimum on **June 4, 2026** |
+
+- **No principal pre-approval** needed for a retail piece with **no recommendation**, or one already approved. **Public appearances** follow the content standards, no pre-approval.
+- Hypothetical performance given to a client who **asked for it unprompted** is **not an advertisement** under the 2026 adviser rule.
+- Adviser ads: keep **5 years** from the end of the fiscal year last used; first **2 years** in an appropriate office.
 
 ### Three classes of communication (FINRA 2210)
 
@@ -795,6 +838,14 @@ Retaking a failed state law exam (NASAA policy):
 - **Outside business activity (FINRA 3270):** **prior written notice** to the firm.
 - **Private securities transaction, with pay (FINRA 3280):** prior written notice; the firm must **approve** and **supervise** it as its own.
 - **Without pay:** prior written notice; the firm **acknowledges** it and may set conditions.
+
+### More U4 details
+
+- **Misdemeanors that count:** any involving **fraud, theft** (even shoplifting), **bribery, perjury, forgery, counterfeiting, extortion** or conspiracy to commit one. **Not** a DUI or traffic ticket.
+- **Compromise with creditors** within **10 years** is reportable, like a bankruptcy.
+- **Amend within 30 days** for a name change, a new outside business activity, or a customer arbitration. Marital status is **not** on the U4.
+- History asked for: **10 years** of employment, **5 years** of residence.
+- **Form U5** must report an **internal review** for fraud or wrongful taking.
 
 ### Changing firms
 
@@ -1192,6 +1243,14 @@ Deny, suspend or revoke needs the **public interest** **plus** a ground:
 - **A violator who never filed a consent** to service of process: the conduct itself counts as **appointing the Administrator** to receive legal papers.
 - For a **security's** stop order, the window for a fact known at effectiveness is **30 days**.
 
+### Who the grounds reach
+
+- Grounds for action reach **control persons** of a firm, directly or indirectly.
+- NASAA's lists of unethical practices are **examples, not a complete list**.
+- A state may suspend a **federal covered** offering for an **unpaid notice fee**.
+- A mailed offer is made where it is **directed and received**, including at a **post office** in that state.
+- **Every** applicant files a consent to service of process: broker-dealer, agent, adviser, IAR.
+
 ### Due process
 
 Before a **final order**: **prior notice**, an **opportunity for a hearing**, and **written findings**.
@@ -1283,6 +1342,14 @@ A **buyer** may sue the seller for:
 
 - Fraud found **30 months** after buying: **6 months** left.
 - Suing an **adviser**: fee paid + loss + interest, costs and fees − income.
+
+### Civil suits: the fine print
+
+- **Selling an unregistered security** (or by an unregistered person): **strict liability**. No good-faith defense.
+- **Misstatement:** the seller escapes if it **did not know and could not reasonably have known**. The buyer must **not have known** the statement was false.
+- The buyer may **tender** the security **any time before judgment**.
+- A claim **survives the death** of either side.
+- A court reviewing an order treats the Administrator's findings as **conclusive if supported by substantial evidence**.
 
 ### Rescission
 
@@ -1399,6 +1466,16 @@ Coordination is effective with the SEC if:
 | **Impounding** | Proceeds held until a set amount is raised |
 | **Reports** | **Not more often than quarterly** |
 | **More shares** | By amendment, if price and discounts unchanged |
+
+### Registration: duration and timing
+
+- A registration statement lasts **1 year**, **or longer** while the issuer or an underwriter is still selling the offering.
+- **Registration by notification** (filing) takes effect at **3:00 pm Eastern** on the **second full business day** after filing, if no stop order.
+- **Offers, not sales,** are exempt once registration statements are filed under **both** the state Act and the 1933 Act.
+- **Regulation A Tier 2** is federal covered. **Tier 1** is not.
+- **Not a sale or offer:** a shareholder **merger vote**, and **negotiations between the issuer and underwriters**.
+- **Issuer of a voting trust certificate** or certificate of deposit: the **depositor or manager**.
+- The **institutional exemption** applies even when the institution buys **as a fiduciary**.
 
 ### Stop orders
 
@@ -1555,6 +1632,11 @@ About **3** of 60 scored questions.
 - None needed with **institutional** clients only, or no office and **fewer than 6** clients.
 - The state keeps **antifraud** power.
 - No state **net worth or record** rules apply.
+
+### Counting clients (de minimis)
+
+- A client, their **spouse**, **minor children**, and relatives **sharing the home** count as **one** client.
+- An **adult child** living elsewhere is a **separate** client.
 
 ### Must a state adviser register in the state?
 
@@ -1795,6 +1877,9 @@ A partner, officer, director or employee of an adviser who:
 - **Supervises** any of these.
 
 - **Clerical staff are not IARs.**
+- The definition says "or **other individual**": an **independent contractor** can be an IAR.
+- For an **SEC adviser**, a supervised person who does **not regularly** solicit, meet or communicate with clients is **not** an IAR.
+- No exam retake if the person was **registered as an IAR** within the past **2 years**.
 - A paid **solicitor** is an IAR.
 - **Always an individual.**
 - **No IAR ever registers with the SEC.**
