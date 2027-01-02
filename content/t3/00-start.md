@@ -69,6 +69,7 @@ The guide has 16 topic pages, grouped under FINRA's four job functions, plus a p
 | Review page | Use it for |
 | --- | --- |
 | [Practice exam](#t3-exam) | A full 125-question exam in the real proportions, with explanations and a score sheet |
+| [Final review (2 hours)](#t3-final) | Every fact, formula and worked calculation by topic, plus numbers, traps and changed rules, for the last days before the test |
 | [Cheat sheets](#t3-cheats) | Formulas, the options grid, numbers to memorize and commonly confused pairs |
 | [Glossary](#t3-glossary) | Every key term in one place, each linked to the page that explains it |
 
