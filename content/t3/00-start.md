@@ -18,8 +18,8 @@ T3 qualifies a person to sell almost every kind of security, and it is the longe
 | Time | 3 hours 45 minutes, about 104 seconds per question |
 | Passing score | 72 |
 | Fee | $395 |
-| Requirements | The SIE is a corequisite. A FINRA member firm must sponsor the candidate. |
-| Retake wait | 30 days after a first or second fail and 180 days after a third. From January 19, 2027: 15 days and 60 days. |
+| Requirements | T1 is a corequisite. A FINRA member firm must sponsor the candidate. |
+| Retake wait | From January 19, 2027: 15 days after a first or second fail, 60 days after a third. Before that: 30 days and 180 days. |
 
 | Job function | Share | Scored questions |
 | --- | --- | --- |
@@ -28,7 +28,7 @@ T3 qualifies a person to sell almost every kind of security, and it is the longe
 | 3. Provides information, makes recommendations, transfers assets, keeps records | 73% | 91 |
 | 4. Obtains and verifies instructions; processes and confirms transactions | 11% | 14 |
 
-Function 3 decides the result. Within it, options, municipal bonds, suitability and taxation carry the most questions.
+Function 3 decides the result: 91 of the 125 scored questions. FINRA does not publish how those 91 split among products, so study every product in it.
 
 ## How T3 differs from T1
 
@@ -42,11 +42,19 @@ T1 asks what something is. T3 asks what a customer should do with it, and what h
 
 This guide starts where the T1 guide stops. It does not re-teach definitions; it adds the depth, the arithmetic and the rules. Each page uses the same parts as before: tables, worked examples, same thing different names, do not confuse, and check yourself.
 
-Three rule changes since 2024 affect T3 topics. Trades settle in one business day. The gift limit is $300. The pattern day trader rule ended on June 4, 2026 and intraday margin standards replaced it.
+Several rule changes since 2024 affect T3 topics. The biggest:
+
+- Trades settle in one business day (T+1).
+- The gift limit is $300, under FINRA Rule 3220 and MSRB Rule G-20.
+- The pattern day trader rule ended on June 4, 2026. Intraday margin standards replaced it.
+- Projections and targeted returns are allowed in some communications from February 1, 2027.
+- Exchange overnight trading began on December 6, 2026.
+
+The full list with dates is in the table below.
 
 ## Chapter map
 
-The guide has 16 topic pages, grouped under FINRA's four job functions, plus a practice exam, cheat sheets and a glossary.
+The guide has 15 topic pages, grouped under FINRA's four job functions, plus a final review, a practice exam, cheat sheets, a key words sheet and a glossary.
 
 | Function | Tab | What it covers |
 | --- | --- | --- |
@@ -70,18 +78,25 @@ The guide has 16 topic pages, grouped under FINRA's four job functions, plus a p
 | --- | --- |
 | [Practice exam](#t3-exam) | A full 125-question exam in the real proportions, with explanations and a score sheet |
 | [Final review (2 hours)](#t3-final) | Every fact, formula and worked calculation by topic, plus numbers, traps and changed rules, for the last days before the test |
-| [Cheat sheets](#t3-cheats) | Formulas, the options grid, numbers to memorize and commonly confused pairs |
+| [Cheat sheets](#t3-cheats) | Formulas, the options grid, numbers to memorize, rule changes with dates and commonly confused pairs |
+| [Key words](#t3-keywords) | Every key word and formula, grouped by topic, with other names for the same thing |
 | [Glossary](#t3-glossary) | Every key term in one place, each linked to the page that explains it |
 
 ## Dates and rule changes to know
 
 | Change | Effective | What it means for the exam |
 | --- | --- | --- |
+| Electronic records may use an audit-trail system instead of WORM | May 3, 2023 | WORM is still a correct answer |
 | Settlement shortened to one business day | May 28, 2024 | Regular way is T+1. Regulation T payment is due at T+3. The ex-dividend date is the record date. |
-| Gift limit raised from $100 to $300 | March 30, 2026 | Use $300 a person a year |
-| Pattern day trader rule ended | June 4, 2026, phased in through October 20, 2027 | No $25,000 minimum. Intraday margin standards apply instead. |
+| Rule 3240 on borrowing from and lending to customers amended | April 28, 2025 | Written procedures must allow it, an exception must fit, and notices are written |
 | Fewer unscored questions | October 27, 2025 | 5 unscored questions instead of 10, so 130 on screen. The time allowed did not change. |
+| FINRA gift limit raised from $100 to $300 | March 30, 2026 | Use $300 a person a year |
+| MSRB Rule G-20 gift limit raised to $300 | June 1, 2026 for FINRA-member dealers; December 1, 2026 for bank dealers | Use $300 for municipal gifts too |
+| Pattern day trader rule ended | June 4, 2026, phased in through October 20, 2027 | No $25,000 minimum. Intraday margin standards apply to every margin account instead. |
+| MSRB Rule G-28 follows the prior written consent model | September 16, 2026 | An employee of a municipal dealer needs the employer's consent before opening an account elsewhere |
+| Exchange overnight trading | December 6, 2026 | 23-hour trading 5 days a week. Overnight takes limit orders only. |
 | Shorter waits to retake a failed exam | January 19, 2027 | 15 days after a first or second fail, 60 days after a third |
+| Projections and targeted returns in communications | February 1, 2027 | Allowed only for audiences able to analyze them, with procedures, stated assumptions and records. Still not in mass-market retail pieces. |
 | One rule for outside activities | October 25, 2027 | FINRA Rule 3290 replaces the separate rules on outside business activities and private securities transactions |
 
 Questions written before a change can linger for a while. If an answer choice only makes sense under the old rule, pick the one that matches what FINRA's current outline tests.
@@ -108,7 +123,7 @@ How to work through a page:
 
 Take [Practice exam](#t3-exam) at the start of week 6, and read [Cheat sheets](#t3-cheats) every day that week.
 
-This guide teaches each topic and tests it. Extra question volume still helps most on options and municipal bonds, so if your prep course includes an online question bank, use it for those two topics.
+This guide teaches each topic and tests it. Options and municipal bonds have the most arithmetic, so extra practice questions help most there.
 
 ## On exam day
 
@@ -128,6 +143,10 @@ This guide teaches each topic and tests it. Extra question volume still helps mo
 - [FINRA Regulatory Notice 26-10: intraday margin standards](https://www.finra.org/rules-guidance/notices/26-10)
 - [FINRA Regulatory Notice 26-05: gifts](https://www.finra.org/rules-guidance/notices/26-05)
 - [FINRA Regulatory Notice 26-20: Rule 3290](https://www.finra.org/rules-guidance/notices/26-20)
+- [FINRA Regulatory Notice 26-24: projections and targeted returns](https://www.finra.org/rules-guidance/notices/26-24)
+- [FINRA Regulatory Notice 24-12: Rule 3240](https://www.finra.org/rules-guidance/notices/24-12)
+- [MSRB: Rule G-20 gift limit raised to $300](https://www.msrb.org/Regulation-and-Compliance/MSRB-Amends-Rule-G-20-Increase-Gift-Limit-Consistent-Recent-FINRA)
+- [Nasdaq: 23/5 trading](https://www.nasdaq.com/23-5-trading)
 - [IRS: inflation adjustments for tax year 2027](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts)
 
-Rule numbers and dollar limits were checked against these sources on December 11, 2026. Limits that change every year are marked with their year.
+Rule numbers, dates and dollar limits were checked against these sources on January 2, 2027. Limits that change every year are marked with their year.

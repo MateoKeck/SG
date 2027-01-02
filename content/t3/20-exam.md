@@ -366,7 +366,7 @@ The real exam adds 5 unscored questions that look the same as the rest, so you w
 
 * Answer 31
 
-  **C.** The clearing corporation assigns at random. The firm may then pick the customer at random, first in first out, or by another fair method.
+  **C.** The OCC assigns at random to a clearing firm with a short position in that series. The firm then allocates the notice to one of its short customers by first in, first out, automated random selection or manual random selection, and tells customers in writing which method it uses.
 
 **32.** An S&P 500 index call is exercised. The writer must deliver:
 
@@ -582,13 +582,13 @@ The real exam adds 5 unscored questions that look the same as the rest, so you w
 **51.** A municipal finance professional gives $500 to the campaign of a mayor he is entitled to vote for. The mayor's city issues bonds. What is the result?
 
 - A. Nothing, because he can vote for the mayor
-- B. His firm may not do negotiated underwriting for the city for two years
+- B. His firm may not do municipal securities business, such as negotiated underwriting, with the city for two years
 - C. His firm may not trade any municipal bonds for two years
 - D. He is barred from the industry
 
 * Answer 51
 
-  **B.** The limit is $250 per election for an official he can vote for. Going over it triggers the two-year ban.
+  **B.** MSRB Rule G-37 allows $250 or less per election to an official he can vote for. Going over it bars the firm from municipal securities business with that issuer for two years: negotiated underwritings, private placements, and advisory or remarketing work. Winning a competitive bid is outside the ban, so the firm is not barred from all municipal trading.
 
 **52.** A bond backed by both toll revenues and the state's taxing power is:
 
@@ -957,7 +957,7 @@ The real exam adds 5 unscored questions that look the same as the rest, so you w
 
 * Answer 84
 
-  **C.** Unsolicited trades and established customers are exempt.
+  **C.** Unsolicited trades, established customers and institutional accredited investors are exempt. An established customer has had an account for more than a year, or has bought three penny stocks of different issuers on different days.
 
 **85.** A customer owns 100 shares at $60. The company pays a 20% stock dividend. The customer now has:
 

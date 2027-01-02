@@ -16,6 +16,8 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Generic advertising
 - Fund ranking
 - Bond fund volatility rating
+- Projected performance
+- Rule 482 ad
 
 ## The underwriting syndicate
 > In an Eastern account every member shares the unsold bonds. In a Western account each member answers only for its own.
@@ -40,6 +42,7 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Reallowance
 - Manager's fee
 - Underwriting fee
+- Total takedown
 
 ## Municipal bidding and orders
 > Orders are filled in this order: presale, group net, designated, member.
@@ -53,11 +56,23 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Official statement
 - Good faith deposit
 - Municipal advisor
+- Rule 15c2-12
+- EMMA
+- Unqualified opinion
+- Qualified opinion
+
+## Municipal contributions and gifts
+> A contribution over the G-37 limit bars the firm from municipal securities business with that issuer for 2 years. Winning a competitive bid is outside the ban.
+- Municipal finance professional
+- MSRB Rule G-37
+- Municipal securities business
+- MSRB Rule G-20
 
 ## Refunding
 - Advance refunding
 - Pre-refunded bond
 - Escrowed to maturity
+- Current refunding
 
 ## Registration and the prospectus
 - Cooling-off period
@@ -76,6 +91,7 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Blue-sky registration
 - Pre-filing period
 - Post-effective period
+- Testing the waters
 
 ## Supporting the price of a new issue
 - Stabilization
@@ -83,10 +99,14 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Greenshoe
 - Lock-up
 - Regulation M
+- Syndicate short covering
+- Flipping
 
 ## New issue restrictions
 - New issue rule
 - Restricted person
+- Spinning
+- Quid pro quo allocation
 
 ## Private offerings
 - Regulation D
@@ -116,6 +136,14 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Community property
 - Estate account
 - Guardian account
+- Sole proprietorship
+- Unincorporated association
+
+## Rep conduct with customers
+> Gifts: $300 a person a year. Loans to or from customers: only if firm procedures allow it and an exception fits.
+- Gift limit
+- Rule 3240
+- Account at another firm
 
 ## Retirement plans
 - ERISA
@@ -132,6 +160,12 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Direct rollover
 - Mandatory withholding
 - Early withdrawal penalty
+- Catch-up contribution
+- QDRO
+- Eligible designated beneficiary
+- 529-to-Roth rollover
+- Trump account
+- Health savings account
 
 ## Employee stock options
 - Incentive stock option
@@ -154,6 +188,8 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Switching
 - Twisting
 - Concentration
+- Reverse churning
+- Share class abuse
 
 ## Investment objectives
 - Preservation of capital
@@ -168,6 +204,7 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Sharpe ratio
 - Standard deviation
 - Correlation
+- Holding period return
 = CAPM expected return: Risk-free rate + beta x (market return - risk-free rate)
 = Sharpe ratio: (Return - risk-free rate) / standard deviation
 
@@ -178,6 +215,8 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Active management
 - Growth investing
 - Value investing
+- Efficient market hypothesis
+- Random walk theory
 
 ## Balance sheet and earnings ratios
 - Working capital
@@ -192,6 +231,12 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Price-earnings ratio
 - Dividend payout ratio
 - Return on equity
+- Fully diluted EPS
+- Price-to-book ratio
+- Return on assets
+- Asset turnover
+- Inventory turnover
+- Statement of cash flows
 = Working capital: Current assets - current liabilities
 = Current ratio: Current assets / current liabilities
 = Quick ratio: (Current assets - inventory) / current liabilities
@@ -199,6 +244,10 @@ Every word and formula in this guide on one sheet. Words that belong together si
 = Price-earnings ratio: Market price / earnings per share
 = Dividend payout ratio: Dividend / earnings per share
 = Dividend yield: Dividend / market price
+= Price-to-book ratio: Market price / book value per share
+= Return on assets: Net income / total assets
+= Asset turnover: Sales / total assets
+= Inventory turnover: Cost of goods sold / average inventory
 
 ## Charts and curves
 - Head and shoulders
@@ -218,10 +267,12 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Normal yield curve
 - Flat yield curve
 - Inverted yield curve
+- Inverted head and shoulders
 
 ## Restricted and control stock
 - Restricted stock
 - Rule 144
+- Short-swing profit
 ~ Private offerings
 
 ## Share basics and rights
@@ -236,6 +287,8 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Ex rights
 - Standby underwriter
 - Proxy
+- Established customer
+- Property dividend
 = Right, cum rights: (Market price - subscription price) / (rights needed + 1)
 = Right, ex rights: (Market price - subscription price) / rights needed
 
@@ -254,7 +307,10 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Yield to call
 - Yield to worst
 - Yield spread
+- Discount yield
 = Current yield: Annual interest / market price
+= T-bill discount yield: (Discount / face value) x (360 / days to maturity)
+= Approximate yield to maturity: (Annual interest + yearly discount, or - yearly premium) / average of price and par
 
 ## Bond contracts and features
 - Indenture
@@ -273,14 +329,21 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Barbell
 - Bond ladder
 - Bullet strategy
+- Macaulay duration
+- Modified duration
+= Price change from duration: Modified duration x change in yield
 
 ## Convertibles and accrued interest
 - Conversion parity
 - Accrued interest
+- 30/360
+- Actual/actual
+- Trading flat
 = Conversion ratio: Par value / conversion price
 = Parity price of stock: Bond price / conversion ratio
 = Parity price of bond: Stock price x conversion ratio
-= Accrued interest: Principal x rate x days / 360 for corporates and municipals. Actual days / 365 for Treasuries.
+= Accrued interest, corporates and municipals: Principal x rate x days / 360, counting 30-day months
+= Accrued interest, Treasury notes and bonds: Half-year coupon x actual days / actual days in the coupon period
 
 ## Mortgage-backed structures
 > A PAC tranche gets the steadiest payments because its companion tranche absorbs the prepayment and extension risk.
@@ -293,18 +356,24 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Extension risk
 - Sequential-pay CMO
 - TAC tranche
+- Interest-only tranche
+- Principal-only tranche
 
 ## Other debt products
 - Auction rate security
 - Eurodollar bond
 - Yankee bond
 - Equity-linked note
+- Brokered CD
+- Reverse convertible
+- Sovereign debt
 
 ## General obligation bonds
 - General obligation bond
 - Overlapping debt
 - Double-barreled bond
 - Moral obligation bond
+= Property tax: Assessed value x mills / 1,000
 
 ## Revenue bonds
 - Revenue bond
@@ -328,6 +397,7 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Bond insurance
 - Taxable municipal bond
 - De minimis rule
+- Balloon maturity
 
 ## Municipal notes and market terms
 - Bond anticipation note (BAN)
@@ -338,6 +408,8 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Revdex
 - Visible supply
 - Placement ratio
+- Variable rate demand obligation (VRDO)
+- Tax-exempt commercial paper
 
 ## Comparing municipal and taxable yields
 - Tax-equivalent yield
@@ -350,6 +422,7 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Time value
 - Breakeven
 - Open interest
+- Implied volatility
 = Call breakeven: Strike + premium
 = Put breakeven: Strike - premium
 = Call intrinsic value: Stock price - strike, if positive
@@ -373,6 +446,10 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Bear call spread
 - Bear put spread
 - Bull put spread
+- Price spread
+- Time spread
+- Diagonal spread
+- Strangle
 = Debit spread: Maximum loss = net debit. Maximum gain = difference in strikes - net debit.
 = Credit spread: Maximum gain = net credit. Maximum loss = difference in strikes - net credit.
 = Straddle breakevens: Strike + total premium, and strike - total premium
@@ -387,6 +464,16 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Broad-based index
 - Narrow-based index
 - Currency option
+- AM-settled option
+- Section 1256 contract
+
+## Options accounts and exercise
+> The ODD comes first, a registered options principal approves, and the signed agreement is back within 15 days.
+- Registered options principal
+- Position limit
+- Exercise limit
+- Exercise by exception
+- Exercise allocation
 
 ## Fund pricing and discounts
 - Forward pricing
@@ -398,6 +485,8 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Class A shares
 - Class B shares
 - Combination privilege
+- Redemption fee
+- Summary prospectus
 = NAV per share: (Assets - liabilities) / shares
 = Sales charge percentage: (POP - NAV) / POP
 = POP: NAV / (1 - sales charge percentage)
@@ -407,6 +496,8 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Management company
 - Interval fund
 - Business development company
+- Tender offer fund
+- Qualified purchaser
 
 ## Variable annuities
 > Accumulation units are bought while paying in. Annuity units are what the payout is counted in.
@@ -415,6 +506,12 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Annuity unit
 - Assumed interest rate (AIR)
 - Mortality and expense charge
+- Registered index-linked annuity (RILA)
+- Fixed indexed annuity
+- Guaranteed minimum withdrawal benefit
+- Guaranteed minimum income benefit
+- Guaranteed minimum accumulation benefit
+- Free look
 
 ## Direct participation programs
 - Direct participation program (DPP)
@@ -444,6 +541,7 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Progressive tax
 - Regressive tax
 - Backup withholding
+- Net investment income tax
 
 ## Basis and holding period
 > A gift keeps the giver's basis. An inheritance takes the value at death.
@@ -455,6 +553,7 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Stepped-up basis
 - Carryover basis
 - Short against the box
+- Tax swap
 
 ## Tax on dividends and bonds
 - Ordinary dividend
@@ -487,6 +586,9 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Time-weighted return
 - Dollar-weighted return
 - Opportunity cost
+- WORM
+- Carrying firm
+- Receiving firm
 = Total return: (Income + price change) / beginning value
 
 ## Order qualifiers
@@ -515,6 +617,14 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Trading ahead
 - Front running
 - OTC Link
+- Order protection rule
+- Limit order display rule
+- Regular and rigorous review
+
+## Short sale rules
+> Locate before every short sale. After a 10% fall, short only above the national best bid.
+- Rule 201
+- Locate
 
 ## Settlement and delivery
 - Good delivery
@@ -526,6 +636,8 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Buy-in
 - Sell-out
 - Rejection, of a delivery
+- Freeriding
+- Frozen account
 
 ## Trade reporting and clearing
 - Trade Reporting Facility
@@ -542,7 +654,15 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Code of Arbitration
 
 ## Market-wide halts
+> A circuit breaker stops the whole market. Limit up-limit down pauses one stock.
 - Circuit breaker
+- Limit up-limit down (LULD)
+
+## Trading sessions
+> The regular session is 9:30 am to 4:00 pm Eastern. Everything else is extended hours, with thinner trading.
+- Extended-hours trading
+- Overnight session
+- 23/5 trading
 
 ## Margin accounts
 - Regulation T
@@ -557,6 +677,7 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - House requirement
 - Portfolio margin
 - Intraday margin
+- Intraday margin deficit
 
 ## Margin math
 - Maintenance margin
@@ -572,7 +693,7 @@ Every word and formula in this guide on one sheet. Words that belong together si
 = Long equity: Market value - debit balance
 = Regulation T requirement: 50% of market value
 = Excess equity: Equity - Regulation T requirement
-= Buying power: Excess equity x 2
+= Buying power: SMA x 2
 = Long maintenance: 25% of market value. A call comes when market value falls below debit / 0.75.
 = Short credit balance: Sale proceeds + deposit
 = Short equity: Credit balance - market value
@@ -713,6 +834,8 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Preferred stock
 - ADR
 - Form 144
+- Sponsored ADR
+- Unsponsored ADR
 
 ## Owning common stock
 - Limited liability
@@ -796,6 +919,8 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - STRIPS
 - Treasury receipt
 - Risk-free rate
+- Floating rate note (FRN)
+- Cash management bill
 
 ## Agencies and government-sponsored enterprises
 > Only GNMA has the government's full faith and credit. FNMA and FHLMC are investor-owned companies.
@@ -826,6 +951,8 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Negotiable CD
 - Bankers' acceptance
 - Repurchase agreement
+- Federal funds
+- Reverse repo
 
 ## Option basics
 > A call is a right to buy. A put is a right to sell. The buyer pays the premium and the seller takes on the obligation.
@@ -941,6 +1068,8 @@ Every word and formula in this guide on one sheet. Words that belong together si
 - Lock-up period
 - Private equity
 - Venture capital
+- Principal-protected note
+- Buffered note
 
 ## Risks that hit the whole market
 > These are the systematic risks. Diversifying does not remove them.

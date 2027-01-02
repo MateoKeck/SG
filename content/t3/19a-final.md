@@ -6,7 +6,7 @@ kind: cheats
 level: 0
 ---
 
-Every fact, formula and worked calculation from the sixteen T3 topic pages, in two hours of reading. Topics run from the most questions to the fewest. Names, numbers to memorize, traps and the rules that changed come last.
+Every fact, formula and worked calculation from the fifteen T3 topic pages, in two hours of reading. Topics run from the most questions to the fewest. Names, numbers to memorize, traps and the rules that changed come last.
 
 How to use this page:
 
